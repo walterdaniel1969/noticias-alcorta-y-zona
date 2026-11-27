@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "noche-museos-venado-tuerto-2026",
+    "categoria": "Cultura",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Venado Tuerto: La Noche de los Museos abre 34 espacios este viernes y sábado, con entrada libre y colectivo gratis",
+    "bajada": "Las puertas se abren de 20 a 24 en museos, archivos, clubes, templos y hasta un molino; el transporte urbano no cobrará pasaje durante las dos noches.",
+    "foto": "https://n2.cdnartic.ar/O6M4a1DESDPor-ZdaLefY_fc8-k=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/11/museos_autos_antiguos.webp"
+  },
+  {
+    "id": "sorteo-52-viviendas-venado-tuerto",
+    "categoria": "Región",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Venado Tuerto: casi 3.000 inscriptos participan este viernes del sorteo de 52 viviendas en el barrio Cayetano Silva",
+    "bajada": "El sorteo lo hace la Lotería de Santa Fe desde las 7.30 en el Centro Cultural Municipal, con transmisión en vivo; en diciembre habrá un segundo sorteo para asignar cada casa.",
+    "foto": "https://n2.cdnartic.ar/v_j6USNh3GdR4d7BwkvJWsb4vtw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/10/52_viviendas.webp"
+  },
+  {
+    "id": "rufino-parque-solar-cooperativa",
+    "categoria": "Región",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Rufino: la Cooperativa Eléctrica construirá su propio parque solar y usará parte de la energía para abaratar el alumbrado público",
+    "bajada": "El convenio con la Municipalidad cede un terreno de seis hectáreas y media sobre la ruta 33; a pleno, el parque cubriría cerca del 60% de la energía que hoy la cooperativa le compra a la EPE.",
+    "foto": "https://n2.cdnartic.ar/qLNHExZxk0EHj6a0U7SVwqZ2d-k=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/09/parque_solar.webp"
+  }
+]
