@@ -143,45 +143,12 @@ def placa(n, salida):
 
 # -------------------------------------------------------------------- reel
 def reel(n, salida):
-    W, H, TOP, VID_H = 1080, 1920, 270, 1130
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(ov)
-    m = 60
-    d.rectangle((0, 0, W, TOP), fill=OSCURO + (235,))
-    d.rectangle((0, 0, W, 14), fill=ROJO)
-    pegar_con_sombra(ov, logo(200), (m - 10, 36))
-    fc = ImageFont.truetype(FUENTE_SANS_B, 36)
-    cat = n["categoria"].upper()
-    wc = d.textlength(cat, font=fc)
-    d.rounded_rectangle((W - m - wc - 52, 104, W - m, 170), radius=12, fill=ROJO)
-    d.text((W - m - wc - 26, 116), cat, font=fc, fill="white")
-    y0 = TOP + VID_H
-    d.rectangle((0, y0, W, H), fill=OSCURO + (240,))
-    ft, lineas, tam = titular_ajustado(d, n["titular"], W - 2 * m, (58, 52, 48, 44), 4)
-    al = int(tam * 1.18)
-    y = y0 + 40
-    for ln in lineas:
-        d.text((m, y), ln, font=ft, fill="white")
-        y += al
-    y += 26
-    d.rounded_rectangle((m, y, m + 640, y + 70), radius=14, fill=AMARILLO)
-    d.text((m + 24, y + 15), "noticiasalcortayzona.com", font=ImageFont.truetype(FUENTE_SANS_B, 34), fill=OSCURO)
-    with tempfile.TemporaryDirectory() as tmp:
-        marco = os.path.join(tmp, "marco.png")
-        ov.save(marco)
-        video = os.path.join(RAIZ, n["video"].lstrip("/"))
-        filtro = (
-            "[0:v]split[a][b];"
-            "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.18,setsar=1[bg];"
-            "[b]scale=-2:1130,setsar=1[fg];"
-            "[bg][fg]overlay=(W-w)/2:270[v];[v][1:v]overlay=0:0[o]"
-        )
-        subprocess.run(
-            ["ffmpeg", "-y", "-v", "error", "-i", video, "-i", marco, "-filter_complex", filtro,
-             "-map", "[o]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
-             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", salida],
-            check=True,
-        )
+    """Reel pro: animaciones, tipografías, barra de progreso y subtítulos automáticos."""
+    video = os.path.join(RAIZ, n["video"].lstrip("/"))
+    args = [sys.executable, os.path.join(AQUI, "reel_pro.py"), video, n["categoria"], n["titular"], salida]
+    if n.get("sin_subtitulos"):
+        args.append("--sin-subtitulos")
+    subprocess.run(args, check=True)
 
 
 # -------------------------------------------------------------------- main
