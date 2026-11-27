@@ -165,5 +165,41 @@
     "bajada": "Falta que el intendente promulgue y reglamente la ordenanza. La primera infracción implica retiro del lugar, trabajo comunitario y multa; si hay reincidencia, puede haber arresto.",
     "foto": "https://media.lacapital.com.ar/p/a65ad9b33ace3bc41331ce94937d2654/adjuntos/203/imagenes/100/878/0100878695/1200x675/smart/ciudacochesjpg.jpg",
     "archivo": "redes/rosario-cuidacoches-prohibidos-desde-enero.jpg"
+  },
+  {
+    "id": "pullaro-alcorta-ambulancias-guardia-elortondo-hospital",
+    "categoria": "Alcorta",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Alcorta: Pullaro entregó tres ambulancias 0 km, recorrió la nueva guardia del SAMCo y en Elortondo largó la obra del hospital",
+    "bajada": "En Alcorta se renovó por completo el sector de guardia del SAMCo. En Elortondo arrancó la construcción de un edificio de 2.600 metros cuadrados que costará 6.616 millones de pesos y estará listo en 18 meses.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-6.48.48-PM.jpeg",
+    "archivo": "redes/pullaro-alcorta-ambulancias-guardia-elortondo-hospital.jpg"
+  },
+  {
+    "id": "bigand-cooperativa-dos-hermanos-imputados-334-millones",
+    "categoria": "Policiales",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Bigand: imputaron a dos hermanos por presuntas maniobras que le habrían costado 334 millones de pesos a la Cooperativa",
+    "bajada": "La Fiscalía los acusa de cargar facturas de seguros apócrifas y sobrefacturar servicios. No irán presos por ahora, pero no pueden salir del país ni entrar a la cooperativa.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/2026-06-16NID_286359O_3.jpeg",
+    "archivo": "redes/bigand-cooperativa-dos-hermanos-imputados-334-millones.jpg"
+  },
+  {
+    "id": "elortondo-54-toneladas-reciclables-desde-julio",
+    "categoria": "Región",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Elortondo: con un nuevo envío de 12 toneladas, el pueblo ya recuperó más de 54 toneladas de reciclables desde julio",
+    "bajada": "Cartón, plástico, aluminio, papel y vidrio salen de la planta de tratamiento local hacia Venado Tuerto y Rosario, y así se achica lo que termina en el basural.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-12.19.52-PM.jpeg",
+    "archivo": "redes/elortondo-54-toneladas-reciclables-desde-julio.jpg"
+  },
+  {
+    "id": "firmat-orquesta-universo-conservatorio-debut",
+    "categoria": "Cultura",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Firmat: la Orquesta Universo Conservatorio debuta este domingo en la Sala Cardinali con «Construyendo Sonidos»",
+    "bajada": "El estreno es el domingo 29 a las 20:30. Las entradas anticipadas cuestan $7.000 y en puerta, $10.000.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/Conservatorio.jpeg",
+    "archivo": "redes/firmat-orquesta-universo-conservatorio-debut.jpg"
   }
 ]
