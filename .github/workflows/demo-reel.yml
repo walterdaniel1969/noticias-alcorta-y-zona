@@ -17,6 +17,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Dependencias
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
@@ -24,8 +27,8 @@ jobs:
       - name: Fuentes profesionales
         run: |
           cd herramientas/redes/fuentes
-          curl -fsSL -o Montserrat-ExtraBold.ttf https://cdn.jsdelivr.net/fontsource/fonts/montserrat@latest/latin-800-normal.ttf || true
-          curl -fsSL -o PlayfairDisplay-Bold.ttf https://cdn.jsdelivr.net/fontsource/fonts/playfair-display@latest/latin-700-normal.ttf || true
+          curl -fSL -o Montserrat-ExtraBold.ttf https://cdn.jsdelivr.net/fontsource/fonts/montserrat@latest/latin-800-normal.ttf || true
+          curl -fSL -o PlayfairDisplay-Bold.ttf https://cdn.jsdelivr.net/fontsource/fonts/playfair-display@latest/latin-700-normal.ttf || true
           ls -la
       - name: Generar reel
         run: |

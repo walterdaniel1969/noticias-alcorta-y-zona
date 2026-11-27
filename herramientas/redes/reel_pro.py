@@ -115,9 +115,19 @@ def subtitulos(video, ruta_ass):
         from faster_whisper import WhisperModel
     except ImportError:
         return 0
-    modelo = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = modelo.transcribe(video, language="es", word_timestamps=True, vad_filter=True)
-    palabras = [w for s in segs for w in (s.words or []) if w.word.strip()]
+    import numpy as np
+    try:
+        crudo = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vn", "-ac", "1", "-ar", "16000",
+                                "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        audio = np.frombuffer(crudo, dtype=np.float32)
+        if audio.size == 0:
+            return 0
+        modelo = WhisperModel("small", device="cpu", compute_type="int8")
+        segs, _ = modelo.transcribe(audio, language="es", word_timestamps=True, vad_filter=True)
+        palabras = [w for s in segs for w in (s.words or []) if w.word.strip()]
+    except Exception as e:  # sin subtítulos antes que sin video
+        print("Aviso: no se pudieron generar subtítulos:", e)
+        return 0
     if not palabras:
         return 0
     # agrupar de a 3 palabras (cortar también en pausas)
