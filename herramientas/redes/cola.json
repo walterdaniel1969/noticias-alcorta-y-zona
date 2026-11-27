@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "baccega-liberado-reencuentro",
+    "categoria": "Región",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Venado Tuerto: liberaron al acróbata Agustín Baccega en Estados Unidos y se reencontró con su pareja tras 18 días detenidos",
+    "bajada": "Salió del centro de detención de Eloy, en Arizona, horas después que Gustavo Romanello. Un tribunal les fijó una fianza, pero el caso migratorio sigue abierto.",
+    "foto": "img/acrobatas-ice-libertad.jpg"
+  },
+  {
+    "id": "camionero-firmat-ruta33-cuatro-anos",
+    "categoria": "Policiales",
+    "fecha": "Viernes 27 de noviembre de 2026",
+    "titular": "Firmat: piden cuatro años de prisión efectiva para el camionero acusado por la muerte de un joven en la Ruta 33",
+    "bajada": "La fiscal Susana Pepino lo acusa de homicidio culposo por el choque de marzo de 2023 entre Firmat y Chovet y además pidió siete años de inhabilitación para conducir.",
+    "foto": "img/camionero-firmat-ruta33-cuatro-anos.jpg"
+  }
+]
