@@ -104,6 +104,10 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
      ```
 5. Antes de programar, confirmá con `getBrandSettings` que la marca 7966830 tenga facebookData e
    instagramData. Si no, no programes y avisá.
+6. **Límite de volumen (cuenta recién recuperada):** como máximo **4 placas por día** en total, contando
+   las que ya estén programadas ese día (son las publicaciones a las y media con "noticiasalcortayzona.com"
+   en el texto). Si el día ya tiene 4, programá en el día siguiente (hasta 4 también); si los próximos
+   2 días están completos, no programes y dejalo anotado en el registro.
 
 ## 8. Registro
 
