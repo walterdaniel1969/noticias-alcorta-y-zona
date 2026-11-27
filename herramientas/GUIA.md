@@ -87,10 +87,13 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    publica en redes.
 4. Programá cada una en Metricool con `createScheduledPost` (blogId "7966830", redes instagram + facebook,
    autoPublish true):
-   - Horario: los **y media** (08:30, 09:30 … 23:30) que estén libres, a partir de 20 minutos después de
-     ahora; si es de madrugada, desde las 08:30 de ese día. Nunca a las en punto ni a las 07:00/07:30
-     (ahí van los reels y el saludo/farmacia del dueño). Antes, mirá `getScheduledPosts` de ese día
-     (un solo día por consulta) y no uses un horario ocupado. Separalas al menos 2 horas entre sí.
+   - Horario: entre las 08:00 y las 23:30, a partir de 20 minutos después de ahora (si es de madrugada,
+     desde las 08:00 de ese día). Antes, mirá `getScheduledPosts` de ese día (un solo día por consulta).
+     - Si ese día tiene **horas en punto libres** (el dueño a veces programa reels solo en algunas horas,
+       ej. 9, 11, 13…), usá primero esas horas en punto libres, así quedan alternados reel y placa.
+     - Si todas las horas en punto están ocupadas por reels, usá los **y media** libres.
+     - Nunca a las 07:00 ni 07:30 (saludo y farmacia del dueño), nunca un horario ocupado, y dejá al
+       menos 1 hora entre una placa y otra.
    - Foto: `instagramData {"type":"POST"}`, `facebookData {"type":"POST"}`.
      Video: `instagramData {"type":"REEL","showReelOnFeed":true}`, `facebookData {"type":"REEL"}`.
    - `media`: ["https://noticiasalcortayzona.com/redes/<id>.jpg"] (o .mp4).
