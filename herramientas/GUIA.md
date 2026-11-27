@@ -71,3 +71,42 @@ Bloque `<!-- COTIZACIONES DEL DÍA -->` de `index.html`. Actualizá los valores 
 
 `FARMACIAS_TURNO` en `index.html` tiene el cronograma de **noviembre 2026** solamente. No lo
 inventes: el cronograma de cada mes lo pasa el dueño del portal.
+
+## 7. Redes: placas y Reels de las notas de Alcorta y la zona
+
+Solo para notas de **Alcorta y la zona** (categoría Alcorta, o Región / Policiales / Deportes / Cultura
+de una localidad de la zona listada en la sección 1). Las de Provincia, Nación e Internacional NO van.
+
+1. Después de publicar la tanda, agregá esas notas a `herramientas/redes/cola.json` (lista JSON) con:
+   `id`, `categoria`, `fecha`, `titular`, `bajada`, `foto` (la misma URL de la nota) y, solo si la nota
+   tiene un video propio en el repo (`video/...mp4`), `video`. Commit + push.
+2. GitHub Actions ("Placas para redes") genera `redes/<id>.jpg` (placa 1080×1350) o `redes/<id>.mp4`
+   (Reel) y hace commit solo. Tarda ~2 min, y Cloudflare publica 1–2 min después.
+3. Esperá ~5 min y comprobá que exista https://noticiasalcortayzona.com/redes/<id>.jpg (o .mp4) con
+   WebFetch. Mirá también `herramientas/redes/hechas.json` (git pull): si una nota tiene `error`, no se
+   publica en redes.
+4. Programá cada una en Metricool con `createScheduledPost` (blogId "7966830", redes instagram + facebook,
+   autoPublish true):
+   - Horario: los **y media** (08:30, 09:30 … 23:30) que estén libres, a partir de 20 minutos después de
+     ahora; si es de madrugada, desde las 08:30 de ese día. Nunca a las en punto ni a las 07:00/07:30
+     (ahí van los reels y el saludo/farmacia del dueño). Antes, mirá `getScheduledPosts` de ese día
+     (un solo día por consulta) y no uses un horario ocupado. Separalas al menos 2 horas entre sí.
+   - Foto: `instagramData {"type":"POST"}`, `facebookData {"type":"POST"}`.
+     Video: `instagramData {"type":"REEL","showReelOnFeed":true}`, `facebookData {"type":"REEL"}`.
+   - `media`: ["https://noticiasalcortayzona.com/redes/<id>.jpg"] (o .mp4).
+   - Texto:
+     ```
+     <emoji> <titular corto>
+     <2–3 líneas propias con el dato clave>
+     📰 Nota completa en noticiasalcortayzona.com (link en bio)
+     Fuente: <medio>.
+     #Localidad #Tema #NoticiasAlcorta
+     ```
+5. Antes de programar, confirmá con `getBrandSettings` que la marca 7966830 tenga facebookData e
+   instagramData. Si no, no programes y avisá.
+
+## 8. Registro
+
+Al final de cada tanda agregá una línea a `herramientas/registro.txt` (y commitealo):
+`AAAA-MM-DD HH:MM | notas: N (ids) | redes: N | cotizaciones: sí/no | observaciones`
+Si no publicaste nada, igual dejá la línea explicando por qué.
