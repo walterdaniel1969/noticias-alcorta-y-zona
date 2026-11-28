@@ -201,5 +201,32 @@
     "bajada": "El estreno es el domingo 29 a las 20:30. Las entradas anticipadas cuestan $7.000 y en puerta, $10.000.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/11/Conservatorio.jpeg",
     "archivo": "redes/firmat-orquesta-universo-conservatorio-debut.jpg"
+  },
+  {
+    "id": "los-andes-alcorta-sportivo-bombal-semifinal-ida",
+    "categoria": "Deportes",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Alcorta: Los Andes recibe a Sportivo Bombal este domingo a las 19.30 en la ida de las semifinales del Clausura",
+    "bajada": "La Liga Deportiva del Sur fijó los horarios de las semifinales de ida. En la otra llave, Independiente de Bigand y Fredriksson juegan a las 17 en Bigand.",
+    "foto": "img/liga-deportiva-sur-semifinalistas.jpg",
+    "archivo": "redes/los-andes-alcorta-sportivo-bombal-semifinal-ida.jpg"
+  },
+  {
+    "id": "ruta-96-inaugurado-primer-tramo-chovet-miguel-torres",
+    "categoria": "Región",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Chovet y Miguel Torres: quedó inaugurado el primer tramo de la nueva Ruta Provincial 96, una traza hecha desde cero",
+    "bajada": "La habilitación se hizo el viernes al caer la tarde. La Provincia ya apunta al segundo y tercer tramo, que llevarán la ruta hasta Venado Tuerto.",
+    "foto": "img/ruta-provincial-96.jpg",
+    "archivo": "redes/ruta-96-inaugurado-primer-tramo-chovet-miguel-torres.jpg"
+  },
+  {
+    "id": "venado-tuerto-sorteo-52-viviendas-cayetano-silva-resultado",
+    "categoria": "Región",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Venado Tuerto: ya se sortearon las 52 viviendas del barrio Cayetano Silva y en diciembre se asignará cada casa",
+    "bajada": "La Provincia invierte 5.262 millones de pesos en el plan. Ahora se verificará que los preseleccionados cumplan los requisitos y las listas se publicarán en la web oficial.",
+    "foto": "https://media.lacapital.com.ar/p/f6e9d0b71edb75470551ef3d9e0f080f/adjuntos/203/imagenes/103/557/0103557710/1200x675/smart/venado-sorteo-viviendas.jpeg",
+    "archivo": "redes/venado-tuerto-sorteo-52-viviendas-cayetano-silva-resultado.jpg"
   }
 ]
