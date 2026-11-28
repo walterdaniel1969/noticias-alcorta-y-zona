@@ -228,5 +228,23 @@
     "bajada": "La Provincia invierte 5.262 millones de pesos en el plan. Ahora se verificará que los preseleccionados cumplan los requisitos y las listas se publicarán en la web oficial.",
     "foto": "https://media.lacapital.com.ar/p/f6e9d0b71edb75470551ef3d9e0f080f/adjuntos/203/imagenes/103/557/0103557710/1200x675/smart/venado-sorteo-viviendas.jpeg",
     "archivo": "redes/venado-tuerto-sorteo-52-viviendas-cayetano-silva-resultado.jpg"
+  },
+  {
+    "id": "rufino-ruta-33-corte-total-camion-gas-propano",
+    "categoria": "Región",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Rufino: la Ruta 33 está totalmente cortada por un contenedor de gas propano-butano inclinado tras un vuelco",
+    "bajada": "Los Bomberos de Rufino informaron que el corte, entre los kilómetros 538 y 541, seguirá hasta que se haga el trasvase de la carga, previsto para este sábado. El tránsito se desvía por caminos rurales.",
+    "foto": "img/rufino-ruta33-corte-gas.jpg",
+    "archivo": "redes/rufino-ruta-33-corte-total-camion-gas-propano.jpg"
+  },
+  {
+    "id": "melincue-prision-preventiva-robo-los-madereros",
+    "categoria": "Policiales",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Melincué: dictaron prisión preventiva para el hombre acusado de robar en la casa de un vecino de Firmat en Los Madereros",
+    "bajada": "La medida la ordenó la jueza Silvina Marinucci a pedido de la fiscal Luciana Del Grecco. Al acusado, un rosarino que vive en Melincué, se le imputó robo en despoblado.",
+    "foto": "img/melincue-madereros.jpg",
+    "archivo": "redes/melincue-prision-preventiva-robo-los-madereros.jpg"
   }
 ]
