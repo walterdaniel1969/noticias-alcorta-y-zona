@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "rufino-ruta-33-corte-total-camion-gas-propano",
+    "categoria": "Región",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Rufino: la Ruta 33 está totalmente cortada por un contenedor de gas propano-butano inclinado tras un vuelco",
+    "bajada": "Los Bomberos de Rufino informaron que el corte, entre los kilómetros 538 y 541, seguirá hasta que se haga el trasvase de la carga, previsto para este sábado. El tránsito se desvía por caminos rurales.",
+    "foto": "img/rufino-ruta33-corte-gas.jpg"
+  },
+  {
+    "id": "melincue-prision-preventiva-robo-los-madereros",
+    "categoria": "Policiales",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Melincué: dictaron prisión preventiva para el hombre acusado de robar en la casa de un vecino de Firmat en Los Madereros",
+    "bajada": "La medida la ordenó la jueza Silvina Marinucci a pedido de la fiscal Luciana Del Grecco. Al acusado, un rosarino que vive en Melincué, se le imputó robo en despoblado.",
+    "foto": "img/melincue-madereros.jpg"
+  }
+]
