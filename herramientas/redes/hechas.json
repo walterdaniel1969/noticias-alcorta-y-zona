@@ -282,5 +282,41 @@
     "bajada": "El acto será el 2 de diciembre a las 20.30 en la Casa de la Cultura. Serán distinguidos Maximiliano Faraoni y Mariela Mendoza por sus 40 años de trayectoria.",
     "foto": "img/san-jose-esquina-aniversario-ciudad.jpg",
     "archivo": "redes/san-jose-de-la-esquina-tercer-aniversario-ciudad-ciudadanos-ilustres.jpg"
+  },
+  {
+    "id": "alcorta-fuente-plaza-belgrano-volvio-a-funcionar",
+    "categoria": "Alcorta",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Alcorta: después de varios años apagada, volvió a funcionar la fuente de la Plaza Manuel Belgrano y piden cuidarla",
+    "bajada": "Se encendió el viernes al caer la tarde y convocó a muchas familias. La Comuna recordó que está prohibido meterse en el agua.",
+    "foto": "img/alcorta-fuente-plaza-belgrano.jpg",
+    "archivo": "redes/alcorta-fuente-plaza-belgrano-volvio-a-funcionar.jpg"
+  },
+  {
+    "id": "maximo-paz-santa-teresa-faenaron-nueve-novillos-robaron-terneros",
+    "categoria": "Policiales",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Máximo Paz: faenaron nueve novillos en un campo camino a Santa Teresa y además se llevaron cinco terneros vivos",
+    "bajada": "El productor encontró las vísceras y las cabezas desparramadas cuando llegó a hacer sus tareas de rutina. Ya hizo la denuncia.",
+    "foto": "img/abigeato-maximo-paz-santa-teresa.jpg",
+    "archivo": "redes/maximo-paz-santa-teresa-faenaron-nueve-novillos-robaron-terneros.jpg"
+  },
+  {
+    "id": "venado-tuerto-estadio-invencible-alem-y-circunvalacion",
+    "categoria": "Región",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Venado Tuerto: el estadio Invencible ya no irá al barrio Juan XXIII y se construirá en Alem y Circunvalación",
+    "bajada": "Lo confirmó el ministro Lisandro Enrico. El terreno, de tres hectáreas, lo dona la familia Iraola, del Grupo Corven.",
+    "foto": "img/estadio-invencible-venado-tuerto.jpg",
+    "archivo": "redes/venado-tuerto-estadio-invencible-alem-y-circunvalacion.jpg"
+  },
+  {
+    "id": "villa-mugueta-colecta-sangre-10-diciembre-cudaio",
+    "categoria": "Región",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Villa Mugueta: el jueves 10 de diciembre habrá una nueva colecta de sangre junto a CUDAIO en el Auditorio Municipal",
+    "bajada": "Será de 9 a 13 en Santa Fe 252. Para donar hay que anotarse antes mediante un formulario online.",
+    "foto": "img/villa-mugueta-colecta-sangre.jpg",
+    "archivo": "redes/villa-mugueta-colecta-sangre-10-diciembre-cudaio.jpg"
   }
 ]
