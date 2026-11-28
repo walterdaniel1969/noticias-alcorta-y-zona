@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "los-andes-reserva-cayo-rivadavia-peyrano-semifinal-ida",
+    "categoria": "Deportes",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Alcorta: la Reserva de Los Andes perdió 2 a 1 con Rivadavia en Peyrano en la ida de la semifinal y define en casa",
+    "bajada": "Lana se puso en ventaja a los dos minutos con gol de Gabelich, pero el local lo dio vuelta. La revancha es en una semana en Alcorta: ganando por dos goles, Los Andes pasa directo a la final.",
+    "foto": "img/los-andes-reserva-rivadavia-peyrano.jpg"
+  },
+  {
+    "id": "bigand-despiste-camino-la-estrella-conductora-asistida",
+    "categoria": "Policiales",
+    "fecha": "Sábado 28 de noviembre de 2026",
+    "titular": "Bigand: una conductora de la localidad se despistó con su auto en el camino La Estrella y fue trasladada al SAMCo",
+    "bajada": "Bomberos Voluntarios acudieron por un posible vuelco el viernes a la tardecita. La mujer ya estaba fuera del vehículo y recibía los primeros auxilios de la Policía y el COB.",
+    "foto": "img/bigand-despiste-camino-la-estrella.jpg"
+  }
+]
