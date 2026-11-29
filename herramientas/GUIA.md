@@ -69,16 +69,16 @@ cantidad de notas: saca las más viejas (sus páginas en `notas/` quedan).
 `publicar.py` también deja la portada ya armada dentro de `index.html` (para Google y las vistas
 previas). Después del push, GitHub Actions ("Fotos en el portal") guarda una copia de cada foto
 externa en `img/notas/<id>.jpg` y cambia las referencias solo; no hay que hacer nada.
+También genera solo el audio "Escuchar noticia" de cada nota nueva ("Audios de las notas", voz Piper
+es_AR) y le agrega el reproductor a su página. Como estos procesos suben cambios al repositorio, si
+el `git push` de la tanda es rechazado, hacé `git pull --rebase` y volvé a empujar.
 
-## 5. Cotizaciones (en la misma tanda)
+## 5. Cotizaciones (automáticas)
 
-Bloque `<!-- COTIZACIONES DEL DÍA -->` de `index.html`. Actualizá los valores solo si hay datos nuevos:
-- Dólar oficial, blue y MEP (venta y compra) desde https://dolarapi.com/v1/dolares
-  (oficial = "oficial", blue = "blue", MEP = "bolsa"). Formato argentino: $1.630 / $1.688,70.
-- Pizarra Rosario (soja, maíz, trigo, $ por tonelada) del último día hábil (Bolsa de Comercio de
-  Rosario / Cotizaciones de Pizarra MAGyP).
-- Actualizá el texto de `cotizaciones-pie` con las fechas reales de cada dato. No inventes valores:
-  si no encontrás un dato, dejá el anterior y su fecha.
+Las actualiza solo GitHub Actions ("Cotizaciones", `herramientas/cotizaciones.py`) cada hora de 9 a 19
+de lunes a viernes: dólar oficial, blue y MEP desde DolarApi y pizarra de Rosario (soja, maíz, trigo)
+desde la Cámara Arbitral de Cereales de la BCR, con las fechas reales en el pie. **En las tandas no
+hay que tocar el bloque COTIZACIONES DEL DÍA.** En el registro poné "cotizaciones: automáticas".
 
 ## 6. Farmacia de turno
 

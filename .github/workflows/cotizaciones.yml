@@ -1,0 +1,37 @@
+name: Cotizaciones
+
+# Actualiza dólar (DolarApi) y pizarra de Rosario (BCR) en la portada.
+# Cada hora de 9 a 19 (hora argentina) de lunes a viernes. Solo commitea si hubo cambios.
+on:
+  schedule:
+    - cron: "17 12-22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cotizaciones
+  cancel-in-progress: false
+
+jobs:
+  cotizaciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Actualizar cotizaciones
+        run: python3 herramientas/cotizaciones.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "cotizaciones-bot"
+          git config user.email "cotizaciones-bot@users.noreply.github.com"
+          git add index.html herramientas/cotizaciones.json
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Cotizaciones actualizadas"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
