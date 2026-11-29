@@ -5,7 +5,9 @@ Repositorio: walterdaniel1969/noticias-alcorta-y-zona.
 
 ## 1. Qué publicar
 
-- **4 notas por tanda**, de las últimas 24 horas (como máximo 48 h si la noticia es de Alcorta).
+- **8 notas por tanda** (hay 3 tandas por día: 6:21, 11:21 y 18:21, antes de los picos de lectura de la
+  mañana, el mediodía y la noche), de las últimas 24 horas (como máximo 48 h si la noticia es de Alcorta).
+  Si no hay 8 que valgan la pena, publicá menos. Poné primero las de Alcorta y la zona.
 - Prioridad: **Alcorta** > **la zona** (Venado Tuerto, Firmat, Bigand, Máximo Paz, Peyrano, Elortondo,
   Melincué, Carreras, Wheelwright, Arminda, Pavón Arriba, Santa Teresa, Villa Constitución, Casilda,
   Rosario y el sur de Santa Fe) > **Provincia** > **Nación** > **Internacional** (solo si es muy relevante
