@@ -490,5 +490,23 @@
     "foto": "img/notas/venado-tuerto-dos-autos-cunetas-fin-de-semana-guemes-moreno.jpg",
     "intentos": 1,
     "archivo": "redes/venado-tuerto-dos-autos-cunetas-fin-de-semana-guemes-moreno.jpg"
+  },
+  {
+    "id": "descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles",
+    "categoria": "Nación",
+    "fecha": "Domingo 29 de noviembre de 2026",
+    "titular": "Sur bonaerense: descarriló y volcó un tren de cargas de Ferrosur Roca entre Cabildo y Cochrane, el segundo en diez días",
+    "bajada": "La locomotora y varios vagones quedaron tumbados al costado de la Vía Pringles. No hubo heridos y una de las hipótesis es que el calor dilató los rieles.",
+    "foto": "img/notas/descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles.jpg",
+    "archivo": "redes/descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles.jpg"
+  },
+  {
+    "id": "caleta-olivia-nene-pidio-ayuda-policia-madre-detenida-campera",
+    "categoria": "Policiales",
+    "fecha": "Domingo 29 de noviembre de 2026",
+    "titular": "Caleta Olivia: un nene de 9 años se bajó de un auto para pedirle ayuda a la Policía y detuvieron a su madre por intentar ahorcarlo",
+    "bajada": "Pasó en la avenida Costanera. Según la Policía, la mujer, de 32 años, estaba alcoholizada y lo apretó del cuello con su propia campera cuando los efectivos intentaban separarlos. El chico quedó al cuidado de su papá.",
+    "foto": "img/notas/caleta-olivia-nene-pidio-ayuda-policia-madre-detenida-campera.jpg",
+    "archivo": "redes/caleta-olivia-nene-pidio-ayuda-policia-madre-detenida-campera.jpg"
   }
 ]
