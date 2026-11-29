@@ -28,6 +28,7 @@ Qué hace:
      mantener la misma cantidad que había. Sus páginas en notas/ quedan.
   3. Crea notas/<id>.html copiando el diseño de una nota existente.
   4. Agrega cada nota al sitemap.xml.
+  5. Escribe la portada ya armada dentro del HTML (herramientas/portada_estatica.js).
 """
 import html
 import json
@@ -283,6 +284,16 @@ def actualizar_sitemap(nuevas):
         f.write(s)
 
 
+def portada_estatica():
+    """Escribe la portada ya armada en el HTML (para Google y vistas previas). Si falta node, avisa y sigue."""
+    import shutil
+    import subprocess
+    if not shutil.which("node"):
+        print("Aviso: no está node; la portada estática no se actualizó")
+        return
+    subprocess.run(["node", os.path.join(RAIZ, "herramientas", "portada_estatica.js")], check=True)
+
+
 def validar(n):
     req = ("id", "categoria", "fecha", "fecha_iso", "foto", "alt", "pieVideo", "titular", "bajada", "cuerpo")
     for k in req:
@@ -314,6 +325,7 @@ def main():
         rel = [r for r in portada if r["id"] != n["id"]][:3]
         crear_pagina(n, rel)
     actualizar_sitemap(nuevas)
+    portada_estatica()
     print(f"OK: {len(nuevas)} notas publicadas. Portada: {len(portada)} notas (antes {total}).")
 
 

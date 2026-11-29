@@ -1,0 +1,41 @@
+name: Fotos en el portal
+
+# Baja una copia de las fotos externas de las notas a img/notas/ y actualiza las referencias
+# (herramientas/fotos_locales.py). Corre cuando se publica una tanda (cambia index.html).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fotos
+  cancel-in-progress: false
+
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: pip install --quiet pillow
+      - name: Guardar fotos
+        run: python3 herramientas/fotos_locales.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "fotos-bot"
+          git config user.email "fotos-bot@users.noreply.github.com"
+          git add img/notas index.html notas
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Fotos guardadas en el portal"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

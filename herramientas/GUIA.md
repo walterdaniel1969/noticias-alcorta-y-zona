@@ -66,6 +66,9 @@ git add -A && git commit -m "Tanda DD/MM HH:MM: tema1, tema2, tema3, tema4" && g
 
 El JSON va **fuera** del repositorio (por ejemplo en /tmp). El script mantiene la portada con la misma
 cantidad de notas: saca las más viejas (sus páginas en `notas/` quedan).
+`publicar.py` también deja la portada ya armada dentro de `index.html` (para Google y las vistas
+previas). Después del push, GitHub Actions ("Fotos en el portal") guarda una copia de cada foto
+externa en `img/notas/<id>.jpg` y cambia las referencias solo; no hay que hacer nada.
 
 ## 5. Cotizaciones (en la misma tanda)
 
