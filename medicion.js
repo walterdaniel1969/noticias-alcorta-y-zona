@@ -54,6 +54,13 @@
   };
   window.namCerrarNota = function () { lectura = null; };
 
+  /* Portada abierta directo en una nota (#nota-<id>), antes de que cargara este script */
+  var h = location.hash.match(/^#nota-(.+)/);
+  var abierta = document.querySelector("#vista-articulo.abierta h1");
+  if (h && abierta) {
+    window.namLeerNota({ id: decodeURIComponent(h[1]), titular: abierta.textContent, categoria: "" });
+  }
+
   /* ---------- Clics ---------- */
   document.addEventListener("click", function (e) {
     var t = e.target;

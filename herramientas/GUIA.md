@@ -127,3 +127,12 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
 - Para medir un anuncio, agregale al enlace o al contenedor `data-anunciante="Nombre del comercio"`
   y, si querés, `data-ubicacion="portada"` / `"nota"` / `"lateral"`.
 - Tráfico interno: abrir el sitio con `?no_medir=1` deja de medir ese navegador; `?medir=1` lo revierte.
+
+## 10. Publicidad
+
+- Los espacios están en `/anuncios.js` (lista `ANUNCIOS`): `portada-1`, `portada-2` y `nota`.
+  Las imágenes van en `img/anuncios/`. Sin anuncio cargado, cada espacio muestra "Tu comercio, acá"
+  con el WhatsApp del portal.
+- No saques los `<div class="espacio-pub" ...>` de `index.html` ni de la plantilla de notas, ni el
+  `<script src="/anuncios.js">`. Los anuncios los carga el dueño del portal: no agregues ni cambies
+  anunciantes en las tandas.
