@@ -117,3 +117,13 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
 Al final de cada tanda agregá una línea a `herramientas/registro.txt` (y commitealo):
 `AAAA-MM-DD HH:MM | notas: N (ids) | redes: N | cotizaciones: sí/no | observaciones`
 Si no publicaste nada, igual dejá la línea explicando por qué.
+
+## 9. Medición (Google Analytics)
+
+- Todas las páginas cargan `/medicion.js` después del gtag. No lo saques de la plantilla
+  (`notas/acrobatas-ice-libertad.html`) ni de `index.html`.
+- Eventos: `leer_nota` (nota abierta dentro de la portada), `lectura_completa`, `clic_whatsapp`,
+  `compartir` y `clic_anuncio`.
+- Para medir un anuncio, agregale al enlace o al contenedor `data-anunciante="Nombre del comercio"`
+  y, si querés, `data-ubicacion="portada"` / `"nota"` / `"lateral"`.
+- Tráfico interno: abrir el sitio con `?no_medir=1` deja de medir ese navegador; `?medir=1` lo revierte.
