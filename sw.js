@@ -4,7 +4,7 @@
    - Fotos, estilos, scripts e íconos: se muestran de la copia guardada y se renuevan de fondo.
    - No guarda audios ni videos (son pesados) ni nada de Google Analytics.
    Para forzar que todos los celulares tomen una versión nueva de este archivo, subí VERSION. */
-const VERSION = "v1";
+const VERSION = "v2";
 const PAGINAS = "nam-paginas-" + VERSION;
 const ARCHIVOS = "nam-archivos-" + VERSION;
 const MAX_ARCHIVOS = 120;
