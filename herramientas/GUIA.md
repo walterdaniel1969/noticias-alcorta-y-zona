@@ -38,6 +38,16 @@ Repositorio: walterdaniel1969/noticias-alcorta-y-zona.
 
 ## 3. Fotos
 
+- **Siempre fotos reales del hecho.** Pedido del dueño (29/11/2026): **no usar ilustraciones,
+  dibujos ni imágenes generadas** (nada de placas armadas en `img/`). Si una noticia no tiene
+  ninguna foto real que se pueda usar, elegí otra noticia.
+- Si no podés abrir la foto para revisarla: las fotos oficiales (Gobierno de Santa Fe, municipios,
+  comunas, Fiscalía, MPA, policía) se pueden usar igual. Las de medios revisalas en la placa que
+  genera GitHub Actions (`redes/<id>.jpg`, después de `git pull`): si se ve un logo de otro medio,
+  cambiá la foto de la nota.
+- Las fotos de santafe.gov.ar no se descargan desde GitHub Actions: en la nota sirven, pero la
+  placa falla. Para la placa de una nota de la zona con foto del Gobierno, poné en `cola.json`
+  otra foto real del mismo hecho (municipio, comuna, medio sin logo) o no la mandes a redes.
 - **Preferí fotos sin logos ni marcas de agua**: fotos oficiales (Gobierno de Santa Fe, municipios,
   comunas, MPA, policía, clubes) o fotos originales que el medio publica sin marca.
 - **Nunca recortes, tapes ni edites** un logo o marca de agua de otro medio. Si la única foto tiene
