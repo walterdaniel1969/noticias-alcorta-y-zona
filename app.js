@@ -44,7 +44,7 @@
                 acceptButton: "Sí, avisame",
                 cancelButton: "Ahora no"
               },
-              delay: { pageViews: 1, timeDelay: 25 }
+              delay: { pageViews: 1, timeDelay: 15 }
             }]
           }
         }
@@ -62,10 +62,88 @@
     document.head.appendChild(sc);
   }
 
+  /* Botón fijo "🔔 Activar avisos" (también dentro de la app instalada). */
+  function mensajeAvisos(html) {
+    var viejo = document.getElementById("nam-avisos-msj");
+    if (viejo) viejo.parentNode.removeChild(viejo);
+    var m = document.createElement("div");
+    m.id = "nam-avisos-msj";
+    m.setAttribute("role", "status");
+    m.style.cssText = "position:fixed;left:12px;right:80px;max-width:440px;bottom:calc(14px + env(safe-area-inset-bottom,0px));" +
+      "z-index:2147483001;background:#131313;color:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);" +
+      "padding:14px 40px 14px 16px;font:500 .9rem/1.35 'Plus Jakarta Sans',system-ui,sans-serif";
+    m.innerHTML = html + '<button type="button" aria-label="Cerrar" style="position:absolute;top:8px;right:8px;background:none;border:0;color:#aaa;font-size:1.3rem;cursor:pointer">×</button>';
+    m.querySelector("button").onclick = function () { m.parentNode && m.parentNode.removeChild(m); };
+    document.body.appendChild(m);
+    setTimeout(function () { if (m.parentNode) m.parentNode.removeChild(m); }, 15000);
+  }
+  function activarAvisos() {
+    var uaB = navigator.userAgent || "";
+    var enAppB = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|; wv\)/.test(uaB);
+    var iosB = /iPhone|iPad|iPod/.test(uaB) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var standB = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
+    evento("avisos_boton");
+    if (enAppB) {
+      mensajeAvisos("<b>Los avisos no funcionan dentro de Instagram.</b><br>Tocá <b>⋯</b> arriba a la derecha → <b>«Abrir en el navegador»</b> y activalos desde ahí.");
+      return;
+    }
+    if (iosB && !standB) {
+      mensajeAvisos("<b>En iPhone, los avisos funcionan desde la app.</b><br>Primero instalala: <b>Compartir</b> (↑) → <b>«Agregar a inicio»</b>. Después abrí la app desde el ícono y tocá de nuevo «Activar avisos».");
+      return;
+    }
+    if (!("PushManager" in window) || !("Notification" in window)) {
+      mensajeAvisos("<b>Este navegador no permite avisos.</b><br>Probá desde Chrome en Android, o desde la app instalada en iPhone.");
+      return;
+    }
+    if (Notification.permission === "denied") {
+      mensajeAvisos("<b>Los avisos están bloqueados para este sitio.</b><br>Tocá el candado 🔒 al lado de la dirección → <b>Permisos</b> → <b>Notificaciones: Permitir</b>.");
+      return;
+    }
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    window.OneSignalDeferred.push(function (OneSignal) {
+      try {
+        if (OneSignal.Notifications.permission && OneSignal.User.PushSubscription.optedIn) {
+          mensajeAvisos("<b>✓ Ya tenés los avisos activados.</b><br>Te vamos a avisar las noticias de último momento de Alcorta.");
+          return;
+        }
+        var pedir = OneSignal.Notifications.permission ? OneSignal.User.PushSubscription.optIn()
+          : OneSignal.Notifications.requestPermission();
+        Promise.resolve(pedir).then(function () {
+          setTimeout(function () {
+            if (OneSignal.Notifications.permission) {
+              mensajeAvisos("<b>✓ ¡Listo! Avisos activados.</b><br>Te vamos a avisar las noticias de último momento de Alcorta.");
+              evento("avisos_aceptados", { origen: "boton" });
+            }
+          }, 1200);
+        });
+      } catch (e) {
+        mensajeAvisos("No se pudieron activar los avisos. Probá de nuevo en un rato.");
+      }
+    });
+  }
+  function ponerBotonAvisos() {
+    var ig = document.querySelector(".btn-instagram");
+    if (!ig || document.querySelector(".nam-avisos-acceso")) return;
+    var b = document.createElement("div");
+    b.style.cssText = "text-align:center;flex:1 1 100%;width:100%";
+    b.innerHTML = '<button class="nam-avisos-acceso" type="button" style="display:inline-block;margin:.45rem auto 0;' +
+      'background:#c8102e;color:#fff;border:0;border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;' +
+      'font:800 .82rem \'Plus Jakarta Sans\',system-ui,sans-serif">🔔 Activar avisos de último momento</button>';
+    var despues = ig.parentNode.querySelector(".nam-app-acceso-envoltura") || ig;
+    ig.parentNode.insertBefore(b, despues.nextSibling);
+    if (getComputedStyle(ig.parentNode).display.indexOf("flex") !== -1) {
+      ig.parentNode.style.flexWrap = "wrap";
+      ig.parentNode.style.justifyContent = "center";
+    }
+    b.querySelector("button").addEventListener("click", activarAvisos);
+  }
+
   function evento(n, d) { try { if (typeof window.gtag === "function") window.gtag("event", n, d || {}); } catch (e) {} }
   var instalada = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
     window.navigator.standalone === true;
   iniciarAvisos();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ponerBotonAvisos);
+  else ponerBotonAvisos();
   if (instalada) { evento("app_abierta"); return; }
 
   var ua = navigator.userAgent || "";

@@ -8,7 +8,7 @@
 /* Avisos de "Último momento" (OneSignal): se integran en este mismo service worker. */
 try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) {}
 
-const VERSION = "v4";
+const VERSION = "v5";
 const PAGINAS = "nam-paginas-" + VERSION;
 const ARCHIVOS = "nam-archivos-" + VERSION;
 const MAX_ARCHIVOS = 120;
