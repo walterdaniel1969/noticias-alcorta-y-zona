@@ -95,8 +95,9 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
 3. Esperá ~5 min y comprobá que exista https://noticiasalcortayzona.com/redes/<id>.jpg (o .mp4) con
    WebFetch. Mirá también `herramientas/redes/hechas.json` (git pull): si una nota tiene `error`, no se
    publica en redes.
-4. Programá cada una en Metricool con `createScheduledPost` (blogId "7966830", redes instagram + facebook,
-   autoPublish true):
+4. Programá cada una en Metricool con `createScheduledPost` (blogId "7966830", autoPublish true).
+   Son **dos publicaciones a la misma hora**: una con provider instagram y otra con provider facebook,
+   porque llevan textos distintos (Facebook lleva el link directo a la nota; Instagram no admite links):
    - Horario: entre las 08:00 y las 23:30, a partir de 20 minutos después de ahora (si es de madrugada,
      desde las 08:00 de ese día). Antes, mirá `getScheduledPosts` de ese día (un solo día por consulta).
      - Si ese día tiene **horas en punto libres** (el dueño a veces programa reels solo en algunas horas,
@@ -104,10 +105,10 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
      - Si todas las horas en punto están ocupadas por reels, usá los **y media** libres.
      - Nunca a las 07:00 ni 07:30 (saludo y farmacia del dueño), nunca un horario ocupado, y dejá al
        menos 1 hora entre una placa y otra.
-   - Foto: `instagramData {"type":"POST"}`, `facebookData {"type":"POST"}`.
-     Video: `instagramData {"type":"REEL","showReelOnFeed":true}`, `facebookData {"type":"REEL"}`.
-   - `media`: ["https://noticiasalcortayzona.com/redes/<id>.jpg"] (o .mp4).
-   - Texto:
+   - Foto: `instagramData {"type":"POST"}` / `facebookData {"type":"POST"}`.
+     Video: `instagramData {"type":"REEL","showReelOnFeed":true}` / `facebookData {"type":"REEL"}`.
+   - `media` (igual en las dos): ["https://noticiasalcortayzona.com/redes/<id>.jpg"] (o .mp4).
+   - Texto de **Instagram**:
      ```
      <emoji> <titular corto>
      <2–3 líneas propias con el dato clave>
@@ -115,11 +116,16 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
      Fuente: <medio>.
      #Localidad #Tema #NoticiasAlcorta
      ```
+   - Texto de **Facebook**: el mismo, pero la línea del 📰 cambia por el link directo con UTM:
+     ```
+     📰 Nota completa: https://noticiasalcortayzona.com/notas/<id>?utm_source=facebook&utm_medium=post&utm_campaign=<id>
+     ```
+     (en un Reel, `utm_medium=reel`). `shortener` en false.
 5. Antes de programar, confirmá con `getBrandSettings` que la marca 7966830 tenga facebookData e
    instagramData. Si no, no programes y avisá.
 6. **Límite de volumen (cuenta recién recuperada):** como máximo **4 placas por día** en total, contando
-   las que ya estén programadas ese día (son las publicaciones a las y media con "noticiasalcortayzona.com"
-   en el texto). Si el día ya tiene 4, programá en el día siguiente (hasta 4 también); si los próximos
+   las que ya estén programadas ese día (son las publicaciones con "noticiasalcortayzona.com" en el texto;
+   cada placa cuenta una vez aunque tenga su publicación de Instagram y la de Facebook). Si el día ya tiene 4, programá en el día siguiente (hasta 4 también); si los próximos
    2 días están completos, no programes y dejalo anotado en el registro.
 
 ## 8. Registro
