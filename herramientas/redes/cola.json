@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "rufino-ruta-33-trasvase-gas-camion-volcado-desvios",
+    "categoria": "Región",
+    "fecha": "Domingo 29 de noviembre de 2026",
+    "titular": "Rufino: empezó el trasvase del gas del camión volcado en la Ruta 33 y los desvíos siguen vigentes",
+    "bajada": "La Guardia Provincial estimó unas seis horas de trabajo para pasar la carga a otra cisterna; después habrá que esperar una grúa para levantar el camión y todavía no hay fecha para eso.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-11.55.56-AM.jpeg"
+  },
+  {
+    "id": "villa-canas-balneario-virginia-de-diaz-abre-temporada-tarifas",
+    "categoria": "Región",
+    "fecha": "Domingo 29 de noviembre de 2026",
+    "titular": "Villa Cañás: el Balneario Municipal «Virginia L. de Díaz» abre hoy la temporada de verano con DJ, folklore y feria de emprendedores",
+    "bajada": "La entrada cuesta $3.000 de lunes a jueves y $5.000 los fines de semana y feriados; los menores de 12 años no pagan y el camping es gratis con la entrada del día.",
+    "foto": "https://sur24cdn.eleco.com.ar/media/2026/11/balneario_vc_1.webp"
+  },
+  {
+    "id": "labordeboy-ripio-camino-wheelwright-paneles-solares-42-millones",
+    "categoria": "Región",
+    "fecha": "Domingo 29 de noviembre de 2026",
+    "titular": "Labordeboy: Vialidad terminó de enripiar el camino a Wheelwright y la comuna tendrá paneles y termotanques solares por $42 millones",
+    "bajada": "El secretario provincial de Infraestructura Productiva, Federico Carballeira, recorrió las obras: Vialidad consolidó los 1.200 metros que faltaban y se repasaron dos proyectos de energía solar.",
+    "foto": "https://sur24cdn.eleco.com.ar/media/2026/11/romegialli_y_carballeira.webp"
+  }
+]
