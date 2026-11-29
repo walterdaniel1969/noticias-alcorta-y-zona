@@ -1,0 +1,20 @@
+{
+  "name": "Noticias Alcorta y Zona",
+  "short_name": "Alcorta y Zona",
+  "description": "Noticias de Alcorta y la zona sur de Santa Fe, al instante y de cerca.",
+  "id": "/",
+  "start_url": "/?utm_source=app&utm_medium=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "es-AR",
+  "dir": "ltr",
+  "background_color": "#c8102e",
+  "theme_color": "#c8102e",
+  "categories": ["news"],
+  "icons": [
+    { "src": "/img/app/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/app/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/img/app/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
