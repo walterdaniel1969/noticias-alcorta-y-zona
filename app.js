@@ -30,7 +30,7 @@
     window.OneSignalDeferred.push(function (OneSignal) {
       return OneSignal.init({
         appId: ONESIGNAL_APP_ID,
-        serviceWorkerPath: "/sw.js",
+        serviceWorkerPath: "sw.js",
         serviceWorkerParam: { scope: "/" },
         notifyButton: { enable: false },
         welcomeNotification: { title: "Noticias Alcorta y Zona", message: "¡Listo! Te avisamos cuando haya noticias de último momento." },
