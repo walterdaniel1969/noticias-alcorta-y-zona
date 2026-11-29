@@ -92,6 +92,10 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    tiene un video propio en el repo (`video/...mp4`), `video`. Commit + push.
 2. GitHub Actions ("Placas para redes") genera `redes/<id>.jpg` (placa 1080×1350) o `redes/<id>.mp4`
    (Reel) y hace commit solo. Tarda ~2 min, y Cloudflare publica 1–2 min después.
+   Los Reels salen con la **plantilla Premium** (`herramientas/redes/reel_premium.py`). Para editar un
+   video desde tomas crudas (varios videos y fotos), en vez de `video` poné `guion` con la ruta a un
+   JSON de escenas (formato al principio de `reel_premium.py`: tomas, carteles "capitulo", "dato",
+   "cita" o "lugar" y transiciones). Si el video ya trae texto propio, agregá `"sin_subtitulos": true`.
 3. Esperá ~5 min y comprobá que exista https://noticiasalcortayzona.com/redes/<id>.jpg (o .mp4) con
    WebFetch. Mirá también `herramientas/redes/hechas.json` (git pull): si una nota tiene `error`, no se
    publica en redes.

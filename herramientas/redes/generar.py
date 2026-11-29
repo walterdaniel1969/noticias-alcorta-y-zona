@@ -143,12 +143,32 @@ def placa(n, salida):
 
 # -------------------------------------------------------------------- reel
 def reel(n, salida):
-    """Reel pro: animaciones, tipografías, barra de progreso y subtítulos automáticos."""
+    """Reel con la plantilla Premium (reel_premium.py); si falla, usa la plantilla anterior (reel_pro.py).
+
+    - "guion": "ruta/guion.json" -> edición completa desde tomas crudas (escenas, carteles, transiciones).
+    - "video": "video/x.mp4"     -> un solo video con la plantilla Premium encima.
+    - "sin_subtitulos": true     -> no transcribe (para videos que ya traen texto).
+    """
+    premium = os.path.join(AQUI, "reel_premium.py")
+    if n.get("guion"):
+        args = [sys.executable, premium, "--guion", os.path.join(RAIZ, n["guion"].lstrip("/")), salida]
+        if n.get("sin_subtitulos"):
+            args.append("--sin-subtitulos")
+        subprocess.run(args, check=True)
+        return
     video = os.path.join(RAIZ, n["video"].lstrip("/"))
-    args = [sys.executable, os.path.join(AQUI, "reel_pro.py"), video, n["categoria"], n["titular"], salida]
+    args = [sys.executable, premium, video, salida, "--categoria", n["categoria"], "--titular", n["titular"],
+            "--fecha", n.get("fecha", "")]
     if n.get("sin_subtitulos"):
         args.append("--sin-subtitulos")
-    subprocess.run(args, check=True)
+    try:
+        subprocess.run(args, check=True)
+    except subprocess.CalledProcessError as e:
+        print("Aviso: la plantilla Premium falló, uso la anterior:", e, file=sys.stderr)
+        viejo = [sys.executable, os.path.join(AQUI, "reel_pro.py"), video, n["categoria"], n["titular"], salida]
+        if n.get("sin_subtitulos"):
+            viejo.append("--sin-subtitulos")
+        subprocess.run(viejo, check=True)
 
 
 # -------------------------------------------------------------------- main
@@ -165,7 +185,7 @@ def main():
     pendientes, errores = [], 0
     for n in cola:
         try:
-            if n.get("video"):
+            if n.get("video") or n.get("guion"):
                 destino = os.path.join(SALIDA, n["id"] + ".mp4")
                 reel(n, destino)
             else:
