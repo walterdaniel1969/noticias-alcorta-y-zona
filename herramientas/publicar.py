@@ -241,11 +241,11 @@ def crear_pagina(n, relacionadas):
             '        <div class="audio-nota"><span class="etiqueta">🔊 Escuchar noticia</span>'
             f'<audio controls preload="metadata" src="/audio/notas/{n["id"]}.mp3"></audio></div>\n'
         )
-    ws = urllib.parse.quote(f"{tit} — {url}", safe="/:")
+    ws = urllib.parse.quote(f"{tit} — {url}?utm_source=whatsapp&utm_medium=compartir", safe="/:")
     articulo += (
         '        <div class="compartir" role="group" aria-label="Compartir esta nota">\n'
         f'          <a class="compartir-ws" href="https://wa.me/?text={ws}" target="_blank" rel="noopener">Compartir por WhatsApp</a>\n'
-        f'          <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="{url}">Copiar enlace</button>\n'
+        f'          <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="{url}?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>\n'
         "        </div>\n"
         f'        <figure><img src="{e(src_nota(n["foto"]))}" alt="{e(n["alt"])}" referrerpolicy="no-referrer" />'
         f'<figcaption>{e(n["pieVideo"])}</figcaption></figure>\n'

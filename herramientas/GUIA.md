@@ -136,3 +136,11 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
 - No saques los `<div class="espacio-pub" ...>` de `index.html` ni de la plantilla de notas, ni el
   `<script src="/anuncios.js">`. Los anuncios los carga el dueño del portal: no agregues ni cambies
   anunciantes en las tandas.
+
+## 11. Links con UTM
+
+- Los botones "Compartir por WhatsApp" y "Copiar enlace" ya agregan UTM solos
+  (`utm_source=whatsapp&utm_medium=compartir` y `utm_source=compartido&utm_medium=copiar_enlace`);
+  `publicar.py` los genera así en cada nota nueva. No los saques.
+- Formato para cualquier otro link: `?utm_source=<red>&utm_medium=<formato>&utm_campaign=<id-de-la-nota>`
+  (red: instagram, facebook, whatsapp, tiktok; formato: bio, historia, post, reel, perfil).

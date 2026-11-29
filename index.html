@@ -1138,7 +1138,7 @@
       const enlaceNota = "https://noticiasalcortayzona.com#nota-" + n.id;
       const compartirHtml =
         '<div class="compartir" role="group" aria-label="Compartir esta nota">' +
-        '<a class="compartir-ws" href="https://wa.me/?text=' + encodeURIComponent(n.titular + " — " + enlaceNota) + '" target="_blank" rel="noopener">Compartir por WhatsApp</a>' +
+        '<a class="compartir-ws" href="https://wa.me/?text=' + encodeURIComponent(n.titular + " — https://noticiasalcortayzona.com/?utm_source=whatsapp&utm_medium=compartir#nota-" + n.id) + '" target="_blank" rel="noopener">Compartir por WhatsApp</a>' +
         '<button class="compartir-copiar" type="button" id="btn-copiar-enlace">Copiar enlace</button>' +
         "</div>";
       $("#articulo").innerHTML =
@@ -1166,7 +1166,7 @@
       const be = $("#btn-escuchar");
       if (be) be.addEventListener("click", () => escuchar(n));
       const bc = $("#btn-copiar-enlace");
-      if (bc) bc.addEventListener("click", () => copiarEnlace(enlaceNota, bc));
+      if (bc) bc.addEventListener("click", () => copiarEnlace("https://noticiasalcortayzona.com/?utm_source=compartido&utm_medium=copiar_enlace#nota-" + n.id, bc));
       if (conHash !== false) {
         try { history.pushState(null, "", "#nota-" + id); } catch (e) {}
       }
