@@ -72,9 +72,9 @@ externa en `img/notas/<id>.jpg` y cambia las referencias solo; no hay que hacer 
 También genera solo el audio "Escuchar noticia" de cada nota nueva ("Audios de las notas", voz Piper
 es_AR) y le agrega el reproductor a su página. Como estos procesos suben cambios al repositorio, si
 el `git push` de la tanda es rechazado, hacé `git pull --rebase` y volvé a empujar.
-Las notas de categoría **Alcorta** (y las `ultimoMomento: true`) mandan solas un aviso al celular de
-los suscriptos ("Avisos de último momento", OneSignal, máx. 3 por día, nunca de 23 a 8 h). Usá la
-categoría Alcorta solo para notas de Alcorta de verdad.
+Las notas de categoría **Alcorta** (y las `ultimoMomento: true`) llevan aviso al celular de los
+suscriptos: lo mandás vos en el paso 7 bis (sección 7). Usá la categoría Alcorta solo para notas de
+Alcorta de verdad.
 
 ## 5. Cotizaciones (automáticas)
 
@@ -137,6 +137,31 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    las que ya estén programadas ese día (son las publicaciones con "noticiasalcortayzona.com" en el texto;
    cada placa cuenta una vez aunque tenga su publicación de Instagram y la de Facebook). Si el día ya tiene 4, programá en el día siguiente (hasta 4 también); si los próximos
    2 días están completos, no programes y dejalo anotado en el registro.
+
+### 7 bis. Avisos al celular ("Último momento", OneSignal)
+
+Después de comprobar que las notas nuevas responden en el sitio (y antes del registro), mandá un aviso
+por cada nota nueva de categoría **Alcorta** o marcada `ultimoMomento: true`:
+
+1. Leé `herramientas/redes/push_enviados.json`. No avises una nota cuyo id ya esté en `avisadas`.
+   Contá los envíos de hoy (campo `dia`, hora argentina): **máximo 3 por día**. Si ya hay 3, no mandes
+   y anotalo en el registro.
+2. Mandalo con la herramienta de OneSignal `send_message`:
+   - `app_id`: `22e7a8d1-2b3c-4780-9ee2-735407ceb41c`, `included_segments`: `["Total Subscriptions"]`
+   - `headings`: `{"en": "📰 Noticias Alcorta y Zona", "es": "📰 Noticias Alcorta y Zona"}`
+     (si es `ultimoMomento`: `"🔴 Último momento · Alcorta"`)
+   - `contents`: el titular (hasta 150 caracteres), igual en `"en"` y `"es"`.
+   - `url`: `https://noticiasalcortayzona.com/notas/<id>?utm_source=push&utm_medium=onesignal`
+   - `ttl`: 21600; `extra`: `{"chrome_web_image": "<foto absoluta de la nota>",
+     "chrome_web_icon": "https://noticiasalcortayzona.com/img/app/icono-192.png", "web_push_topic": "ultimo-momento"}`
+   - `name`: `"Nota <id>"`; `data` y `custom_data`: `{}`.
+   - Entre las 23:00 y las 8:00 no se manda al momento: poné `send_after` a las 08:30 de ese día
+     (`AAAA-MM-DDT08:30:00-03:00`).
+3. Agregá el id a `avisadas` y una entrada a `envios` (`{"id", "dia", "onesignal": <id devuelto>,
+   "programado": <send_after o null>}`), commit y push junto con el registro.
+4. Si OneSignal no responde o pide reconectar, no reintentes: anotalo en el registro
+   ("avisos: no enviados, OneSignal desconectado") y avisale al dueño.
+En el registro agregá `avisos: N (ids)`.
 
 ## 8. Registro
 

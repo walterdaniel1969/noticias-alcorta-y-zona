@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Manda el aviso de "Último momento" (OneSignal Web Push) de las notas nuevas de Alcorta.
+"""(Respaldo) Manda el aviso de "Último momento" (OneSignal Web Push) de las notas nuevas de Alcorta.
 
 Qué notas se avisan: las de categoría "Alcorta" y las marcadas ultimoMomento: true, que no
 se hayan avisado antes (quedan anotadas en herramientas/redes/push_enviados.json).
 Límites para no cansar a los lectores:
   - como máximo 3 avisos por día (hora argentina);
   - entre las 23:00 y las 8:00 no se manda: se programa para las 8:30.
-Necesita el secreto ONESIGNAL_API_KEY (clave REST de la app en OneSignal → Settings → Keys & IDs).
+Hoy los avisos los manda el editor automático con el conector de OneSignal (GUIA.md, 7 bis).
+Este script queda de respaldo: solo actúa si algún día se carga el secreto ONESIGNAL_API_KEY (clave REST de la app en OneSignal → Settings → Keys & IDs).
 Sin la clave, no manda nada y lo avisa en el registro de la corrida.
 Lo corre GitHub Actions (.github/workflows/avisos.yml) cuando se publica una tanda.
 Uso manual: ONESIGNAL_API_KEY=... python3 herramientas/avisos_push.py [--marcar-todo]
