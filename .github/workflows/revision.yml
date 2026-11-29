@@ -1,0 +1,25 @@
+name: Revisión del portal
+
+# Abre el portal publicado con un navegador real simulando celulares y deja el diagnóstico en el
+# registro de la corrida (herramientas/revision_portal.js). Solo a pedido; no cambia nada.
+on:
+  workflow_dispatch:
+
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Instalar navegador
+        run: |
+          npm init -y > /dev/null
+          npm install --silent playwright@1.48.2
+          npx playwright install --with-deps chromium > /dev/null
+      - name: Revisar
+        run: node herramientas/revision_portal.js

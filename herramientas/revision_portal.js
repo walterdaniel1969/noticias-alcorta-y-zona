@@ -1,0 +1,50 @@
+#!/usr/bin/env node
+/* Revisión del portal publicado con un navegador real (lo corre GitHub Actions a pedido:
+   .github/workflows/revision.yml). Simula celulares, abre noticiasalcortayzona.com y deja en el
+   registro de la corrida: errores de la página, si aparecen la invitación a instalar y los botones
+   de app y avisos, el estado del service worker y de OneSignal (avisos). No se suscribe ni envía nada. */
+const { chromium, devices } = require("playwright");
+const SITIO = process.env.SITIO || "https://noticiasalcortayzona.com/";
+
+(async () => {
+  const b = await chromium.launch();
+  const casos = [
+    ["Android Chrome", { ...devices["Pixel 7"] }],
+    ["Android dentro de Instagram", { ...devices["Pixel 7"], userAgent: devices["Pixel 7"].userAgent + " Instagram 350.0.0.0 Android" }],
+    ["iPhone Safari", { ...devices["iPhone 14"] }],
+  ];
+  for (const [nombre, opciones] of casos) {
+    const ctx = await b.newContext(opciones);
+    const p = await ctx.newPage();
+    const errores = [];
+    const consola = [];
+    p.on("pageerror", (e) => errores.push(e.message));
+    p.on("console", (m) => { if (["error", "warning"].includes(m.type()) || /onesignal/i.test(m.text())) consola.push(m.type() + ": " + m.text().slice(0, 240)); });
+    p.on("requestfailed", (r) => consola.push("FALLÓ " + r.url().slice(0, 120) + " " + (r.failure() || {}).errorText));
+    await p.goto(SITIO, { waitUntil: "load", timeout: 60000 });
+    await p.waitForTimeout(20000);
+    const estado = await p.evaluate(async () => {
+      const r = {};
+      r.tarjetaInstalar = !!document.querySelector("#nam-app");
+      r.textoTarjeta = (document.querySelector("#nam-app") || {}).innerText || "";
+      r.enlaceInstalar = !!document.querySelector(".nam-app-acceso");
+      r.botonAvisos = !!document.querySelector(".nam-avisos-acceso");
+      r.oneSignalCargado = typeof window.OneSignal === "object";
+      try { r.oneSignalSoportado = window.OneSignal && window.OneSignal.Notifications ? window.OneSignal.Notifications.isPushSupported() : null; } catch (e) { r.oneSignalSoportado = "error " + e.message; }
+      try { r.permiso = typeof Notification !== "undefined" ? Notification.permission : "sin Notification"; } catch (e) {}
+      r.slidedown = !!document.querySelector("#onesignal-slidedown-container, .onesignal-slidedown-container");
+      try {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        r.serviceWorkers = regs.map((x) => (x.active || x.installing || x.waiting || {}).scriptURL || "?");
+      } catch (e) { r.serviceWorkers = "error " + e.message; }
+      r.appJs = [...document.scripts].map((s) => s.src).filter((s) => /app\.js|onesignal/i.test(s));
+      return r;
+    });
+    console.log("\n===== " + nombre + " =====");
+    console.log(JSON.stringify(estado, null, 2));
+    console.log("Errores de página:", errores.length ? errores : "ninguno");
+    console.log("Consola:", consola.length ? "\n  " + consola.slice(0, 25).join("\n  ") : "nada");
+    await ctx.close();
+  }
+  await b.close();
+})().catch((e) => { console.error(e); process.exit(1); });
