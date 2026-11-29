@@ -1,26 +1,11 @@
 [
   {
-    "id": "casilda-monopatines-motos-electricas-actas-desde-diciembre",
-    "categoria": "Región",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Casilda: desde diciembre labrarán actas a quienes circulen en monopatines y motos eléctricas sin casco, luces ni seguro",
-    "bajada": "La Municipalidad recordó los requisitos para estos vehículos y avisó que en enero de 2027 empezará a retirar los que sigan en infracción y quedarán prohibidas las bicimotos a explosión.",
-    "foto": "https://lanuevasenda.com.ar/wp-content/uploads/2026/11/elec1.webp"
-  },
-  {
-    "id": "venado-tuerto-incineraron-43-kilos-droga-causas-federales",
-    "categoria": "Policiales",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Venado Tuerto: incineraron más de 42 kilos de marihuana y casi 800 gramos de cocaína secuestrados en causas federales",
-    "bajada": "La destrucción se hizo el viernes en el Cementerio Municipal, a cargo de Gendarmería, con la presencia de autoridades del Juzgado y la Fiscalía Federal de la ciudad.",
-    "foto": "https://sur24cdn.eleco.com.ar/media/2026/11/quema_droga.webp"
-  },
-  {
     "id": "pueblo-esther-calle-rivadavia-acceso-rio-90-por-ciento",
     "categoria": "Región",
     "fecha": "Domingo 29 de noviembre de 2026",
     "titular": "Pueblo Esther: la renovación de calle Rivadavia, con adoquines, ciclovía y luces LED hasta la Costanera, ya tiene 90% de avance",
     "bajada": "Son 1,3 kilómetros desde Santiago del Estero hasta el río, con una inversión provincial de más de 298 millones de pesos que beneficiará a más de 13.000 vecinos.",
-    "foto": "https://www.santafe.gov.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/11/2026-11-28NID_288048O_1.jpeg"
+    "foto": "https://www.santafe.gov.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/11/2026-11-28NID_288048O_1.jpeg",
+    "intentos": 1
   }
 ]
