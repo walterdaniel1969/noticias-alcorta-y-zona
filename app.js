@@ -30,7 +30,7 @@
     window.OneSignalDeferred.push(function (OneSignal) {
       return OneSignal.init({
         appId: ONESIGNAL_APP_ID,
-        serviceWorkerPath: "sw.js",
+        serviceWorkerPath: "/sw.js",
         serviceWorkerParam: { scope: "/" },
         notifyButton: { enable: false },
         welcomeNotification: { title: "Noticias Alcorta y Zona", message: "¡Listo! Te avisamos cuando haya noticias de último momento." },
@@ -99,8 +99,13 @@
       mensajeAvisos("<b>Los avisos están bloqueados para este sitio.</b><br>Tocá el candado 🔒 al lado de la dirección → <b>Permisos</b> → <b>Notificaciones: Permitir</b>.");
       return;
     }
+    var respondio = false;
+    setTimeout(function () {
+      if (!respondio) mensajeAvisos("<b>No se pudo conectar con el servicio de avisos.</b><br>Revisá la conexión y probá de nuevo en un rato.");
+    }, 8000);
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     window.OneSignalDeferred.push(function (OneSignal) {
+      respondio = true;
       try {
         if (OneSignal.Notifications.permission && OneSignal.User.PushSubscription.optedIn) {
           mensajeAvisos("<b>✓ Ya tenés los avisos activados.</b><br>Te vamos a avisar las noticias de último momento de Alcorta.");
@@ -108,13 +113,21 @@
         }
         var pedir = OneSignal.Notifications.permission ? OneSignal.User.PushSubscription.optIn()
           : OneSignal.Notifications.requestPermission();
-        Promise.resolve(pedir).then(function () {
+        Promise.resolve(pedir).catch(function () {}).then(function () {
           setTimeout(function () {
-            if (OneSignal.Notifications.permission) {
+            var p = (typeof Notification !== "undefined") ? Notification.permission : "default";
+            if (OneSignal.Notifications.permission || p === "granted") {
+              try { OneSignal.User.PushSubscription.optIn(); } catch (e) {}
               mensajeAvisos("<b>✓ ¡Listo! Avisos activados.</b><br>Te vamos a avisar las noticias de último momento de Alcorta.");
               evento("avisos_aceptados", { origen: "boton" });
+            } else if (p === "denied") {
+              mensajeAvisos("<b>Chrome tiene bloqueados los avisos de este sitio.</b><br>Tocá el ícono a la izquierda de la dirección (🔒 o ⚙) → <b>Permisos</b> → <b>Notificaciones</b> → <b>Permitir</b>. Después tocá de nuevo «Activar avisos».");
+              evento("avisos_bloqueados");
+            } else {
+              mensajeAvisos("<b>Chrome no mostró la pregunta.</b><br>Fijate si apareció una campanita 🔔 tachada en la barra de la dirección o abajo, y tocala para <b>Permitir</b>. Si no, tocá el ícono a la izquierda de la dirección → <b>Permisos</b> → <b>Notificaciones</b> → <b>Permitir</b>.");
+              evento("avisos_sin_pregunta");
             }
-          }, 1200);
+          }, 1500);
         });
       } catch (e) {
         mensajeAvisos("No se pudieron activar los avisos. Probá de nuevo en un rato.");
