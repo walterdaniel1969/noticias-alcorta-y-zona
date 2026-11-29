@@ -11,6 +11,67 @@
    - Prueba: agregando ?app=1 a la dirección, la tarjeta aparece aunque se haya cerrado.
    Analytics recibe "app_instalar_*". */
 (function () {
+  /* ---------- Diagnóstico: noticiasalcortayzona.com/?diag=1 muestra el estado de la app y los avisos ---------- */
+  window.__namDiag = { prompt: false, errores: [] };
+  window.addEventListener("beforeinstallprompt", function () { window.__namDiag.prompt = true; });
+  window.addEventListener("error", function (e) { window.__namDiag.errores.push(String(e.message).slice(0, 120)); });
+  if (/[?&]diag=1\b/.test(location.search)) {
+    window.addEventListener("load", function () { setTimeout(mostrarDiagnostico, 6000); });
+  }
+  function mostrarDiagnostico() {
+    var filas = [];
+    function f(k, v) { filas.push("<tr><td style='padding:3px 8px;color:#aaa'>" + k + "</td><td style='padding:3px 8px'><b>" + v + "</b></td></tr>"); }
+    var ua = navigator.userAgent || "";
+    var m = ua.match(/(Chrome|CriOS|Firefox|Safari|SamsungBrowser|Instagram)\/?\s?[\d.]+/g) || [];
+    f("Navegador", m.join(" ") || ua.slice(0, 60));
+    f("Abierta como app", ((window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || navigator.standalone) ? "sí" : "no");
+    f("Chrome ofreció instalar", window.__namDiag.prompt ? "sí" : "no");
+    var cerr = 0; try { cerr = parseInt(localStorage.getItem("nam-app-cerrada") || "0", 10); } catch (e) {}
+    f("Tarjeta cerrada", cerr ? new Date(cerr).toLocaleString("es-AR") : "nunca");
+    f("Permiso de avisos", typeof Notification !== "undefined" ? Notification.permission : "no soportado");
+    f("Avisos soportados", ("PushManager" in window) ? "sí" : "no");
+    f("Errores", window.__namDiag.errores.length ? window.__namDiag.errores.join(" | ") : "ninguno");
+    var cuerpo = document.createElement("div");
+    cuerpo.style.cssText = "position:fixed;inset:10px;z-index:2147483647;background:#111;color:#fff;border-radius:14px;padding:14px;overflow:auto;font:13px/1.35 system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.6)";
+    function pintar(extra) {
+      cuerpo.innerHTML = "<div style='font-size:16px;font-weight:800;margin-bottom:8px'>Diagnóstico · sacale una captura</div>" +
+        "<table style='border-collapse:collapse'>" + filas.join("") + (extra || "") + "</table>" +
+        "<button id='nam-diag-reset' style='margin-top:12px;background:#c8102e;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:800'>Reiniciar app y avisos</button> " +
+        "<button id='nam-diag-cerrar' style='margin-top:12px;background:#444;color:#fff;border:0;border-radius:999px;padding:10px 16px'>Cerrar</button>";
+      cuerpo.querySelector("#nam-diag-cerrar").onclick = function () { cuerpo.remove(); };
+      cuerpo.querySelector("#nam-diag-reset").onclick = function () {
+        try { localStorage.removeItem("nam-app-cerrada"); } catch (e) {}
+        var fin = function () { location.href = "/?app=1"; };
+        if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+          navigator.serviceWorker.getRegistrations().then(function (rs) {
+            return Promise.all(rs.map(function (r) { return r.unregister(); }));
+          }).then(fin, fin);
+        } else fin();
+      };
+    }
+    pintar("<tr><td colspan=2 style='padding:3px 8px;color:#aaa'>cargando datos…</td></tr>");
+    document.body.appendChild(cuerpo);
+    var extra = "";
+    function fila(k, v) { extra += "<tr><td style='padding:3px 8px;color:#aaa'>" + k + "</td><td style='padding:3px 8px'><b>" + v + "</b></td></tr>"; }
+    var swP = (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) ? navigator.serviceWorker.getRegistrations() : Promise.resolve([]);
+    swP.then(function (rs) {
+      fila("Service worker", rs.length ? rs.map(function (r) { var w = r.active || r.waiting || r.installing; return w ? w.scriptURL.replace(location.origin, "") : "?"; }).join(" · ") : "ninguno");
+    }).catch(function (e) { fila("Service worker", "error " + e.message); }).then(function () {
+      var listo = false;
+      var t = setTimeout(function () { if (!listo) { fila("OneSignal", "no cargó"); pintar(extra); } }, 5000);
+      (window.OneSignalDeferred = window.OneSignalDeferred || []).push(function (OS) {
+        listo = true; clearTimeout(t);
+        try {
+          fila("OneSignal permiso", String(OS.Notifications.permission));
+          fila("OneSignal suscripto", String(OS.User.PushSubscription.optedIn));
+          fila("OneSignal ID", OS.User.PushSubscription.id || "(sin ID)");
+          fila("OneSignal token", OS.User.PushSubscription.token ? "sí" : "no");
+        } catch (e) { fila("OneSignal", "error " + e.message); }
+        pintar(extra);
+      });
+    });
+  }
+
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
       /* Si ya hay un service worker (por ejemplo el que registró OneSignal, que es este mismo sw.js
