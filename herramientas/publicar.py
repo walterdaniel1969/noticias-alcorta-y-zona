@@ -96,6 +96,9 @@ def dividir_entradas(bloque):
     return res
 
 
+MAX_PORTADA = 24
+
+
 def actualizar_index(nuevas):
     with open(INDEX, encoding="utf-8") as f:
         txt = f.read()
@@ -111,8 +114,9 @@ def actualizar_index(nuevas):
         if n["id"] in ids_existentes or os.path.exists(os.path.join(NOTAS_DIR, n["id"] + ".html")):
             sys.exit(f"Ya existe una nota con id {n['id']}")
     total = len(entradas)
-    # Sacar las más viejas (del final) que no sean destacada/ultimoMomento.
-    a_sacar = len(nuevas)
+    # La portada guarda hasta MAX_PORTADA notas: se sacan las más viejas (del final)
+    # que no sean destacada/ultimoMomento. Sus páginas en notas/ quedan.
+    a_sacar = max(0, total + len(nuevas) - MAX_PORTADA)
     quitar = []
     for ini, fin in reversed(entradas):
         if a_sacar == 0:
@@ -284,6 +288,32 @@ def actualizar_sitemap(nuevas):
         f.write(s)
 
 
+def actualizar_rapidas(nuevas):
+    """Lectura rápida: las 4 notas más nuevas (no destacadas), con un adelanto corto que invita a abrir la nota."""
+    with open(INDEX, encoding="utf-8") as f:
+        txt = f.read()
+    m = re.search(r"const LECTURA_RAPIDA = \[\n", txt)
+    if not m:
+        print("Aviso: no encontré LECTURA_RAPIDA; no se actualizó")
+        return
+    fin = txt.index("\n    ]", m.end())
+    viejas = re.findall(r'nota: "([^"]+)",\s*titulo: ("(?:[^"\\]|\\.)*"),\s*texto: ("(?:[^"\\]|\\.)*")', txt[m.end():fin])
+    def adelanto(t, lim=110):
+        t = re.sub(r"<[^>]+>", "", t).strip()
+        if len(t) <= lim:
+            return t
+        return t[:lim].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+    items = [(n["id"], json.dumps(n["titular"], ensure_ascii=False), json.dumps(adelanto(n["bajada"]), ensure_ascii=False))
+             for n in nuevas if not n.get("destacada")]
+    usados = {i[0] for i in items}
+    items += [v for v in viejas if v[0] not in usados]
+    items = items[:4]
+    cuerpo = "".join(f'      {{\n        nota: "{a}",\n        titulo: {b},\n        texto: {c}\n      }},\n' for a, b, c in items)
+    txt = txt[:m.end()] + cuerpo.rstrip(",\n") + "\n" + txt[fin + 1:]
+    with open(INDEX, "w", encoding="utf-8") as f:
+        f.write(txt)
+
+
 def portada_estatica():
     """Escribe la portada ya armada en el HTML (para Google y vistas previas). Si falta node, avisa y sigue."""
     import shutil
@@ -325,6 +355,7 @@ def main():
         rel = [r for r in portada if r["id"] != n["id"]][:3]
         crear_pagina(n, rel)
     actualizar_sitemap(nuevas)
+    actualizar_rapidas(nuevas)
     portada_estatica()
     print(f"OK: {len(nuevas)} notas publicadas. Portada: {len(portada)} notas (antes {total}).")
 
