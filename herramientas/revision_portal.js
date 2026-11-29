@@ -19,10 +19,31 @@ const SITIO = process.env.SITIO || "https://noticiasalcortayzona.com/";
     const errores = [];
     const consola = [];
     p.on("pageerror", (e) => errores.push(e.message));
-    p.on("console", (m) => { if (["error", "warning"].includes(m.type()) || /onesignal/i.test(m.text())) consola.push(m.type() + ": " + m.text().slice(0, 240)); });
+    p.on("console", (m) => { if (["error", "warning"].includes(m.type()) || /onesignal|push|service ?worker/i.test(m.text())) consola.push(m.type() + ": " + m.text().slice(0, 240)); });
     p.on("requestfailed", (r) => consola.push("FALLÓ " + r.url().slice(0, 120) + " " + (r.failure() || {}).errorText));
+    if (process.env.PERMISO_AVISOS) {
+      await ctx.grantPermissions(["notifications"], { origin: SITIO.replace(/\/$/, "") });
+      await ctx.addInitScript(() => {
+        window.OneSignalDeferred = window.OneSignalDeferred || [];
+        window.OneSignalDeferred.unshift(function (OS) { try { OS.Debug.setLogLevel("trace"); } catch (e) {} });
+      });
+    }
     await p.goto(SITIO, { waitUntil: "load", timeout: 60000 });
     await p.waitForTimeout(20000);
+    if (process.env.PERMISO_AVISOS && nombre === "Android Chrome") {
+      const r = await p.evaluate(() => new Promise((ok) => {
+        const fin = setTimeout(() => ok({ timeout: true }), 20000);
+        (window.OneSignalDeferred = window.OneSignalDeferred || []).push(async function (OS) {
+          const out = {};
+          try { out.permisoOS = OS.Notifications.permission; } catch (e) { out.e1 = e.message; }
+          try { await OS.User.PushSubscription.optIn(); } catch (e) { out.optInError = e.message; }
+          await new Promise((r) => setTimeout(r, 6000));
+          try { out.optedIn = OS.User.PushSubscription.optedIn; out.subId = OS.User.PushSubscription.id; out.token = !!OS.User.PushSubscription.token; } catch (e) { out.e2 = e.message; }
+          clearTimeout(fin); ok(out);
+        });
+      }));
+      console.log("Prueba de suscripción:", JSON.stringify(r));
+    }
     const estado = await p.evaluate(async () => {
       const r = {};
       r.tarjetaInstalar = !!document.querySelector("#nam-app");
@@ -43,7 +64,7 @@ const SITIO = process.env.SITIO || "https://noticiasalcortayzona.com/";
     console.log("\n===== " + nombre + " =====");
     console.log(JSON.stringify(estado, null, 2));
     console.log("Errores de página:", errores.length ? errores : "ninguno");
-    console.log("Consola:", consola.length ? "\n  " + consola.slice(0, 25).join("\n  ") : "nada");
+    console.log("Consola:", consola.length ? "\n  " + consola.slice(0, 60).join("\n  ") : "nada");
     await ctx.close();
   }
   await b.close();
