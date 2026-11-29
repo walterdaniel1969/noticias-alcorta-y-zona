@@ -159,6 +159,8 @@ def reel(n, salida):
     video = os.path.join(RAIZ, n["video"].lstrip("/"))
     args = [sys.executable, premium, video, salida, "--categoria", n["categoria"], "--titular", n["titular"],
             "--fecha", n.get("fecha", "")]
+    if n.get("musica"):
+        args += ["--musica", str(n["musica"])]
     if n.get("sin_subtitulos"):
         args.append("--sin-subtitulos")
     try:

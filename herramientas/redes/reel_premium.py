@@ -12,7 +12,8 @@ Dos formas de uso:
      "titular": "Alcorta: se inauguró la nueva guardia del SAMCo",
      "fecha": "Viernes 27 de noviembre de 2026",
      "subtitulos": true,                 # transcribe la voz (faster-whisper)
-     "musica": "audio/musica.mp3",       # opcional: va debajo y baja sola cuando hay voz
+     "musica": "auto",                   # "auto" (por defecto): música original sin copyright compuesta
+                                         # para el video (musica.py); o una ruta; o "no". Baja sola con la voz
      "audio": "original",                # "original" (sonido de las tomas), "musica" o "mezcla"
      "escenas": [
        {"archivo": "video/toma1.mp4", "desde": 2.0, "duracion": 4.5,
@@ -758,6 +759,13 @@ class Plantilla:
             while ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(titulo, font=ftc) > W - 260 and ftc.size > 36:
                 ftc = fuente(ftc.size - 3)
             s["tit"] = texto_con_sombra(titulo, ftc, BLANCO, 200, 16)
+            dd = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+            s["letras"] = []
+            for i, ch in enumerate(titulo):
+                if ch.strip():
+                    s["letras"].append((texto_con_sombra(ch, ftc, BLANCO, 200, 16), dd.textlength(titulo[:i], font=ftc)))
+            s["ancho_tit"] = dd.textlength(titulo, font=ftc)
+            s["alto_tit"] = ftc.size
             s["sub"] = texto_con_sombra(tx["subtitulo"], fuente(34, "bold"), (255, 236, 160), 200, 12) if tx.get("subtitulo") else None
             s["total"] = pildora(f"{num:02d} / {self.n_carteles:02d}", fuente(22, "bold"), (255, 255, 255, 40), padx=14, alto=36)
         elif est == "dato":
@@ -989,26 +997,45 @@ class Plantilla:
         pe, ps = ventana(t, t0, dur, 0.55, 0.4)
         if est == "capitulo":
             x, y = 70, 330
-            q = out_back(prog(t, t0, 0.4), 2.0)
-            pegar(L, s["num"], x, y + s["num"].height / 2, escala=max(0.01, q) * (1 - 0.4 * ps), alpha=1 - ps, ancla=(0, 0.5))
-            xt = x + s["num"].width + 14
-            pegar(L, s["total"], xt + 16, y - 48, alpha=prog(t, t0 + 0.5, 0.3) * (1 - ps), ancla=(0, 0))
-            m = out_expo(prog(t, t0 + 0.15, 0.6))
+            xt = x + s["num"].width + 22
             sal = in_out_cubic(ps)
-            ancho = s["tit"].width
-            ini, fin = int(ancho * sal), int(ancho * m)
-            if fin > ini + 1:
-                pegar(L, s["tit"].crop((ini, 0, fin, s["tit"].height)), xt + ini, y - 18, ancla=(0, 0))
-            # subrayado que barre
-            u = out_expo(prog(t, t0 + 0.35, 0.6))
-            if u > 0:
-                d = ImageDraw.Draw(L)
-                largo = (ancho - 32) * u
-                d.rounded_rectangle((xt + 16 + (ancho - 32) * sal, y + s["tit"].height - 24, xt + 16 + max(largo, (ancho - 32) * sal + 1),
-                                     y + s["tit"].height - 16), radius=4, fill=AMARILLO + (255,))
+            d = ImageDraw.Draw(L)
+            # placa inclinada que barre de izquierda a derecha (y se va hacia la derecha)
+            ent = out_expo(prog(t, t0, 0.5))
+            alto_p = s["alto_tit"] + 44 + (52 if s["sub"] else 0)
+            x_ini = x - 30 + (s["ancho_tit"] + xt - x + 90) * sal
+            x_fin = x - 30 + (s["ancho_tit"] + xt - x + 90) * ent
+            if x_fin > x_ini + 2:
+                inc = 26
+                d.polygon([(x_ini + inc, y - 22), (x_fin + inc, y - 22), (x_fin, y - 22 + alto_p), (x_ini, y - 22 + alto_p)],
+                          fill=(12, 12, 18, 200))
+                borde = min(x_fin, x_ini + 14)
+                d.polygon([(x_fin + inc - 10, y - 22), (x_fin + inc, y - 22), (x_fin, y - 22 + alto_p), (x_fin - 10, y - 22 + alto_p)],
+                          fill=ROJO + (255,))
+            # número que gira y rebota
+            q = out_elastic(prog(t, t0 + 0.1, 0.7))
+            pegar(L, s["num"], x + s["num"].width / 2, y + 8 + s["num"].height / 2 - 18, escala=max(0.01, q) * (1 - 0.6 * sal),
+                  rot=(1 - clamp(q)) * 90, alpha=1 - ps)
+            # letras en cascada
+            nlet = len(s["letras"])
+            for i, (spr, dx) in enumerate(s["letras"]):
+                qe = prog(t, t0 + 0.22 + i * 0.022, 0.38)
+                qs = prog(t, t0 + dur - 0.42 + i * 0.012, 0.3)
+                if qe <= 0 or qs >= 1:
+                    continue
+                dy = 46 * (1 - out_back(qe, 2.2)) - 60 * in_cubic(qs)
+                rot = 18 * (1 - out_cubic(qe))
+                pegar(L, spr, xt + dx - 16, y - 34 + dy, alpha=clamp(qe * 2) * (1 - qs), rot=rot, ancla=(0, 0))
+            # subrayado amarillo que barre
+            u = out_expo(prog(t, t0 + 0.3 + nlet * 0.022, 0.5))
+            if u > 0 and sal < 1:
+                ya = y + s["alto_tit"] - 2
+                ini = xt + s["ancho_tit"] * sal
+                fin = max(ini + 1, xt + s["ancho_tit"] * u)
+                d.rounded_rectangle((ini, ya, fin, ya + 8), radius=4, fill=AMARILLO + (255,))
             if s["sub"]:
-                q2 = prog(t, t0 + 0.55, 0.45)
-                pegar(L, s["sub"], xt, y + s["tit"].height - 6 + 20 * (1 - out_cubic(q2)), alpha=q2 * (1 - ps), ancla=(0, 0))
+                q2 = out_cubic(prog(t, t0 + 0.6 + nlet * 0.022, 0.45))
+                pegar(L, s["sub"], xt - 12 - 40 * (1 - q2), y + s["alto_tit"] + 4, alpha=q2 * (1 - ps), ancla=(0, 0))
         elif est == "dato":
             cx, cy = W / 2, 640
             esc = out_back(pe, 1.6) * (1 - 0.2 * ps)
@@ -1030,13 +1057,31 @@ class Plantilla:
                 ang = math.radians(-90 + 360 * arco)
                 px, py = cx + rr * math.cos(ang), cy + rr * math.sin(ang)
                 d.ellipse((px - 13, py - 13, px + 13, py + 13), fill=AMARILLO + (int(255 * a),))
-            salto = 1 + 0.12 * math.sin(math.pi * prog(t, t0 + 1.35, 0.25))
+            salto = 1 + 0.16 * math.sin(math.pi * prog(t, t0 + 1.35, 0.25))
+            qb = prog(t, t0 + 1.35, 0.8)
+            if 0 < qb < 1:
+                pegar(L, self.ondas_am(rr + 160 * out_cubic(qb)), cx, cy, alpha=(1 - qb) * a)
+                for ang, dist, tam, col in self.particulas[:28]:
+                    r2 = rr + (dist - 200) * 0.6 * out_expo(qb)
+                    px, py = cx + math.cos(ang) * r2, cy + math.sin(ang) * r2 + 60 * qb * qb
+                    sz = tam * (1 - qb)
+                    d.ellipse((px - sz, py - sz, px + sz, py + sz), fill=col + (int(255 * (1 - qb) * a),))
             pegar(L, spr, cx, cy, escala=max(0.01, esc) * salto, alpha=a)
             q = prog(t, t0 + 1.2, 0.5)
             pegar(L, s["etq"], cx, cy + rr + 56 + 30 * (1 - out_cubic(q)), escala=0.8 + 0.2 * out_back(q), alpha=q * (1 - ps))
         elif est == "cita":
             x, y = 80, 520
             a = 1 - ps
+            total_l = len(s["lineas"])
+            alto_c = 150 + total_l * int(s["ft"].size * 1.25) + (96 if s["autor"] else 30)
+            qp = out_expo(prog(t, t0, 0.5))
+            dd = ImageDraw.Draw(L)
+            if qp > 0:
+                ancho_c = (W - 2 * x + 60) * qp
+                dd.rounded_rectangle((x - 40, y - 30, x - 40 + ancho_c, y - 30 + alto_c), radius=34,
+                                     fill=(12, 12, 18, int(185 * a)), outline=(255, 255, 255, int(60 * a)), width=2)
+                dd.rounded_rectangle((x - 40, y - 30, x - 26, y - 30 + alto_c * out_cubic(prog(t, t0 + 0.2, 0.6))), radius=7,
+                                     fill=ROJO + (int(255 * a),))
             pegar(L, s["comilla"], x - 20, y - 60, escala=max(0.01, out_elastic(prog(t, t0, 0.8))), alpha=a,
                   rot=-10 * (1 - out_cubic(pe)), ancla=(0, 0))
             total = sum(len(l) for l in s["lineas"])
@@ -1251,9 +1296,9 @@ def mezclar_audio(tmp, voz, plantilla, total, musica=None, modo="original"):
     entradas = ["-i", ruta_voz, "-i", ruta_sfx]
     if musica and os.path.exists(musica) and modo in ("mezcla", "musica", "original"):
         entradas += ["-stream_loop", "-1", "-i", musica]
-        vol_m = 0.9 if modo == "musica" else 0.32
+        vol_m = 1.0 if modo == "musica" else 0.62
         filtro = (voz_f + ",asplit=2[v][vc];"
-                  f"[2:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={vol_m},"
+                  f"[2:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{total:.3f},loudnorm=I=-16:TP=-2:LRA=9,volume={vol_m},"
                   f"afade=t=in:d=0.6,afade=t=out:st={max(0, total - 1.2):.3f}:d=1.2[m];"
                   "[m][vc]sidechaincompress=threshold=0.04:ratio=7:attack=25:release=450[md];"
                   f"[1:a]aresample={SR},aformat=channel_layouts=stereo[s];"
@@ -1283,7 +1328,13 @@ def render(escenas, cortes, cfg, salida, hasta=None, palabras=None, subtitulos=T
         print(f"Duración {pl.dur:.1f}s + cierre, escenas: {len(escenas)}, transiciones: {len(pl.trans)}, "
               f"carteles: {len(pl.carteles)}, popups: {[p[0] for p in pl.popups]}, palabras: {len(palabras)}")
         musica = cfg.get("musica")
-        if musica and not os.path.isabs(musica):
+        if musica == "auto":
+            sys.path.insert(0, AQUI)
+            import musica as compositor
+            musica = os.path.join(tmp, "musica.wav")
+            compositor.escribir(musica, compositor.componer(total + 0.1, pl.dur, len(cfg.get("titular", "")) % 3))
+            print("Música: original, compuesta para este video")
+        elif musica and not os.path.isabs(musica):
             musica = os.path.join(RAIZ, musica)
         audio, _ = mezclar_audio(tmp, voz, pl, total, musica, cfg.get("audio", "original"))
         escritor = subprocess.Popen(
@@ -1329,11 +1380,17 @@ def main():
     ap.add_argument("--sin-subtitulos", action="store_true")
     ap.add_argument("--palabras", help="JSON con [{w,s,e}] en lugar de transcribir")
     ap.add_argument("--hasta", type=float, help="renderizar solo los primeros N segundos (prueba)")
+    ap.add_argument("--musica", help='"auto" (música original compuesta para el video), una ruta, o "no"')
     a = ap.parse_args()
     palabras = json.load(open(a.palabras, encoding="utf-8")) if a.palabras else None
 
     if a.guion:
         cfg = json.load(open(a.guion, encoding="utf-8"))
+        cfg.setdefault("musica", "auto")
+        if a.musica:
+            cfg["musica"] = a.musica
+        if cfg["musica"] in (False, "no", None, ""):
+            cfg["musica"] = None
         escenas, t = [], 0.0
         for i, d in enumerate(cfg["escenas"]):
             e = Escena(d, i, t)
@@ -1344,7 +1401,8 @@ def main():
         if not a.video:
             sys.exit("Falta el VIDEO o --guion")
         e = Escena({"archivo": os.path.abspath(a.video)}, 0, 0.0)
-        cfg = {"categoria": a.categoria, "titular": a.titular, "fecha": a.fecha}
+        cfg = {"categoria": a.categoria, "titular": a.titular, "fecha": a.fecha,
+               "musica": None if a.musica in (None, "no") else a.musica}
         render([e], cortes_de_escena(e.archivo, e.dur), cfg, a.salida, a.hasta, palabras, not a.sin_subtitulos)
 
 
