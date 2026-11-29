@@ -1,10 +1,11 @@
 /* Service worker de Noticias Alcorta y Zona (app instalable).
    - Páginas (portada y notas): primero internet, así siempre se ven las noticias nuevas;
      si no hay señal, se muestra la última copia guardada.
-   - Fotos, estilos, scripts e íconos: se muestran de la copia guardada y se renuevan de fondo.
+   - Scripts y estilos: primero internet (los cambios llegan enseguida); sin señal, la copia.
+   - Fotos e íconos: se muestran de la copia guardada y se renuevan de fondo.
    - No guarda audios ni videos (son pesados) ni nada de Google Analytics.
    Para forzar que todos los celulares tomen una versión nueva de este archivo, subí VERSION. */
-const VERSION = "v2";
+const VERSION = "v3";
 const PAGINAS = "nam-paginas-" + VERSION;
 const ARCHIVOS = "nam-archivos-" + VERSION;
 const MAX_ARCHIVOS = 120;
@@ -58,7 +59,22 @@ self.addEventListener("fetch", (e) => {
     return;
   }
 
-  if (/\.(jpg|jpeg|png|webp|gif|svg|css|js|woff2?|webmanifest)$/i.test(url.pathname)) {
+  /* Scripts y estilos: primero internet (así los cambios llegan enseguida); sin señal, la copia. */
+  if (/\.(css|js|webmanifest)$/i.test(url.pathname)) {
+    e.respondWith((async () => {
+      const c = await caches.open(ARCHIVOS);
+      try {
+        const r = await fetch(req);
+        if (r.ok) c.put(req, r.clone());
+        return r;
+      } catch (err) {
+        return (await c.match(req)) || Response.error();
+      }
+    })());
+    return;
+  }
+
+  if (/\.(jpg|jpeg|png|webp|gif|svg|woff2?)$/i.test(url.pathname)) {
     e.respondWith((async () => {
       const c = await caches.open(ARCHIVOS);
       const guardada = await c.match(req);
