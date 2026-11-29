@@ -1032,47 +1032,79 @@
     // Texto que se lee: titular + bajada + cuerpo, SIN el párrafo de hashtags.
     function textoParaLeer(n) {
       const partes = [n.titular, n.bajada].concat(
-        (n.cuerpo || []).filter((p) => p.trim().charAt(0) !== "#")
+        (n.cuerpo || []).filter((p) => p.trim().charAt(0) !== "#" && p.indexOf("noticiasalcortayzona.com (link en bio)") === -1)
       );
       return partes.filter(Boolean).join(" ");
     }
+    /* Voz del celular, en frases cortas (Chrome corta los textos largos a los ~15 s). */
     function escucharConVoz(n) {
-      if (!("speechSynthesis" in window)) return;
+      if (!("speechSynthesis" in window)) { detenerAudio(); return; }
       speechSynthesis.cancel();
-      const voz = new SpeechSynthesisUtterance(textoParaLeer(n));
-      voz.lang = "es-AR";
-      voz.rate = 0.98;
+      const frases = (textoParaLeer(n).match(/[^.!?…]+[.!?…]*\s*/g) || [textoParaLeer(n)])
+        .map((f) => f.trim()).filter(Boolean);
       const voces = speechSynthesis.getVoices();
       const elegida = voces.find((v) => v.lang && v.lang.toLowerCase().startsWith("es-ar"))
         || voces.find((v) => v.lang && v.lang.toLowerCase().startsWith("es"));
-      if (elegida) voz.voice = elegida;
       hablandoId = n.id;
       const b = $("#btn-escuchar");
       if (b) { b.classList.add("sonando"); b.querySelector(".txt").textContent = "Detener"; }
-      voz.onend = voz.onerror = () => { if (hablandoId === n.id) detenerAudio(); };
-      speechSynthesis.speak(voz);
+      if (window.__portalMusicaPausar) { try { window.__portalMusicaPausar(); } catch (e) {} }
+      frases.forEach((f, i) => {
+        const voz = new SpeechSynthesisUtterance(f);
+        voz.lang = "es-AR";
+        voz.rate = 0.98;
+        if (elegida) voz.voice = elegida;
+        if (i === frases.length - 1) voz.onend = () => { if (hablandoId === n.id) detenerAudio(); };
+        voz.onerror = (e) => { if (e && e.error !== "interrupted" && e.error !== "canceled" && hablandoId === n.id) detenerAudio(); };
+        speechSynthesis.speak(voz);
+      });
+    }
+    /* ¿La nota tiene audio pregrabado? Si el archivo no existe, el servidor devuelve la portada
+       (HTML), así que se mira el tipo de contenido. Se consulta al abrir la nota, antes del toque. */
+    const audioDisponible = {};
+    function revisarAudio(id) {
+      if (id in audioDisponible || !window.fetch) return;
+      audioDisponible[id] = null; /* consultando */
+      fetch("/audio/notas/" + id + ".mp3", { method: "HEAD" })
+        .then((r) => { audioDisponible[id] = r.ok && /audio|mpeg|octet/i.test(r.headers.get("content-type") || ""); })
+        .catch(() => { audioDisponible[id] = false; });
     }
     function escuchar(n) {
       if (hablandoId === n.id) { detenerAudio(); return; }
       detenerAudio();
+      /* Sin audio pregrabado: la voz arranca dentro del mismo toque (el iPhone lo exige). */
+      if (audioDisponible[n.id] === false) { escucharConVoz(n); return; }
+      /* Desbloquea la voz del celular dentro del toque, por si el audio falla después. */
+      if ("speechSynthesis" in window) {
+        try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; speechSynthesis.speak(u); } catch (e) {}
+      }
+      hablandoId = n.id;
+      const b = $("#btn-escuchar");
+      if (b) { b.classList.add("sonando"); b.querySelector(".txt").textContent = "Detener"; }
       const a = new Audio();
+      audioNota = a;
       let resuelto = false;
-      const aTiempo = setTimeout(() => { if (!resuelto) { resuelto = true; escucharConVoz(n); } }, 6000);
-      a.oncanplay = () => {
+      const usarVoz = () => {
         if (resuelto) return;
         resuelto = true;
         clearTimeout(aTiempo);
-        hablandoId = n.id;
-        audioNota = a;
-        const b = $("#btn-escuchar");
-        if (b) { b.classList.add("sonando"); b.querySelector(".txt").textContent = "Detener"; }
+        audioDisponible[n.id] = false;
+        if (audioNota === a) { a.pause(); audioNota = null; }
+        if (hablandoId === n.id) escucharConVoz(n);
+      };
+      const aTiempo = setTimeout(usarVoz, 5000);
+      a.onplaying = () => {
+        if (resuelto) return;
+        resuelto = true;
+        clearTimeout(aTiempo);
         if (window.__portalMusicaPausar) { try { window.__portalMusicaPausar(); } catch (e) {} }
-        a.play().catch(() => { if (hablandoId === n.id) { audioNota = null; escucharConVoz(n); } });
       };
       a.onended = () => { if (hablandoId === n.id) detenerAudio(); };
-      a.onerror = () => { if (!resuelto) { resuelto = true; clearTimeout(aTiempo); escucharConVoz(n); } };
+      a.onerror = usarVoz;
       a.preload = "auto";
-      a.src = "audio/notas/" + n.id + ".mp3";
+      a.src = "/audio/notas/" + n.id + ".mp3";
+      const pr = a.play();
+      if (pr && pr.catch) pr.catch(usarVoz);
     }
     if ("speechSynthesis" in window && speechSynthesis.onvoiceschanged !== undefined) {
       speechSynthesis.onvoiceschanged = () => {}; /* precarga la lista de voces */
@@ -1154,8 +1186,7 @@
         '<button class="volver" type="button" id="btn-volver-2" style="margin-top:2rem">← Volver a la portada</button>';
       articuloAbierto = id;
       document.title = n.titular + " — Noticias Alcorta y Zona";
-      if (window.namLeerNota) window.namLeerNota(n);
-      if (window.namAnuncios) window.namAnuncios();
+      revisarAudio(n.id);
       vistaPortada.style.display = "none";
       vistaArticulo.classList.add("abierta");
       const prog = $("#progreso-lectura");
@@ -1170,6 +1201,8 @@
       if (conHash !== false) {
         try { history.pushState(null, "", "#nota-" + id); } catch (e) {}
       }
+      try { if (window.namLeerNota) window.namLeerNota(n); } catch (e) {}
+      try { if (window.namAnuncios) window.namAnuncios(); } catch (e) {}
     }
 
     function cerrarArticulo(conPush) {
@@ -1178,7 +1211,7 @@
       if (v) v.pause();
       articuloAbierto = null;
       document.title = "Noticias Alcorta y Zona";
-      if (window.namCerrarNota) window.namCerrarNota();
+      try { if (window.namCerrarNota) window.namCerrarNota(); } catch (e) {}
       vistaArticulo.classList.remove("abierta");
       const prog = $("#progreso-lectura");
       if (prog) prog.classList.remove("activa");
@@ -1204,7 +1237,11 @@
     /* Abrir notas desde cualquier tarjeta, rápida, hero o cinta */
     document.addEventListener("click", (e) => {
       const t = e.target.closest("[data-nota]");
-      if (t) abrirArticulo(t.dataset.nota);
+      if (!t) return;
+      /* Si algo falla al armar la nota en la portada, se abre su página propia: nunca queda sin abrir. */
+      if (!porId(t.dataset.nota)) { location.href = "/notas/" + t.dataset.nota; return; } /* nota que ya salió de la portada */
+      try { abrirArticulo(t.dataset.nota); }
+      catch (err) { location.href = "/notas/" + t.dataset.nota; }
     });
 
     /* Botón atrás del navegador / enlaces directos #nota-<id> */
