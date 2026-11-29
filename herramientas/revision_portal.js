@@ -7,7 +7,7 @@ const { chromium, devices } = require("playwright");
 const SITIO = process.env.SITIO || "https://noticiasalcortayzona.com/";
 
 (async () => {
-  const b = await chromium.launch();
+  const b = await chromium.launch(process.env.PERMISO_AVISOS ? { channel: "chromium" } : {});
   const casos = [
     ["Android Chrome", { ...devices["Pixel 7"] }],
     ["Android dentro de Instagram", { ...devices["Pixel 7"], userAgent: devices["Pixel 7"].userAgent + " Instagram 350.0.0.0 Android" }],

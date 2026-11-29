@@ -13,7 +13,11 @@
 (function () {
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("/sw.js").catch(function () {});
+      /* Si ya hay un service worker (por ejemplo el que registró OneSignal, que es este mismo sw.js
+         con sus datos en la dirección), no se lo reemplaza: si no, OneSignal pierde la suscripción. */
+      navigator.serviceWorker.getRegistration("/").then(function (r) {
+        if (!r) navigator.serviceWorker.register("/sw.js").catch(function () {});
+      }).catch(function () {});
     });
   }
 
