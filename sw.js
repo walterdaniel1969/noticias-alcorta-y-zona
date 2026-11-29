@@ -5,7 +5,10 @@
    - Fotos e íconos: se muestran de la copia guardada y se renuevan de fondo.
    - No guarda audios ni videos (son pesados) ni nada de Google Analytics.
    Para forzar que todos los celulares tomen una versión nueva de este archivo, subí VERSION. */
-const VERSION = "v3";
+/* Avisos de "Último momento" (OneSignal): se integran en este mismo service worker. */
+try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) {}
+
+const VERSION = "v4";
 const PAGINAS = "nam-paginas-" + VERSION;
 const ARCHIVOS = "nam-archivos-" + VERSION;
 const MAX_ARCHIVOS = 120;

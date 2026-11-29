@@ -72,6 +72,9 @@ externa en `img/notas/<id>.jpg` y cambia las referencias solo; no hay que hacer 
 También genera solo el audio "Escuchar noticia" de cada nota nueva ("Audios de las notas", voz Piper
 es_AR) y le agrega el reproductor a su página. Como estos procesos suben cambios al repositorio, si
 el `git push` de la tanda es rechazado, hacé `git pull --rebase` y volvé a empujar.
+Las notas de categoría **Alcorta** (y las `ultimoMomento: true`) mandan solas un aviso al celular de
+los suscriptos ("Avisos de último momento", OneSignal, máx. 3 por día, nunca de 23 a 8 h). Usá la
+categoría Alcorta solo para notas de Alcorta de verdad.
 
 ## 5. Cotizaciones (automáticas)
 

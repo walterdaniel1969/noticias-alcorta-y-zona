@@ -17,9 +17,55 @@
     });
   }
 
+  /* ---------- Avisos de "Último momento" (OneSignal Web Push) ----------
+     Usa el mismo service worker del portal (sw.js importa el de OneSignal).
+     La invitación ("¿Querés recibir...?") aparece a los 25 s de la primera visita,
+     no dentro de Instagram/Facebook (ahí el celular no permite avisos). */
+  var ONESIGNAL_APP_ID = "22e7a8d1-2b3c-4780-9ee2-735407ceb41c";
+  function iniciarAvisos() {
+    var uaA = navigator.userAgent || "";
+    if (/Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|; wv\)/.test(uaA)) return;
+    if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) return;
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    window.OneSignalDeferred.push(function (OneSignal) {
+      return OneSignal.init({
+        appId: ONESIGNAL_APP_ID,
+        serviceWorkerPath: "sw.js",
+        serviceWorkerParam: { scope: "/" },
+        notifyButton: { enable: false },
+        welcomeNotification: { title: "Noticias Alcorta y Zona", message: "¡Listo! Te avisamos cuando haya noticias de último momento." },
+        promptOptions: {
+          slidedown: {
+            prompts: [{
+              type: "push",
+              autoPrompt: true,
+              text: {
+                actionMessage: "¿Querés que te avisemos al instante las noticias de último momento de Alcorta y la zona?",
+                acceptButton: "Sí, avisame",
+                cancelButton: "Ahora no"
+              },
+              delay: { pageViews: 1, timeDelay: 25 }
+            }]
+          }
+        }
+      }).then(function () {
+        try {
+          OneSignal.Notifications.addEventListener("permissionChange", function (ok) {
+            evento(ok ? "avisos_aceptados" : "avisos_rechazados");
+          });
+        } catch (e) {}
+      });
+    });
+    var sc = document.createElement("script");
+    sc.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+    sc.defer = true;
+    document.head.appendChild(sc);
+  }
+
   function evento(n, d) { try { if (typeof window.gtag === "function") window.gtag("event", n, d || {}); } catch (e) {} }
   var instalada = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
     window.navigator.standalone === true;
+  iniciarAvisos();
   if (instalada) { evento("app_abierta"); return; }
 
   var ua = navigator.userAgent || "";

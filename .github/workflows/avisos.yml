@@ -1,0 +1,41 @@
+name: Avisos de último momento
+
+# Manda por OneSignal el aviso al celular de las notas nuevas de Alcorta (herramientas/avisos_push.py).
+# Necesita el secreto del repositorio ONESIGNAL_API_KEY. Corre al publicar una tanda.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avisos
+  cancel-in-progress: false
+
+jobs:
+  avisos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Mandar avisos
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+        run: python3 herramientas/avisos_push.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "avisos-bot"
+          git config user.email "avisos-bot@users.noreply.github.com"
+          git add herramientas/redes/push_enviados.json
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Avisos de último momento enviados"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
