@@ -1,0 +1,39 @@
+name: Fuentes en el portal
+
+# Baja una vez las tipografías de Google Fonts a fuentes/ y hace que la portada las use desde el
+# propio portal (herramientas/fuentes_locales.py). Corre al cambiar ese script o a pedido.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "herramientas/fuentes_locales.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fotos
+  cancel-in-progress: false
+
+jobs:
+  fuentes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Guardar fuentes
+        run: python3 herramientas/fuentes_locales.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "fuentes-bot"
+          git config user.email "fuentes-bot@users.noreply.github.com"
+          git add fuentes index.html
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Fuentes guardadas en el portal"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

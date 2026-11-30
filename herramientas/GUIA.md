@@ -74,6 +74,11 @@ externa en `img/notas/<id>.jpg` y cambia las referencias solo; no hay que hacer 
 También genera solo el audio "Escuchar noticia" de cada nota nueva ("Audios de las notas", voz Piper
 es_AR) y le agrega el reproductor a su página. Como estos procesos suben cambios al repositorio, si
 el `git push` de la tanda es rechazado, hacé `git pull --rebase` y volvé a empujar.
+`publicar.py` pone en cada nota la hora real de publicación (hora argentina) y actualiza solo el
+feed RSS (`feed.xml`) y el mapa de noticias para Google News (`sitemap-noticias.xml`, notas de los
+últimos 2 días) con `herramientas/feeds.py`. "Fotos en el portal" además hace una copia WebP más
+liviana de cada foto y la muestra en la nota con `<picture>`, ancho y alto (el JPG queda para las
+vistas previas, placas y Metricool). No hay que hacer nada a mano.
 Las notas de categoría **Alcorta** (y las `ultimoMomento: true`) llevan aviso al celular de los
 suscriptos: lo mandás vos en el paso 7 bis (sección 7). Usá la categoría Alcorta solo para notas de
 Alcorta de verdad.

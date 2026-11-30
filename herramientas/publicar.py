@@ -29,6 +29,10 @@ Qué hace:
   3. Crea notas/<id>.html copiando el diseño de una nota existente.
   4. Agrega cada nota al sitemap.xml.
   5. Escribe la portada ya armada dentro del HTML (herramientas/portada_estatica.js).
+  6. Actualiza el feed RSS y el mapa de noticias para Google News (herramientas/feeds.py).
+
+La fecha de publicación lleva la hora argentina del momento (ej. 2026-11-30T06:45:00-03:00)
+si fecha_iso es hoy; si no, queda solo el día.
 """
 import html
 import json
@@ -200,7 +204,7 @@ def crear_pagina(n, relacionadas):
     meta(r'(<meta property="og:description" content=")[^"]*(")', baj)
     meta(r'(<meta property="og:url" content=")[^"]*(")', url)
     meta(r'(<meta property="og:image" content=")[^"]*(")', img)
-    meta(r'(<meta property="article:published_time" content=")[^"]*(")', n["fecha_iso"])
+    meta(r'(<meta property="article:published_time" content=")[^"]*(")', n["_publicado"])
     meta(r'(<meta name="twitter:title" content=")[^"]*(")', tit)
     meta(r'(<meta name="twitter:description" content=")[^"]*(")', baj)
     meta(r'(<meta name="twitter:image" content=")[^"]*(")', img)
@@ -210,8 +214,8 @@ def crear_pagina(n, relacionadas):
         "headline": tit,
         "description": baj,
         "image": [img],
-        "datePublished": n["fecha_iso"],
-        "dateModified": n["fecha_iso"],
+        "datePublished": n["_publicado"],
+        "dateModified": n["_publicado"],
         "author": {"@type": "Organization", "name": "Noticias Alcorta y Zona", "url": SITIO + "/"},
         "publisher": {
             "@type": "NewsMediaOrganization",
@@ -347,8 +351,12 @@ def main():
     ids = [n.get("id") for n in nuevas]
     if len(set(ids)) != len(ids):
         sys.exit("Hay ids repetidos en el JSON")
+    import datetime
+    from zoneinfo import ZoneInfo
+    ahora = datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).replace(microsecond=0)
     for n in nuevas:
         validar(n)
+        n["_publicado"] = ahora.isoformat() if n["fecha_iso"] == ahora.date().isoformat() else n["fecha_iso"]
     total = actualizar_index(nuevas)
     portada = portada_actual()
     for n in nuevas:
@@ -357,6 +365,12 @@ def main():
     actualizar_sitemap(nuevas)
     actualizar_rapidas(nuevas)
     portada_estatica()
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import feeds
+        feeds.main()
+    except Exception as e:  # el feed no debe frenar la publicación
+        print("Aviso: no se actualizaron los feeds:", e)
     print(f"OK: {len(nuevas)} notas publicadas. Portada: {len(portada)} notas (antes {total}).")
 
 

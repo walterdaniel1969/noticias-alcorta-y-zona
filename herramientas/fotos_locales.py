@@ -8,6 +8,10 @@ en img/notas/<id>.jpg; después cambia las referencias en index.html y en notas/
 
 Lo corre GitHub Actions (.github/workflows/fotos.yml) cada vez que cambia index.html.
 Si una foto no se puede bajar, la nota queda como estaba (se reintenta en la próxima corrida).
+Además, para que las notas carguen más rápido: de cada foto local hace una copia WebP
+(img/notas/<id>.webp, más liviana) y en la página de la nota la muestra con <picture> (WebP con
+el JPG de respaldo), con ancho y alto fijos para que la página no "salte" mientras carga.
+El JPG queda igual (lo usan las vistas previas, las placas y Metricool).
 Uso manual: python3 herramientas/fotos_locales.py
 """
 import glob
@@ -109,6 +113,52 @@ def reemplazar(url, local):
                 f.write(nueva)
 
 
+FIGURA = re.compile(
+    r'<figure><img src="((?:' + re.escape(SITIO) + r')?/(img/[^"]+?)\.(jpg|jpeg|png))"([^>]*?)\s*/>'
+)
+
+
+def webp_de(rel_sin_ext, ext):
+    """Crea (si falta) la copia WebP de una foto local. Devuelve (ancho, alto) o None."""
+    origen = os.path.join(RAIZ, rel_sin_ext + "." + ext)
+    if not os.path.exists(origen):
+        return None
+    destino = os.path.join(RAIZ, rel_sin_ext + ".webp")
+    with Image.open(origen) as im:
+        tam = im.size
+        if not os.path.exists(destino) or os.path.getmtime(destino) < os.path.getmtime(origen):
+            im.convert("RGB").save(destino, "WEBP", quality=78, method=6)
+    return tam
+
+
+def fotos_rapidas():
+    """Pasa la foto principal de cada nota a <picture> con WebP, ancho/alto y prioridad alta."""
+    cambiadas = 0
+    for ruta in glob.glob(os.path.join(RAIZ, "notas", "*.html")):
+        with open(ruta, encoding="utf-8") as f:
+            pagina = f.read()
+
+        def cambiar(m):
+            src, rel, ext, resto = m.group(1), m.group(2), m.group(3), m.group(4)
+            try:
+                tam = webp_de(rel, ext)
+            except Exception as e:
+                print("WebP FALLÓ", rel, e, file=sys.stderr)
+                return m.group(0)
+            if not tam:
+                return m.group(0)
+            webp = src[: -len(ext)] + "webp"
+            return (f'<figure><picture><source srcset="{webp}" type="image/webp" />'
+                    f'<img src="{src}" width="{tam[0]}" height="{tam[1]}" fetchpriority="high"{resto} /></picture>')
+
+        nueva = FIGURA.sub(cambiar, pagina, count=1)
+        if nueva != pagina:
+            with open(ruta, "w", encoding="utf-8") as f:
+                f.write(nueva)
+            cambiadas += 1
+    print(f"Fotos rápidas (WebP + medidas): {cambiadas} notas actualizadas.")
+
+
 def main():
     lista = externas()
     print(f"Fotos externas: {len(lista)}")
@@ -122,6 +172,12 @@ def main():
         except Exception as e:
             print("FALLÓ", nid, "<-", url[:90], "|", str(e)[:120], file=sys.stderr)
     print(f"Listo: {ok} guardadas, {len(lista) - ok} quedan externas.")
+    fotos_rapidas()
+    try:
+        import feeds
+        feeds.main()
+    except Exception as e:
+        print("Aviso: no se actualizaron los feeds:", e)
 
 
 if __name__ == "__main__":
