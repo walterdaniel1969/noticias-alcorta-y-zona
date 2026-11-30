@@ -3,6 +3,8 @@
 
 - <meta name="robots" ... max-image-preview:large>: permiso para que Google muestre la foto en
   grande en Discover y en los resultados (más clics).
+- <meta name="text-scale" content="scale">: el texto sigue el tamaño de letra elegido en el celular
+  (también en la app instalada).
 - <link rel="alternate" type="application/rss+xml">: avisa que el portal tiene feed RSS (feed.xml).
 - En las notas, <link rel="stylesheet" href="/fuentes/fuentes.css">: las mismas letras de la portada
   (Playfair Display y Plus Jakarta Sans), guardadas en el propio portal.
@@ -18,6 +20,7 @@ import os
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />'
 LINEAS = [
+    '<meta name="text-scale" content="scale" />',
     '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />',
     '<link rel="alternate" type="application/rss+xml" title="Noticias Alcorta y Zona" href="https://noticiasalcortayzona.com/feed.xml" />',
 ]
