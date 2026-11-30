@@ -8,7 +8,15 @@
     "creditos-nido-santa-fe-expuso-modelo-cfi-condiciones",
     "pueblo-esther-calle-rivadavia-acceso-rio-90-por-ciento",
     "ramona-termino-primera-etapa-red-cloacal-370-hogares",
-    "venado-tuerto-incineraron-43-kilos-droga-causas-federales"
+    "venado-tuerto-incineraron-43-kilos-droga-causas-federales",
+    "alcorta-alumnos-tecnica-275-auto-formula-desde-cero"
   ],
-  "envios": []
+  "envios": [
+    {
+      "id": "alcorta-alumnos-tecnica-275-auto-formula-desde-cero",
+      "dia": "2026-11-30",
+      "onesignal": "efb17c0d-b25c-42e4-b462-54006a9f7399",
+      "programado": null
+    }
+  ]
 }
