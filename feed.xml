@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:38:19 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:18:04 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Acebal: un incendio rural en la zona oeste levantó una gran columna de humo y movilizó a los Bomberos Voluntarios</title>
+      <link>https://noticiasalcortayzona.com/notas/acebal-incendio-campo-zona-oeste-bomberos-voluntarios?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/acebal-incendio-campo-zona-oeste-bomberos-voluntarios</guid>
+      <description>El fuego avanzó sobre un lote del sector rural y se veía a la distancia. Los bomberos trabajaron para contenerlo y evitar que se extendiera a otros campos.</description>
+      <category>Región</category>
+      <pubDate>Mon, 30 Nov 2026 17:18:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/acebal-incendio-campo-zona-oeste-bomberos-voluntarios.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/acebal-incendio-campo-zona-oeste-bomberos-voluntarios.jpg" medium="image" />
+    </item>
     <item>
       <title>Hughes: la estación reguladora de gas ya tiene un 30% de avance y el gasoducto desde Wheelwright llegaría en 2027</title>
       <link>https://noticiasalcortayzona.com/notas/hughes-estacion-reguladora-gas-30-por-ciento-avance?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Bigand: Independiente recibe hoy a Fredriksson en la semifinal de ida de la Liga Deportiva del Sur</title>
-      <link>https://noticiasalcortayzona.com/notas/bigand-independiente-fredriksson-semifinal-ida-liga-del-sur?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/bigand-independiente-fredriksson-semifinal-ida-liga-del-sur</guid>
-      <description>El partido es desde las 17 en el estadio Julio Noguera. Para el Regulero de Firmat es la primera definición de su historia en la Liga.</description>
-      <category>Deportes</category>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/bigand-independiente-fredriksson-semifinal-ida-liga-del-sur.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/bigand-independiente-fredriksson-semifinal-ida-liga-del-sur.jpg" medium="image" />
     </item>
   </channel>
 </rss>

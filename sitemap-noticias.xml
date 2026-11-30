@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/acebal-incendio-campo-zona-oeste-bomberos-voluntarios</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T17:18:04-03:00</news:publication_date>
+      <news:title>Acebal: un incendio rural en la zona oeste levantó una gran columna de humo y movilizó a los Bomberos Voluntarios</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/hughes-estacion-reguladora-gas-30-por-ciento-avance</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -326,198 +334,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-29T12:00:00-03:00</news:publication_date>
       <news:title>Venado Tuerto: «Nos están mirando», un corto de estudiantes de la EPA N°3, ganó una mención en el Festival Internacional de Cine en 7 Segundos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/los-andes-reserva-cayo-rivadavia-peyrano-semifinal-ida</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Alcorta: la Reserva de Los Andes perdió 2 a 1 con Rivadavia en Peyrano en la ida de la semifinal y define en casa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/bigand-despiste-camino-la-estrella-conductora-asistida</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Bigand: una conductora de la localidad se despistó con su auto en el camino La Estrella y fue trasladada al SAMCo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/vandalismo-rural-ley-penas-ocho-anos-silobolsas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Vandalismo rural: ya es ley la reforma que castiga con hasta ocho años de prisión la rotura de silobolsas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/avb-semifinales-firmat-elortondo-ganaron-tercer-juego</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Básquet: Firmat FBC y Atlético Elortondo ganaron en casa y fuerzan un tercer partido en las semifinales de la AVB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-ruta-33-camionero-embistio-caballo-animales-sueltos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Firmat: un camionero denunció que atropelló a un caballo cuando tres animales se le cruzaron en la Ruta 33</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/autopista-rosario-santa-fe-telepase-obligatorio-1-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Autopista Rosario–Santa Fe: desde el martes 1 de diciembre tres peajes funcionarán solo con TelePASE, sin cobro manual</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-parana-al-limite-del-alerta-segunda-vez-semana</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Rosario: el río Paraná volvió a quedar a pocos centímetros del nivel de alerta por segunda vez en la semana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-fuente-plaza-belgrano-volvio-a-funcionar</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Alcorta: después de varios años apagada, volvió a funcionar la fuente de la Plaza Manuel Belgrano y piden cuidarla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/maximo-paz-santa-teresa-faenaron-nueve-novillos-robaron-terneros</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Máximo Paz: faenaron nueve novillos en un campo camino a Santa Teresa y además se llevaron cinco terneros vivos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-estadio-invencible-alem-y-circunvalacion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Venado Tuerto: el estadio Invencible ya no irá al barrio Juan XXIII y se construirá en Alem y Circunvalación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villa-mugueta-colecta-sangre-10-diciembre-cudaio</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Villa Mugueta: el jueves 10 de diciembre habrá una nueva colecta de sangre junto a CUDAIO en el Auditorio Municipal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/bombal-ambulancia-107-gabbi-10-millones-salud</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Bombal: Carlos Gabbi celebró la llegada de una ambulancia del 107 y contó que la Comuna invierte más de 10 millones por mes en salud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/los-quirquinchos-aplicacion-movil-comuna-servicios</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Los Quirquinchos: la Comuna lanzó su propia aplicación para celulares con emergencias, reclamos, recolección y bolsa de empleo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villada-puente-van-zuylen-habilitado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Villada: ya se puede circular por el nuevo puente Van Zuylen, después de cinco meses de obra y casi diez años de restricciones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/san-jose-de-la-esquina-tercer-aniversario-ciudad-ciudadanos-ilustres</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>San José de la Esquina: el miércoles festeja su tercer aniversario como ciudad y nombra Ciudadanos Ilustres a dos referentes de la danza</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-samco-inauguracion-sala-espera-guardia-video</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Alcorta: con el gobernador Pullaro, el SAMCo inauguró la nueva sala de espera de la guardia y se entregaron ambulancias 0 km</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rufino-ruta-33-corte-total-camion-gas-propano</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Rufino: la Ruta 33 está totalmente cortada por un contenedor de gas propano-butano inclinado tras un vuelco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/melincue-prision-preventiva-robo-los-madereros</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Melincué: dictaron prisión preventiva para el hombre acusado de robar en la casa de un vecino de Firmat en Los Madereros</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alexis-eberhardt-primer-argentino-clasificado-los-angeles-2028</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Tiro: el santafesino Alexis Eberhardt ganó en Lima y es el primer argentino clasificado a los Juegos Olímpicos de Los Ángeles 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/biocombustibles-reforma-sesiones-extraordinarias-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Biocombustibles: el Gobierno llevará a las sesiones extraordinarias de diciembre la reforma que reclaman Santa Fe y Córdoba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/los-andes-alcorta-sportivo-bombal-semifinal-ida</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Alcorta: Los Andes recibe a Sportivo Bombal este domingo a las 19.30 en la ida de las semifinales del Clausura</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/ruta-96-inaugurado-primer-tramo-chovet-miguel-torres</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Chovet y Miguel Torres: quedó inaugurado el primer tramo de la nueva Ruta Provincial 96, una traza hecha desde cero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-sorteo-52-viviendas-cayetano-silva-resultado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Venado Tuerto: ya se sortearon las 52 viviendas del barrio Cayetano Silva y en diciembre se asignará cada casa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/senado-cinco-jueces-federales-santa-fe-venado-tuerto</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28T12:00:00-03:00</news:publication_date>
-      <news:title>Justicia federal: el Senado aprobó cinco jueces de Garantías para Santa Fe, entre ellos uno para Venado Tuerto</news:title>
     </news:news>
   </url>
 </urlset>
