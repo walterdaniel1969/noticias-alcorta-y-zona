@@ -173,7 +173,9 @@ def main():
                f"Todas las noticias de {nombre} en Noticias Alcorta y Zona.", cuerpo)
 
     partes, dia_actual, grupo = [nav("archivo")], None, []
-    for n in notas:
+    import datetime as _dt
+    por_dia = sorted(notas, key=lambda n: n["fecha"].date() if n["fecha"] else _dt.date.min, reverse=True)
+    for n in por_dia:
         dia = n["fecha"].date() if n["fecha"] else None
         if dia != dia_actual and grupo:
             partes.append(f'<h2 class="dia">{fecha_larga(dia_actual) if dia_actual else "Otras notas"}</h2>' + grilla(grupo))
