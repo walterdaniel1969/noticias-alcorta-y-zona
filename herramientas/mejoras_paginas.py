@@ -4,6 +4,8 @@
 - <meta name="robots" ... max-image-preview:large>: permiso para que Google muestre la foto en
   grande en Discover y en los resultados (más clics).
 - <link rel="alternate" type="application/rss+xml">: avisa que el portal tiene feed RSS (feed.xml).
+- En las notas, <link rel="stylesheet" href="/fuentes/fuentes.css">: las mismas letras de la portada
+  (Playfair Display y Plus Jakarta Sans), guardadas en el propio portal.
 
 Es seguro correrlo varias veces: si las líneas ya están, no hace nada.
 Uso: python3 herramientas/mejoras_paginas.py
@@ -18,6 +20,8 @@ LINEAS = [
     '<link rel="alternate" type="application/rss+xml" title="Noticias Alcorta y Zona" href="https://noticiasalcortayzona.com/feed.xml" />',
 ]
 
+FUENTES = '<link rel="stylesheet" href="/fuentes/fuentes.css" />'
+
 
 def main():
     rutas = [os.path.join(RAIZ, "index.html")] + glob.glob(os.path.join(RAIZ, "notas", "*.html"))
@@ -26,6 +30,8 @@ def main():
         with open(ruta, encoding="utf-8") as f:
             t = f.read()
         faltan = [l for l in LINEAS if l.split(" content=")[0].split(" title=")[0] not in t]
+        if "/notas/" in ruta.replace(os.sep, "/") and "/fuentes/fuentes.css" not in t:
+            faltan.append(FUENTES)
         if not faltan or VIEWPORT not in t:
             continue
         t = t.replace(VIEWPORT, VIEWPORT + "".join("\n    " + l for l in faltan), 1)
