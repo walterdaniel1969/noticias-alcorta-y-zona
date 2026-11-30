@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:01:47 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:24:44 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Arroyo Seco: choque entre un camión y una chata en la autopista a Rosario deja al menos dos muertos y dos heridos atrapados</title>
+      <link>https://noticiasalcortayzona.com/notas/arroyo-seco-autopista-choque-camion-chata-dos-muertos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/arroyo-seco-autopista-choque-camion-chata-dos-muertos</guid>
+      <description>Fue en el kilómetro 266, mano a Rosario. Se activó un código rojo con helicóptero sanitario y el tránsito quedó cortado.</description>
+      <category>Policiales</category>
+      <pubDate>Mon, 30 Nov 2026 08:24:44 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/arroyo-seco-autopista-choque-camion-chata-dos-muertos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/arroyo-seco-autopista-choque-camion-chata-dos-muertos.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: Los Andes le ganó 4 a 2 a Sportivo Bombal en la ida y quedó a un paso de la final de la Liga del Sur</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/murphy-no-mas-bolsas-comercios.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/murphy-no-mas-bolsas-comercios.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Bombal: una camioneta y un auto chocaron en la Ruta 14, perdieron ruedas en el impacto y ninguno de los conductores resultó herido</title>
-      <link>https://noticiasalcortayzona.com/notas/ruta-14-bombal-choque-camioneta-auto-sin-heridos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/ruta-14-bombal-choque-camioneta-auto-sin-heridos</guid>
-      <description>Fue el viernes a las 15.40, a la altura del kilómetro 86. Los dos vehículos eran manejados por hombres de Rosario, de 78 y 68 años, que viajaban solos.</description>
-      <category>Policiales</category>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/ruta-14-bombal-choque-sin-heridos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/ruta-14-bombal-choque-sin-heridos.jpg" medium="image" />
     </item>
   </channel>
 </rss>
