@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/hughes-estacion-reguladora-gas-30-por-ciento-avance</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>Hughes: la estación reguladora de gas ya tiene un 30% de avance y el gasoducto desde Wheelwright llegaría en 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-segundo-encuentro-nacional-helicopteros-aero-club-balance</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>Firmat: el Aero Club recibió el 2º Encuentro Nacional de Helicópteros, con pilotos y aficionados de todo el país</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-estacionamiento-paralelo-12-cuadras-desde-martes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>Rosario: desde este martes 1 de diciembre se estaciona en paralelo al cordón en 12 cuadras que hoy usan el sistema a 45 grados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-central-boca-semifinal-clausura-gigante-de-arroyito</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>Rosario Central ya tiene rival: enfrentará a Boca en el Gigante de Arroyito por las semifinales del Torneo Clausura</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-cronograma-pago-estatales-noviembre-1-al-9-diciembre</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>Santa Fe: los estatales y jubilados provinciales cobrarán los haberes de noviembre entre el martes 1 y el miércoles 9 de diciembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/bolsa-rosario-agro-liquidara-39928-millones-dolares-2027</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>La Bolsa de Comercio de Rosario proyecta que el agro liquidará casi 40.000 millones de dólares en 2027, el segundo mejor año de la historia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/actividad-economica-octubre-industria-comercio-construccion-caida</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>La actividad económica volvió a caer en octubre y la industria, el comercio y la construcción fueron los sectores más golpeados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/dia-nacional-del-mate-exportaciones-record-crisis-productores</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
+      <news:title>Día Nacional del Mate: la yerba argentina se vende como nunca en el exterior, pero los pequeños productores denuncian que pierden plata</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/arroyo-seco-autopista-choque-camion-chata-dos-muertos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
