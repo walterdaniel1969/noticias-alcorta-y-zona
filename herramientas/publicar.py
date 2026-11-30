@@ -29,7 +29,8 @@ Qué hace:
   3. Crea notas/<id>.html copiando el diseño de una nota existente.
   4. Agrega cada nota al sitemap.xml.
   5. Escribe la portada ya armada dentro del HTML (herramientas/portada_estatica.js).
-  6. Actualiza el feed RSS y el mapa de noticias para Google News (herramientas/feeds.py).
+  6. Actualiza el feed RSS y el mapa de noticias para Google News (herramientas/feeds.py) y las
+     páginas de secciones, archivo, quiénes somos y 404 (herramientas/secciones.py).
 
 La fecha de publicación lleva la hora argentina del momento (ej. 2026-11-30T06:45:00-03:00)
 si fecha_iso es hoy; si no, queda solo el día.
@@ -369,8 +370,10 @@ def main():
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import feeds
         feeds.main()
-    except Exception as e:  # el feed no debe frenar la publicación
-        print("Aviso: no se actualizaron los feeds:", e)
+        import secciones
+        secciones.main()
+    except Exception as e:  # el feed y las secciones no deben frenar la publicación
+        print("Aviso: no se actualizaron los feeds o las secciones:", e)
     print(f"OK: {len(nuevas)} notas publicadas. Portada: {len(portada)} notas (antes {total}).")
 
 

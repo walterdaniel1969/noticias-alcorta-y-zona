@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "fotos-bot"
           git config user.email "fotos-bot@users.noreply.github.com"
-          git add img index.html notas feed.xml sitemap-noticias.xml
+          git add img index.html notas feed.xml sitemap-noticias.xml seccion archivo.html quienes-somos.html 404.html
           if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
           git commit -m "Fotos guardadas en el portal"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

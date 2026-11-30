@@ -176,8 +176,10 @@ def main():
     try:
         import feeds
         feeds.main()
+        import secciones
+        secciones.main()
     except Exception as e:
-        print("Aviso: no se actualizaron los feeds:", e)
+        print("Aviso: no se actualizaron los feeds o las secciones:", e)
 
 
 if __name__ == "__main__":
