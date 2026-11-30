@@ -1,0 +1,41 @@
+name: Quinielas
+
+# Actualiza los números a la cabeza de las quinielas (Santa Fe, Ciudad, Provincia y Córdoba)
+# en quinielas.json (bloque de la portada) y en /quinielas (herramientas/quinielas.py).
+# De lunes a sábado, cada 30 minutos de 10:30 a 22:00 (hora argentina). Solo commitea si hubo cambios.
+# No toca index.html, así no dispara los procesos de fotos, audios y avisos.
+on:
+  schedule:
+    - cron: "33,3 13-23 * * 1-6"   # 10:33 a 20:33 AR
+    - cron: "3,33 0 * * 2-7"       # 21:03 y 21:33 AR (00 UTC del día siguiente)
+    - cron: "3 1 * * 2-7"          # 22:03 AR
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quinielas
+  cancel-in-progress: false
+
+jobs:
+  quinielas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Actualizar quinielas
+        run: python3 herramientas/quinielas.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "quinielas-bot"
+          git config user.email "quinielas-bot@users.noreply.github.com"
+          git add quinielas.json quinielas.html
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Quinielas actualizadas"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

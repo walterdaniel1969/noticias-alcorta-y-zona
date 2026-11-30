@@ -268,6 +268,20 @@
       .cotizaciones-nombre{ color:var(--gris); font-size:.85rem; }
       .cotizaciones-valor{ font-size:1.35rem; font-weight:900; color:#20242a; font-variant-numeric:tabular-nums; }
       .cotizaciones-detalle{ color:var(--gris); font-size:.82rem; }
+      .banda-quinielas{ background:#f6f3ee; border-bottom:1px solid var(--linea); padding:1.3rem 0; }
+      .quinielas{ background:var(--papel); border:1px solid var(--linea); border-left:5px solid #b7791f; border-radius:6px; padding:1rem 1.2rem; }
+      .quinielas-etiqueta{ display:flex; align-items:center; gap:.5rem; font-weight:800; color:#8a5a12; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; margin-bottom:.2rem; }
+      .quinielas-signo{ display:inline-flex; align-items:center; justify-content:center; width:1.7rem; height:1.7rem; border-radius:50%; background:#b7791f; color:#fff; font-size:.9rem; font-weight:900; }
+      .quinielas-dia{ color:var(--gris); font-size:.85rem; margin-bottom:.6rem; }
+      .quinielas-envoltura{ overflow-x:auto; }
+      .quinielas-tabla{ width:100%; border-collapse:collapse; min-width:26rem; }
+      .quinielas-tabla th, .quinielas-tabla td{ border-bottom:1px solid var(--linea); padding:.4rem .35rem; text-align:center; }
+      .quinielas-tabla thead th{ font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:var(--gris); font-weight:800; }
+      .quinielas-tabla tbody th{ text-align:left; font-size:.88rem; font-weight:800; white-space:nowrap; }
+      .quinielas-tabla td{ font-size:1.15rem; font-weight:900; color:#20242a; font-variant-numeric:tabular-nums; }
+      .quinielas-tabla tbody tr:first-child{ background:#fdf6e9; }
+      .quinielas-pie{ margin-top:.7rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.4rem 1rem; color:var(--gris); font-size:.8rem; }
+      .quinielas-pie a{ color:#8a5a12; font-weight:800; text-decoration:none; }
       .cotizaciones-pie{ margin-top:.8rem; padding-top:.6rem; border-top:1px solid var(--linea); color:var(--gris); font-size:.8rem; }
       .rapidas{
         display:grid; grid-template-columns:repeat(4, 1fr); gap:1rem;
@@ -608,6 +622,45 @@
         </div>
         <!-- COTIZACIONES DEL DÍA - fin -->
 
+        <!-- QUINIELAS - inicio — no tocar en las corridas: se llena solo con /quinielas.json (herramientas/quinielas.py) -->
+        <div class="banda-quinielas">
+          <div class="contenedor">
+            <section class="quinielas" id="quinielas" aria-label="Quiniela de hoy">
+              <div class="quinielas-etiqueta"><span class="quinielas-signo" aria-hidden="true">🎱</span> Quiniela · Números a la cabeza</div>
+              <div class="quinielas-dia" id="quinielas-dia">Cargando resultados…</div>
+              <div class="quinielas-envoltura" id="quinielas-tabla"></div>
+              <div class="quinielas-pie"><span id="quinielas-fuente">Fuente: monitor de loterías de LA NACION. Controlá tu jugada con el extracto oficial.</span><a href="/quinielas">Ver días anteriores →</a></div>
+            </section>
+          </div>
+        </div>
+        <script>
+          (function () {
+            var DIAS = ["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+            var MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+            function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+            fetch("/quinielas.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+              var dias = Object.keys(d.dias || {}).sort();
+              if (!dias.length) throw new Error("sin datos");
+              var dia = dias[dias.length - 1], v = d.dias[dia], p = dia.split("-");
+              var f = new Date(+p[0], +p[1] - 1, +p[2]);
+              var hoy = new Date(), esHoy = f.toDateString() === hoy.toDateString();
+              document.getElementById("quinielas-dia").textContent = (esHoy ? "Hoy, " : "") + DIAS[f.getDay()].toLowerCase().replace(/^./, function(c){ return esHoy ? c : c.toUpperCase(); }) + " " + f.getDate() + " de " + MESES[f.getMonth()];
+              var h = '<table class="quinielas-tabla"><thead><tr><th scope="col">Quiniela</th>';
+              d.sorteos.forEach(function (s) { h += '<th scope="col">' + esc(s) + "</th>"; });
+              h += "</tr></thead><tbody>";
+              d.orden.forEach(function (q) {
+                h += '<tr><th scope="row">' + esc(q) + "</th>";
+                d.sorteos.forEach(function (s) { h += "<td>" + esc((v[q] || {})[s] || "—") + "</td>"; });
+                h += "</tr>";
+              });
+              document.getElementById("quinielas-tabla").innerHTML = h + "</tbody></table>";
+            }).catch(function () {
+              document.getElementById("quinielas-dia").innerHTML = 'Mirá los resultados en <a href="/quinielas">la página de quinielas</a>.';
+            });
+          })();
+        </script>
+        <!-- QUINIELAS - fin -->
+
         <!-- Lectura rápida -->
         <div class="banda-rapidas">
           <div class="contenedor">
@@ -660,7 +713,7 @@
             Noticias Alcorta y Zona
           </a>
         </div>
-        <nav class="pie-secciones" aria-label="Secciones" style="display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;margin-top:1.6rem;font-size:.88rem;font-weight:700"><a href="/seccion/alcorta" style="color:#eceae6;text-decoration:none">Alcorta</a><a href="/seccion/region" style="color:#eceae6;text-decoration:none">Región</a><a href="/seccion/policiales" style="color:#eceae6;text-decoration:none">Policiales</a><a href="/seccion/provincia" style="color:#eceae6;text-decoration:none">Provincia</a><a href="/seccion/nacion" style="color:#eceae6;text-decoration:none">Nación</a><a href="/seccion/internacional" style="color:#eceae6;text-decoration:none">Internacional</a><a href="/seccion/deportes" style="color:#eceae6;text-decoration:none">Deportes</a><a href="/seccion/cultura" style="color:#eceae6;text-decoration:none">Cultura</a><a href="/seccion/economia" style="color:#eceae6;text-decoration:none">Economía</a><a href="/archivo" style="color:#eceae6;text-decoration:none">Archivo</a><a href="/quienes-somos" style="color:#eceae6;text-decoration:none">Quiénes somos</a></nav><div class="cierre">
+        <nav class="pie-secciones" aria-label="Secciones" style="display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;margin-top:1.6rem;font-size:.88rem;font-weight:700"><a href="/seccion/alcorta" style="color:#eceae6;text-decoration:none">Alcorta</a><a href="/seccion/region" style="color:#eceae6;text-decoration:none">Región</a><a href="/seccion/policiales" style="color:#eceae6;text-decoration:none">Policiales</a><a href="/seccion/provincia" style="color:#eceae6;text-decoration:none">Provincia</a><a href="/seccion/nacion" style="color:#eceae6;text-decoration:none">Nación</a><a href="/seccion/internacional" style="color:#eceae6;text-decoration:none">Internacional</a><a href="/seccion/deportes" style="color:#eceae6;text-decoration:none">Deportes</a><a href="/seccion/cultura" style="color:#eceae6;text-decoration:none">Cultura</a><a href="/seccion/economia" style="color:#eceae6;text-decoration:none">Economía</a><a href="/archivo" style="color:#eceae6;text-decoration:none">Archivo</a><a href="/quinielas" style="color:#eceae6;text-decoration:none">Quinielas</a><a href="/quienes-somos" style="color:#eceae6;text-decoration:none">Quiénes somos</a></nav><div class="cierre">
           <span>© 2026 Noticias Alcorta y Zona — Alcorta, Santa Fe, Argentina</span>
           <span>Publicidad y noticias: escribinos por WhatsApp</span>
         </div>

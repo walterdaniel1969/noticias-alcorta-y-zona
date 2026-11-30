@@ -1,0 +1,55 @@
+{
+ "actualizado": "2026-11-30T10:50:00-03:00",
+ "dias": {
+  "2026-11-28": {
+   "Ciudad (ex Nacional)": {
+    "Matutina": "9319",
+    "Nocturna": "3983",
+    "Previa": "4405",
+    "Primera": "7656",
+    "Vespertina": "8840"
+   },
+   "Córdoba": {
+    "Matutina": "4248",
+    "Nocturna": "7855",
+    "Primera": "3278",
+    "Vespertina": "7444"
+   },
+   "Provincia de Bs. As.": {
+    "Matutina": "2490",
+    "Nocturna": "8513",
+    "Previa": "4254",
+    "Primera": "4214",
+    "Vespertina": "6300"
+   },
+   "Santa Fe": {
+    "Matutina": "1733",
+    "Nocturna": "1202",
+    "Previa": "5232",
+    "Primera": "4657",
+    "Vespertina": "9311"
+   }
+  }
+ },
+ "fuente": "Monitor de loterías de LA NACION",
+ "horas": {
+  "Matutina": "15:00",
+  "Nocturna": "21:00",
+  "Previa": "10:15",
+  "Primera": "12:00",
+  "Vespertina": "18:00"
+ },
+ "orden": [
+  "Santa Fe",
+  "Ciudad (ex Nacional)",
+  "Provincia de Bs. As.",
+  "Córdoba"
+ ],
+ "sorteos": [
+  "Previa",
+  "Primera",
+  "Matutina",
+  "Vespertina",
+  "Nocturna"
+ ]
+}

@@ -90,6 +90,14 @@ de lunes a viernes: dólar oficial, blue y MEP desde DolarApi y pizarra de Rosar
 desde la Cámara Arbitral de Cereales de la BCR, con las fechas reales en el pie. **En las tandas no
 hay que tocar el bloque COTIZACIONES DEL DÍA.** En el registro poné "cotizaciones: automáticas".
 
+### 5 bis. Quinielas (automáticas)
+
+GitHub Actions ("Quinielas", `herramientas/quinielas.py`) actualiza cada 30 minutos, de lunes a sábado de
+10:30 a 22:00, los números a la cabeza de Santa Fe, Ciudad (ex Nacional), Provincia y Córdoba (Previa,
+Primera, Matutina, Vespertina y Nocturna), desde el monitor de loterías de LA NACION. Escribe
+`quinielas.json` (lo lee el bloque QUINIELAS de la portada) y la página `/quinielas` (últimos 7 días).
+**En las tandas no hay que tocar el bloque QUINIELAS de `index.html` ni esos dos archivos.**
+
 ## 6. Farmacia de turno
 
 `FARMACIAS_TURNO` en `index.html` tiene el cronograma de **noviembre 2026** solamente. No lo
