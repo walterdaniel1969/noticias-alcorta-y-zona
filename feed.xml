@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:36:49 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:54:57 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Video viral: un hombre asegura que un pájaro lo reconoce y lo ataca cada vez que pasa por el mismo lugar</title>
+      <link>https://noticiasalcortayzona.com/notas/video-viral-pajaro-reconoce-ataca-hombre-mismo-lugar?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/video-viral-pajaro-reconoce-ataca-hombre-mismo-lugar</guid>
+      <description>Como nadie le creía, decidió filmarlo. La grabación, difundida por Diario La Capital, se volvió viral en las redes.</description>
+      <category>Nación</category>
+      <pubDate>Mon, 30 Nov 2026 20:54:57 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/video-viral-pajaro-reconoce-ataca-hombre-mismo-lugar.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/video-viral-pajaro-reconoce-ataca-hombre-mismo-lugar.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: cuatro alumnos de la Técnica N°275 armaron desde cero un auto Fórmula con chatarra, piezas recicladas y un motor de 3CV</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-alumnos-tecnica-275-auto-formula-desde-cero?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/labordeboy-ripio-camino-wheelwright-paneles-solares-42-millones.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/labordeboy-ripio-camino-wheelwright-paneles-solares-42-millones.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Barrio Norte: hicieron un boquete desde un local vacío, robaron un comercio de celulares y cayeron en un hotel de Once con un botín de $50 millones</title>
-      <link>https://noticiasalcortayzona.com/notas/barrio-norte-boquete-local-celulares-detenidos-hotel-once?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/barrio-norte-boquete-local-celulares-detenidos-hotel-once</guid>
-      <description>Aprovecharon el feriado del lunes 23 para entrar por la propiedad de al lado, en Santa Fe y Callao. Las cámaras de la Ciudad los siguieron hasta el hotel, donde estaba toda la mercadería.</description>
-      <category>Policiales</category>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/barrio-norte-boquete-local-celulares-detenidos-hotel-once.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/barrio-norte-boquete-local-celulares-detenidos-hotel-once.jpg" medium="image" />
     </item>
   </channel>
 </rss>
