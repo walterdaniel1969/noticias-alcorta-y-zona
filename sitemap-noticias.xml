@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/villa-dolores-repudio-relato-violento-final-liga-dolorense</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30T17:28:35-03:00</news:publication_date>
+      <news:title>Villa Dolores: repudio por un relato violento en plena transmisión de la final de la Liga Dolorense</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/acebal-incendio-campo-zona-oeste-bomberos-voluntarios</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

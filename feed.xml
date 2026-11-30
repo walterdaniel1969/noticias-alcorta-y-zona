@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:23:56 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:28:36 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Villa Dolores: repudio por un relato violento en plena transmisión de la final de la Liga Dolorense</title>
+      <link>https://noticiasalcortayzona.com/notas/villa-dolores-repudio-relato-violento-final-liga-dolorense?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/villa-dolores-repudio-relato-violento-final-liga-dolorense</guid>
+      <description>Un comunicador de un medio local lanzó al aire una frase escalofriante sobre un eventual enfrentamiento y desató una ola de rechazo.</description>
+      <category>Deportes</category>
+      <pubDate>Mon, 30 Nov 2026 17:28:35 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-dolores-repudio-relato-violento-final-liga-dolorense.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/villa-dolores-repudio-relato-violento-final-liga-dolorense.jpg" medium="image" />
+    </item>
     <item>
       <title>Acebal: un incendio rural en la zona oeste levantó una gran columna de humo y movilizó a los Bomberos Voluntarios</title>
       <link>https://noticiasalcortayzona.com/notas/acebal-incendio-campo-zona-oeste-bomberos-voluntarios?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-unr-cumple-58-anos-paseo-costanera-nuevas-carreras.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-unr-cumple-58-anos-paseo-costanera-nuevas-carreras.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: Lo Lumvrise cierra este domingo a las 20.30 el Festival Roberto Fontanarrosa, con sus sketches clásicos y material nuevo</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa</guid>
-      <description>Antes del show se proyecta «Cine Negro», el documental de Mariana Wenger que homenajea al Negro Fontanarrosa. Es en el centro cultural que lleva su nombre.</description>
-      <category>Cultura</category>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa.jpg" medium="image" />
     </item>
   </channel>
 </rss>
