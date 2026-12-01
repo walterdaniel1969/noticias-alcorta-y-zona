@@ -6,7 +6,8 @@ Fuentes:
     (oficial = "oficial", blue = "blue", MEP = "bolsa").
   - Pizarra Rosario (soja, maíz, trigo, $/tonelada): Cámara Arbitral de Cereales de la
     Bolsa de Comercio de Rosario, https://www.cac.bcr.com.ar/es/precios-de-pizarra
-    Si un grano figura "S/C" (sin cotización, solo estimativo) se deja el valor anterior.
+    Si un grano figura "S/C" (sin cotización) se muestra el valor estimativo que publica la
+    Cámara, con la aclaración "estimativo (S/C)" en lugar de "por tonelada".
 
 Si una fuente falla, se dejan sus valores y su fecha anteriores. Nunca inventa datos.
 Lo corre GitHub Actions (.github/workflows/cotizaciones.yml) cada hora en días hábiles.
@@ -70,9 +71,10 @@ def pizarra():
     res = {}
     for nombre, patron in (("Soja", r"Soja"), ("Maíz", r"Ma[ií]z"), ("Trigo", r"Trigo")):
         mm = re.search(patron + r"\s+(S/C[^$]*)?\$\s*([\d.]+),(\d{2})", texto)
-        if mm and not mm.group(1):
+        if mm:
             valor = float(mm.group(2).replace(".", "") + "." + mm.group(3))
-            res[nombre] = (pesos(valor), "por tonelada")
+            # S/C (E): sin operaciones ese día; la Cámara publica un valor estimativo.
+            res[nombre] = (pesos(valor), "estimativo (S/C)" if mm.group(1) else "por tonelada")
     if not res:
         raise ValueError("no encontré precios de pizarra")
     return res, fecha
