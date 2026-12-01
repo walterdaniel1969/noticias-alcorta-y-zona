@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:45:37 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:09:08 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Santiago del Estero: detienen a un hombre acusado de golpear a su hijo de 2 años y a su pareja</title>
+      <link>https://noticiasalcortayzona.com/notas/santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja</guid>
+      <description>Según la denuncia, le dio una cachetada al nene porque lo despertó sin querer, y después atacó a golpes a la madre cuando ella intentó defenderlo.</description>
+      <category>Policiales</category>
+      <pubDate>Tue, 01 Dec 2026 17:09:08 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja.jpg" medium="image" />
+    </item>
     <item>
       <title>Villada: después de 40 años, un joven del pueblo se ordenó sacerdote y volvió para celebrar su primera misa</title>
       <link>https://noticiasalcortayzona.com/notas/villada-ivo-kovacevic-sacerdote-primera-misa-tras-40-anos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 30 Nov 2026 08:24:44 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/arroyo-seco-autopista-choque-camion-chata-dos-muertos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/arroyo-seco-autopista-choque-camion-chata-dos-muertos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Alcorta: Los Andes le ganó 4 a 2 a Sportivo Bombal en la ida y quedó a un paso de la final de la Liga del Sur</title>
-      <link>https://noticiasalcortayzona.com/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida</guid>
-      <description>En la otra semifinal, Independiente de Bigand y Fredriksson empataron 1 a 1. Las revanchas, el próximo fin de semana, definen a los finalistas del Clausura.</description>
-      <category>Deportes</category>
-      <pubDate>Mon, 30 Nov 2026 06:47:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg" medium="image" />
     </item>
   </channel>
 </rss>
