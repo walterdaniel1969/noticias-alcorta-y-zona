@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/villada-ivo-kovacevic-sacerdote-primera-misa-tras-40-anos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>Villada: después de 40 años, un joven del pueblo se ordenó sacerdote y volvió para celebrar su primera misa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-nuestro-terreno-6-inscripcion-100-lotes-municipales</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>Venado Tuerto: abrió la inscripción de Nuestro Terreno 6 para sortear 100 lotes municipales en El Cruce, Cayetano Silva e Iturbide</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/fighiera-motociclista-74-anos-murio-choque-camion-ruta-21</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>Fighiera: un motociclista de 74 años murió al chocar con un camión en la Ruta 21 y el conductor quedó detenido</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/bigand-vialidad-nacional-corte-pasto-ruta-178-limite-buenos-aires</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>Bigand: Vialidad Nacional corta el pasto de la Ruta 178 hacia el límite con Buenos Aires y prevé habilitar el tramo de Armstrong esta semana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-isabel-comuna-reinicio-obra-sum-hospital-guarderia-fondos-propios</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>Santa Isabel: la Comuna retomó con fondos propios la obra del SUM del hospital, donde funcionará la Guardería Isabelense</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/san-jose-de-la-esquina-cruz-alta-firman-hermanamiento-miercoles</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>San José de la Esquina y Cruz Alta firman este miércoles un acuerdo de hermanamiento en la Réplica del Fuerte Guardia de la Esquina</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/godeken-carnavales-2027-ensaya-batucada-inscripcion-comparsa-sol-naciente</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>Gödeken ya palpita los Carnavales 2027: ensaya la batucada y está abierta la inscripción a la comparsa Sol Naciente</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/villada-nueva-aula-escuela-209-ameghino-abre-1000-aulas-dealbera</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T11:25:56-03:00</news:publication_date>
+      <news:title>Villada: la Comuna terminó en cuatro meses una nueva aula para la Escuela 209 y ya construye otra para el jardín</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-incendio-casa-san-martin-600-disco-tres-personas-samco</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
