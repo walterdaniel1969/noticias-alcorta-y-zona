@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-incendio-casa-san-martin-600-disco-tres-personas-samco</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T06:31:25-03:00</news:publication_date>
+      <news:title>Alcorta: se prendió fuego una casa de calle San Martín mientras cocinaban en el disco y tres personas fueron atendidas en el SAMCo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-jornada-regional-adicciones-31-localidades-general-lopez</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T06:31:25-03:00</news:publication_date>
+      <news:title>Venado Tuerto: equipos de las 31 localidades de General López se reunieron para planificar la prevención de adicciones en 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-convocatoria-madres-separadas-hijos-al-nacer-identidad</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T06:31:25-03:00</news:publication_date>
+      <news:title>Santa Fe convoca a mujeres que fueron separadas de sus hijos al nacer para ayudar a personas que buscan su identidad de origen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/video-viral-pajaro-reconoce-ataca-hombre-mismo-lugar</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
