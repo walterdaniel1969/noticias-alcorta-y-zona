@@ -33,17 +33,23 @@ const notaCinta = NOTICIAS.find((n) => n.ultimoMomento) || NOTICIAS[0];
 const tramo = '<span class="titular-cinta">' + notaCinta.titular + '</span><span class="sep" aria-hidden="true">●</span>';
 const cinta = tramo + tramo;
 
-const h = NOTICIAS.find((x) => x.destacada) || NOTICIAS[0];
-const hero =
-  '<button class="hero" type="button" data-nota="' + h.id + '" aria-label="Leer la noticia principal: ' + h.titular.replace(/"/g, "&quot;") + '">' +
-    '<span class="foto"><img src="' + h.foto + '" alt="' + h.alt + '" /></span>' +
-    '<span class="texto">' +
-      '<span class="meta-hero"><span class="chip">' + h.categoria + '</span><span class="fecha-hero">' + (h.fecha || FECHA_NOTA) + "</span></span>" +
-      "<h2>" + h.titular + "</h2>" +
-      '<p class="bajada">' + h.bajada + "</p>" +
-      '<span class="leer">Leer la nota completa →</span>' +
-    "</span>" +
-  "</button>";
+/* Noticia principal rotativa: misma selección y marcado que heroNotas/heroHTML de index.html. */
+const HERO_CANTIDAD = 5;
+const heroLista = NOTICIAS.filter((x) => x.destacada).concat(NOTICIAS.filter((x) => !x.destacada)).slice(0, HERO_CANTIDAD);
+const esc = (t) => String(t).replace(/"/g, "&quot;");
+const hero = '<div class="hero-rotador" id="hero-rotador">' +
+  heroLista.map((n, i) =>
+    '<button class="hero rot' + (i === 0 ? " activa" : "") + '" type="button" data-nota="' + n.id + '"' + (i ? ' aria-hidden="true" tabindex="-1"' : "") + ' aria-label="Leer la noticia principal: ' + esc(n.titular) + '">' +
+      '<span class="foto"><img src="' + n.foto + '" alt="' + esc(n.alt) + '"' + (i ? ' loading="lazy"' : "") + ' /></span>' +
+      '<span class="texto">' +
+        '<span class="meta-hero"><span class="chip">' + n.categoria + '</span><span class="fecha-hero">' + (n.fecha || FECHA_NOTA) + "</span></span>" +
+        "<h2>" + n.titular + "</h2>" +
+        '<p class="bajada">' + n.bajada + "</p>" +
+        '<span class="leer">Leer la nota completa →</span>' +
+      "</span>" +
+    "</button>"
+  ).join("") +
+  "</div>";
 
 const rapidas = LECTURA_RAPIDA.map((r) =>
   '<button class="rapida revelar visible" type="button" data-nota="' + r.nota + '">' +

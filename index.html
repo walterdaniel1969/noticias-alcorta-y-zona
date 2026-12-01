@@ -219,7 +219,23 @@
       }
       .hero .bajada{ color:rgba(255,255,255,.86); font-size:1.03rem; line-height:1.55; margin:0; max-width:44em; }
       .hero .leer{ margin-top:.2rem; font-weight:800; color:#fff; font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; }
-      .hero .texto > *{ animation:subir .8s cubic-bezier(.2,.7,.3,1) both; }
+      .hero.activa .texto > *, .hero:not(.rot) .texto > *{ animation:subir .8s cubic-bezier(.2,.7,.3,1) both; }
+      /* Noticia principal rotativa */
+      .hero-rotador{ position:relative; margin-top:1.6rem; }
+      .hero-rotador .hero{ margin-top:0; transition:opacity .9s ease, visibility .9s ease, box-shadow .35s ease; }
+      .hero-rotador .hero:not(.activa){ position:absolute; inset:0; opacity:0; visibility:hidden; pointer-events:none; }
+      .hero-puntos{ position:absolute; top:1rem; right:1rem; z-index:3; display:flex; gap:.45rem; }
+      .hero-puntos button{ width:30px; height:6px; padding:0; border:0; border-radius:3px; background:rgba(255,255,255,.38); overflow:hidden; cursor:pointer; box-shadow:0 1px 4px rgba(0,0,0,.35); }
+      .hero-puntos button span{ display:block; height:100%; width:100%; background:#fff; transform:scaleX(0); transform-origin:left; }
+      .hero-puntos button.activo span{ animation:avance 7s linear forwards; }
+      .hero-rotador.pausado .hero-puntos button.activo span{ animation-play-state:paused; }
+      @keyframes avance{ from{ transform:scaleX(0); } to{ transform:scaleX(1); } }
+      .hero-flecha{ position:absolute; top:50%; z-index:3; width:44px; height:44px; margin-top:-22px; border:0; border-radius:50%; background:rgba(0,0,0,.45); color:#fff; font-size:1.4rem; line-height:44px; cursor:pointer; opacity:0; transition:opacity .25s ease, background .25s ease; }
+      .hero-flecha:hover{ background:rgba(0,0,0,.7); }
+      .hero-flecha.ant{ left:.8rem; } .hero-flecha.sig{ right:.8rem; }
+      .hero-rotador:hover .hero-flecha, .hero-flecha:focus-visible{ opacity:1; }
+      @media (hover:none){ .hero-flecha{ display:none; } }
+      @media (prefers-reduced-motion:reduce){ .hero-rotador .hero{ transition:none; } }
       .hero .texto > *:nth-child(2){ animation-delay:.08s; }
       .hero .texto > *:nth-child(3){ animation-delay:.16s; }
       .hero .texto > *:nth-child(4){ animation-delay:.24s; }
@@ -577,7 +593,7 @@
       <main>
         <div class="contenedor">
           <!-- Noticia principal -->
-          <div id="hero-slot"><!--estatico--><button class="hero" type="button" data-nota="alcorta-samco-inauguracion-sala-espera-guardia-video" aria-label="Leer la noticia principal: Alcorta: con el gobernador Pullaro, el SAMCo inauguró la nueva sala de espera de la guardia y se entregaron ambulancias 0 km"><span class="foto"><img src="img/inauguracion-guardia-samco-video.jpg" alt="Fachada del SAMCo de Alcorta en el día de la inauguración de la nueva guardia" /></span><span class="texto"><span class="meta-hero"><span class="chip">Alcorta</span><span class="fecha-hero">Sábado 28 de noviembre de 2026</span></span><h2>Alcorta: con el gobernador Pullaro, el SAMCo inauguró la nueva sala de espera de la guardia y se entregaron ambulancias 0 km</h2><p class="bajada">Mirá el video de la ceremonia. Acompañaron la ministra de Salud, Silvia Ciancio; el senador Germán Giacomino; el intendente de Alcorta, Carlos Griccini, y el director del SAMCo, Lic. Carlos Rojas.</p><span class="leer">Leer la nota completa →</span></span></button><!--/estatico--></div>
+          <div id="hero-slot"><!--estatico--><div class="hero-rotador" id="hero-rotador"><button class="hero rot activa" type="button" data-nota="video-viral-pajaro-reconoce-ataca-hombre-mismo-lugar" aria-label="Leer la noticia principal: Video viral: un hombre asegura que un pájaro lo reconoce y lo ataca cada vez que pasa por el mismo lugar"><span class="foto"><img src="img/notas/video-viral-pajaro-reconoce-ataca-hombre-mismo-lugar.jpg" alt="Hombre que se filma al aire libre, entre árboles, mientras cuenta que un pájaro lo ataca" /></span><span class="texto"><span class="meta-hero"><span class="chip">Nación</span><span class="fecha-hero">Lunes 30 de noviembre de 2026</span></span><h2>Video viral: un hombre asegura que un pájaro lo reconoce y lo ataca cada vez que pasa por el mismo lugar</h2><p class="bajada">Como nadie le creía, decidió filmarlo. La grabación, difundida por Diario La Capital, se volvió viral en las redes.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="alcorta-alumnos-tecnica-275-auto-formula-desde-cero" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Alcorta: cuatro alumnos de la Técnica N°275 armaron desde cero un auto Fórmula con chatarra, piezas recicladas y un motor de 3CV"><span class="foto"><img src="img/notas/alcorta-alumnos-tecnica-275-auto-formula-desde-cero.jpg" alt="Alumnos de la escuela técnica de Alcorta junto al auto Fórmula que armaron en el taller" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Alcorta</span><span class="fecha-hero">Lunes 30 de noviembre de 2026</span></span><h2>Alcorta: cuatro alumnos de la Técnica N°275 armaron desde cero un auto Fórmula con chatarra, piezas recicladas y un motor de 3CV</h2><p class="bajada">El proyecto, financiado por el programa provincial Eureka, se hizo en el taller de la escuela durante el horario de clases. Los chicos quieren llegar con el auto a su graduación.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="firmat-cecilia-zabala-orquesta-madreselva-premio-rosario-edita-fronda" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Firmat: la orquesta de tango Madreselva, con la contrabajista firmatense Cecilia Zabala, ganó un premio Rosario Edita por su disco «Fronda»"><span class="foto"><img src="img/notas/firmat-cecilia-zabala-orquesta-madreselva-premio-rosario-edita-fronda.jpg" alt="Integrantes de la orquesta de tango Madreselva, entre ellas la contrabajista firmatense Cecilia Zabala" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Cultura</span><span class="fecha-hero">Lunes 30 de noviembre de 2026</span></span><h2>Firmat: la orquesta de tango Madreselva, con la contrabajista firmatense Cecilia Zabala, ganó un premio Rosario Edita por su disco «Fronda»</h2><p class="bajada">El álbum reúne obras de compositoras de distintas regiones del país. El reconocimiento llega en la antesala de los diez años del grupo, que se cumplen en marzo.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="venado-tuerto-megaestafa-inmobiliaria-2-corte-anulo-prescripcion" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Venado Tuerto: la Corte Suprema de Santa Fe anuló la prescripción de la Megaestafa Inmobiliaria 2 y otro tribunal deberá volver a resolver"><span class="foto"><img src="img/notas/venado-tuerto-megaestafa-inmobiliaria-2-corte-anulo-prescripcion.jpg" alt="Imagen vinculada a la causa Megaestafa Inmobiliaria 2 de Venado Tuerto" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Policiales</span><span class="fecha-hero">Lunes 30 de noviembre de 2026</span></span><h2>Venado Tuerto: la Corte Suprema de Santa Fe anuló la prescripción de la Megaestafa Inmobiliaria 2 y otro tribunal deberá volver a resolver</h2><p class="bajada">El máximo tribunal le dio la razón a la fiscal Mayra Vuletic, que sostuvo que la audiencia imputativa de 2021 interrumpió los plazos. El criterio podría servir para otras causas complejas.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Venado Tuerto: la Fiscalía pidió 7 años y 6 meses de prisión efectiva para un hombre acusado de cinco hechos en barrio San Vicente"><span class="foto"><img src="img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" alt="Tribunales de Venado Tuerto, donde se realizó la audiencia preliminar" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Policiales</span><span class="fecha-hero">Lunes 30 de noviembre de 2026</span></span><h2>Venado Tuerto: la Fiscalía pidió 7 años y 6 meses de prisión efectiva para un hombre acusado de cinco hechos en barrio San Vicente</h2><p class="bajada">Entre diciembre de 2025 y enero de 2026 le atribuyen el robo de dos motos, una bicicleta y una bomba de agua, y haber entrado a una casa y amenazado al dueño.</p><span class="leer">Leer la nota completa →</span></span></button></div><!--/estatico--></div>
         </div>
 
         <div class="contenedor"><div class="espacio-pub" data-espacio="portada-1"></div></div>
@@ -727,7 +743,7 @@
        (copiá la estructura de cualquiera) y listo. No hay que tocar el
        diseño ni el resto del código.
        - La lista está en el orden en que se ve la grilla de portada.
-       - destacada: true  → sale como noticia principal grande.
+       - destacada: true  → entra primera en la noticia principal rotativa (rotan con las más nuevas).
        - ultimoMomento: true → su titular va en la cinta roja.
        - foto2 / foto2Tras: segunda foto dentro del artículo (opcional).
        - video: ruta del video; si está, reemplaza a la foto en el artículo.
@@ -1193,7 +1209,6 @@
         id: "alcorta-samco-inauguracion-sala-espera-guardia-video",
         categoria: "Alcorta",
         fecha: "Sábado 28 de noviembre de 2026",
-        destacada: true,
         ultimoMomento: true,
         foto: "img/inauguracion-guardia-samco-video.jpg",
         video: "video/inauguracion-guardia-samco-video.mp4",
@@ -1277,19 +1292,70 @@
       });
     })();
 
-    /* ---------- Hero destacado ---------- */
+    /* ---------- Noticia principal rotativa ----------
+       Rotan las notas marcadas destacada: true (si hay) y después las más nuevas de la portada,
+       hasta HERO_CANTIDAD. Cambia cada 7 s; se pausa con el mouse encima o con la pestaña oculta. */
+    const HERO_CANTIDAD = 5;
+    function heroNotas() {
+      return NOTICIAS.filter((x) => x.destacada).concat(NOTICIAS.filter((x) => !x.destacada)).slice(0, HERO_CANTIDAD);
+    }
+    function heroHTML(lista) {
+      const e = (t) => String(t).replace(/"/g, "&quot;");
+      return '<div class="hero-rotador" id="hero-rotador">' +
+        lista.map((n, i) =>
+          '<button class="hero rot' + (i === 0 ? " activa" : "") + '" type="button" data-nota="' + n.id + '"' + (i ? ' aria-hidden="true" tabindex="-1"' : "") + ' aria-label="Leer la noticia principal: ' + e(n.titular) + '">' +
+            '<span class="foto"><img src="' + n.foto + '" alt="' + e(n.alt) + '"' + (i ? ' loading="lazy"' : "") + ' /></span>' +
+            '<span class="texto">' +
+              '<span class="meta-hero"><span class="chip">' + n.categoria + '</span><span class="fecha-hero">' + (n.fecha || FECHA_NOTA) + '</span></span>' +
+              "<h2>" + n.titular + "</h2>" +
+              '<p class="bajada">' + n.bajada + "</p>" +
+              '<span class="leer">Leer la nota completa →</span>' +
+            "</span>" +
+          "</button>"
+        ).join("") +
+        (lista.length > 1
+          ? '<button class="hero-flecha ant" type="button" aria-label="Noticia anterior">‹</button>' +
+            '<button class="hero-flecha sig" type="button" aria-label="Noticia siguiente">›</button>' +
+            '<div class="hero-puntos">' + lista.map((n, i) =>
+              '<button type="button" class="' + (i === 0 ? "activo" : "") + '" aria-label="Ver noticia ' + (i + 1) + " de " + lista.length + '"><span></span></button>').join("") + "</div>"
+          : "") +
+        "</div>";
+    }
     (function armarHero() {
-      const n = NOTICIAS.find((x) => x.destacada) || NOTICIAS[0];
-      $("#hero-slot").innerHTML =
-        '<button class="hero" type="button" data-nota="' + n.id + '" aria-label="Leer la noticia principal: ' + n.titular.replace(/"/g, "&quot;") + '">' +
-          '<span class="foto"><img src="' + n.foto + '" alt="' + n.alt + '" /></span>' +
-          '<span class="texto">' +
-            '<span class="meta-hero"><span class="chip">' + n.categoria + '</span><span class="fecha-hero">' + (n.fecha || FECHA_NOTA) + '</span></span>' +
-            "<h2>" + n.titular + "</h2>" +
-            '<p class="bajada">' + n.bajada + "</p>" +
-            '<span class="leer">Leer la nota completa →</span>' +
-          "</span>" +
-        "</button>";
+      const lista = heroNotas();
+      $("#hero-slot").innerHTML = heroHTML(lista);
+      if (lista.length < 2) return;
+      const rot = $("#hero-rotador");
+      const slides = rot.querySelectorAll(".hero");
+      const puntos = rot.querySelectorAll(".hero-puntos button");
+      let actual = 0;
+      function ir(k) {
+        k = (k + slides.length) % slides.length;
+        if (k === actual) return;
+        slides[actual].classList.remove("activa"); slides[actual].setAttribute("aria-hidden", "true"); slides[actual].tabIndex = -1;
+        puntos[actual].classList.remove("activo");
+        actual = k;
+        slides[k].classList.add("activa"); slides[k].removeAttribute("aria-hidden"); slides[k].removeAttribute("tabindex");
+        void puntos[k].offsetWidth;
+        puntos[k].classList.add("activo");
+      }
+      rot.addEventListener("animationend", (ev) => { if (ev.animationName === "avance") ir(actual + 1); });
+      puntos.forEach((p, i) => p.addEventListener("click", () => ir(i)));
+      rot.querySelector(".hero-flecha.ant").addEventListener("click", () => ir(actual - 1));
+      rot.querySelector(".hero-flecha.sig").addEventListener("click", () => ir(actual + 1));
+      const pausa = (v) => rot.classList.toggle("pausado", v);
+      rot.addEventListener("mouseenter", () => pausa(true));
+      rot.addEventListener("mouseleave", () => pausa(false));
+      rot.addEventListener("focusin", () => pausa(true));
+      rot.addEventListener("focusout", () => pausa(false));
+      document.addEventListener("visibilitychange", () => pausa(document.hidden));
+      let x0 = null;
+      rot.addEventListener("touchstart", (ev) => { x0 = ev.touches[0].clientX; }, { passive: true });
+      rot.addEventListener("touchend", (ev) => {
+        if (x0 === null) return;
+        const dx = ev.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 50) ir(actual + (dx < 0 ? 1 : -1));
+      }, { passive: true });
     })();
 
     /* ---------- Farmacia de turno (cronograma noviembre 2026, foto de genaro 20/11) ---------- */
