@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/san-gregorio-allanamientos-amenazas-secuestran-12-armas-detenido</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>San Gregorio: secuestran más de una docena de armas en dos allanamientos por amenazas y detienen a un hombre de 60 años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-joven-bigand-probation-fractura-mandibula-salida-boliche</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>Venado Tuerto: un joven de Bigand acordó una probation de un año por fracturarle la mandíbula a otro a la salida de un boliche</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-noviembre-37-operativos-control-52-actas-12-remisiones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>Firmat: el Municipio hizo 37 operativos de tránsito en noviembre, con 52 actas, 12 motos y autos remitidos y dos alcoholemias positivas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/san-jose-de-la-esquina-rogelio-magi-helicoptero-propio-encuentro-firmat</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>San José de la Esquina: Rogelio Magi construyó su propio helicóptero con motor de Toyota Etios y lo presentó en el Aero Club Firmat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/canada-del-ucle-instalaron-cajero-automatico-aguardan-habilitacion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>Cañada del Ucle: ya instalaron el cajero automático en el pueblo y ahora esperan la habilitación para empezar a usarlo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/villa-constitucion-primera-fiesta-provincial-pati-10-mil-personas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>Villa Constitución: la primera Fiesta Provincial del Patí reunió a unas 10 mil personas en el puerto y ya piensan en la segunda edición</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/timbues-comuna-entrego-llaves-54-viviendas-islas-malvinas-los-nogales</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>Timbúes: la Comuna entregó las llaves de 54 viviendas del Plan Hábitat en los nuevos barrios Islas Malvinas y Los Nogales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-decreto-elecciones-2027-paso-18-abril-generales-13-junio</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T18:31:00-03:00</news:publication_date>
+      <news:title>Santa Fe ya tiene fecha para votar en 2027: Pullaro firmó el decreto con las PASO el 18 de abril y las generales el 13 de junio</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
