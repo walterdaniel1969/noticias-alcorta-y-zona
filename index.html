@@ -1353,14 +1353,14 @@
       }, { passive: true });
     })();
 
-    /* ---------- Farmacia de turno (cronograma noviembre 2026, foto de genaro 20/11) ---------- */
-    const FARMACIAS_TURNO = {1:"Saccani",2:"Capella",3:"De Bonis",4:"Saccani",5:"Rosello",6:"Benedetti",7:"Rosello",8:"Rosello",9:"Rocchi",10:"Nardoni",11:"Toneguzzo",12:"Capella",13:"De Bonis",14:"Toneguzzo",15:"Toneguzzo",16:"Saccani",17:"Rosello",18:"Benedetti",19:"Rocchi",20:"Nardoni",21:"Rocchi",22:"Rocchi",23:"Toneguzzo",24:"Capella",25:"De Bonis",26:"Saccani",27:"Rosello",28:"Nardoni",29:"Nardoni",30:"Benedetti"};
+    /* ---------- Farmacia de turno (cronogramas por mes: "AAAA-MM"; diciembre 2026 cargado el 01/12) ---------- */
+    const FARMACIAS_TURNO = {"2026-11":{1:"Saccani",2:"Capella",3:"De Bonis",4:"Saccani",5:"Rosello",6:"Benedetti",7:"Rosello",8:"Rosello",9:"Rocchi",10:"Nardoni",11:"Toneguzzo",12:"Capella",13:"De Bonis",14:"Toneguzzo",15:"Toneguzzo",16:"Saccani",17:"Rosello",18:"Benedetti",19:"Rocchi",20:"Nardoni",21:"Rocchi",22:"Rocchi",23:"Toneguzzo",24:"Capella",25:"De Bonis",26:"Saccani",27:"Rosello",28:"Nardoni",29:"Nardoni",30:"Benedetti"},"2026-12":{1:"Rocchi",2:"Capella",3:"Toneguzzo",4:"Nardoni",5:"Capella",6:"Capella",7:"De Bonis",8:"Saccani",9:"Toneguzzo",10:"Capella",11:"Rocchi",12:"Toneguzzo",13:"Toneguzzo",14:"Nardoni",15:"Capella",16:"Rosello",17:"De Bonis",18:"Saccani",19:"De Bonis",20:"De Bonis",21:"Rosello",22:"Benedetti",23:"Rocchi",24:"Nardoni",25:"Toneguzzo",26:"Saccani",27:"Saccani",28:"Capella",29:"De Bonis",30:"Saccani",31:"Rosello"}};
+    const turnoDe = (d) => (FARMACIAS_TURNO[d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0")] || {})[d.getDate()] || null;
     const FARMACIAS_DIRECCION = {"Saccani":"Italia 901, Alcorta","Capella":"Bv. 25 de Mayo 567, Alcorta","De Bonis":"Reconquista 846, Alcorta","Rosello":"Belgrano 394, Alcorta","Benedetti":"Rivadavia 203, Alcorta","Rocchi":"Mitre 109, Alcorta","Nardoni":"Alvear 213, Alcorta","Toneguzzo":"Italia 312, Alcorta"};
     (function mostrarFarmacia(){
       const hoy = new Date();
       const banda = document.querySelector(".banda-farmacia");
-      if (hoy.getMonth() !== 10) { if (banda) banda.style.display = "none"; return; }
-      const nombre = FARMACIAS_TURNO[hoy.getDate()];
+      const nombre = turnoDe(hoy);
       if (!nombre) { if (banda) banda.style.display = "none"; return; }
       const meses = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
       const diasSem = ["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
@@ -1370,7 +1370,7 @@
       const manana = new Date(hoy); manana.setDate(hoy.getDate() + 1);
       const m = $("#farmacia-manana");
       if (m) {
-        const nm = (manana.getMonth() === 10) ? FARMACIAS_TURNO[manana.getDate()] : null;
+        const nm = turnoDe(manana);
         const dirM = nm ? (FARMACIAS_DIRECCION[nm] || "") : "";
         m.textContent = nm ? ("Farmacia " + nm + " (" + diasSem[manana.getDay()] + " " + manana.getDate() + ")" + (dirM ? " · " + dirM : "")) : "—";
       }

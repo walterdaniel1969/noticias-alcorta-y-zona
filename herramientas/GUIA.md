@@ -102,8 +102,9 @@ Primera, Matutina, Vespertina y Nocturna), desde el monitor de loterías de LA N
 
 ## 6. Farmacia de turno
 
-`FARMACIAS_TURNO` en `index.html` tiene el cronograma de **noviembre 2026** solamente. No lo
-inventes: el cronograma de cada mes lo pasa el dueño del portal.
+`FARMACIAS_TURNO` en `index.html` tiene los cronogramas por mes (claves "AAAA-MM"): noviembre y
+**diciembre 2026**. No lo inventes: el cronograma de cada mes lo pasa el dueño del portal; se agrega
+como una clave nueva.
 
 ## 7. Redes: placas y Reels de las notas de Alcorta y la zona
 
