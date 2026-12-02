@@ -6,15 +6,44 @@ Repositorio: walterdaniel1969/noticias-alcorta-y-zona.
 ## 1. Qué publicar
 
 - **8 notas por tanda** (hay 3 tandas por día: 6:21, 11:21 y 18:21, antes de los picos de lectura de la
-  mañana, el mediodía y la noche), de las últimas 24 horas (como máximo 48 h si la noticia es de Alcorta).
+  mañana, el mediodía y la noche), de las últimas 24 horas (hasta 72 h si la noticia es de Alcorta: ver 1 bis).
   Si no hay 8 que valgan la pena, publicá menos. Poné primero las de Alcorta y la zona.
 - Prioridad: **Alcorta** > **la zona** (Venado Tuerto, Firmat, Bigand, Máximo Paz, Peyrano, Elortondo,
   Melincué, Carreras, Wheelwright, Arminda, Pavón Arriba, Santa Teresa, Villa Constitución, Casilda,
   Rosario y el sur de Santa Fe) > **Provincia** > **Nación** > **Internacional** (solo si es muy relevante
   o tiene vínculo con la región). Variá las categorías dentro de la tanda.
-- Fuentes habituales (en orden de uso): Región 360, Uno Santa Fe, El Correo de Firmat, VGG Noticias,
-  La Capital, Radio Líder Bigand 90, Comuna de Alcorta, La Cima (Alcorta), Gobierno de Santa Fe
-  (santafe.gob.ar), Gobierno Nacional, La Voz de Casilda, Info Más Noticias, Rosario3, Telefe Santa Fe.
+- Fuentes habituales para la zona y el resto (en orden de uso): Región 360, Uno Santa Fe, El Correo de
+  Firmat, VGG Noticias, La Capital, Radio Líder Bigand 90, Gobierno de Santa Fe (santafe.gob.ar),
+  Gobierno Nacional, La Voz de Casilda, Info Más Noticias, Rosario3, Telefe Santa Fe.
+
+### 1 bis. Alcorta primero: revisión obligatoria en CADA tanda
+
+Lo de Alcorta es lo que nadie más publica y lo que más le importa al portal. Antes de buscar el resto,
+revisá siempre estas fuentes del pueblo, en este orden, y leé completa cada nota que encuentres:
+
+1. **La Cima / Radio Imagen 106.7** (radio y portal de Alcorta): https://lacimaimagen.com.ar/ —
+   la fuente local principal. Las notas son `https://lacimaimagen.com.ar/index.php?s=nota&id=N`
+   (el `id` más alto es la más nueva). La portada no muestra fechas: confirmá que el tema sea nuevo
+   comparándolo con lo ya publicado. Nombrala como «informó La Cima / Radio Imagen».
+2. **Comuna de Alcorta**: https://www.alcorta.gob.ar/novedades.php (se actualiza poco; si no hay nada
+   nuevo, seguí). Para anuncios comunales buscá también con WebSearch «Comuna de Alcorta» + el tema.
+3. **La Capital, etiqueta Alcorta**: https://www.lacapital.com.ar/alcorta-a1004991.html
+4. **WebSearch** con «Alcorta Santa Fe» y con «Alcorta» + hoy / ayer, y en las fuentes de la zona
+   (Región 360, El Correo de Firmat, Radio Líder Bigand 90), que a veces cubren Alcorta.
+   Otras radios del pueblo (Play FM 94.9, Radio Endecha FM 100.1) no tienen web de noticias.
+
+Reglas para Alcorta:
+- **Publicá todo lo nuevo de Alcorta que valga la pena**, aunque sea chico (obras, la comuna, clubes,
+  escuelas, SAMCo, bomberos, policiales, eventos, vecinos). Para Alcorta se aceptan notas de hasta
+  **72 horas** si el portal todavía no las tiene. Van primeras en la tanda y con categoría Alcorta
+  (o Deportes / Policiales si corresponde, pero con «Alcorta:» al principio del título).
+- Si de Alcorta no hay nada nuevo, no inventes ni estires: completá la tanda con lo demás.
+- **Cuidado con los repetidos**: el mismo hecho suele salir en varias fuentes con títulos distintos.
+  Antes de publicar una de Alcorta, buscá en los títulos ya publicados la calle, el lugar o las
+  personas del hecho (por ejemplo «San Martín» + «incendio»). Si ya está, solo vale como nota nueva
+  si hay un dato nuevo importante.
+- **Y también todo lo demás**: Alcorta va primero, pero la tanda se completa con la zona, la provincia,
+  el país y lo internacional como siempre, sin bajar la cantidad de notas.
 - **No repetir**: antes de elegir, revisá los títulos de `notas/*.html` (los ids y el `<title>`) y las
   notas de `index.html`. Si el tema ya está publicado, solo vale si hay un dato nuevo importante.
 - Evitá notas sobre menores identificables, víctimas de delitos sexuales o suicidios.
