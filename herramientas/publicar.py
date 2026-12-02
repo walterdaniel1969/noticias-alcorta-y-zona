@@ -260,6 +260,7 @@ def crear_pagina(n, relacionadas):
         f'        <figure><img src="{e(src_nota(n["foto"]))}" alt="{e(n["alt"])}" referrerpolicy="no-referrer" />'
         f'<figcaption>{e(n["pieVideo"])}</figcaption></figure>\n'
         '        <div class="texto-nota">' + "".join(f"<p>{e(p)}</p>" for p in parrafos) + "</div>\n"
+        '        <div class="vitrina" data-espacio="nota"></div>\n'  # publicidad al final de la nota (vitrina.js)
     )
     if relacionadas:
         articulo += (

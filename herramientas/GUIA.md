@@ -249,3 +249,14 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
   `publicar.py` los genera así en cada nota nueva. No los saques.
 - Formato para cualquier otro link: `?utm_source=<red>&utm_medium=<formato>&utm_campaign=<id-de-la-nota>`
   (red: instagram, facebook, whatsapp, tiktok; formato: bio, historia, post, reel, perfil).
+
+## 11. Control "todos ven lo mismo y actualizado"
+
+- `python3 herramientas/control_portal.py --arreglar` revisa los archivos (aviso www → sin www, versiones
+  `?v=` de los scripts, espacios de publicidad en portada y en cada nota, nombres neutros, `_headers`,
+  `_redirects`, anuncios de `vitrina.js`) y corrige lo que puede. Corrélo antes del commit de cada tanda:
+  tiene que terminar en "OK".
+- `herramientas/control_vivo.js` abre el portal publicado con un navegador real (PC, con www y dentro de
+  Instagram). Lo corre GitHub Actions (`.github/workflows/control.yml`) a las 7:07, 12:07 y 19:07.
+- Las notas nuevas llevan `<div class="vitrina" data-espacio="nota"></div>` después del texto (lo pone
+  `publicar.py`). No lo saques.

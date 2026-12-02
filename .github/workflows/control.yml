@@ -1,0 +1,60 @@
+name: Control del portal
+
+# "Todos ven lo mismo y actualizado": después de cada tanda abre el portal publicado con un navegador
+# real (PC, con www y dentro de Instagram) y revisa que se vea la versión actual con su publicidad
+# (herramientas/control_vivo.js). Después revisa los archivos y corrige lo que pueda
+# (herramientas/control_portal.py --arreglar). Si algo queda mal, la corrida falla y GitHub avisa por mail.
+on:
+  schedule:
+    # 7:07, 12:07 y 19:07 de Argentina (UTC-3), unos 45 minutos después de cada tanda.
+    - cron: "7 10,15,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: control
+  cancel-in-progress: false
+
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar navegador
+        run: |
+          npm init -y > /dev/null
+          npm install --silent playwright@1.48.2
+          npx playwright install --with-deps chromium > /dev/null
+      - name: Control en vivo (PC, www e Instagram)
+        id: vivo
+        continue-on-error: true
+        run: node herramientas/control_vivo.js
+      - name: Control de archivos (y arreglos)
+        id: archivos
+        continue-on-error: true
+        run: python3 herramientas/control_portal.py --arreglar
+      - name: Guardar arreglos
+        run: |
+          git config user.name "control-bot"
+          git config user.email "control-bot@users.noreply.github.com"
+          git add -A -- '*.html'
+          if git diff --cached --quiet; then echo "Nada para arreglar"; exit 0; fi
+          git commit -m "Control del portal: arreglos automáticos"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: Resultado
+        run: |
+          if [ "${{ steps.vivo.outcome }}" != "success" ] || [ "${{ steps.archivos.outcome }}" != "success" ]; then
+            echo "Hay problemas: mirá los pasos de control de arriba."; exit 1
+          fi
+          echo "Todo bien."
