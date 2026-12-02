@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NODO Fibra óptica – anuncio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Anuncio animado en HTML. Se ve dentro del espacio de publicidad del portal (un iframe):
+     ancho = proporción 4:1, angosto (celular) = 8:5. Todo se mide con vh/vw del propio espacio. */
+  :root { --acento: #C6F432; --fondo: #0E1116; --gris: #A9B1BD; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--fondo); color: #fff; font-family: Inter, system-ui, sans-serif; overflow: hidden; }
+  .ad { position: relative; height: 100%; display: grid; grid-template-columns: auto 1fr auto; align-items: center;
+        gap: 4vw; padding: 0 4vw; overflow: hidden; }
+  .aro { position: absolute; right: -12vh; top: -30vh; width: 90vh; height: 90vh; border-radius: 50%;
+         border: 7vh dashed var(--acento); opacity: .14; animation: girar 18s linear infinite; }
+  .fibra { position: absolute; left: 0; bottom: 0; width: 200%; height: 1.6vh; opacity: .55;
+           background: repeating-linear-gradient(90deg, var(--acento) 0 60px, transparent 60px 120px);
+           animation: correr 4s linear infinite; }
+  .marca { display: flex; flex-direction: column; gap: 1.2vh; position: relative; }
+  .logo { display: flex; align-items: center; gap: 1.4vw; font-weight: 800; letter-spacing: .08em; font-size: 9vh; }
+  .punto { position: relative; width: 4.5vh; height: 4.5vh; }
+  .punto i { position: absolute; inset: 0; border-radius: 50%; background: var(--acento); }
+  .punto i:first-child { animation: latir 1.8s ease-out infinite; }
+  .sub { font-size: 4.6vh; font-weight: 700; letter-spacing: .14em; color: var(--gris); }
+  .oferta { display: flex; align-items: flex-end; justify-content: center; gap: 1.6vw; position: relative; }
+  .cifra { font-family: Anton, Impact, 'Arial Narrow', sans-serif; font-size: 62vh; line-height: .84; color: var(--acento);
+           animation: entrar 6s ease-in-out infinite; }
+  .detalle { display: flex; flex-direction: column; gap: 1.4vh; padding-bottom: 3vh; animation: entrar 6s ease-in-out .35s infinite both; }
+  .megas { font-family: Anton, Impact, 'Arial Narrow', sans-serif; font-size: 17vh; line-height: 1; }
+  .precio { font-size: 5.4vh; color: var(--gris); font-weight: 500; }
+  .precio b { color: #fff; font-size: 7.5vh; font-weight: 800; }
+  .accion { display: flex; flex-direction: column; align-items: flex-end; gap: 3vh; position: relative; }
+  .tel { display: flex; align-items: center; gap: 1vw; font-weight: 800; font-size: 9vh; white-space: nowrap; }
+  .tel svg { width: 7.5vh; height: 7.5vh; }
+  .boton { position: relative; overflow: hidden; display: inline-block; background: var(--acento); color: var(--fondo);
+           text-decoration: none; font-weight: 800; font-size: 7vh; padding: 4.4vh 3.4vw; border-radius: 2.6vh;
+           white-space: nowrap; animation: pulso 2.2s ease-in-out infinite; }
+  .boton::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; transform: skewX(-20deg);
+                  background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent);
+                  animation: brillo 2.8s ease-in-out infinite; }
+
+  /* Celular: el espacio es más alto que ancho en proporción (8:5) → todo en columna */
+  @media (max-aspect-ratio: 2/1) {
+    .ad { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; gap: 0; padding: 6vh 6vw; }
+    .aro { width: 70vh; height: 70vh; right: -20vh; top: -20vh; border-width: 5vh; }
+    .marca { flex-direction: row; align-items: center; justify-content: space-between; }
+    .logo { font-size: 6.5vw; gap: 2vw; }
+    .punto { width: 3.4vw; height: 3.4vw; }
+    .sub { font-size: 3.2vw; }
+    .oferta { justify-content: flex-start; align-self: center; gap: 3vw; }
+    .cifra { font-size: 30vw; }
+    .detalle { padding-bottom: 2.4vw; gap: 1vw; }
+    .megas { font-size: 10vw; }
+    .precio { font-size: 3.6vw; }
+    .precio b { font-size: 5vw; }
+    .accion { flex-direction: row; align-items: center; justify-content: space-between; gap: 3vw; }
+    .tel { font-size: 5.4vw; gap: 2vw; }
+    .tel svg { width: 5vw; height: 5vw; }
+    .boton { font-size: 4.4vw; padding: 3.2vw 5vw; border-radius: 2vw; }
+    .fibra { height: 1.2vh; }
+  }
+
+  @keyframes latir { 0% { transform: scale(1); opacity: .8 } 100% { transform: scale(3.4); opacity: 0 } }
+  @keyframes entrar { 0%, 6% { transform: translateY(22%); opacity: 0 } 16%, 90% { transform: none; opacity: 1 } 100% { transform: translateY(-6%); opacity: 0 } }
+  @keyframes brillo { 0%, 55% { left: -60% } 100% { left: 140% } }
+  @keyframes girar { to { transform: rotate(360deg) } }
+  @keyframes correr { to { transform: translateX(-50%) } }
+  @keyframes pulso { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.05) } }
+  @media (prefers-reduced-motion: reduce) { *, *::after { animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="aro" aria-hidden="true"></div>
+  <div class="fibra" aria-hidden="true"></div>
+  <div class="marca">
+    <div class="logo"><span class="punto" aria-hidden="true"><i></i><i></i></span>NODO</div>
+    <div class="sub">FIBRA ÓPTICA</div>
+  </div>
+  <div class="oferta">
+    <div class="cifra">300</div>
+    <div class="detalle">
+      <div class="megas">MEGAS</div>
+      <div class="precio">desde <b>$19.900</b>/mes</div>
+    </div>
+  </div>
+  <div class="accion">
+    <div class="tel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#C6F432" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      341 487-2915
+    </div>
+    <a class="boton" href="tel:3414872915" target="_top">Consultá ahora</a>
+  </div>
+</div>
+<script>
+  // Avisa al portal cuando tocan el anuncio, para contarlo en Analytics (clic_anuncio).
+  document.addEventListener("click", function () {
+    try { parent.postMessage({ nam: "clic_anuncio" }, location.origin); } catch (e) {}
+  });
+</script>
+</body>
+</html>

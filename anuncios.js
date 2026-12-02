@@ -11,6 +11,9 @@
        espacio: "portada-1",                    // o "portada-2", "nota", o ["portada-1", "nota"]
        imagen: "/img/anuncios/comercio.jpg",    // horizontal, 1200 × 300 px
        imagenMovil: "/img/anuncios/comercio-movil.jpg", // opcional, 800 × 500 px
+       html: "/anuncios/comercio.html",         // en vez de imagen: anuncio animado en HTML
+                                                //   (mismas proporciones: 4:1 en PC, 8:5 en celular)
+       demo: true,                              // opcional: solo se ve abriendo el sitio con ?demo=1
        link: "https://wa.me/549...",            // adónde lleva al tocarlo
        desde: "2026-12-01",                     // opcional, primer día
        hasta: "2026-12-31"                      // opcional, último día
@@ -21,6 +24,13 @@
    Analytics recibe "ver_anuncio" (se vio en pantalla) y "clic_anuncio" (lo tocaron),
    con el nombre del anunciante y el espacio. */
 var ANUNCIOS = [
+  {
+    anunciante: "NODO Fibra (ejemplo)",
+    espacio: "portada-1",
+    html: "/anuncios/nodo-fibra.html",
+    link: "tel:3414872915",
+    demo: true
+  }
 ];
 
 (function () {
@@ -33,6 +43,8 @@ var ANUNCIOS = [
     ".pub-etiqueta{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#8a877f;margin:0 0 .4rem}" +
     ".pub-anuncio{display:block;border-radius:8px;overflow:hidden;border:1px solid #e4e1da;background:#fff;line-height:0}" +
     ".pub-anuncio img{display:block;width:100%;height:auto}" +
+    ".pub-html{aspect-ratio:4/1}.pub-html iframe{display:block;width:100%;height:100%;border:0}" +
+    "@media (max-width:600px){.pub-html{aspect-ratio:8/5}}" +
     ".pub-libre{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;" +
       "text-decoration:none;color:#1e1e20;background:#fff;border:1px solid #e4e1da;border-left:5px solid #c8102e;" +
       "border-radius:8px;padding:1.15rem 1.3rem;transition:box-shadow .2s}" +
@@ -53,11 +65,13 @@ var ANUNCIOS = [
     return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
   }
 
+  var DEMO = /[?&]demo=1\b/.test(location.search);
+
   function vigentes(espacio) {
     var h = hoy();
     return ANUNCIOS.filter(function (a) {
       var esp = [].concat(a.espacio || []);
-      return esp.indexOf(espacio) !== -1 && a.imagen && (!a.desde || a.desde <= h) && (!a.hasta || a.hasta >= h);
+      return esp.indexOf(espacio) !== -1 && (a.imagen || a.html) && (!a.demo || DEMO) && (!a.desde || a.desde <= h) && (!a.hasta || a.hasta >= h);
     });
   }
 
@@ -71,6 +85,11 @@ var ANUNCIOS = [
     var lista = vigentes(espacio);
     if (lista.length) {
       var a = lista[Math.floor(Math.random() * lista.length)];
+      if (a.html) {
+        return '<span class="pub-etiqueta">Publicidad</span>' +
+          '<div class="pub-anuncio pub-html" data-anunciante="' + esc(a.anunciante) + '" data-ubicacion="' + espacio + '">' +
+          '<iframe src="' + esc(a.html) + '" title="Publicidad: ' + esc(a.anunciante) + '" loading="lazy" scrolling="no"></iframe></div>';
+      }
       var img = a.imagenMovil
         ? '<picture><source media="(max-width:600px)" srcset="' + esc(a.imagenMovil) + '"><img src="' + esc(a.imagen) + '" alt="' + esc(a.anunciante) + '" loading="lazy"></picture>'
         : '<img src="' + esc(a.imagen) + '" alt="' + esc(a.anunciante) + '" loading="lazy">';
@@ -112,6 +131,22 @@ var ANUNCIOS = [
       if (link && observador) observador.observe(link);
     }
   }
+
+  // Los anuncios en HTML avisan desde su iframe cuando los tocan.
+  window.addEventListener("message", function (ev) {
+    if (ev.origin !== location.origin || !ev.data || ev.data.nam !== "clic_anuncio") return;
+    var marcos = document.querySelectorAll(".pub-html iframe");
+    for (var i = 0; i < marcos.length; i++) {
+      if (marcos[i].contentWindow !== ev.source) continue;
+      var caja = marcos[i].parentNode;
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "clic_anuncio", {
+          anunciante: caja.getAttribute("data-anunciante"),
+          ubicacion: caja.getAttribute("data-ubicacion")
+        });
+      }
+    }
+  });
 
   window.namAnuncios = mostrar;
   mostrar();

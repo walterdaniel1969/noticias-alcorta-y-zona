@@ -202,6 +202,9 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
 - Los espacios están en `/anuncios.js` (lista `ANUNCIOS`): `portada-1`, `portada-2` y `nota`.
   Las imágenes van en `img/anuncios/`. Sin anuncio cargado, cada espacio muestra "Tu comercio, acá"
   con el WhatsApp del portal.
+- Un anuncio también puede ser HTML animado (`html: "/anuncios/archivo.html"`, en la carpeta
+  `anuncios/`), en proporción 4:1 en PC y 8:5 en celular. Con `demo: true` solo se ve abriendo
+  el sitio con `?demo=1` (sirve para mostrarle ejemplos a posibles anunciantes).
 - No saques los `<div class="espacio-pub" ...>` de `index.html` ni de la plantilla de notas, ni el
   `<script src="/anuncios.js">`. Los anuncios los carga el dueño del portal: no agregues ni cambies
   anunciantes en las tandas.
