@@ -251,6 +251,40 @@
       }
       .chip.negro{ background:#f3f1ec; color:#3f3d38; border:1px solid var(--linea); }
 
+      /* ---------- Bloque Alcorta (lo arma herramientas/secciones.py en cada tanda) ---------- */
+      .banda-alcorta .seccion-titulo{ margin:1.9rem 0 1rem; }
+      .banda-alcorta .seccion-titulo .ver-todas{
+        order:3; flex:0 0 auto; font-size:.78rem; font-weight:800; letter-spacing:.06em;
+        text-transform:uppercase; color:var(--rojo); text-decoration:none; white-space:nowrap;
+      }
+      .banda-alcorta .seccion-titulo::after{ order:2; }
+      .banda-alcorta .lema{ font-size:.86rem; color:var(--gris); font-weight:600; margin:-.6rem 0 1rem; }
+      .alcorta-fila{ display:grid; grid-template-columns:repeat(4, 1fr); gap:1.1rem; }
+      .alcorta-card{
+        display:flex; flex-direction:column; text-decoration:none; color:inherit;
+        background:var(--papel); border:1px solid var(--linea); border-top:3px solid var(--rojo);
+        border-radius:var(--radio); overflow:hidden; box-shadow:0 1px 3px rgba(19,19,19,.05);
+        transition:transform .35s ease, box-shadow .35s ease;
+      }
+      .alcorta-card:hover{ transform:translateY(-3px); box-shadow:var(--sombra); }
+      .alcorta-card .foto{ aspect-ratio:16/10; overflow:hidden; background:#ddd; }
+      .alcorta-card .foto img{ width:100%; height:100%; object-fit:cover; display:block; transition:transform .8s ease; }
+      .alcorta-card:hover .foto img{ transform:scale(1.05); }
+      .alcorta-card .cuerpo{ padding:.85rem 1rem 1rem; display:flex; flex-direction:column; gap:.45rem; flex:1; }
+      .alcorta-card .cuando{ font-size:.72rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--rojo); }
+      .alcorta-card h3{
+        font-family:"Playfair Display", Georgia, serif; font-size:1.05rem; line-height:1.28;
+        font-weight:800; color:var(--negro); margin:0;
+      }
+      @media (max-width:900px){
+        .alcorta-fila{
+          display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:1rem; gap:.85rem;
+          margin:0 -1rem; padding:0 1rem .4rem; scrollbar-width:none;
+        }
+        .alcorta-fila::-webkit-scrollbar{ display:none; }
+        .alcorta-card{ flex:0 0 78%; max-width:320px; scroll-snap-align:start; }
+      }
+
       /* ---------- Lectura rápida ---------- */
       .banda-rapidas{
         background:#efede8;
@@ -595,6 +629,9 @@
           <!-- Noticia principal -->
           <div id="hero-slot"><!--estatico--><div class="hero-rotador" id="hero-rotador"><button class="hero rot activa" type="button" data-nota="firmat-condenan-dos-hermanas-venta-droga-calle-cuyo" aria-label="Leer la noticia principal: Firmat: condenan a dos hermanas por vender droga desde una casa de calle Cuyo al 800, una con cinco años de prisión efectiva"><span class="foto"><img src="img/notas/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo.jpg" alt="Efectivos de la PDI durante los allanamientos de abril en Firmat" /></span><span class="texto"><span class="meta-hero"><span class="chip">Policiales</span><span class="fecha-hero">Miércoles 2 de diciembre de 2026</span></span><h2>Firmat: condenan a dos hermanas por vender droga desde una casa de calle Cuyo al 800, una con cinco años de prisión efectiva</h2><p class="bajada">Las dos habían sido detenidas en abril en un allanamiento por microtráfico. Una recibió cuatro años con prisión domiciliaria en noviembre y la otra, que ya tenía condenas federales, cinco años efectivos este martes.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="venado-tuerto-turnero-online-centros-salud-93-por-ciento-debut" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Venado Tuerto: debutó el turnero online en el CIC y el 93% de los vecinos pidió su turno desde el celular"><span class="foto"><img src="img/notas/venado-tuerto-turnero-online-centros-salud-93-por-ciento-debut.jpg" alt="Centro Integrador Comunitario de Venado Tuerto, donde debutó el turnero online" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Región</span><span class="fecha-hero">Miércoles 2 de diciembre de 2026</span></span><h2>Venado Tuerto: debutó el turnero online en el CIC y el 93% de los vecinos pidió su turno desde el celular</h2><p class="bajada">El primer día se otorgaron 329 turnos: 306 por internet y 23 en ventanilla. Desde el 21 de diciembre el sistema llegará a todos los centros de salud municipales.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="venado-tuerto-atenas-reinauguro-cancha-auxiliar-60-millones" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Venado Tuerto: el Club Atenas reinauguró su cancha auxiliar de básquet, una obra de más de 60 millones que ya está pagada"><span class="foto"><img src="img/notas/venado-tuerto-atenas-reinauguro-cancha-auxiliar-60-millones.jpg" alt="La cancha auxiliar de básquet del Club Atenas de Venado Tuerto, recién recuperada" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Deportes</span><span class="fecha-hero">Miércoles 2 de diciembre de 2026</span></span><h2>Venado Tuerto: el Club Atenas reinauguró su cancha auxiliar de básquet, una obra de más de 60 millones que ya está pagada</h2><p class="bajada">La recuperación se hizo en 18 etapas con aportes de familias, socios, empresas y el Estado. La usan unos 200 chicos de la escuelita de básquet.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="avb-final-olimpia-centenario-eliminaron-atletico-elortondo-firmat" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Básquet: Olimpia y Centenario jugarán la final del Clausura de la AVB tras eliminar a Atlético Elortondo y a Firmat FBC"><span class="foto"><img src="img/notas/avb-final-olimpia-centenario-eliminaron-atletico-elortondo-firmat.jpg" alt="Jugadores de Olimpia BBC en un partido del Torneo Clausura de la Asociación Venadense de Básquet" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Deportes</span><span class="fecha-hero">Miércoles 2 de diciembre de 2026</span></span><h2>Básquet: Olimpia y Centenario jugarán la final del Clausura de la AVB tras eliminar a Atlético Elortondo y a Firmat FBC</h2><p class="bajada">Las dos semifinales se definieron en el tercer partido. Olimpia le ganó 76 a 71 a Elortondo y Centenario superó 77 a 57 a Firmat, así que el título queda en Venado Tuerto.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Venado Tuerto: el Premio Nobel de la Paz Adolfo Pérez Esquivel dará una charla gratuita este jueves en el Centro Cultural"><span class="foto"><img src="img/notas/venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural.jpg" alt="Adolfo Pérez Esquivel, Premio Nobel de la Paz" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Cultura</span><span class="fecha-hero">Miércoles 2 de diciembre de 2026</span></span><h2>Venado Tuerto: el Premio Nobel de la Paz Adolfo Pérez Esquivel dará una charla gratuita este jueves en el Centro Cultural</h2><p class="bajada">El encuentro se llama «Pensar la Argentina que se viene. Política y religión» y será el jueves 3 de diciembre a las 19:30, en Belgrano 843, con entrada libre.</p><span class="leer">Leer la nota completa →</span></span></button></div><!--/estatico--></div>
         </div>
+
+        <!-- ALCORTA — lo arma herramientas/secciones.py con las últimas notas del pueblo (no editar a mano) -->
+        <!--alcorta--><div class="banda-alcorta"><div class="contenedor"><div class="seccion-titulo"><span class="marca-roja"></span><h2>Alcorta</h2><a class="ver-todas" href="/seccion/alcorta">Ver todas →</a></div><p class="lema">Lo que pasa en el pueblo</p><div class="alcorta-fila"><a class="alcorta-card" href="/notas/alcorta-incendio-casa-san-martin-600-disco-tres-personas-samco"><span class="foto"><img src="/img/notas/alcorta-incendio-casa-san-martin-600-disco-tres-personas-samco.jpg" alt="" loading="lazy" /></span><span class="cuerpo"><span class="cuando">Mar 1 dic</span><h3>Se prendió fuego una casa de calle San Martín mientras cocinaban en el disco y tres personas fueron atendidas en el SAMCo</h3></span></a><a class="alcorta-card" href="/notas/alcorta-alumnos-tecnica-275-auto-formula-desde-cero"><span class="foto"><img src="/img/notas/alcorta-alumnos-tecnica-275-auto-formula-desde-cero.jpg" alt="" loading="lazy" /></span><span class="cuerpo"><span class="cuando">Lun 30 nov</span><h3>Cuatro alumnos de la Técnica N°275 armaron desde cero un auto Fórmula con chatarra, piezas recicladas y un motor de 3CV</h3></span></a><a class="alcorta-card" href="/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida"><span class="foto"><img src="/img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg" alt="" loading="lazy" /></span><span class="cuerpo"><span class="cuando">Lun 30 nov</span><h3>Los Andes le ganó 4 a 2 a Sportivo Bombal en la ida y quedó a un paso de la final de la Liga del Sur</h3></span></a><a class="alcorta-card" href="/notas/alcorta-incendio-vivienda-calle-san-martin-tres-personas-humo"><span class="foto"><img src="/img/notas/alcorta-incendio-vivienda-calle-san-martin-tres-personas-humo.jpg" alt="" loading="lazy" /></span><span class="cuerpo"><span class="cuando">Dom 29 nov</span><h3>Se incendió una casa de calle San Martín y tres personas fueron llevadas al SAMCo por inhalar humo</h3></span></a></div></div></div><!--/alcorta-->
 
         <div class="contenedor"><div class="espacio-pub" data-espacio="portada-1"></div></div>
 

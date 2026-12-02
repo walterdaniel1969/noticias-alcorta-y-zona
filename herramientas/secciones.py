@@ -159,6 +159,55 @@ def grilla(notas):
     return '<div class="seguir-grilla">' + "".join(tarjeta(n) for n in notas) + "</div>"
 
 
+ALCORTA_CANTIDAD = 4
+DIAS_CORTOS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
+MESES_CORTOS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+def es_de_alcorta(n):
+    """Notas del pueblo: sección Alcorta o con "alcorta" en la dirección (p. ej. Los Andes de Alcorta)."""
+    return n["seccion"] == "alcorta" or "alcorta" in n["id"].split("-")
+
+
+def sin_alcorta(t):
+    """Saca el "Alcorta:" del principio (ya lo dice el título del bloque) y pone mayúscula."""
+    t = re.sub(r"^Alcorta:\s*", "", t)
+    return t[:1].upper() + t[1:]
+
+
+def portada_alcorta(notas):
+    """Escribe el bloque "Alcorta" de la portada (entre <!--alcorta--> y <!--/alcorta--> de index.html)."""
+    ruta = os.path.join(RAIZ, "index.html")
+    with open(ruta, encoding="utf-8") as f:
+        s = f.read()
+    if "<!--alcorta-->" not in s:
+        return
+    lista = sorted((n for n in notas if es_de_alcorta(n)),
+                   key=lambda n: n["fecha"] or dt.datetime.min.replace(tzinfo=feeds.AR), reverse=True)[:ALCORTA_CANTIDAD]
+    bloque = ""
+    if lista:
+        tarjetas = []
+        for n in lista:
+            d = n["fecha"]
+            cuando = f"{DIAS_CORTOS[d.weekday()]} {d.day} {MESES_CORTOS[d.month - 1]}" if d else "Alcorta"
+            tarjetas.append(
+                f'<a class="alcorta-card" href="/notas/{n["id"]}"><span class="foto">'
+                f'<img src="{e(src(n["foto"]))}" alt="" loading="lazy" /></span>'
+                f'<span class="cuerpo"><span class="cuando">{cuando}</span>'
+                f'<h3>{e(sin_alcorta(n["titulo"]))}</h3></span></a>')
+        bloque = (
+            '<div class="banda-alcorta"><div class="contenedor">'
+            '<div class="seccion-titulo"><span class="marca-roja"></span><h2>Alcorta</h2>'
+            '<a class="ver-todas" href="/seccion/alcorta">Ver todas →</a></div>'
+            '<p class="lema">Lo que pasa en el pueblo</p>'
+            '<div class="alcorta-fila">' + "".join(tarjetas) + "</div></div></div>")
+    nuevo = re.sub(r"<!--alcorta-->.*?<!--/alcorta-->", lambda m: "<!--alcorta-->" + bloque + "<!--/alcorta-->",
+                   s, count=1, flags=re.S)
+    if nuevo != s:
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(nuevo)
+
+
 def main():
     with open(PLANTILLA, encoding="utf-8") as f:
         plantilla = f.read()
@@ -195,6 +244,7 @@ def main():
            "La página que buscás no existe o cambió de dirección.",
            '<p class="bajada">La página que buscás no existe o cambió de dirección. Estas son las últimas noticias:</p>'
            + grilla(notas[:6]) + nav(), indexar=False)
+    portada_alcorta(notas)
     print(f"Secciones: {len(SECCIONES)} páginas, archivo con {len(notas)} notas, quiénes somos y 404.")
 
 
