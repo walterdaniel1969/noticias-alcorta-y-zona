@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Venado Tuerto: el sábado 12 habrá una nueva recorrida abierta a los vecinos por las obras del antiguo hospital</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-cuf-acto-fin-cursada-2026-profesorado-educacion-fisica-2027</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Firmat: el Centro Universitario despidió a sus nuevos egresados y anunció un Profesorado de Educación Física para 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-firmat-capacitaciones-oficios-di-gregorio-construccion-en-seco</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Venado Tuerto y Firmat: cierran los cursos de oficios del año y los diplomas se entregarán el 11 y el 18 de diciembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/villa-constitucion-regimen-tasas-atrasadas-sin-intereses-seis-cuotas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Villa Constitución: hasta el 31 de diciembre se pueden pagar las tasas atrasadas sin intereses y en hasta seis cuotas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/casilda-explosivos-objeto-similar-misil-velez-sarsfield-bogado</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Casilda: hallaron en plena calle un objeto con forma de misil y la brigada de Explosivos descartó que fuera peligroso</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rio-parana-el-nino-ina-niveles-altos-verano-nuevos-repuntes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Río Paraná: el INA advierte que por El Niño seguirá alto todo el verano y prevé nuevos repuntes hasta marzo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/diputados-sesion-15-16-diciembre-reforma-electoral-suspension-paso</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Diputados sesionaría el 15 o 16 de diciembre para tratar la reforma electoral que propone suspender las PASO</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/murio-warren-buffett-96-anos-oraculo-de-omaha-berkshire</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
+      <news:title>Murió Warren Buffett a los 96 años: el «Oráculo de Omaha» que convirtió a Berkshire Hathaway en un gigante</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -294,70 +358,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-30T17:18:04-03:00</news:publication_date>
       <news:title>Acebal: un incendio rural en la zona oeste levantó una gran columna de humo y movilizó a los Bomberos Voluntarios</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/hughes-estacion-reguladora-gas-30-por-ciento-avance</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>Hughes: la estación reguladora de gas ya tiene un 30% de avance y el gasoducto desde Wheelwright llegaría en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-segundo-encuentro-nacional-helicopteros-aero-club-balance</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>Firmat: el Aero Club recibió el 2º Encuentro Nacional de Helicópteros, con pilotos y aficionados de todo el país</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-estacionamiento-paralelo-12-cuadras-desde-martes</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>Rosario: desde este martes 1 de diciembre se estaciona en paralelo al cordón en 12 cuadras que hoy usan el sistema a 45 grados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-central-boca-semifinal-clausura-gigante-de-arroyito</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>Rosario Central ya tiene rival: enfrentará a Boca en el Gigante de Arroyito por las semifinales del Torneo Clausura</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-cronograma-pago-estatales-noviembre-1-al-9-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>Santa Fe: los estatales y jubilados provinciales cobrarán los haberes de noviembre entre el martes 1 y el miércoles 9 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/bolsa-rosario-agro-liquidara-39928-millones-dolares-2027</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>La Bolsa de Comercio de Rosario proyecta que el agro liquidará casi 40.000 millones de dólares en 2027, el segundo mejor año de la historia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/actividad-economica-octubre-industria-comercio-construccion-caida</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>La actividad económica volvió a caer en octubre y la industria, el comercio y la construcción fueron los sectores más golpeados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/dia-nacional-del-mate-exportaciones-record-crisis-productores</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30T11:32:23-03:00</news:publication_date>
-      <news:title>Día Nacional del Mate: la yerba argentina se vende como nunca en el exterior, pero los pequeños productores denuncian que pierden plata</news:title>
     </news:news>
   </url>
 </urlset>
