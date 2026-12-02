@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T13:58:21-03:00",
+ "actualizado": "2026-12-02T08:33:14-03:00",
  "dias": {
   "2026-11-28": {
    "Ciudad (ex Nacional)": {
@@ -61,20 +61,32 @@
   },
   "2026-12-01": {
    "Ciudad (ex Nacional)": {
+    "Matutina": "1862",
+    "Nocturna": "7734",
     "Previa": "5114",
-    "Primera": "1668"
+    "Primera": "1668",
+    "Vespertina": "3616"
    },
    "Córdoba": {
+    "Matutina": "8469",
+    "Nocturna": "5281",
     "Previa": "5439",
-    "Primera": "8899"
+    "Primera": "8899",
+    "Vespertina": "3591"
    },
    "Provincia de Bs. As.": {
+    "Matutina": "5482",
+    "Nocturna": "0239",
     "Previa": "8347",
-    "Primera": "7033"
+    "Primera": "7033",
+    "Vespertina": "8488"
    },
    "Santa Fe": {
+    "Matutina": "9014",
+    "Nocturna": "4255",
     "Previa": "4740",
-    "Primera": "6127"
+    "Primera": "6127",
+    "Vespertina": "2814"
    }
   }
  },
