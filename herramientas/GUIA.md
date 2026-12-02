@@ -228,14 +228,16 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
 
 ## 10. Publicidad
 
-- Los espacios están en `/anuncios.js` (lista `ANUNCIOS`): `portada-1`, `portada-2` y `nota`.
-  Las imágenes van en `img/anuncios/`. Sin anuncio cargado, cada espacio muestra "Tu comercio, acá"
+- Los espacios están en `/vitrina.js` (lista `ANUNCIOS`): `portada-1`, `portada-2` y `nota`.
+  Las imágenes van en `img/vitrina/`. Sin anuncio cargado, cada espacio muestra "Tu comercio, acá"
   con el WhatsApp del portal.
-- Un anuncio también puede ser HTML animado (`html: "/anuncios/archivo.html"`, en la carpeta
-  `anuncios/`), en proporción 4:1 en PC y 8:5 en celular. Con `demo: true` solo se ve abriendo
+- Un anuncio también puede ser HTML animado (`html: "/vitrina/archivo.html"`, en la carpeta
+  `vitrina/`), en proporción 4:1 en PC y 8:5 en celular. Con `demo: true` solo se ve abriendo
   el sitio con `?demo=1` (sirve para mostrarle ejemplos a posibles anunciantes).
-- No saques los `<div class="espacio-pub" ...>` de `index.html` ni de la plantilla de notas, ni el
-  `<script src="/anuncios.js">`. Los anuncios los carga el dueño del portal: no agregues ni cambies
+- Los nombres son neutros a propósito (nada de "anuncio", "ads" ni "pub" en archivos, carpetas ni
+  clases): los bloqueadores de anuncios de las PC los ocultan. Mantenelo así.
+- No saques los `<div class="vitrina" ...>` de `index.html` ni de la plantilla de notas, ni el
+  `<script src="/vitrina.js">`. Los anuncios los carga el dueño del portal: no agregues ni cambies
   anunciantes en las tandas.
 
 ## 11. Links con UTM

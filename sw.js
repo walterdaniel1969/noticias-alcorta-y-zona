@@ -8,7 +8,7 @@
 /* Avisos de "Último momento" (OneSignal): se integran en este mismo service worker. */
 try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) {}
 
-const VERSION = "v5";
+const VERSION = "v6";
 const PAGINAS = "nam-paginas-" + VERSION;
 const ARCHIVOS = "nam-archivos-" + VERSION;
 const MAX_ARCHIVOS = 120;
@@ -67,7 +67,7 @@ self.addEventListener("fetch", (e) => {
     e.respondWith((async () => {
       const c = await caches.open(ARCHIVOS);
       try {
-        const r = await fetch(req);
+        const r = await fetch(req, { cache: "no-cache" }); // siempre confirma con el servidor
         if (r.ok) c.put(req, r.clone());
         return r;
       } catch (err) {

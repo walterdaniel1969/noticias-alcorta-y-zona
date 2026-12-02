@@ -1,0 +1,15 @@
+# Noticias Alcorta y Zona — cómo guardan los navegadores cada archivo (Cloudflare Pages).
+# Páginas, scripts, estilos y datos: siempre se pregunta si hay versión nueva (así todos ven lo mismo).
+# Fotos y letras: se guardan un día. Las fotos de notas no cambian de nombre una vez publicadas.
+
+/*
+  Cache-Control: no-cache
+
+/sw.js
+  Cache-Control: no-cache, no-store
+
+/img/*
+  Cache-Control: public, max-age=86400
+
+/fuentes/*
+  Cache-Control: public, max-age=2592000

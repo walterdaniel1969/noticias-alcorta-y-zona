@@ -78,9 +78,27 @@
          con sus datos en la dirección), no se lo reemplaza: si no, OneSignal pierde la suscripción. */
       navigator.serviceWorker.getRegistration("/").then(function (r) {
         if (!r) navigator.serviceWorker.register("/sw.js").catch(function () {});
+        else r.update().catch(function () {}); // busca si hay versión nueva del portal
       }).catch(function () {});
     });
   }
+
+  /* ---------- Pestaña o app abierta hace rato: se actualiza sola ----------
+     Si la portada quedó abierta de fondo más de 20 minutos (pestaña olvidada en la PC o la app
+     en el celular), al volver se recarga para mostrar las noticias y anuncios del momento.
+     No recarga si hay una nota abierta, para no cortar la lectura. */
+  (function () {
+    var LIMITE = 20 * 60 * 1000;
+    var oculta = null;
+    function enPortada() {
+      return (location.pathname === "/" || location.pathname === "/index.html") && !/^#nota-/.test(location.hash);
+    }
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) { oculta = Date.now(); return; }
+      if (oculta && Date.now() - oculta > LIMITE && enPortada() && navigator.onLine !== false) location.reload();
+      oculta = null;
+    });
+  })();
 
   /* ---------- Avisos de "Último momento" (OneSignal Web Push) ----------
      Usa el mismo service worker del portal (sw.js importa el de OneSignal).

@@ -1,2 +1,2 @@
-Imágenes de los anuncios (ver /anuncios.js).
+Imágenes de los anuncios (ver /vitrina.js).
 Horizontal: 1200 x 300 px. Para celular (opcional): 800 x 500 px. JPG o WebP, menos de 300 KB.
