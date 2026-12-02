@@ -236,6 +236,8 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
   el sitio con `?demo=1` (sirve para mostrarle ejemplos a posibles anunciantes).
 - Los nombres son neutros a propósito (nada de "anuncio", "ads" ni "pub" en archivos, carpetas ni
   clases): los bloqueadores de anuncios de las PC los ocultan. Mantenelo así.
+- Los scripts y estilos se cargan con `?v=<huella>` (lo pone `herramientas/versiones.py`, que corre solo en
+  cada tanda y al subir un .js o .css). No lo saques ni lo escribas a mano.
 - No saques los `<div class="vitrina" ...>` de `index.html` ni de la plantilla de notas, ni el
   `<script src="/vitrina.js">`. Los anuncios los carga el dueño del portal: no agregues ni cambies
   anunciantes en las tandas.

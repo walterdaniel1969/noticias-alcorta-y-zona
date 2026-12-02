@@ -1,0 +1,43 @@
+name: Versiones de scripts
+
+# Cuando cambia un script o estilo del portal (por ejemplo vitrina.js al cargar un anuncio),
+# actualiza el ?v=... en todas las páginas para que todos los navegadores lo vean al instante
+# (herramientas/versiones.py).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "vitrina.js"
+      - "app.js"
+      - "medicion.js"
+      - "fuentes/fuentes.css"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: versiones
+  cancel-in-progress: false
+
+jobs:
+  versiones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Actualizar versiones
+        run: python3 herramientas/versiones.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "versiones-bot"
+          git config user.email "versiones-bot@users.noreply.github.com"
+          git add -A -- '*.html'
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Versiones de scripts actualizadas"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

@@ -245,6 +245,8 @@ def main():
            '<p class="bajada">La página que buscás no existe o cambió de dirección. Estas son las últimas noticias:</p>'
            + grilla(notas[:6]) + nav(), indexar=False)
     portada_alcorta(notas)
+    import versiones  # números de versión de scripts y estilos (después de escribir todas las páginas)
+    versiones.main()
     print(f"Secciones: {len(SECCIONES)} páginas, archivo con {len(notas)} notas, quiénes somos y 404.")
 
 
