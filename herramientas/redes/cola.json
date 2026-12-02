@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "firmat-condenan-dos-hermanas-venta-droga-calle-cuyo",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Firmat: condenan a dos hermanas por vender droga desde una casa de calle Cuyo al 800, una con cinco años de prisión efectiva",
+    "bajada": "Las dos habían sido detenidas en abril en un allanamiento por microtráfico. Una recibió cuatro años con prisión domiciliaria en noviembre y la otra, que ya tenía condenas federales, cinco años efectivos este martes.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Venta-droga-1.jpeg"
+  },
+  {
+    "id": "venado-tuerto-turnero-online-centros-salud-93-por-ciento-debut",
+    "categoria": "Región",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Venado Tuerto: debutó el turnero online en el CIC y el 93% de los vecinos pidió su turno desde el celular",
+    "bajada": "El primer día se otorgaron 329 turnos: 306 por internet y 23 en ventanilla. Desde el 21 de diciembre el sistema llegará a todos los centros de salud municipales.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/cic.webp"
+  },
+  {
+    "id": "venado-tuerto-atenas-reinauguro-cancha-auxiliar-60-millones",
+    "categoria": "Deportes",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Venado Tuerto: el Club Atenas reinauguró su cancha auxiliar de básquet, una obra de más de 60 millones que ya está pagada",
+    "bajada": "La recuperación se hizo en 18 etapas con aportes de familias, socios, empresas y el Estado. La usan unos 200 chicos de la escuelita de básquet.",
+    "foto": "https://n2.cdnartic.ar/iprk6s05Ff19ZUXSh-0RXKW36f4=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/12/cancha_atenas.webp"
+  },
+  {
+    "id": "avb-final-olimpia-centenario-eliminaron-atletico-elortondo-firmat",
+    "categoria": "Deportes",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Básquet: Olimpia y Centenario jugarán la final del Clausura de la AVB tras eliminar a Atlético Elortondo y a Firmat FBC",
+    "bajada": "Las dos semifinales se definieron en el tercer partido. Olimpia le ganó 76 a 71 a Elortondo y Centenario superó 77 a 57 a Firmat, así que el título queda en Venado Tuerto.",
+    "foto": "https://n2.cdnartic.ar/S4AcZhLQCNUKzfh93hNDjiNZT7U=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/12/olimpia_bbc.webp"
+  },
+  {
+    "id": "venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural",
+    "categoria": "Cultura",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Venado Tuerto: el Premio Nobel de la Paz Adolfo Pérez Esquivel dará una charla gratuita este jueves en el Centro Cultural",
+    "bajada": "El encuentro se llama «Pensar la Argentina que se viene. Política y religión» y será el jueves 3 de diciembre a las 19:30, en Belgrano 843, con entrada libre.",
+    "foto": "https://n2.cdnartic.ar/izGIAhROnf1rkVUUluHbPAiAIrw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/12/adolfo_perez_esquivel.webp"
+  },
+  {
+    "id": "venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre",
+    "categoria": "Cultura",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Venado Tuerto: arrancó la novena de la Inmaculada y la procesión de las Fiestas Patronales será el martes 8 a las 19",
+    "bajada": "Hay misas todas las noches frente a la Catedral, una ordenación diaconal el viernes 4 y la vigilia con la salida de la Virgen a la medianoche del lunes 7.",
+    "foto": "https://n2.cdnartic.ar/w9ALHt36_KHyt8d5mu2ogh7R8RY=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2024/12/fiestas_patronales.JPG"
+  },
+  {
+    "id": "casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion",
+    "categoria": "Cultura",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Casilda: la casa del águila de Juan Pescio, fundador de Nueva Roma, pasará a ser patrimonio de la ciudad tras una donación",
+    "bajada": "El Concejo Municipal aprobó por unanimidad aceptar el inmueble de Sargento Cabral 2061, reconocible por el águila que corona su fachada.",
+    "foto": "https://lanuevasenda.com.ar/wp-content/uploads/2026/12/juanpescio1.webp"
+  },
+  {
+    "id": "rosario-mi-bici-tu-bici-11-anos-200-mil-usuarios-nuevas-estaciones",
+    "categoria": "Región",
+    "fecha": "Miércoles 2 de diciembre de 2026",
+    "titular": "Rosario: Mi bici tu bici cumplió 11 años con casi 200 mil usuarios y más de 9 millones de viajes desde que empezó",
+    "bajada": "El sistema de bicicletas públicas sumó dos estaciones, en 9 de Julio y Corrientes y en Alem y Cerrito, y llega a 100 terminales. El 56% de los usuarios son mujeres.",
+    "foto": "https://media.lacapital.com.ar/p/ac0d1d77ac485473b85827258ba6385f/adjuntos/203/imagenes/102/533/0102533317/1200x675/smart/mi-bici-tu-bici-127-1jpg.jpg"
+  }
+]
