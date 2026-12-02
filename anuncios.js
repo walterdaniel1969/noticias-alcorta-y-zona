@@ -27,9 +27,7 @@ var ANUNCIOS = [
   {
     anunciante: "NODO Fibra (ejemplo)",
     espacio: "portada-1",
-    html: "/anuncios/nodo-fibra.html",
-    link: "tel:3414872915",
-    demo: true
+    html: "/anuncios/nodo-fibra.html"
   }
 ];
 
