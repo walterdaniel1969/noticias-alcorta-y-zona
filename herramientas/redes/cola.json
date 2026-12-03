@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "chabas-vientos-argentinos-plataforma-clima-inteligencia-artificial-agro",
+    "categoria": "Región",
+    "fecha": "Jueves 3 de diciembre de 2026",
+    "titular": "Chabás y Firmat: dos vecinos crearon Vientos Argentinos, una plataforma que une estaciones meteorológicas en red e inteligencia artificial para el campo",
+    "bajada": "La herramienta avisa tormentas y granizo, dice si conviene aplicar fitosanitarios según el viento y tiene un registro gratuito; ya participa de la convocatoria AFA Escala.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-5.01.34-PM.jpeg"
+  },
+  {
+    "id": "chabas-recuperaron-renault-9-robado-aprehendieron-hombre",
+    "categoria": "Policiales",
+    "fecha": "Jueves 3 de diciembre de 2026",
+    "titular": "Chabás: la policía recuperó un Renault 9 minutos después de que lo robaran y aprehendió a un hombre que estaba sentado adentro",
+    "bajada": "El auto estaba estacionado frente a la casa de su dueño. La Fiscalía de Casilda ordenó imputar al sospechoso por hurto calificado y encubrimiento.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Auto-Chabas.jpg"
+  },
+  {
+    "id": "rosario-inspectores-ya-pueden-multar-cuidacoches-ordenanza-promulgada",
+    "categoria": "Región",
+    "fecha": "Jueves 3 de diciembre de 2026",
+    "titular": "Rosario: desde este miércoles los inspectores municipales ya pueden labrar actas a los cuidacoches, con multas o tareas comunitarias",
+    "bajada": "La Municipalidad promulgó la adhesión a la ley provincial que prohíbe cuidar autos por dinero. Para que intervenga la policía falta un convenio con Seguridad, que se espera para enero.",
+    "foto": "https://media.lacapital.com.ar/p/cad7ecccd0797a3160bb8afaf4e52d15/adjuntos/203/imagenes/103/525/0103525174/1200x675/smart/cuid.jpg"
+  }
+]
