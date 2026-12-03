@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:26:01 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:55:20 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Comodoro Rivadavia: una explosión desató un incendio descontrolado en una planta química, con llamas de más de 30 metros</title>
+      <link>https://noticiasalcortayzona.com/notas/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video</guid>
+      <description>Mirá el video. No hubo heridos, pero cortaron la Ruta Nacional 3 y pidieron a los vecinos no acercarse. Tras siete horas de trabajo, los bomberos lograron controlar el fuego.</description>
+      <category>Nación</category>
+      <pubDate>Thu, 03 Dec 2026 08:55:19 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: el SAMCo Hospital Dr. Julio Maiztegui saluda a los médicos en su día, con un mensaje de agradecimiento</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-dia-del-medico-saludo-samco-video?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 02 Dec 2026 06:31:29 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: arrancó la novena de la Inmaculada y la procesión de las Fiestas Patronales será el martes 8 a las 19</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre</guid>
-      <description>Hay misas todas las noches frente a la Catedral, una ordenación diaconal el viernes 4 y la vigilia con la salida de la Virgen a la medianoche del lunes 7.</description>
-      <category>Cultura</category>
-      <pubDate>Wed, 02 Dec 2026 06:31:29 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre.jpg" medium="image" />
     </item>
   </channel>
 </rss>
