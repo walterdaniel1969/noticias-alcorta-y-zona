@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-incendio-rastrojo-trigo-zona-rural-bomberos-juncal</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-03T20:08:40-03:00</news:publication_date>
+      <news:title>Alcorta: bomberos frenaron un incendio sobre un rastrojo de trigo que amenazaba con pasar a campos vecinos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-fiscalia-sigue-ruta-del-dinero-balacera-derqui-argonz-detenido-rosario</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

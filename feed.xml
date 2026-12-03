@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:48:40 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:08:40 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: bomberos frenaron un incendio sobre un rastrojo de trigo que amenazaba con pasar a campos vecinos</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-incendio-rastrojo-trigo-zona-rural-bomberos-juncal?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-incendio-rastrojo-trigo-zona-rural-bomberos-juncal</guid>
+      <description>El fuego empezó pasadas las 15 de este jueves en la zona rural. Trabajaron dos dotaciones de Alcorta con el apoyo de los Bomberos Voluntarios de Juncal.</description>
+      <category>Alcorta</category>
+      <pubDate>Thu, 03 Dec 2026 20:08:40 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/alcorta-incendio-rastrojo-trigo-zona-rural-bomberos-juncal.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/alcorta-incendio-rastrojo-trigo-zona-rural-bomberos-juncal.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: detuvieron en Rosario a un hombre que habría pagado $300.000 por la balacera con nota mafiosa de Derqui y Argonz</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-fiscalia-sigue-ruta-del-dinero-balacera-derqui-argonz-detenido-rosario?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 02 Dec 2026 18:31:49 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-reglamento-ficha-limpia-proveedores-contratistas-estado-decreto-2663.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-reglamento-ficha-limpia-proveedores-contratistas-estado-decreto-2663.jpg" medium="image" />
-    </item>
-    <item>
-      <title>RIGI: Pullaro afirmó que unas 700 de las 1.700 empresas proveedoras de los grandes proyectos son santafesinas y pidió rutas y energía</title>
-      <link>https://noticiasalcortayzona.com/notas/pullaro-ronda-rigi-san-isidro-700-empresas-santafesinas-proveedoras?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/pullaro-ronda-rigi-san-isidro-700-empresas-santafesinas-proveedoras</guid>
-      <description>Fue en la segunda Ronda de Negocios del régimen, en el Hipódromo de San Isidro, centrada en petróleo, gas y energía. El gobernador recordó que 350 firmas de la provincia ya trabajan en Vaca Muerta.</description>
-      <category>Economía</category>
-      <pubDate>Wed, 02 Dec 2026 18:31:49 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/pullaro-ronda-rigi-san-isidro-700-empresas-santafesinas-proveedoras.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/pullaro-ronda-rigi-san-isidro-700-empresas-santafesinas-proveedoras.jpg" medium="image" />
     </item>
   </channel>
 </rss>
