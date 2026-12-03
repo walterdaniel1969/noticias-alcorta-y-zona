@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:55:37 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:17:05 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: el SAMCo Hospital Dr. Julio Maiztegui saluda a los médicos en su día, con un mensaje de agradecimiento</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-dia-del-medico-saludo-samco-video?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-dia-del-medico-saludo-samco-video</guid>
+      <description>Mirá el video. Este 3 de diciembre se celebra el Día del Médico en homenaje a Carlos Juan Finlay, el médico cubano que descubrió cómo se transmite la fiebre amarilla.</description>
+      <category>Alcorta</category>
+      <pubDate>Thu, 03 Dec 2026 08:17:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/alcorta-dia-del-medico-saludo-samco-video.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/alcorta-dia-del-medico-saludo-samco-video.jpg" medium="image" />
+    </item>
     <item>
       <title>Chabás y Firmat: dos vecinos crearon Vientos Argentinos, una plataforma que une estaciones meteorológicas en red e inteligencia artificial para el campo</title>
       <link>https://noticiasalcortayzona.com/notas/chabas-vientos-argentinos-plataforma-clima-inteligencia-artificial-agro?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 02 Dec 2026 06:31:29 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Casilda: la casa del águila de Juan Pescio, fundador de Nueva Roma, pasará a ser patrimonio de la ciudad tras una donación</title>
-      <link>https://noticiasalcortayzona.com/notas/casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion</guid>
-      <description>El Concejo Municipal aprobó por unanimidad aceptar el inmueble de Sargento Cabral 2061, reconocible por el águila que corona su fachada.</description>
-      <category>Cultura</category>
-      <pubDate>Wed, 02 Dec 2026 06:31:29 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion.jpg" medium="image" />
     </item>
   </channel>
 </rss>
