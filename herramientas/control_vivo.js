@@ -43,7 +43,9 @@ const HOST = new URL(SITIO).hostname;
     await p.route(/googletagmanager|google-analytics|onesignal/, (r) => r.abort());
     const mal = (m) => fallas.push(nombre + ": " + m);
     try {
-      await p.goto(url + (process.env.SITIO && url.includes("/notas/") ? ".html" : "") + (url.includes("?") ? "&" : "?") + "no_medir=1", { waitUntil: "networkidle", timeout: 45000 });
+      await p.goto(url + (process.env.SITIO && url.includes("/notas/") ? ".html" : "") + (url.includes("?") ? "&" : "?") + "no_medir=1", { waitUntil: "domcontentloaded", timeout: 45000 });
+      // Las fotos de santafe.gob.ar no cargan desde GitHub Actions: no esperar a que termine toda la red.
+      await p.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
       await p.waitForTimeout(2500);
       const d = await p.evaluate(() => ({
         host: location.hostname,
