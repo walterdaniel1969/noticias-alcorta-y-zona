@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:37:18 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:58:50 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Tres máquinas trabajan al mismo tiempo en el canal, que atraviesa los departamentos Constitución y General López. Según el ministro Enrico, la obra beneficia a 120 mil hectáreas productivas.</description>
       <category>Región</category>
       <pubDate>Thu, 03 Dec 2026 11:37:18 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-9.53.39-AM2.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-9.53.39-AM2.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/canal-san-urbano-limpieza-alcorta-bombal-firmat-120-mil-hectareas.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/canal-san-urbano-limpieza-alcorta-bombal-firmat-120-mil-hectareas.jpg" medium="image" />
     </item>
     <item>
       <title>Villa Cañás: rescataron a una mujer mayor que quedó atrapada debajo de un chimango en un campo de la zona rural</title>
@@ -25,8 +25,8 @@
       <description>Dos dotaciones de Bomberos Voluntarios, el SIES 107 y la policía trabajaron en Campo Piacentini. La mujer fue inmovilizada, atendida en el lugar y trasladada al hospital local.</description>
       <category>Región</category>
       <pubDate>Thu, 03 Dec 2026 11:37:18 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/Accidente-chimango-2-e1796306079581.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/Accidente-chimango-2-e1796306079581.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-canas-rescataron-mujer-atrapada-debajo-chimango-campo-piacentini.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/villa-canas-rescataron-mujer-atrapada-debajo-chimango-campo-piacentini.jpg" medium="image" />
     </item>
     <item>
       <title>Firmat: la ciudad será sede el 11 de diciembre de la Mesa Provincial de Gas, Petróleo y Minería para pymes de la región</title>
@@ -35,8 +35,8 @@
       <description>El encuentro será en el Galpón del Pueblo desde las 9.30. Buscan que las pymes locales y regionales se sumen a nuevas cadenas de valor en 2027.</description>
       <category>Región</category>
       <pubDate>Thu, 03 Dec 2026 11:37:18 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/2026-03-06NID_285361O_1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/2026-03-06NID_285361O_1.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-sede-mesa-provincial-gas-petroleo-mineria-11-diciembre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-sede-mesa-provincial-gas-petroleo-mineria-11-diciembre.jpg" medium="image" />
     </item>
     <item>
       <title>Rosario: Copa Airlines cumplió diez años de vuelos desde el aeropuerto, con más del 90 por ciento de ocupación</title>
