@@ -665,7 +665,7 @@ class Plantilla:
 
         # ubicación
         self.pin = icono_pin(84)
-        self.sub_lugar = pildora("SANTA FE · ARGENTINA", fuente(22, "bold"), ROJO, BLANCO, padx=18, alto=40)
+        self.sub_lugar = pildora("ARGENTINA" if str(self.categoria).lower() in ("nación", "nacion", "nacional", "internacional") else "SANTA FE · ARGENTINA", fuente(22, "bold"), ROJO, BLANCO, padx=18, alto=40)
         self.chips_lugar = {}
 
         # popups
