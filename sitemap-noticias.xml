@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-motociclista-murio-acoplado-camion-estacionado-colectora-ruta-33</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>Venado Tuerto: un motociclista murió de madrugada al chocar contra el acoplado de un camión estacionado en la colectora de la ruta 33</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-encendido-arbolito-navidad-8-diciembre-playon-ferrocarril-elencos-municipales</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>Firmat: el arbolito de Navidad se encenderá el martes 8 a las 20 en el playón del ferrocarril, con una obra de los elencos municipales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-capilla-lujan-entronizaran-cuadro-virgen-de-guadalupe-donado-dellavedova</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>Firmat: este sábado a las 19 entronizarán en la Capilla Nuestra Señora de Luján un cuadro de la Virgen de Guadalupe donado por una vecina</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-cruce-alberdi-demuelen-exfabrica-minetti-500-viviendas-calle-cafferata</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>Rosario: empezaron a demoler parte de la exfábrica Minetti en el Cruce Alberdi, donde habrá más de 500 viviendas y se abrirá calle Cafferata</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/roldan-encendido-arbolito-navidad-paseo-de-la-estacion-martes-8-banda-policial</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>Roldán: el martes 8 a las 19 se enciende el arbolito de Navidad en el Paseo de la Estación, con la Banda Policial y feria de emprendedores</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/granadero-baigorria-tartarelli-presidente-concejo-gasto-presupuesto-ocho-meses</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>Granadero Baigorria: el oficialismo recuperó la presidencia del Concejo con Martín Tartarelli, que denunció que el presupuesto anual se gastó en ocho meses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/canada-rosquin-colonia-belgrano-nueva-ambulancia-samco-departamento-san-martin</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>Cañada Rosquín y Colonia Belgrano: la Provincia entregó una ambulancia cero kilómetro, la primera de tres para el departamento San Martín</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/marcelo-bielsa-velez-analiza-candidato-reemplazo-barros-schelotto</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T11:41:41-03:00</news:publication_date>
+      <news:title>El rosarino Marcelo Bielsa, en la mira de Vélez para reemplazar a Guillermo Barros Schelotto y volver al fútbol argentino</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-fredriksson-independiente-bigand-semifinal-vuelta-domingo-bombal-los-andes</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -302,70 +366,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-02T18:31:49-03:00</news:publication_date>
       <news:title>Kicillof recorrió Santa Fe: firmó convenios en Reconquista y la capital, mientras Pullaro estaba con Milei en la ronda del RIGI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Venado Tuerto: el sábado 12 habrá una nueva recorrida abierta a los vecinos por las obras del antiguo hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-cuf-acto-fin-cursada-2026-profesorado-educacion-fisica-2027</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Firmat: el Centro Universitario despidió a sus nuevos egresados y anunció un Profesorado de Educación Física para 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-firmat-capacitaciones-oficios-di-gregorio-construccion-en-seco</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Venado Tuerto y Firmat: cierran los cursos de oficios del año y los diplomas se entregarán el 11 y el 18 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villa-constitucion-regimen-tasas-atrasadas-sin-intereses-seis-cuotas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Villa Constitución: hasta el 31 de diciembre se pueden pagar las tasas atrasadas sin intereses y en hasta seis cuotas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-explosivos-objeto-similar-misil-velez-sarsfield-bogado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Casilda: hallaron en plena calle un objeto con forma de misil y la brigada de Explosivos descartó que fuera peligroso</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rio-parana-el-nino-ina-niveles-altos-verano-nuevos-repuntes</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Río Paraná: el INA advierte que por El Niño seguirá alto todo el verano y prevé nuevos repuntes hasta marzo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/diputados-sesion-15-16-diciembre-reforma-electoral-suspension-paso</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Diputados sesionaría el 15 o 16 de diciembre para tratar la reforma electoral que propone suspender las PASO</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/murio-warren-buffett-96-anos-oraculo-de-omaha-berkshire</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
-      <news:title>Murió Warren Buffett a los 96 años: el «Oráculo de Omaha» que convirtió a Berkshire Hathaway en un gigante</news:title>
     </news:news>
   </url>
 </urlset>
