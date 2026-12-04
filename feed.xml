@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:54:48 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:33:15 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -35,8 +35,8 @@
       <description>La obra tiene un 20% de avance. La senadora Leticia Di Gregorio la recorrió junto al presidente comunal Armando De Nenne.</description>
       <category>Región</category>
       <pubDate>Fri, 04 Dec 2026 18:31:17 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-10.14.31-AM.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-10.14.31-AM.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo.jpg" medium="image" />
     </item>
     <item>
       <title>Wheelwright: vecinos del barrio 30 de Octubre encontraron una víbora y sus huevos dentro de una vivienda</title>
@@ -45,8 +45,8 @@
       <description>No hay confirmación oficial de la especie. Un veterinario consultado dijo que podría ser una culebra, aunque no lo aseguró.</description>
       <category>Región</category>
       <pubDate>Fri, 04 Dec 2026 18:31:17 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-2.07.00-PM.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-2.07.00-PM.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/wheelwright-hallaron-vibora-y-huevos-dentro-de-una-casa-barrio-30-de-octubre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/wheelwright-hallaron-vibora-y-huevos-dentro-de-una-casa-barrio-30-de-octubre.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: los Premios Venado 2026 al deporte se entregan el jueves 10 en el estadio de Olimpia, con 31 ternas</title>
