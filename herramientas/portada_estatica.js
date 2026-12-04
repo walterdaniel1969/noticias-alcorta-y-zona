@@ -59,7 +59,11 @@ const rapidas = LECTURA_RAPIDA.map((r) =>
   "</button>"
 ).join("");
 
-const grilla = NOTICIAS.map((n) =>
+/* Grilla sin repetir lo que ya está arriba (principal rotativa y bloque Alcorta), igual que armarGrilla. */
+const arriba = new Set(heroLista.map((n) => n.id));
+(html.match(/<!--alcorta-->[\s\S]*?<!--\/alcorta-->/) || [""])[0]
+  .replace(/class="alcorta-card" href="\/notas\/([^"]+)"/g, (_, id) => { arriba.add(id); return ""; });
+const grilla = NOTICIAS.filter((n) => !arriba.has(n.id)).map((n) =>
   '<button class="tarjeta revelar visible" type="button" data-nota="' + n.id + '">' +
     '<span class="foto"><img src="' + n.foto + '" alt="' + n.alt + '" loading="lazy" />' +
       (n.video ? '<span class="play"><span aria-hidden="true">▶</span></span>' : "") +
@@ -89,7 +93,8 @@ function poner(abre, cierra, contenido) {
 
 poner('<div class="movil" id="cinta-movil">', "</div>", cinta);
 poner('<div id="hero-slot">', "</div>", hero);
-poner('<section class="rapidas" id="rapidas" aria-label="Lectura rápida">', "</section>", rapidas);
+/* La Lectura rápida se quitó de la portada (04/12); si el bloque vuelve, se rellena. */
+if (html.includes('id="rapidas"')) poner('<section class="rapidas" id="rapidas" aria-label="Lectura rápida">', "</section>", rapidas);
 poner('<section class="grilla" id="grilla" aria-label="Últimas noticias">', "</section>", grilla);
 html = html.replace('<p class="sin-resultados" id="sin-resultados">', '<p class="sin-resultados" id="sin-resultados" style="display:none">');
 
