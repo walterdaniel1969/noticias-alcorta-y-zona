@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/industria-argentina-quinta-peor-caida-mundo-desde-2023-lidera-retroceso-g20</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T12:07:03-03:00</news:publication_date>
+      <news:title>La industria argentina cayó 10,7% desde 2023: es la quinta peor baja del mundo y la mayor del G20</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/patagonia-alerta-agujero-ozono-radiacion-uv-extrema-indice-15</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T12:07:03-03:00</news:publication_date>
+      <news:title>Patagonia: alerta por el agujero de ozono, con radiación ultravioleta extrema y un índice UV de hasta 15</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rusia-incendio-sarov-centro-nuclear-federal-cinco-muertos-ciudad-secreta-bomba-atomica</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T12:07:03-03:00</news:publication_date>
+      <news:title>Rusia: cinco muertos por un incendio en Sarov, la ciudad secreta donde la URSS fabricó su primera bomba atómica</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-motociclista-murio-acoplado-camion-estacionado-colectora-ruta-33</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
