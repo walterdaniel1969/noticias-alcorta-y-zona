@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "venado-tuerto-justicia-federal-prorroga-prision-tres-imputados-red-narco-murphy-santa-isabel",
+    "categoria": "Policiales",
+    "fecha": "Viernes 4 de diciembre de 2026",
+    "titular": "Venado Tuerto: la Justicia Federal extendió 150 días la prisión preventiva de tres acusados de vender droga en la región",
+    "bajada": "Según la Fiscalía, uno de ellos manejaba la venta de cocaína desde la cárcel en Venado Tuerto, Murphy, Santa Isabel y San Eduardo, con cuentas a nombre de familiares.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-5.59.12-PM1.jpeg"
+  },
+  {
+    "id": "venado-tuerto-imputaron-mujer-maltrato-animal-galga-desnutrida-anzuelos-pedro-iturbide",
+    "categoria": "Policiales",
+    "fecha": "Viernes 4 de diciembre de 2026",
+    "titular": "Venado Tuerto: imputaron a una mujer por maltrato animal tras el rescate de una galga desnutrida y con dos anzuelos clavados",
+    "bajada": "La perra, de unos seis años, fue rescatada dos veces en noviembre en el barrio Pedro Iturbide. La acusada no podrá tener ni cuidar animales mientras siga la causa.",
+    "foto": "https://www.leguas.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.29.08.jpeg"
+  },
+  {
+    "id": "carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo",
+    "categoria": "Región",
+    "fecha": "Viernes 4 de diciembre de 2026",
+    "titular": "Carreras: avanza la construcción de cuatro viviendas de la Provincia y la Comuna, y sigue abierta la inscripción para el sorteo",
+    "bajada": "La obra tiene un 20% de avance. La senadora Leticia Di Gregorio la recorrió junto al presidente comunal Armando De Nenne.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-10.14.31-AM.jpeg"
+  },
+  {
+    "id": "wheelwright-hallaron-vibora-y-huevos-dentro-de-una-casa-barrio-30-de-octubre",
+    "categoria": "Región",
+    "fecha": "Viernes 4 de diciembre de 2026",
+    "titular": "Wheelwright: vecinos del barrio 30 de Octubre encontraron una víbora y sus huevos dentro de una vivienda",
+    "bajada": "No hay confirmación oficial de la especie. Un veterinario consultado dijo que podría ser una culebra, aunque no lo aseguró.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-2.07.00-PM.jpeg"
+  },
+  {
+    "id": "venado-tuerto-premios-venado-2026-deporte-10-diciembre-estadio-olimpia-31-ternas",
+    "categoria": "Deportes",
+    "fecha": "Viernes 4 de diciembre de 2026",
+    "titular": "Venado Tuerto: los Premios Venado 2026 al deporte se entregan el jueves 10 en el estadio de Olimpia, con 31 ternas",
+    "bajada": "La ceremonia es a las 20, con entrada libre y gratuita. El padrino de esta edición es el tenista Federico Coria.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/premios-venado-2025.jpg"
+  },
+  {
+    "id": "venado-tuerto-fin-de-semana-largo-como-funcionan-servicios-municipales-7-y-8-diciembre",
+    "categoria": "Región",
+    "fecha": "Viernes 4 de diciembre de 2026",
+    "titular": "Venado Tuerto: cómo funcionan la recolección, el transporte y la salud municipal durante el fin de semana largo del 7 y 8 de diciembre",
+    "bajada": "La recolección sigue normal, el TUP tendrá una unidad por línea y no habrá estacionamiento medido. Para adultos, atención de salud de 8 a 20 en el CIC.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-04-at-08.09.00.jpeg"
+  },
+  {
+    "id": "rosario-operativo-primer-fin-de-semana-sin-cuidacoches-tan-bionica-central-boca",
+    "categoria": "Región",
+    "fecha": "Viernes 4 de diciembre de 2026",
+    "titular": "Rosario: operativo especial para el primer fin de semana sin cuidacoches, con Tan Biónica en el Coloso y Central-Boca en Arroyito",
+    "bajada": "Habrá 514 policías para la semifinal y 140 para el recital. «No se puede pedir plata por cuidar un auto», advirtió el funcionario Federico Angelini.",
+    "foto": "https://media.lacapital.com.ar/p/4fce4ef808b634ddca107bf854528baa/adjuntos/203/imagenes/103/572/0103572083/1200x675/smart/angelini-velazquez-412-cml.jpg"
+  }
+]
