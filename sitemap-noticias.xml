@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-fredriksson-independiente-bigand-semifinal-vuelta-domingo-bombal-los-andes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:34:18-03:00</news:publication_date>
+      <news:title>Firmat: Fredriksson e Independiente de Bigand definen el domingo a las 18 quién pasa a la final del Clausura de la Liga del Sur</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/melincue-armando-senese-jubilado-motorhome-recorre-el-pais</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:34:18-03:00</news:publication_date>
+      <news:title>Melincué: Armando Senese se jubiló, armó su propio motorhome en una Fiat Ducato y ya recorrió el norte, la Patagonia y Cuyo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/chanar-ladeado-fiesta-colectividades-135-aniversario-mario-pereyra</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:34:18-03:00</news:publication_date>
+      <news:title>Chañar Ladeado: Mario Pereyra cerrará este sábado la Fiesta de Colectividades por los 135 años del pueblo, con entrada libre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/berabevu-tomas-sorribas-precandidato-senador-departamento-caseros</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:34:18-03:00</news:publication_date>
+      <news:title>Berabevú: el expresidente comunal Tomás Sorribas lanzó su precandidatura a senador por el departamento Caseros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-exportadores-carne-santa-fe-produce-sustentable-visec-carne-union-europea</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:34:18-03:00</news:publication_date>
+      <news:title>Santa Fe y los exportadores de carne unirán sus plataformas para que los productores cumplan más fácil las exigencias ambientales de Europa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-docentes-unr-coad-paro-17-diciembre-presupuesto-senado</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:34:18-03:00</news:publication_date>
+      <news:title>Rosario: los docentes de la UNR harán paro el 17 de diciembre, cuando el Senado trate el Presupuesto 2027 y los fondos universitarios</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-incendio-rastrojo-trigo-zona-rural-bomberos-juncal</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -318,70 +366,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-02T11:32:52-03:00</news:publication_date>
       <news:title>Murió Warren Buffett a los 96 años: el «Oráculo de Omaha» que convirtió a Berkshire Hathaway en un gigante</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Firmat: condenan a dos hermanas por vender droga desde una casa de calle Cuyo al 800, una con cinco años de prisión efectiva</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-turnero-online-centros-salud-93-por-ciento-debut</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Venado Tuerto: debutó el turnero online en el CIC y el 93% de los vecinos pidió su turno desde el celular</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-atenas-reinauguro-cancha-auxiliar-60-millones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Venado Tuerto: el Club Atenas reinauguró su cancha auxiliar de básquet, una obra de más de 60 millones que ya está pagada</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/avb-final-olimpia-centenario-eliminaron-atletico-elortondo-firmat</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Básquet: Olimpia y Centenario jugarán la final del Clausura de la AVB tras eliminar a Atlético Elortondo y a Firmat FBC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Venado Tuerto: el Premio Nobel de la Paz Adolfo Pérez Esquivel dará una charla gratuita este jueves en el Centro Cultural</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Venado Tuerto: arrancó la novena de la Inmaculada y la procesión de las Fiestas Patronales será el martes 8 a las 19</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Casilda: la casa del águila de Juan Pescio, fundador de Nueva Roma, pasará a ser patrimonio de la ciudad tras una donación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-mi-bici-tu-bici-11-anos-200-mil-usuarios-nuevas-estaciones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:31:29-03:00</news:publication_date>
-      <news:title>Rosario: Mi bici tu bici cumplió 11 años con casi 200 mil usuarios y más de 9 millones de viajes desde que empezó</news:title>
     </news:news>
   </url>
 </urlset>
