@@ -184,6 +184,12 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
      ```
      📰 Nota completa: https://noticiasalcortayzona.com/notas/<id>?utm_source=facebook&utm_medium=post&utm_campaign=<id>
      ```
+     y, en Facebook solamente, justo antes de los hashtags, la línea del canal de WhatsApp (pedido del
+     dueño, 05/12/2026):
+     ```
+     📲 Seguí el canal de WhatsApp: https://whatsapp.com/channel/0029Vb9hbkbAO7RJG1RSPc3r
+     ```
+     (Instagram no lleva este link porque no admite links en el texto.)
      (en un Reel, `utm_medium=reel`). `shortener` en false.
    - **TikTok (@noticias.alcorta):** cada placa o Reel lleva además una **tercera publicación a la misma
      hora** con provider `tiktok`, la misma `media` y `tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE",
