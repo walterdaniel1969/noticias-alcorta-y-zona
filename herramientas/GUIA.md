@@ -190,11 +190,12 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
      "title":"<titular corto, hasta 90 caracteres>","autoAddMusic":true}` (en un Reel, `autoAddMusic` false).
      TikTok no admite saltos de línea ni links: el texto va **en un solo párrafo**:
      `<emoji> <titular corto>. <1–2 oraciones con el dato clave>. Nota completa en noticiasalcortayzona.com (link en el perfil). Fuente: <medio>. #Localidad #Tema #NoticiasAlcorta`
-     Solo si la marca tiene `tiktokData` = `noticias.alcorta` (ver punto 5).
+     Solo si la marca tiene el TikTok del portal conectado (ver punto 5).
 5. Antes de programar, confirmá con `getBrandSettings` que la marca 7966830 tenga facebookData e
-   instagramData. Si no, no programes y avisá. Para TikTok, `tiktokData` tiene que ser exactamente
-   `noticias.alcorta`: si falta, no programes en TikTok (sí en las otras); si es otra cuenta (por ejemplo
-   `datoypico`), **no publiques en TikTok** y avisale al dueño que la marca quedó conectada a la cuenta equivocada.
+   instagramData. Si no, no programes y avisá. Para TikTok, `tiktokData` tiene que ser la cuenta del
+   portal (Metricool muestra su nombre: `Noticias Alcorta y Zona`, o el usuario `noticias.alcorta`): si falta,
+   no programes en TikTok (sí en las otras); si es otra cuenta (por ejemplo `datoypico`), **no publiques en
+   TikTok** y avisale al dueño que la marca quedó conectada a la cuenta equivocada.
 6. **Límite de volumen (cuenta recién recuperada):** como máximo **4 placas por día** en total, contando
    las que ya estén programadas ese día (son las publicaciones con "noticiasalcortayzona.com" en el texto;
    cada placa cuenta una vez aunque tenga su publicación de Instagram y la de Facebook). Si el día ya tiene 4, programá en el día siguiente (hasta 4 también); si los próximos
