@@ -10,7 +10,7 @@
 
    Para activar el botón del canal de WhatsApp: pegá el link del canal en CANAL_WHATSAPP. */
 (function () {
-  var CANAL_WHATSAPP = "";            // ej.: "https://whatsapp.com/channel/0029Va..."; vacío = no se muestra
+  var CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9hbkbAO7RJG1RSPc3r";            // ej.: "https://whatsapp.com/channel/0029Va..."; vacío = no se muestra
   var WHATSAPP = "5493465533243";     // número que recibe las noticias de los vecinos
   var SITIO = "noticiasalcortayzona.com";
   var LAT = -33.534, LON = -61.124;   // Alcorta, Santa Fe
