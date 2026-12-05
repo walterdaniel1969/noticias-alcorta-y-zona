@@ -47,6 +47,14 @@
     ".clima-dia .t{color:#20242a;font-weight:700}" +
     ".clima-dia .ll{color:#1d5fa8;font-size:.75rem}" +
     "@media (max-width:600px){.clima-dias{margin-left:0;width:100%;justify-content:space-between;gap:.4rem}}" +
+    /* Canal de WhatsApp arriba, junto a Instagram */
+    ".canal-envoltura{text-align:center;flex:1 1 100%;width:100%}" +
+    ".canal-arriba{display:inline-flex;align-items:center;gap:.35rem;margin:.45rem auto 0;background:#25d366;color:#fff;text-decoration:none;" +
+      "border-radius:999px;padding:.5rem 1.1rem;font:800 .82rem 'Plus Jakarta Sans',system-ui,sans-serif}" +
+    ".canal-arriba:hover{background:#1da851}" +
+    ".canal-corto{display:none}" +
+    "@media (max-width:600px){.banda-instagram .canal-envoltura{flex:0 0 auto;width:auto}" +
+      ".canal-arriba{margin:0;font-size:.76rem;padding:.42rem .85rem}.canal-corto{display:inline}.canal-largo{display:none}}" +
     /* Hace X */
     ".hace{font-weight:700}" +
     /* Sumate */
@@ -296,7 +304,21 @@
     }).catch(function () { estado.textContent = "No se pudo cargar el buscador. Probá de nuevo en un rato."; });
   }
 
+  function iniciarCanalArriba() {
+    var ig = $(".banda-instagram .btn-instagram");
+    if (!CANAL_WHATSAPP || !ig || $(".canal-arriba")) return;
+    var env = document.createElement("div");
+    env.className = "canal-envoltura";
+    env.innerHTML = '<a class="canal-arriba" href="' + esc(CANAL_WHATSAPP) + '" target="_blank" rel="noopener">💬 ' +
+      '<span class="canal-largo">Seguí nuestro canal de WhatsApp</span><span class="canal-corto">Canal WhatsApp</span></a>';
+    ig.parentNode.appendChild(env);
+    var c = ig.parentNode;
+    if (getComputedStyle(c).display.indexOf("flex") !== -1) { c.style.flexWrap = "wrap"; c.style.justifyContent = "center"; }
+    env.firstChild.addEventListener("click", function () { evento("sumate_canal", { lugar: "arriba" }); });
+  }
+
   function iniciar() {
+    iniciarCanalArriba();
     iniciarClima();
     iniciarSumate();
     iniciarMasLeidas();
