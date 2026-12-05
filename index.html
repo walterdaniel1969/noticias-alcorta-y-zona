@@ -243,6 +243,37 @@
       @keyframes subir{ from{ opacity:0; transform:translateY(12px); } to{ opacity:1; transform:none; } }
       @media (max-width:760px){ .hero{ min-height:440px; } .hero .texto{ padding:5rem 1.25rem 1.4rem; } .hero .bajada{ font-size:.95rem; } }
 
+      /* ---------- Tapa: noticia principal + 4 al costado ---------- */
+      .tapa{ display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:1.8rem; margin-top:1.6rem; }
+      .tapa button{ background:none; border:0; padding:0; margin:0; width:100%; text-align:left; font:inherit; color:inherit; cursor:pointer; }
+      .tapa h2, .tapa h3{ font-family:"Playfair Display", Georgia, serif; font-weight:800; margin:0; color:var(--negro); }
+      .tapa .foto{ display:block; overflow:hidden; background:#e9e6df; }
+      .tapa .foto img{ display:block; width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+      .tapa button:hover .foto img{ transform:scale(1.03); }
+      .tapa button:hover h2, .tapa button:hover h3{ color:var(--rojo-oscuro); }
+      .tapa-prin{ display:block; }
+      .tapa-prin .foto{ aspect-ratio:16/10; border-radius:var(--radio); box-shadow:var(--sombra); }
+      .tapa-prin .texto{ display:grid; gap:.6rem; padding-top:1.1rem; }
+      .meta-tapa{ display:flex; align-items:center; gap:.7rem; flex-wrap:wrap; }
+      .fecha-tapa{ color:#6b6862; font-size:.8rem; }
+      .tapa-prin h2{ font-size:clamp(1.55rem, 1.1rem + 1.6vw, 2.3rem); line-height:1.13; }
+      .tapa-prin .bajada{ margin:0; color:#5b5b5e; font-size:1.03rem; line-height:1.55; }
+      .tapa-prin .leer{ font-weight:800; color:var(--rojo); font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; }
+      .tapa-lado{ display:flex; flex-direction:column; }
+      .tapa .tapa-sec{ display:grid; grid-template-columns:minmax(0,1fr) 118px; gap:.95rem; align-items:start; padding:1.05rem 0; border-top:1px solid var(--linea); }
+      .tapa .tapa-sec:first-child{ border-top:0; padding-top:0; }
+      .tapa-sec .texto{ display:grid; gap:.35rem; }
+      .tapa-sec .cat{ color:var(--rojo); font-weight:800; font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; }
+      .tapa-sec h3{ font-size:1.07rem; line-height:1.22; }
+      .tapa-sec .foto{ aspect-ratio:1; border-radius:8px; }
+      @media (max-width:860px){
+        .tapa{ grid-template-columns:1fr; gap:1.1rem; }
+        .tapa-prin .bajada{ font-size:.96rem; }
+        .tapa .tapa-sec{ grid-template-columns:minmax(0,1fr) 96px; }
+        .tapa .tapa-sec:first-child{ border-top:1px solid var(--linea); padding-top:1.05rem; }
+        .tapa-sec h3{ font-size:1.02rem; }
+      }
+
       .chip{
         display:inline-flex; align-items:center; gap:.35rem;
         background:var(--rojo); color:#fff;
@@ -613,8 +644,6 @@
         .nam-app-acceso{ padding:.42rem .2rem !important; }
         .nam-avisos-acceso{ padding:.42rem .85rem !important; }
         .nam-largo{ display:none; }
-        .hero{ min-height:380px; }
-        .hero .texto{ padding-top:3.5rem; }
       }
     </style>
   </head>
@@ -656,7 +685,7 @@
       <main>
         <div class="contenedor">
           <!-- Noticia principal -->
-          <div id="hero-slot"><!--estatico--><div class="hero-rotador" id="hero-rotador"><button class="hero rot activa" type="button" data-nota="venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones" aria-label="Leer la noticia principal: Venado Tuerto: la Cooperativa de Obras Sanitarias admitió ante el Concejo más de 500 facturas de agua con errores de medición"><span class="foto"><img src="img/notas/venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones.jpg" alt="Reunión entre concejales de Venado Tuerto y autoridades de la Cooperativa de Obras Sanitarias" /></span><span class="texto"><span class="meta-hero"><span class="chip">Región</span><span class="fecha-hero">Sábado 5 de diciembre de 2026</span></span><h2>Venado Tuerto: la Cooperativa de Obras Sanitarias admitió ante el Concejo más de 500 facturas de agua con errores de medición</h2><p class="bajada">La COS atribuyó el problema a errores humanos al cargar lecturas tras el cambio de sistema y se comprometió a anular, recalcular o devolver lo cobrado de más en un plazo de 90 días hábiles.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Venado Tuerto: imputaron a un productor, su esposa y una escribana por la compra de 447 hectáreas en Cafferata y Chañar Ladeado a una mujer mayor"><span class="foto"><img src="img/notas/venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor.jpg" alt="La fiscal Susana Pepino, a cargo de la investigación" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Policiales</span><span class="fecha-hero">Sábado 5 de diciembre de 2026</span></span><h2>Venado Tuerto: imputaron a un productor, su esposa y una escribana por la compra de 447 hectáreas en Cafferata y Chañar Ladeado a una mujer mayor</h2><p class="bajada">La Fiscalía sostiene que el precio pactado fue cerca del 9% del valor real de los tres campos y que la mujer, ya fallecida, no estaba en condiciones de firmar ese día. Los acusados niegan los hechos.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="rosario-linea-129-trece-colectivos-nuevos-gnc-movi" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Rosario: la línea 129 ya funciona con 13 colectivos nuevos a gas natural y se convierte en la tercera totalmente a GNC"><span class="foto"><img src="img/notas/rosario-linea-129-trece-colectivos-nuevos-gnc-movi.jpg" alt="Los nuevos colectivos a GNC de la línea 129 presentados en plaza El Triángulo de Rosario" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Región</span><span class="fecha-hero">Sábado 5 de diciembre de 2026</span></span><h2>Rosario: la línea 129 ya funciona con 13 colectivos nuevos a gas natural y se convierte en la tercera totalmente a GNC</h2><p class="bajada">Las unidades se presentaron en plaza El Triángulo. El municipio prevé sumar 93 colectivos a GNC y la próxima línea en pasarse será la 115.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Rosario: el invicto Erik Miloc pelea el viernes 11 por el título Fedelatin de la AMB ante el venezolano Samuel Avendaño"><span class="foto"><img src="img/notas/rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano.jpg" alt="El boxeador rosarino Erik Miloc" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Deportes</span><span class="fecha-hero">Sábado 5 de diciembre de 2026</span></span><h2>Rosario: el invicto Erik Miloc pelea el viernes 11 por el título Fedelatin de la AMB ante el venezolano Samuel Avendaño</h2><p class="bajada">La velada será en el Hotel Ros Tower, con cuatro peleas más de boxeadores rosarinos y santafesinos, y se verá por ESPN KnockOut y Disney+.</p><span class="leer">Leer la nota completa →</span></span></button><button class="hero rot" type="button" data-nota="rosario-milei-cierra-congreso-juventud-lla-parque-espana-catt-movilizacion-en-contra" aria-hidden="true" tabindex="-1" aria-label="Leer la noticia principal: Milei cierra este sábado en el Parque España de Rosario el congreso de la juventud libertaria, con una marcha en contra a la misma hora"><span class="foto"><img src="img/notas/rosario-milei-cierra-congreso-juventud-lla-parque-espana-catt-movilizacion-en-contra.jpg" alt="Javier y Karina Milei en una visita anterior a Rosario" loading="lazy" /></span><span class="texto"><span class="meta-hero"><span class="chip">Nación</span><span class="fecha-hero">Sábado 5 de diciembre de 2026</span></span><h2>Milei cierra este sábado en el Parque España de Rosario el congreso de la juventud libertaria, con una marcha en contra a la misma hora</h2><p class="bajada">El Presidente hablará cerca de las 20, después de Karina Milei. La CATT Rosario convocó a movilizarse desde las 16 en Tucumán y Mitre y declaró a los hermanos «personas no gratas».</p><span class="leer">Leer la nota completa →</span></span></button></div><!--/estatico--></div>
+          <div id="hero-slot"><!--estatico--><div class="tapa" id="tapa"><button class="tapa-prin" type="button" data-nota="venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones" aria-label="Leer la noticia principal: Venado Tuerto: la Cooperativa de Obras Sanitarias admitió ante el Concejo más de 500 facturas de agua con errores de medición"><span class="foto"><img src="img/notas/venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones.jpg" alt="Reunión entre concejales de Venado Tuerto y autoridades de la Cooperativa de Obras Sanitarias" fetchpriority="high" /></span><span class="texto"><span class="meta-tapa"><span class="chip">Región</span><span class="fecha-tapa">Sábado 5 de diciembre de 2026</span></span><h2>Venado Tuerto: la Cooperativa de Obras Sanitarias admitió ante el Concejo más de 500 facturas de agua con errores de medición</h2><p class="bajada">La COS atribuyó el problema a errores humanos al cargar lecturas tras el cambio de sistema y se comprometió a anular, recalcular o devolver lo cobrado de más en un plazo de 90 días hábiles.</p><span class="leer">Leer la nota completa →</span></span></button><div class="tapa-lado"><button class="tapa-sec" type="button" data-nota="venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor"><span class="texto"><span class="cat">Policiales</span><h3>Venado Tuerto: imputaron a un productor, su esposa y una escribana por la compra de 447 hectáreas en Cafferata y Chañar Ladeado a una mujer mayor</h3></span><span class="foto"><img src="img/notas/venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor.jpg" alt="La fiscal Susana Pepino, a cargo de la investigación" loading="lazy" /></span></button><button class="tapa-sec" type="button" data-nota="rosario-linea-129-trece-colectivos-nuevos-gnc-movi"><span class="texto"><span class="cat">Región</span><h3>Rosario: la línea 129 ya funciona con 13 colectivos nuevos a gas natural y se convierte en la tercera totalmente a GNC</h3></span><span class="foto"><img src="img/notas/rosario-linea-129-trece-colectivos-nuevos-gnc-movi.jpg" alt="Los nuevos colectivos a GNC de la línea 129 presentados en plaza El Triángulo de Rosario" loading="lazy" /></span></button><button class="tapa-sec" type="button" data-nota="rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano"><span class="texto"><span class="cat">Deportes</span><h3>Rosario: el invicto Erik Miloc pelea el viernes 11 por el título Fedelatin de la AMB ante el venezolano Samuel Avendaño</h3></span><span class="foto"><img src="img/notas/rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano.jpg" alt="El boxeador rosarino Erik Miloc" loading="lazy" /></span></button><button class="tapa-sec" type="button" data-nota="rosario-milei-cierra-congreso-juventud-lla-parque-espana-catt-movilizacion-en-contra"><span class="texto"><span class="cat">Nación</span><h3>Milei cierra este sábado en el Parque España de Rosario el congreso de la juventud libertaria, con una marcha en contra a la misma hora</h3></span><span class="foto"><img src="img/notas/rosario-milei-cierra-congreso-juventud-lla-parque-espana-catt-movilizacion-en-contra.jpg" alt="Javier y Karina Milei en una visita anterior a Rosario" loading="lazy" /></span></button></div></div><!--/estatico--></div>
         </div>
 
         <!-- ALCORTA — lo arma herramientas/secciones.py con las últimas notas del pueblo (no editar a mano) -->
@@ -1345,70 +1374,38 @@
       });
     })();
 
-    /* ---------- Noticia principal rotativa ----------
-       Rotan las notas marcadas destacada: true (si hay) y después las más nuevas de la portada,
-       hasta HERO_CANTIDAD. Cambia cada 7 s; se pausa con el mouse encima o con la pestaña oculta. */
+    /* ---------- Tapa: noticia principal + 4 al costado ----------
+       Primero las notas marcadas destacada: true (si hay) y después las más nuevas de la portada,
+       hasta HERO_CANTIDAD. La primera va grande; las demás, al costado (abajo en el celular). Sin movimiento. */
     const HERO_CANTIDAD = 5;
     function heroNotas() {
       return NOTICIAS.filter((x) => x.destacada).concat(NOTICIAS.filter((x) => !x.destacada)).slice(0, HERO_CANTIDAD);
     }
     function heroHTML(lista) {
       const e = (t) => String(t).replace(/"/g, "&quot;");
-      return '<div class="hero-rotador" id="hero-rotador">' +
-        lista.map((n, i) =>
-          '<button class="hero rot' + (i === 0 ? " activa" : "") + '" type="button" data-nota="' + n.id + '"' + (i ? ' aria-hidden="true" tabindex="-1"' : "") + ' aria-label="Leer la noticia principal: ' + e(n.titular) + '">' +
-            '<span class="foto"><img src="' + n.foto + '" alt="' + e(n.alt) + '"' + (i ? ' loading="lazy"' : "") + ' /></span>' +
-            '<span class="texto">' +
-              '<span class="meta-hero"><span class="chip">' + n.categoria + '</span><span class="fecha-hero">' + (n.fecha || FECHA_NOTA) + '</span></span>' +
-              "<h2>" + n.titular + "</h2>" +
-              '<p class="bajada">' + n.bajada + "</p>" +
-              '<span class="leer">Leer la nota completa →</span>' +
-            "</span>" +
-          "</button>"
-        ).join("") +
-        (lista.length > 1
-          ? '<button class="hero-flecha ant" type="button" aria-label="Noticia anterior">‹</button>' +
-            '<button class="hero-flecha sig" type="button" aria-label="Noticia siguiente">›</button>' +
-            '<div class="hero-puntos">' + lista.map((n, i) =>
-              '<button type="button" class="' + (i === 0 ? "activo" : "") + '" aria-label="Ver noticia ' + (i + 1) + " de " + lista.length + '"><span></span></button>').join("") + "</div>"
+      const [p, ...resto] = lista;
+      if (!p) return "";
+      return '<div class="tapa" id="tapa">' +
+        '<button class="tapa-prin" type="button" data-nota="' + p.id + '" aria-label="Leer la noticia principal: ' + e(p.titular) + '">' +
+          '<span class="foto"><img src="' + p.foto + '" alt="' + e(p.alt) + '" fetchpriority="high" /></span>' +
+          '<span class="texto">' +
+            '<span class="meta-tapa"><span class="chip">' + p.categoria + '</span><span class="fecha-tapa">' + (p.fecha || FECHA_NOTA) + '</span></span>' +
+            "<h2>" + p.titular + "</h2>" +
+            '<p class="bajada">' + p.bajada + "</p>" +
+            '<span class="leer">Leer la nota completa →</span>' +
+          "</span>" +
+        "</button>" +
+        (resto.length
+          ? '<div class="tapa-lado">' + resto.map((n) =>
+              '<button class="tapa-sec" type="button" data-nota="' + n.id + '">' +
+                '<span class="texto"><span class="cat">' + n.categoria + "</span><h3>" + n.titular + "</h3></span>" +
+                '<span class="foto"><img src="' + n.foto + '" alt="' + e(n.alt) + '" loading="lazy" /></span>' +
+              "</button>").join("") + "</div>"
           : "") +
         "</div>";
     }
     (function armarHero() {
-      const lista = heroNotas();
-      $("#hero-slot").innerHTML = heroHTML(lista);
-      if (lista.length < 2) return;
-      const rot = $("#hero-rotador");
-      const slides = rot.querySelectorAll(".hero");
-      const puntos = rot.querySelectorAll(".hero-puntos button");
-      let actual = 0;
-      function ir(k) {
-        k = (k + slides.length) % slides.length;
-        if (k === actual) return;
-        slides[actual].classList.remove("activa"); slides[actual].setAttribute("aria-hidden", "true"); slides[actual].tabIndex = -1;
-        puntos[actual].classList.remove("activo");
-        actual = k;
-        slides[k].classList.add("activa"); slides[k].removeAttribute("aria-hidden"); slides[k].removeAttribute("tabindex");
-        void puntos[k].offsetWidth;
-        puntos[k].classList.add("activo");
-      }
-      rot.addEventListener("animationend", (ev) => { if (ev.animationName === "avance") ir(actual + 1); });
-      puntos.forEach((p, i) => p.addEventListener("click", () => ir(i)));
-      rot.querySelector(".hero-flecha.ant").addEventListener("click", () => ir(actual - 1));
-      rot.querySelector(".hero-flecha.sig").addEventListener("click", () => ir(actual + 1));
-      const pausa = (v) => rot.classList.toggle("pausado", v);
-      rot.addEventListener("mouseenter", () => pausa(true));
-      rot.addEventListener("mouseleave", () => pausa(false));
-      rot.addEventListener("focusin", () => pausa(true));
-      rot.addEventListener("focusout", () => pausa(false));
-      document.addEventListener("visibilitychange", () => pausa(document.hidden));
-      let x0 = null;
-      rot.addEventListener("touchstart", (ev) => { x0 = ev.touches[0].clientX; }, { passive: true });
-      rot.addEventListener("touchend", (ev) => {
-        if (x0 === null) return;
-        const dx = ev.changedTouches[0].clientX - x0; x0 = null;
-        if (Math.abs(dx) > 50) ir(actual + (dx < 0 ? 1 : -1));
-      }, { passive: true });
+      $("#hero-slot").innerHTML = heroHTML(heroNotas());
     })();
 
     /* ---------- Bloque Alcorta sin repetir la principal ---------- */

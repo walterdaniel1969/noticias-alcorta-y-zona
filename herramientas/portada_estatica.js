@@ -33,22 +33,28 @@ const notaCinta = NOTICIAS.find((n) => n.ultimoMomento) || NOTICIAS[0];
 const tramo = '<span class="titular-cinta">' + notaCinta.titular + '</span><span class="sep" aria-hidden="true">●</span>';
 const cinta = tramo + tramo;
 
-/* Noticia principal rotativa: misma selección y marcado que heroNotas/heroHTML de index.html. */
+/* Tapa (noticia principal + 4 al costado): misma selección y marcado que heroNotas/heroHTML de index.html. */
 const HERO_CANTIDAD = 5;
 const heroLista = NOTICIAS.filter((x) => x.destacada).concat(NOTICIAS.filter((x) => !x.destacada)).slice(0, HERO_CANTIDAD);
 const esc = (t) => String(t).replace(/"/g, "&quot;");
-const hero = '<div class="hero-rotador" id="hero-rotador">' +
-  heroLista.map((n, i) =>
-    '<button class="hero rot' + (i === 0 ? " activa" : "") + '" type="button" data-nota="' + n.id + '"' + (i ? ' aria-hidden="true" tabindex="-1"' : "") + ' aria-label="Leer la noticia principal: ' + esc(n.titular) + '">' +
-      '<span class="foto"><img src="' + n.foto + '" alt="' + esc(n.alt) + '"' + (i ? ' loading="lazy"' : "") + ' /></span>' +
-      '<span class="texto">' +
-        '<span class="meta-hero"><span class="chip">' + n.categoria + '</span><span class="fecha-hero">' + (n.fecha || FECHA_NOTA) + "</span></span>" +
-        "<h2>" + n.titular + "</h2>" +
-        '<p class="bajada">' + n.bajada + "</p>" +
-        '<span class="leer">Leer la nota completa →</span>' +
-      "</span>" +
-    "</button>"
-  ).join("") +
+const [tapaP, ...tapaResto] = heroLista;
+const hero = '<div class="tapa" id="tapa">' +
+  '<button class="tapa-prin" type="button" data-nota="' + tapaP.id + '" aria-label="Leer la noticia principal: ' + esc(tapaP.titular) + '">' +
+    '<span class="foto"><img src="' + tapaP.foto + '" alt="' + esc(tapaP.alt) + '" fetchpriority="high" /></span>' +
+    '<span class="texto">' +
+      '<span class="meta-tapa"><span class="chip">' + tapaP.categoria + '</span><span class="fecha-tapa">' + (tapaP.fecha || FECHA_NOTA) + "</span></span>" +
+      "<h2>" + tapaP.titular + "</h2>" +
+      '<p class="bajada">' + tapaP.bajada + "</p>" +
+      '<span class="leer">Leer la nota completa →</span>' +
+    "</span>" +
+  "</button>" +
+  (tapaResto.length
+    ? '<div class="tapa-lado">' + tapaResto.map((n) =>
+        '<button class="tapa-sec" type="button" data-nota="' + n.id + '">' +
+          '<span class="texto"><span class="cat">' + n.categoria + "</span><h3>" + n.titular + "</h3></span>" +
+          '<span class="foto"><img src="' + n.foto + '" alt="' + esc(n.alt) + '" loading="lazy" /></span>' +
+        "</button>").join("") + "</div>"
+    : "") +
   "</div>";
 
 const rapidas = LECTURA_RAPIDA.map((r) =>

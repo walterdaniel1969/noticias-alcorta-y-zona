@@ -108,8 +108,8 @@ feed RSS (`feed.xml`) y el mapa de noticias para Google News (`sitemap-noticias.
 últimos 2 días) con `herramientas/feeds.py`. "Fotos en el portal" además hace una copia WebP más
 liviana de cada foto y la muestra en la nota con `<picture>`, ancho y alto (el JPG queda para las
 vistas previas, placas y Metricool). No hay que hacer nada a mano.
-La **noticia principal** de la portada es rotativa: muestra las 5 notas más nuevas, cambiando cada 7 s
-(si alguna tiene `destacada: true`, entra primera). No hace falta marcar ninguna como destacada.
+La **tapa** de la portada muestra las 5 notas más nuevas, quietas: la primera grande y las otras 4 al
+costado (abajo en el celular). Si alguna tiene `destacada: true`, entra primera. No hace falta marcar ninguna.
 Las notas de categoría **Alcorta** (y las `ultimoMomento: true`) llevan aviso al celular de los
 suscriptos: lo mandás vos en el paso 7 bis (sección 7). Usá la categoría Alcorta solo para notas de
 Alcorta de verdad.

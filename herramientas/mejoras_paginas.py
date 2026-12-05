@@ -78,8 +78,6 @@ AJUSTES_CSS = """<style id="ajustes-portal">
         .nam-app-acceso{ padding:.42rem .2rem !important; }
         .nam-avisos-acceso{ padding:.42rem .85rem !important; }
         .nam-largo{ display:none; }
-        .hero{ min-height:380px; }
-        .hero .texto{ padding-top:3.5rem; }
       }
     </style>"""
 
