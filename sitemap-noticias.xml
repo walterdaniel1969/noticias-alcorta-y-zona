@@ -376,12 +376,4 @@
       <news:title>Santa Fe: la PDI hizo cinco allanamientos por abuso de armas y secuestró un rifle con mira infrarroja y una pistola 9 milímetros</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T08:55:19-03:00</news:publication_date>
-      <news:title>Comodoro Rivadavia: una explosión desató un incendio descontrolado en una planta química, con llamas de más de 30 metros</news:title>
-    </news:news>
-  </url>
 </urlset>
