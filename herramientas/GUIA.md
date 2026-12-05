@@ -276,3 +276,5 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
 - `mas-leidas.json` lo arma GitHub Actions ("Lo más leído") cada 2 horas con Google Analytics; necesita los
   secrets `GA4_PROPIEDAD` y `GA4_CREDENCIALES` (ver `herramientas/mas_leidas.py`). Sin ellos, el bloque no aparece.
 - El botón del canal de WhatsApp aparece cuando se pega el link del canal en `CANAL_WHATSAPP` (arriba de `portal.js`).
+- `/para-el-canal` (privada: no está en el menú ni en Google) muestra las notas de las últimas 48 h listas para
+  copiar y pegar en el canal de WhatsApp (las de Alcorta primero). La arma `secciones.py`; el contenido lo pone `portal.js`.

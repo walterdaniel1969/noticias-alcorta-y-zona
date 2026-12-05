@@ -265,6 +265,9 @@ def main():
     pagina(plantilla, "/buscar", "Buscar noticias",
            "Buscá entre todas las notas de Noticias Alcorta y Zona.",
            '<div id="buscador"><p>Cargando el buscador…</p></div>', indexar=False)
+    pagina(plantilla, "/para-el-canal", "Para el canal de WhatsApp",
+           "Notas del día listas para copiar al canal de WhatsApp.",
+           '<div id="para-canal"><p>Cargando…</p></div>', indexar=False)
     datos_lectores(notas)
     portada_alcorta(notas)
     import versiones  # números de versión de scripts y estilos (después de escribir todas las páginas)

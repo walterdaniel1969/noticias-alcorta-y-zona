@@ -78,6 +78,18 @@
     ".mas-leidas .cat{display:block;color:#c8102e;font-weight:800;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.2rem}" +
     ".mas-leidas h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1rem;line-height:1.25;margin:0}" +
     ".mas-leidas a:hover h3{color:#9a0b23}" +
+    /* Para el canal */
+    ".pc-ayuda{color:#5b5b5e;font-size:.93rem;line-height:1.5;margin:.2rem 0 1rem}" +
+    ".pc-abrir{display:inline-flex;align-items:center;gap:.4rem;background:#25d366;color:#fff;text-decoration:none;border-radius:999px;padding:.6rem 1.1rem;font:800 .9rem 'Plus Jakarta Sans',system-ui,sans-serif;margin-bottom:1.2rem}" +
+    ".pc-dia{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1.2rem;margin:1.6rem 0 .6rem;color:#131313}" +
+    ".pc-nota{background:#fff;border:1px solid #e4e1da;border-radius:10px;padding:.9rem 1rem;margin:0 0 .7rem}" +
+    ".pc-nota.enviada{opacity:.55}" +
+    ".pc-texto{white-space:pre-wrap;font-size:.92rem;line-height:1.45;color:#1e1e20;margin:0 0 .7rem;word-break:break-word}" +
+    ".pc-acciones{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}" +
+    ".pc-copiar{border:0;border-radius:999px;background:#c8102e;color:#fff;font:800 .9rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:.6rem 1.2rem;cursor:pointer}" +
+    ".pc-copiar.ok{background:#1c7a45}" +
+    ".pc-estado{color:#1c7a45;font-weight:700;font-size:.82rem}" +
+    ".pc-marca{display:inline-block;font:800 .62rem 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#c8102e;border-radius:3px;padding:.22rem .45rem;margin-bottom:.5rem}" +
     /* Buscador */
     ".buscador form{display:flex;gap:.5rem;margin:1rem 0 .6rem}" +
     ".buscador input{flex:1;min-width:0;font:500 1.05rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:.8rem 1rem;border:1.5px solid #cfcbc2;border-radius:999px;background:#fff;color:#1e1e20}" +
@@ -317,7 +329,68 @@
     env.firstChild.addEventListener("click", function () { evento("sumate_canal", { lugar: "arriba" }); });
   }
 
+  /* ---------------- Para el canal (/para-el-canal, página privada) ---------------- */
+  function copiarTexto(txt) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(txt);
+    return new Promise(function (ok, mal) {
+      var ta = document.createElement("textarea");
+      ta.value = txt; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, txt.length);
+      var r = false; try { r = document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta); r ? ok() : mal();
+    });
+  }
+  function iniciarParaCanal() {
+    var caja = document.getElementById("para-canal");
+    if (!caja) return;
+    var enviadas = leerGuardado("portal-canal-enviadas") || {};
+    caja.innerHTML = '<p class="pc-ayuda">Tocá <b>Copiar</b>, abrí el canal, pegá y enviá. WhatsApp arma solo la vista previa con la foto. ' +
+      "Las que ya copiaste quedan más claras.</p>" +
+      (CANAL_WHATSAPP ? '<a class="pc-abrir" href="' + esc(CANAL_WHATSAPP) + '" target="_blank" rel="noopener">💬 Abrir el canal</a>' : "") +
+      '<div class="pc-lista"><p class="pc-ayuda">Cargando notas…</p></div>';
+    var listaEl = $(".pc-lista", caja);
+    traer("/buscar.json").then(function (d) {
+      var limite = Date.now() - 48 * 3600 * 1000;
+      var notas = d.filter(function (n) { var t = Date.parse(n.f); return !isNaN(t) && t >= limite; });
+      if (!notas.length) notas = d.slice(0, 10);
+      var hoy = new Date().toDateString();
+      var grupos = [["Hoy", []], ["Ayer y antes", []]];
+      notas.forEach(function (n) { (new Date(Date.parse(n.f)).toDateString() === hoy ? grupos[0][1] : grupos[1][1]).push(n); });
+      grupos.forEach(function (g) {
+        g[1].sort(function (a, b) { return (b.c === "Alcorta") - (a.c === "Alcorta"); });
+      });
+      listaEl.innerHTML = grupos.filter(function (g) { return g[1].length; }).map(function (g) {
+        return '<h2 class="pc-dia">' + g[0] + "</h2>" + g[1].map(function (n) {
+          var alc = n.c === "Alcorta";
+          var txt = (alc ? "📍 " : "📰 ") + "*" + n.t + "*\n" + n.b + "\n👉 https://" + SITIO + "/notas/" + n.i +
+            "?utm_source=whatsapp&utm_medium=canal";
+          return '<div class="pc-nota' + (enviadas[n.i] ? " enviada" : "") + '" data-id="' + esc(n.i) + '">' +
+            (alc ? '<span class="pc-marca">Alcorta · mandala primero</span>' : "") +
+            '<p class="pc-texto">' + esc(txt) + "</p>" +
+            '<div class="pc-acciones"><button class="pc-copiar" type="button">Copiar</button>' +
+            '<span class="pc-estado">' + (enviadas[n.i] ? "Ya la copiaste" : "") + "</span></div></div>";
+        }).join("");
+      }).join("");
+      $$(".pc-copiar", listaEl).forEach(function (b) {
+        b.addEventListener("click", function () {
+          var nota = b.closest(".pc-nota"), id = nota.getAttribute("data-id");
+          copiarTexto($(".pc-texto", nota).textContent).then(function () {
+            b.textContent = "✓ Copiado"; b.classList.add("ok");
+            setTimeout(function () { b.textContent = "Copiar"; b.classList.remove("ok"); }, 2500);
+            nota.classList.add("enviada"); $(".pc-estado", nota).textContent = "Ya la copiaste";
+            enviadas[id] = Date.now();
+            var corte = Date.now() - 7 * 86400000;
+            Object.keys(enviadas).forEach(function (k) { if (enviadas[k] < corte) delete enviadas[k]; });
+            guardar("portal-canal-enviadas", enviadas);
+            evento("canal_copiar");
+          }).catch(function () { b.textContent = "No se pudo copiar"; });
+        });
+      });
+    }).catch(function () { listaEl.innerHTML = '<p class="pc-ayuda">No se pudieron cargar las notas. Probá de nuevo en un rato.</p>'; });
+  }
+
   function iniciar() {
+    iniciarParaCanal();
     iniciarCanalArriba();
     iniciarClima();
     iniciarSumate();
