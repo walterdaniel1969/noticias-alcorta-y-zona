@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T16:38:42-03:00</news:publication_date>
+      <news:title>Alcorta: cómo funcionan la recolección de residuos, el reciclado y los regadores durante el fin de semana largo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-incendio-explosion-vivienda-barrio-centenario-hombre-hospitalizado</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -374,54 +382,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-03T18:37:53-03:00</news:publication_date>
       <news:title>Noruega: por primera vez en 125 años, el presidente del comité que entrega el Nobel de la Paz no seguirá en su cargo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/canal-san-urbano-limpieza-alcorta-bombal-firmat-120-mil-hectareas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T11:37:18-03:00</news:publication_date>
-      <news:title>Canal San Urbano: la Provincia limpia el canal que lleva el agua de Alcorta, Bombal, Firmat y otras localidades del sur</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villa-canas-rescataron-mujer-atrapada-debajo-chimango-campo-piacentini</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T11:37:18-03:00</news:publication_date>
-      <news:title>Villa Cañás: rescataron a una mujer mayor que quedó atrapada debajo de un chimango en un campo de la zona rural</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-sede-mesa-provincial-gas-petroleo-mineria-11-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T11:37:18-03:00</news:publication_date>
-      <news:title>Firmat: la ciudad será sede el 11 de diciembre de la Mesa Provincial de Gas, Petróleo y Minería para pymes de la región</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-copa-airlines-10-anos-vuelos-90-por-ciento-ocupacion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T11:37:18-03:00</news:publication_date>
-      <news:title>Rosario: Copa Airlines cumplió diez años de vuelos desde el aeropuerto, con más del 90 por ciento de ocupación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-simulacro-traslado-organos-heca-aeropuerto-14-minutos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T11:37:18-03:00</news:publication_date>
-      <news:title>Rosario: un simulacro de traslado de órganos unió el HECA con el aeropuerto en 14 minutos por un corredor priorizado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-pdi-cinco-allanamientos-cuatro-aprehendidos-rifle-mira-infrarroja</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T11:37:18-03:00</news:publication_date>
-      <news:title>Santa Fe: la PDI hizo cinco allanamientos por abuso de armas y secuestró un rifle con mira infrarroja y una pistola 9 milímetros</news:title>
     </news:news>
   </url>
 </urlset>
