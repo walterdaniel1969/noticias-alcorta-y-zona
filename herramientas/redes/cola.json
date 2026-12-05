@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin",
+    "categoria": "Alcorta",
+    "fecha": "Sábado 5 de diciembre de 2026",
+    "titular": "Alcorta: el martes 8 a las 21 se enciende el tradicional arbolito de Navidad en la plazoleta Albert Sabin",
+    "bajada": "El Municipio invita a los vecinos a compartir en familia el encendido, que da comienzo a las fiestas de fin de año en el pueblo.",
+    "foto": "img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg"
+  },
+  {
+    "id": "alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores",
+    "categoria": "Alcorta",
+    "fecha": "Sábado 5 de diciembre de 2026",
+    "titular": "Alcorta: cómo funcionan la recolección de residuos, el reciclado y los regadores durante el fin de semana largo",
+    "bajada": "La basura se levanta normal y los regadores trabajan como siempre, pero no habrá recolección de reciclables.",
+    "foto": "img/notas/alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores.jpg"
+  }
+]

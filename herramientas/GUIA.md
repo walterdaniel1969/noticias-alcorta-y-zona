@@ -200,6 +200,9 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    las que ya estén programadas ese día (son las publicaciones con "noticiasalcortayzona.com" en el texto;
    cada placa cuenta una vez aunque tenga su publicación de Instagram y la de Facebook). Si el día ya tiene 4, programá en el día siguiente (hasta 4 también); si los próximos
    2 días están completos, no programes y dejalo anotado en el registro.
+   **Este límite es solo para Instagram y Facebook.** Si una placa no entra ahí, programala igual **solo
+   en TikTok** (un horario libre de hoy o mañana, entre las 08:00 y las 23:30), con un máximo de **4
+   publicaciones por día en TikTok**, contando las que ya haya. Así TikTok tiene contenido todos los días.
 
 ### 7 bis. Avisos al celular ("Último momento", OneSignal)
 
