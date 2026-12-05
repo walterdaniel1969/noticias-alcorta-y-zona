@@ -1,0 +1,44 @@
+name: Lo más leído
+
+# Cada 2 horas pide a Google Analytics las notas más vistas y actualiza mas-leidas.json
+# (herramientas/mas_leidas.py). Necesita los secrets GA4_PROPIEDAD y GA4_CREDENCIALES;
+# si no están, no hace nada. Solo commitea si cambió la lista.
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mas-leidas
+  cancel-in-progress: false
+
+jobs:
+  mas-leidas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar google-auth
+        run: pip install -q google-auth requests
+      - name: Actualizar lo más leído
+        env:
+          GA4_PROPIEDAD: ${{ secrets.GA4_PROPIEDAD }}
+          GA4_CREDENCIALES: ${{ secrets.GA4_CREDENCIALES }}
+        run: python3 herramientas/mas_leidas.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "mas-leidas-bot"
+          git config user.email "mas-leidas-bot@users.noreply.github.com"
+          [ -f mas-leidas.json ] || { echo "Sin datos"; exit 0; }
+          git add mas-leidas.json
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "Lo más leído actualizado"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

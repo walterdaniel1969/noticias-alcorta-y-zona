@@ -208,6 +208,24 @@ def portada_alcorta(notas):
             f.write(nuevo)
 
 
+def datos_lectores(notas):
+    """Escribe /buscar.json (todas las notas, para el buscador) y /horas.json (hora de publicación de las
+    notas de los últimos 3 días, para el "Hace 2 h"). Los lee portal.js."""
+    import json
+    lista = []
+    for n in notas:
+        f = n["fecha"]
+        lista.append({"i": n["id"], "t": n["titulo"], "b": n["bajada"], "c": n["categoria"],
+                      "d": f"{f.day} {MESES_CORTOS[f.month - 1]} {f.year}" if f else "",
+                      "f": f.isoformat() if f else "", "img": src(n["foto"])})
+    limite = dt.datetime.now(feeds.AR) - dt.timedelta(days=3)
+    horas = {n["id"]: n["fecha"].isoformat() for n in notas
+             if n["fecha"] and "T" in (n.get("publicado") or "") and n["fecha"] >= limite}
+    for nombre, datos in (("buscar.json", lista), ("horas.json", horas)):
+        with open(os.path.join(RAIZ, nombre), "w", encoding="utf-8") as f:
+            json.dump(datos, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     with open(PLANTILLA, encoding="utf-8") as f:
         plantilla = f.read()
@@ -244,6 +262,10 @@ def main():
            "La página que buscás no existe o cambió de dirección.",
            '<p class="bajada">La página que buscás no existe o cambió de dirección. Estas son las últimas noticias:</p>'
            + grilla(notas[:6]) + nav(), indexar=False)
+    pagina(plantilla, "/buscar", "Buscar noticias",
+           "Buscá entre todas las notas de Noticias Alcorta y Zona.",
+           '<div id="buscador"><p>Cargando el buscador…</p></div>', indexar=False)
+    datos_lectores(notas)
     portada_alcorta(notas)
     import versiones  # números de versión de scripts y estilos (después de escribir todas las páginas)
     versiones.main()

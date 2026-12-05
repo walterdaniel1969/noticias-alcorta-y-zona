@@ -1,0 +1,308 @@
+/* portal.js — extras de lectura de Noticias Alcorta y Zona (lo cargan todas las páginas).
+
+   - El tiempo en Alcorta (portada, arriba de la farmacia de turno). Datos de Open-Meteo, sin clave.
+   - "Hace 2 h": a las notas publicadas hace menos de un día se les muestra cuánto hace (lee /horas.json).
+   - Buscador: la página /buscar busca en todas las notas (lee /buscar.json).
+   - Lo más leído: las 5 notas más vistas (lee /mas-leidas.json, que arma GitHub Actions con
+     Google Analytics). Si el archivo no existe o tiene menos de 3 notas, el bloque no aparece.
+   - Bloque "Sumate" al final de las notas y de la portada: mandanos tu noticia por WhatsApp,
+     canal de WhatsApp (si está cargado abajo) y "Agregar a favoritos" de Google.
+
+   Para activar el botón del canal de WhatsApp: pegá el link del canal en CANAL_WHATSAPP. */
+(function () {
+  var CANAL_WHATSAPP = "";            // ej.: "https://whatsapp.com/channel/0029Va..."; vacío = no se muestra
+  var WHATSAPP = "5493465533243";     // número que recibe las noticias de los vecinos
+  var SITIO = "noticiasalcortayzona.com";
+  var LAT = -33.534, LON = -61.124;   // Alcorta, Santa Fe
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function leerGuardado(k) { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } }
+  function guardar(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function traer(url) {
+    return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function evento(n, d) { try { if (typeof window.gtag === "function") window.gtag("event", n, d || {}); } catch (e) {} }
+  var esPortada = !!document.getElementById("hero-slot");
+  var idNota = (location.pathname.match(/^\/notas\/([^\/?#.]+)/) || [])[1] || "";
+
+  var css =
+    /* El tiempo */
+    ".banda-clima{background:#e9f1fa;border-bottom:1px solid #e4e1da;margin-top:2.2rem;padding:1.3rem 0}" +
+    ".banda-clima+.banda-farmacia{margin-top:0}" +
+    ".clima{background:#fff;border:1px solid #e4e1da;border-left:5px solid #1d5fa8;border-radius:6px;padding:1rem 1.2rem;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem}" +
+    ".clima-etiqueta{display:flex;align-items:center;gap:.5rem;font-weight:800;color:#1d5fa8;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}" +
+    ".clima-icono{display:inline-flex;align-items:center;justify-content:center;width:1.7rem;height:1.7rem;border-radius:50%;background:#1d5fa8;color:#fff;font-size:.95rem}" +
+    ".clima-ahora{display:flex;align-items:center;gap:.7rem}" +
+    ".clima-emoji{font-size:2.3rem;line-height:1}" +
+    ".clima-temp{font-size:2.2rem;font-weight:900;color:#20242a;line-height:1}" +
+    ".clima-desc{display:flex;flex-direction:column;line-height:1.3}" +
+    ".clima-desc b{font-size:1rem;color:#20242a}" +
+    ".clima-desc span{color:#5b5b5e;font-size:.84rem}" +
+    ".clima-dias{display:flex;gap:1.3rem;margin-left:auto}" +
+    ".clima-dia{display:flex;flex-direction:column;align-items:center;gap:.1rem;font-size:.82rem;color:#5b5b5e;min-width:3.4rem}" +
+    ".clima-dia b{color:#20242a;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}" +
+    ".clima-dia .e{font-size:1.35rem;line-height:1.2}" +
+    ".clima-dia .t{color:#20242a;font-weight:700}" +
+    ".clima-dia .ll{color:#1d5fa8;font-size:.75rem}" +
+    "@media (max-width:600px){.clima-dias{margin-left:0;width:100%;justify-content:space-between;gap:.4rem}}" +
+    /* Hace X */
+    ".hace{font-weight:700}" +
+    /* Sumate */
+    ".sumate{margin:2.2rem 0 0;background:#fff;border:1px solid #e4e1da;border-radius:10px;padding:1.2rem 1.3rem}" +
+    ".sumate h2{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1.3rem;margin:0 0 .3rem;color:#131313}" +
+    ".sumate p{margin:0 0 .9rem;color:#5b5b5e;font-size:.93rem;line-height:1.5}" +
+    ".sumate-botones{display:flex;flex-wrap:wrap;gap:.6rem}" +
+    ".sumate-botones a{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font:700 .88rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:.65rem 1.05rem;border-radius:999px;border:1.5px solid #d9d5cc;color:#1e1e20;background:#fff}" +
+    ".sumate-botones a:hover{border-color:#1e1e20}" +
+    ".sumate-botones a.ws{background:#25d366;border-color:#25d366;color:#fff}" +
+    ".sumate-botones a.ws:hover{background:#1da851;border-color:#1da851}" +
+    "@media (max-width:560px){.sumate-botones a{width:100%;justify-content:center}}" +
+    /* Lo más leído */
+    ".mas-leidas{margin:2.2rem 0 0}" +
+    ".mas-leidas h2{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1.45rem;margin:0 0 .9rem;color:#131313;display:flex;align-items:center;gap:.6rem}" +
+    ".mas-leidas h2::before{content:'';width:8px;height:24px;background:#c8102e}" +
+    ".mas-leidas ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.2rem 1.6rem;counter-reset:n}" +
+    ".mas-leidas li{counter-increment:n;border-top:1px solid #e4e1da}" +
+    ".mas-leidas a{display:grid;grid-template-columns:2.2rem 1fr;gap:.3rem;padding:.85rem 0;text-decoration:none;color:#131313}" +
+    ".mas-leidas a::before{content:counter(n);font:800 1.7rem 'Playfair Display',Georgia,serif;color:#c8102e;line-height:1}" +
+    ".mas-leidas .cat{display:block;color:#c8102e;font-weight:800;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.2rem}" +
+    ".mas-leidas h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1rem;line-height:1.25;margin:0}" +
+    ".mas-leidas a:hover h3{color:#9a0b23}" +
+    /* Buscador */
+    ".buscador form{display:flex;gap:.5rem;margin:1rem 0 .6rem}" +
+    ".buscador input{flex:1;min-width:0;font:500 1.05rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:.8rem 1rem;border:1.5px solid #cfcbc2;border-radius:999px;background:#fff;color:#1e1e20}" +
+    ".buscador input:focus{outline:none;border-color:#c8102e;box-shadow:0 0 0 3px rgba(200,16,46,.15)}" +
+    ".buscador button{font:800 .92rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:.8rem 1.2rem;border:0;border-radius:999px;background:#c8102e;color:#fff;cursor:pointer}" +
+    ".buscador-estado{color:#5b5b5e;font-size:.9rem;margin:0 0 1rem}" +
+    ".buscador-lista{display:grid;gap:0}" +
+    ".buscador-item{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:1rem;padding:1rem 0;border-top:1px solid #e4e1da;text-decoration:none;color:#131313}" +
+    ".buscador-item .cat{color:#c8102e;font-weight:800;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}" +
+    ".buscador-item .f{color:#6b6862;font-size:.78rem;margin-left:.5rem}" +
+    ".buscador-item h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1.08rem;line-height:1.25;margin:.25rem 0}" +
+    ".buscador-item p{margin:0;color:#5b5b5e;font-size:.88rem;line-height:1.45}" +
+    ".buscador-item img{width:110px;height:82px;object-fit:cover;border-radius:6px;background:#e9e6df}" +
+    ".buscador-item:hover h3{color:#9a0b23}" +
+    "@media (max-width:560px){.buscador-item{grid-template-columns:minmax(0,1fr) 84px}.buscador-item img{width:84px;height:84px}.buscador-item p{display:none}}";
+  var st = document.createElement("style");
+  st.textContent = css;
+  document.head.appendChild(st);
+
+  /* ---------------- El tiempo en Alcorta (portada) ---------------- */
+  var CLIMA = {
+    0: ["☀️", "Despejado"], 1: ["🌤️", "Mayormente despejado"], 2: ["⛅", "Parcialmente nublado"], 3: ["☁️", "Nublado"],
+    45: ["🌫️", "Niebla"], 48: ["🌫️", "Niebla"], 51: ["🌦️", "Llovizna débil"], 53: ["🌦️", "Llovizna"], 55: ["🌦️", "Llovizna intensa"],
+    56: ["🌧️", "Llovizna helada"], 57: ["🌧️", "Llovizna helada"], 61: ["🌧️", "Lluvia débil"], 63: ["🌧️", "Lluvia"], 65: ["🌧️", "Lluvia fuerte"],
+    66: ["🌧️", "Lluvia helada"], 67: ["🌧️", "Lluvia helada"], 71: ["🌨️", "Nevada débil"], 73: ["🌨️", "Nevada"], 75: ["🌨️", "Nevada fuerte"],
+    77: ["🌨️", "Nieve"], 80: ["🌦️", "Chaparrones"], 81: ["🌦️", "Chaparrones"], 82: ["⛈️", "Chaparrones fuertes"], 85: ["🌨️", "Nieve"],
+    86: ["🌨️", "Nieve"], 95: ["⛈️", "Tormenta"], 96: ["⛈️", "Tormenta con granizo"], 99: ["⛈️", "Tormenta con granizo"]
+  };
+  var DIAS = ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"];
+  function climaDe(c, dia) {
+    var x = CLIMA[c] || ["🌡️", ""];
+    if (dia === 0 && (c === 0 || c === 1)) return ["🌙", c === 0 ? "Despejado" : "Mayormente despejado"];
+    return x;
+  }
+  function pintarClima(d) {
+    var banda = $(".banda-clima");
+    if (!banda || !d || !d.current || !d.daily) { if (banda) banda.remove(); return; }
+    var a = d.current, c = climaDe(a.weather_code, a.is_day);
+    var dias = "";
+    for (var i = 1; i < Math.min(4, d.daily.time.length); i++) {
+      var f = new Date(d.daily.time[i] + "T12:00:00");
+      var cd = climaDe(d.daily.weather_code[i], 1);
+      var ll = d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[i] : null;
+      dias += '<div class="clima-dia" title="' + esc(cd[1]) + '"><b>' + DIAS[f.getDay()] + '</b><span class="e" aria-hidden="true">' + cd[0] + "</span>" +
+        '<span class="t">' + Math.round(d.daily.temperature_2m_max[i]) + "° / " + Math.round(d.daily.temperature_2m_min[i]) + "°</span>" +
+        (ll != null ? '<span class="ll">💧 ' + ll + "%</span>" : "") + "</div>";
+    }
+    $(".clima", banda).innerHTML =
+      '<div class="clima-etiqueta"><span class="clima-icono" aria-hidden="true">🌡</span> El tiempo en Alcorta</div>' +
+      '<div class="clima-ahora"><span class="clima-emoji" aria-hidden="true">' + c[0] + '</span><span class="clima-temp">' + Math.round(a.temperature_2m) + "°</span>" +
+      '<span class="clima-desc"><b>' + esc(c[1]) + "</b><span>Máx. " + Math.round(d.daily.temperature_2m_max[0]) + "° · Mín. " + Math.round(d.daily.temperature_2m_min[0]) +
+      "° · Humedad " + Math.round(a.relative_humidity_2m) + "% · Viento " + Math.round(a.wind_speed_10m) + " km/h</span></span></div>" +
+      '<div class="clima-dias">' + dias + "</div>";
+    banda.hidden = false;
+  }
+  function iniciarClima() {
+    var farmacia = $(".banda-farmacia");
+    if (!esPortada || !farmacia || $(".banda-clima")) return;
+    var banda = document.createElement("div");
+    banda.className = "banda-clima";
+    banda.hidden = true;
+    banda.innerHTML = '<div class="contenedor"><section class="clima" aria-label="El tiempo en Alcorta"></section></div>';
+    farmacia.parentNode.insertBefore(banda, farmacia);
+    var g = leerGuardado("portal-clima");
+    if (g && Date.now() - g.t < 30 * 60 * 1000) { pintarClima(g.d); return; }
+    traer("https://api.open-meteo.com/v1/forecast?latitude=" + LAT + "&longitude=" + LON +
+      "&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code,is_day" +
+      "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+      "&timezone=America%2FArgentina%2FBuenos_Aires&forecast_days=4")
+      .then(function (d) { guardar("portal-clima", { t: Date.now(), d: d }); pintarClima(d); })
+      .catch(function () { if (g) pintarClima(g.d); else banda.remove(); });
+  }
+
+  /* ---------------- "Hace 2 h" ---------------- */
+  var HORAS = null;
+  function hace(iso) {
+    if (!iso || iso.length < 11) return "";
+    var t = Date.parse(iso);
+    if (isNaN(t)) return "";
+    var min = Math.floor((Date.now() - t) / 60000);
+    if (min < 0 || min >= 24 * 60) return "";
+    if (min < 1) return "Recién";
+    if (min < 60) return "Hace " + min + " min";
+    return "Hace " + Math.floor(min / 60) + " h";
+  }
+  function ponerHace(el, iso, agregar) {
+    var txt = hace(iso);
+    if (!el.hasAttribute("data-fecha")) el.setAttribute("data-fecha", el.textContent);
+    var orig = el.getAttribute("data-fecha");
+    var nuevo = txt ? (agregar ? orig + ' · <span class="hace">' + txt + "</span>" : '<span class="hace">' + txt + "</span>") : esc(orig);
+    if (el.innerHTML !== nuevo) { el.innerHTML = nuevo; if (txt && !agregar) el.title = orig; }
+  }
+  function marcarHoras() {
+    if (!HORAS) return;
+    $$("[data-nota]").forEach(function (b) {
+      var iso = HORAS[b.getAttribute("data-nota")];
+      if (!iso) return;
+      var f = $(".fecha-tapa", b) || $(".meta span:last-child", b);
+      if (f) ponerHace(f, iso, false);
+      var c = b.classList.contains("tapa-sec") ? $(".cat", b) : null;
+      if (c) ponerHace(c, iso, true);
+    });
+    $$(".alcorta-card").forEach(function (a) {
+      var id = (a.getAttribute("href") || "").split("/").pop();
+      var f = $(".cuando", a);
+      if (HORAS[id] && f) ponerHace(f, HORAS[id], false);
+    });
+    if (idNota && HORAS[idNota]) {
+      var m = $(".articulo .meta span:nth-child(2)");
+      if (m) ponerHace(m, HORAS[idNota], true);
+    }
+  }
+  function iniciarHoras() {
+    traer("/horas.json").then(function (h) {
+      HORAS = h || {};
+      marcarHoras();
+      setInterval(marcarHoras, 60000);
+      var pendiente = false;
+      new MutationObserver(function () {
+        if (pendiente) return;
+        pendiente = true;
+        setTimeout(function () { pendiente = false; marcarHoras(); }, 150);
+      }).observe(document.body, { childList: true, subtree: true });
+    }).catch(function () {});
+  }
+
+  /* ---------------- Bloque "Sumate" ---------------- */
+  function bloqueSumate() {
+    var msj = encodeURIComponent("Hola! Les mando una noticia/foto para Noticias Alcorta y Zona: ");
+    var s = document.createElement("section");
+    s.className = "sumate";
+    s.setAttribute("aria-label", "Sumate a Noticias Alcorta y Zona");
+    s.innerHTML =
+      "<h2>¿Viste algo en Alcorta o la zona?</h2>" +
+      "<p>Mandanos tu noticia, foto o video por WhatsApp. Y seguinos para enterarte primero.</p>" +
+      '<div class="sumate-botones">' +
+        '<a class="ws" data-sumate="noticia" href="https://wa.me/' + WHATSAPP + "?text=" + msj + '" target="_blank" rel="noopener">📣 Mandanos tu noticia</a>' +
+        (CANAL_WHATSAPP ? '<a data-sumate="canal" href="' + esc(CANAL_WHATSAPP) + '" target="_blank" rel="noopener">💬 Seguí el canal de WhatsApp</a>' : "") +
+        '<a data-sumate="google" href="https://www.google.com/preferences/favorites?q=' + SITIO + '" target="_blank" rel="noopener">⭐ Agreganos a tus favoritos de Google</a>' +
+      "</div>";
+    s.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-sumate]");
+      if (a) evento("sumate_" + a.getAttribute("data-sumate"));
+    });
+    return s;
+  }
+  function iniciarSumate() {
+    if ($(".sumate")) return;
+    if (idNota) {
+      var seguir = $("section.seguir");
+      var art = $("article.articulo");
+      if (seguir) seguir.parentNode.insertBefore(bloqueSumate(), seguir);
+      else if (art) art.appendChild(bloqueSumate());
+    } else if (esPortada) {
+      var verTodas = $('main a[href="/archivo"]');
+      var p = verTodas ? verTodas.closest("p") : null;
+      if (p) p.parentNode.insertBefore(bloqueSumate(), p.nextSibling);
+    }
+  }
+
+  /* ---------------- Lo más leído ---------------- */
+  function iniciarMasLeidas() {
+    if (!esPortada && !idNota) return;
+    traer("/mas-leidas.json").then(function (d) {
+      var lista = ((d && d.notas) || []).filter(function (n) { return n.id !== idNota; }).slice(0, 5);
+      if (lista.length < 3 || $(".mas-leidas")) return;
+      var s = document.createElement("section");
+      s.className = "mas-leidas";
+      s.setAttribute("aria-label", "Lo más leído");
+      s.innerHTML = "<h2>Lo más leído</h2><ol>" + lista.map(function (n) {
+        return '<li><a href="/notas/' + esc(n.id) + '"><span><span class="cat">' + esc(n.categoria) + "</span><h3>" + esc(n.titulo) + "</h3></span></a></li>";
+      }).join("") + "</ol>";
+      if (esPortada) {
+        var t = $$(".seccion-titulo").filter(function (x) { return /Últimas noticias/.test(x.textContent); })[0];
+        if (t) t.parentNode.insertBefore(s, t); else return;
+        s.style.marginBottom = "2.2rem";
+      } else {
+        var seguir = $("section.seguir");
+        if (seguir) seguir.parentNode.insertBefore(s, seguir); else return;
+      }
+      s.addEventListener("click", function (e) { if (e.target.closest("a")) evento("mas_leidas_clic"); });
+    }).catch(function () {});
+  }
+
+  /* ---------------- Buscador (/buscar) ---------------- */
+  function normal(t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function iniciarBuscador() {
+    var caja = document.getElementById("buscador");
+    if (!caja) return;
+    caja.className = "buscador";
+    caja.innerHTML =
+      '<form role="search"><input type="search" name="q" placeholder="Buscá por pueblo, tema o palabra…" aria-label="Buscar noticias" autocomplete="off" />' +
+      '<button type="submit">Buscar</button></form><p class="buscador-estado" aria-live="polite"></p><div class="buscador-lista"></div>';
+    var input = $("input", caja), estado = $(".buscador-estado", caja), listaEl = $(".buscador-lista", caja);
+    var NOTAS = null, espera = null;
+    function buscar(q, registrar) {
+      if (!NOTAS) return;
+      var palabras = normal(q).split(/\s+/).filter(function (p) { return p.length > 1; });
+      try { history.replaceState(null, "", q ? "?q=" + encodeURIComponent(q) : location.pathname); } catch (e) {}
+      if (!palabras.length) { estado.textContent = "Escribí una palabra para buscar entre las " + NOTAS.length + " notas del portal."; listaEl.innerHTML = ""; return; }
+      var res = NOTAS.filter(function (n) { return palabras.every(function (p) { return n._t.indexOf(p) !== -1; }); });
+      res.sort(function (a, b) {
+        var ta = palabras.filter(function (p) { return a._tit.indexOf(p) !== -1; }).length;
+        var tb = palabras.filter(function (p) { return b._tit.indexOf(p) !== -1; }).length;
+        return tb - ta || (b.f || "").localeCompare(a.f || "");
+      });
+      estado.textContent = res.length ? (res.length === 1 ? "1 nota encontrada" : res.length + " notas encontradas") + (res.length > 40 ? " (te mostramos las 40 primeras)" : "") :
+        "No encontramos notas con esas palabras. Probá con otra.";
+      listaEl.innerHTML = res.slice(0, 40).map(function (n) {
+        return '<a class="buscador-item" href="/notas/' + esc(n.i) + '"><span><span class="cat">' + esc(n.c) + '</span><span class="f">' + esc(n.d) + "</span>" +
+          "<h3>" + esc(n.t) + "</h3><p>" + esc(n.b) + '</p></span><img src="' + esc(n.img) + '" alt="" loading="lazy" /></a>';
+      }).join("");
+      if (registrar) evento("buscar", { search_term: q, resultados: res.length });
+    }
+    $("form", caja).addEventListener("submit", function (e) { e.preventDefault(); buscar(input.value.trim(), true); input.blur(); });
+    input.addEventListener("input", function () { clearTimeout(espera); espera = setTimeout(function () { buscar(input.value.trim(), false); }, 200); });
+    var q0 = new URLSearchParams(location.search).get("q") || "";
+    input.value = q0;
+    estado.textContent = "Cargando notas…";
+    traer("/buscar.json").then(function (d) {
+      NOTAS = d.map(function (n) { n._tit = normal(n.t); n._t = normal(n.t + " " + n.b + " " + n.c); return n; });
+      buscar(q0, !!q0);
+      if (!q0) input.focus();
+    }).catch(function () { estado.textContent = "No se pudo cargar el buscador. Probá de nuevo en un rato."; });
+  }
+
+  function iniciar() {
+    iniciarClima();
+    iniciarSumate();
+    iniciarMasLeidas();
+    iniciarBuscador();
+    iniciarHoras();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar);
+  else iniciar();
+})();

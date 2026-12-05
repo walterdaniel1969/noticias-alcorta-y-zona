@@ -10,6 +10,7 @@ on:
       - "vitrina.js"
       - "app.js"
       - "medicion.js"
+      - "portal.js"
       - "fuentes/fuentes.css"
   workflow_dispatch:
 

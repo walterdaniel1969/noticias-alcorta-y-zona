@@ -20,7 +20,7 @@ import os
 import re
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ARCHIVOS = ["vitrina.js", "app.js", "medicion.js", "fuentes/fuentes.css"]
+ARCHIVOS = ["vitrina.js", "app.js", "medicion.js", "portal.js", "fuentes/fuentes.css"]
 
 
 def huella(ruta):

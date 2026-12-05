@@ -12,6 +12,7 @@
   y en la portada, debajo de las últimas noticias, el enlace "Ver todas las notas".
 - Arriba de todas las páginas (debajo del logo), el menú de secciones; y en el celular, el encabezado
   compacto para que la primera noticia se vea sin bajar (estilos en <style id="ajustes-portal">).
+- En todas las páginas, <script src="/portal.js">: clima, "Hace 2 h", buscador, lo más leído y "Sumate".
 - En las notas, saca del final del texto la cola pensada para Instagram (fecha suelta,
   "Nota completa y audio en ... (link en bio)" y hashtags). publicar.py ya no la pone en la web.
 
@@ -44,7 +45,7 @@ PIE = ('<nav class="pie-secciones" aria-label="Secciones" style="display:flex;fl
 # Menú de secciones arriba (debajo del logo), en todas las páginas. En el celular se desliza de costado.
 MENU = ('<nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor">'
         + "".join(f'<a href="{h}">{t}</a>' for h, t in [
-            ("/", "Inicio"), ("/seccion/alcorta", "Alcorta"), ("/seccion/region", "Región"),
+            ("/", "Inicio"), ("/buscar", "🔍 Buscar"), ("/seccion/alcorta", "Alcorta"), ("/seccion/region", "Región"),
             ("/seccion/policiales", "Policiales"), ("/seccion/provincia", "Provincia"), ("/seccion/nacion", "Nación"),
             ("/seccion/internacional", "Internacional"), ("/seccion/deportes", "Deportes"),
             ("/seccion/economia", "Economía"), ("/seccion/cultura", "Cultura"), ("/quinielas", "Quinielas"),
@@ -141,6 +142,10 @@ def main():
                 t = t.replace("</head>", "  " + AJUSTES_CSS + "\n  </head>", 1)
             if 'class="menu-secciones"' not in t:
                 t = t.replace('<div class="banda-instagram">', MENU + '<div class="banda-instagram">', 1)
+            else:
+                t = re.sub(r'<nav class="menu-secciones".*?</script>\n    ', lambda _: MENU, t, count=1, flags=re.S)
+        if 'src="/portal.js' not in t and re.search(r'<script src="/app\.js[^"]*" defer></script>', t):
+            t = re.sub(r'(<script src="/app\.js[^"]*" defer></script>)', lambda m: m.group(1) + '\n    <script src="/portal.js" defer></script>', t, count=1)
         if "/notas/" in ruta.replace(os.sep, "/"):
             t = sin_cola_redes(t)
         if t == antes:

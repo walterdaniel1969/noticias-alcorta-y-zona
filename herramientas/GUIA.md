@@ -265,3 +265,14 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
   Instagram). Lo corre GitHub Actions (`.github/workflows/control.yml`) a las 7:07, 12:07 y 19:07.
 - Las notas nuevas llevan `<div class="vitrina" data-espacio="nota"></div>` después del texto (lo pone
   `publicar.py`). No lo saques.
+
+## 12. Extras para los lectores (portal.js)
+
+- `/portal.js` (lo cargan todas las páginas) agrega: **El tiempo en Alcorta** (portada, arriba de la farmacia;
+  datos de Open-Meteo), **"Hace 2 h"** en las notas de menos de un día (lee `horas.json`), el **buscador**
+  (`/buscar`, lee `buscar.json`), **Lo más leído** (lee `mas-leidas.json`) y el bloque **"¿Viste algo?"** al
+  final de las notas y de la portada (mandanos tu noticia por WhatsApp, canal de WhatsApp y favoritos de Google).
+- `buscar.json`, `horas.json` y la página `buscar.html` los arma solo `herramientas/secciones.py` en cada tanda.
+- `mas-leidas.json` lo arma GitHub Actions ("Lo más leído") cada 2 horas con Google Analytics; necesita los
+  secrets `GA4_PROPIEDAD` y `GA4_CREDENCIALES` (ver `herramientas/mas_leidas.py`). Sin ellos, el bloque no aparece.
+- El botón del canal de WhatsApp aparece cuando se pega el link del canal en `CANAL_WHATSAPP` (arriba de `portal.js`).

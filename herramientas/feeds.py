@@ -60,6 +60,7 @@ def notas_en_orden():
             "foto": meta(p, "og:image"),
             "categoria": html.unescape(cat.group(1)) if cat else "",
             "fecha": fecha_nota(meta(p, "article:published_time")),
+            "publicado": meta(p, "article:published_time"),
         })
     return res
 
