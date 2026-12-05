@@ -25,8 +25,10 @@ revisá siempre estas fuentes del pueblo, en este orden, y leé completa cada no
    la fuente local principal. Las notas son `https://lacimaimagen.com.ar/index.php?s=nota&id=N`
    (el `id` más alto es la más nueva). La portada no muestra fechas: confirmá que el tema sea nuevo
    comparándolo con lo ya publicado. Nombrala como «informó La Cima / Radio Imagen».
-2. **Comuna de Alcorta**: https://www.alcorta.gob.ar/novedades.php (se actualiza poco; si no hay nada
-   nuevo, seguí). Para anuncios comunales buscá también con WebSearch «Comuna de Alcorta» + el tema.
+2. **Comuna de Alcorta**: la web https://www.alcorta.gob.ar/novedades.php está sin actualizar desde julio
+   de 2024 (miralá igual, por si vuelve a usarse). La comuna publica en Facebook («Comuna de Alcorta Página
+   Oficial»), que no se puede leer desde acá. Para anuncios comunales buscá con WebSearch «Comuna de Alcorta»
+   + el tema, y revisá La Cima / Radio Imagen, que suele levantar los comunicados de la comuna.
 3. **La Capital, etiqueta Alcorta**: https://www.lacapital.com.ar/alcorta-a1004991.html
 4. **WebSearch** con «Alcorta Santa Fe» y con «Alcorta» + hoy / ayer, y en las fuentes de la zona
    (Región 360, El Correo de Firmat, Radio Líder Bigand 90), que a veces cubren Alcorta.
