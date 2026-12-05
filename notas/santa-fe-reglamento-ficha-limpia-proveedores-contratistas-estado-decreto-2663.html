@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/santa-fe-reglamento-ficha-limpia-proveedores-contratistas-estado-decreto-2663?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/santa-fe-reglamento-ficha-limpia-proveedores-contratistas-estado-decreto-2663.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/santa-fe-reglamento-ficha-limpia-proveedores-contratistas-estado-decreto-2663.jpg" width="1024" height="516" fetchpriority="high" alt="Gobierno de Santa Fe reglamentó la Ley de Ficha Limpia" referrerpolicy="no-referrer" /></picture><figcaption>La Provincia reglamentó la Ley de Ficha Limpia para las contrataciones públicas. Foto: Mirador Provincial. Fuente: Mirador Provincial, 2 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Santa Fe, 2 de diciembre de 2026 — El Gobierno provincial reglamentó la Ley 14.451, conocida como Ficha Limpia en las contrataciones públicas, con el decreto 2663/2026 que firmaron el gobernador Maximiliano Pullaro y el ministro de Gobierno, Fabián Bastía, y que se publicó este martes en el Boletín Oficial, informó Mirador Provincial.</p><p>La norma busca que ministerios y organismos descentralizados no contraten con personas o empresas involucradas en delitos contra la Administración Pública, la fe pública o la propiedad, pero sin sumar trámites que dejen afuera a las pymes. Para eso unifica los criterios del Registro Único de Proveedores y Contratistas (RUPyC) y del Registro de Licitadores de Obras Públicas.</p><p>Las condenas por delitos dolosos se acreditarán con el informe del Registro Nacional de Reincidencia y solo inhabilitarán si tienen doble conforme. En el fuero federal contará el procesamiento firme y confirmado en segunda instancia; en la Justicia provincial, la prisión preventiva o el auto de apertura a juicio, que el oferente deberá informar con declaración jurada.</p><p>En el caso de funcionarios o empleados públicos con participación en empresas, la inhabilidad corre solo si tienen o controlan más de la mitad del capital. Para firmas en concurso preventivo hay reglas según el tipo de contrato, y los controles alcanzan también a representantes, directivos y socios de uniones transitorias o consorcios.</p><p>El decreto rige para los procedimientos de compra que se inicien desde su publicación; las licitaciones que ya estaban en marcha siguen con las reglas anteriores.</p><p>Miércoles 2 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#SantaFe #FichaLimpia #Transparencia #Provincia #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Santa Fe, 2 de diciembre de 2026 — El Gobierno provincial reglamentó la Ley 14.451, conocida como Ficha Limpia en las contrataciones públicas, con el decreto 2663/2026 que firmaron el gobernador Maximiliano Pullaro y el ministro de Gobierno, Fabián Bastía, y que se publicó este martes en el Boletín Oficial, informó Mirador Provincial.</p><p>La norma busca que ministerios y organismos descentralizados no contraten con personas o empresas involucradas en delitos contra la Administración Pública, la fe pública o la propiedad, pero sin sumar trámites que dejen afuera a las pymes. Para eso unifica los criterios del Registro Único de Proveedores y Contratistas (RUPyC) y del Registro de Licitadores de Obras Públicas.</p><p>Las condenas por delitos dolosos se acreditarán con el informe del Registro Nacional de Reincidencia y solo inhabilitarán si tienen doble conforme. En el fuero federal contará el procesamiento firme y confirmado en segunda instancia; en la Justicia provincial, la prisión preventiva o el auto de apertura a juicio, que el oferente deberá informar con declaración jurada.</p><p>En el caso de funcionarios o empleados públicos con participación en empresas, la inhabilidad corre solo si tienen o controlan más de la mitad del capital. Para firmas en concurso preventivo hay reglas según el tipo de contrato, y los controles alcanzan también a representantes, directivos y socios de uniones transitorias o consorcios.</p><p>El decreto rige para los procedimientos de compra que se inicien desde su publicación; las licitaciones que ya estaban en marcha siguen con las reglas anteriores.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/bigand-the-big-show-patin-artistico-subcampeon-mundial-facundo-nieva"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/bigand-the-big-show-patin-artistico-subcampeon-mundial-facundo-nieva.jpg" alt="Festival The Big Show de patín artístico en el Sporting Social Club de Bigand" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Deportes</span><span class="seguir-tit">Bigand: «The Big Show» llevó al Sporting a un subcampeón mundial, un medallista suramericano y una campeona nacional de patín artístico</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-prorroga-un-ano-concesion-cooperativa-obras-sanitarias-agua-cloacas"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-prorroga-un-ano-concesion-cooperativa-obras-sanitarias-agua-cloacas.jpg" alt="Cooperativa de Obras Sanitarias de Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto: el Concejo prorrogará por un año la concesión de agua y cloacas con la Cooperativa de Obras Sanitarias, que vence en enero</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-la-ciencia-tambien-pasa-aca-jornada-divulgacion-biblioteca-ameghino"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-la-ciencia-tambien-pasa-aca-jornada-divulgacion-biblioteca-ameghino.jpg" alt="Érica Hynes, secretaria de Ciencia, Tecnología e Innovación de Santa Fe" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Cultura</span><span class="seguir-tit">Venado Tuerto: «La ciencia también pasa acá» reunirá este viernes en la Biblioteca Ameghino a los equipos que investigan en la ciudad y la región</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

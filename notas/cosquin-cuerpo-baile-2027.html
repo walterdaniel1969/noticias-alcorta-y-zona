@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/cosquin-cuerpo-baile-2027?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="/img/cosquin-cuerpo-baile-2027.webp" type="image/webp" /><img src="/img/cosquin-cuerpo-baile-2027.jpg" width="1600" height="1066" fetchpriority="high" alt="Bailarines con números de audición ensayan sobre un escenario, en la selección del cuerpo de baile de Santa Fe para Cosquín 2027" /></picture><figcaption>Bailarines durante las audiciones del cuerpo de baile santafesino para Cosquín 2027. Fuente: Región 360, 23 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>El Gobierno de la Provincia oficializó la conformación del cuerpo de baile de la delegación oficial que representará a Santa Fe en la edición 2027 del Festival Nacional de Folclore de Cosquín, que celebrará su 67ª edición del 23 al 31 de enero en la Plaza Próspero Molina.</p><p>Tras una convocatoria abierta a toda la provincia, 483 artistas participaron de las audiciones realizadas en Venado Tuerto, Rosario, Santa Fe, Sunchales y Avellaneda. A partir de esas instancias públicas quedaron seleccionadas las 40 personas oriundas de 20 localidades santafesinas que conforman el elenco oficial.</p><p>Entre las localidades representadas están Casilda, Firmat, Venado Tuerto y Villa Gobernador Gálvez, del sur santafesino, además de Rosario, Santa Fe, Rafaela, Reconquista, Gálvez, San Jorge, San Justo, San Lorenzo, Santo Tomé, Sunchales, Avellaneda, El Trébol, Totoras, Vera, Villa Constitución y Villa Guillermina.</p><p>El próximo sábado 28 de noviembre, el Ministerio de Cultura dará comienzo a los ensayos previos a la presentación oficial en Cosquín, que se concretará el 29 de enero, como parte de la programación central de la 7ª luna coscoína. La puesta homenajeará a las mujeres santafesinas, según explicó el secretario de Desarrollos Culturales, Paulo Ricci.</p><p>Los bailarines actuarán acompañados por un ensamble musical integrado por Marisa Gallo y Eugenia Vadalá en guitarra, Samira Abdala en bajo, China Virgolini en percusión, Juliana Zalazar en bandoneón y Cecilia Mercado en piano, con las voces de Julia Pistono, Fati Latino, Magui Perone y Clara Bertolini, quien además es la directora musical del proyecto.</p><p>Lunes 23 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Cosquín2027 #Folclore #SantaFe #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>El Gobierno de la Provincia oficializó la conformación del cuerpo de baile de la delegación oficial que representará a Santa Fe en la edición 2027 del Festival Nacional de Folclore de Cosquín, que celebrará su 67ª edición del 23 al 31 de enero en la Plaza Próspero Molina.</p><p>Tras una convocatoria abierta a toda la provincia, 483 artistas participaron de las audiciones realizadas en Venado Tuerto, Rosario, Santa Fe, Sunchales y Avellaneda. A partir de esas instancias públicas quedaron seleccionadas las 40 personas oriundas de 20 localidades santafesinas que conforman el elenco oficial.</p><p>Entre las localidades representadas están Casilda, Firmat, Venado Tuerto y Villa Gobernador Gálvez, del sur santafesino, además de Rosario, Santa Fe, Rafaela, Reconquista, Gálvez, San Jorge, San Justo, San Lorenzo, Santo Tomé, Sunchales, Avellaneda, El Trébol, Totoras, Vera, Villa Constitución y Villa Guillermina.</p><p>El próximo sábado 28 de noviembre, el Ministerio de Cultura dará comienzo a los ensayos previos a la presentación oficial en Cosquín, que se concretará el 29 de enero, como parte de la programación central de la 7ª luna coscoína. La puesta homenajeará a las mujeres santafesinas, según explicó el secretario de Desarrollos Culturales, Paulo Ricci.</p><p>Los bailarines actuarán acompañados por un ensamble musical integrado por Marisa Gallo y Eugenia Vadalá en guitarra, Samira Abdala en bajo, China Virgolini en percusión, Juliana Zalazar en bandoneón y Cecilia Mercado en piano, con las voces de Julia Pistono, Fati Latino, Magui Perone y Clara Bertolini, quien además es la directora musical del proyecto.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/dia-musica-murales-firmat"><span class="seguir-foto"><img src="/img/dia-musica-murales-firmat.jpg" alt="Mural de Ariel Bertolotti en Firmat en homenaje a Clics Modernos, con los rostros de Charly García, Fabiana Cantilo y otros referentes del rock nacional" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Cultura</span><span class="seguir-tit">Día de la Música: las paredes de Firmat que suenan a rock, tango y cultura popular</span></span></a><a class="seguir-card" href="/notas/tarrago-ros-libro"><span class="seguir-foto"><img src="/img/tarrago-ros-libro.jpg" alt="La tapa del libro «Tarragó Ros, el Rey del Chamamé», de Gonzalo Pereyra, con Antonio Tarragó Ros tocando el acordeón" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Cultura</span><span class="seguir-tit">Presentaron en VGG el libro «Tarragó Ros, el Rey del Chamamé», del escritor Gonzalo Pereyra</span></span></a><a class="seguir-card" href="/notas/arte-90-anos-rodolfo-rodriguez"><span class="seguir-foto"><img src="/img/arte-90-anos-rodolfo-rodriguez.jpg" alt="La escultura de cerámica «Mujer al sol», de Rodolfo Rodríguez Sánchez, en la muestra Festival de las esculturas" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Cultura</span><span class="seguir-tit">A los 90 años, el arte como extensión del cuerpo y la memoria: Rodolfo Rodríguez Sánchez expone en VGG</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

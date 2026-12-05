@@ -10,12 +10,17 @@
   (Playfair Display y Plus Jakarta Sans), guardadas en el propio portal.
 - En el pie de todas las páginas, los enlaces a las secciones, el archivo y "Quiénes somos";
   y en la portada, debajo de las últimas noticias, el enlace "Ver todas las notas".
+- Arriba de todas las páginas (debajo del logo), el menú de secciones; y en el celular, el encabezado
+  compacto para que la primera noticia se vea sin bajar (estilos en <style id="ajustes-portal">).
+- En las notas, saca del final del texto la cola pensada para Instagram (fecha suelta,
+  "Nota completa y audio en ... (link en bio)" y hashtags). publicar.py ya no la pone en la web.
 
 Es seguro correrlo varias veces: si las líneas ya están, no hace nada.
 Uso: python3 herramientas/mejoras_paginas.py
 """
 import glob
 import os
+import re
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />'
@@ -35,13 +40,82 @@ PIE = ('<nav class="pie-secciones" aria-label="Secciones" style="display:flex;fl
            ("/seccion/deportes", "Deportes"), ("/seccion/cultura", "Cultura"), ("/seccion/economia", "Economía"),
            ("/archivo", "Archivo"), ("/quienes-somos", "Quiénes somos")])
        + "</nav>")
+
+# Menú de secciones arriba (debajo del logo), en todas las páginas. En el celular se desliza de costado.
+MENU = ('<nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor">'
+        + "".join(f'<a href="{h}">{t}</a>' for h, t in [
+            ("/", "Inicio"), ("/seccion/alcorta", "Alcorta"), ("/seccion/region", "Región"),
+            ("/seccion/policiales", "Policiales"), ("/seccion/provincia", "Provincia"), ("/seccion/nacion", "Nación"),
+            ("/seccion/internacional", "Internacional"), ("/seccion/deportes", "Deportes"),
+            ("/seccion/economia", "Economía"), ("/seccion/cultura", "Cultura"), ("/quinielas", "Quinielas"),
+            ("/archivo", "Archivo")])
+        + "</div></nav>"
+        '<script>(function(){var p=location.pathname.replace(/\\.html$/,"").replace(/\\/$/,"")||"/";'
+        'document.querySelectorAll(".menu-secciones a").forEach(function(a){'
+        'if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>\n    ')
+
+# Estilos del menú y encabezado compacto en el celular (la primera noticia se ve sin bajar).
+AJUSTES_CSS = """<style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>"""
+
+# Cola pensada para Instagram al final del texto de las notas: fecha suelta,
+# "Nota completa y audio en ... (link en bio)" y hashtags. En la web no va.
+COLA_REDES = re.compile(
+    r"(?:#.*|.*\(link en bio\).*|(?:Este\s+)?(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\.?)",
+    re.I | re.S,
+)
+
+
+def sin_cola_redes(t):
+    m = re.search(r'(<div class="texto-nota">)(.*?)(</div>)', t, re.S)
+    if not m:
+        return t
+    ps = re.findall(r"<p>(.*?)</p>", m.group(2), re.S)
+    if "".join(f"<p>{p}</p>" for p in ps) != m.group(2):
+        return t  # el texto tiene algo más que párrafos simples: no se toca
+    n = len(ps)
+    while n > 1 and COLA_REDES.fullmatch(ps[n - 1].strip()):
+        n -= 1
+    if n == len(ps):
+        return t
+    nuevo = "".join(f"<p>{p}</p>" for p in ps[:n])
+    return t[:m.start(2)] + nuevo + t[m.end(2):]
+
+
 VER_TODAS = ('<p style="text-align:center;margin:1.6rem 0 0"><a href="/archivo" style="display:inline-block;'
              'font-weight:800;color:var(--rojo);text-decoration:none;border:2px solid var(--rojo);border-radius:999px;'
              'padding:.6rem 1.3rem">Ver todas las notas →</a></p>')
 
 
 def main():
-    rutas = [os.path.join(RAIZ, "index.html")] + glob.glob(os.path.join(RAIZ, "notas", "*.html"))
+    rutas = ([os.path.join(RAIZ, "index.html")] + glob.glob(os.path.join(RAIZ, "notas", "*.html"))
+             + [p for p in glob.glob(os.path.join(RAIZ, "*.html")) if not p.endswith("index.html")]
+             + glob.glob(os.path.join(RAIZ, "seccion", "*.html")))
     cambiadas = 0
     for ruta in rutas:
         with open(ruta, encoding="utf-8") as f:
@@ -57,6 +131,15 @@ def main():
         marca = '<p class="sin-resultados" id="sin-resultados" style="display:none">No hay noticias en esta categoría por el momento.</p>'
         if ruta.endswith("index.html") and "Ver todas las notas" not in t and marca in t:
             t = t.replace(marca, marca + "\n        " + VER_TODAS, 1)
+        if '<div class="banda-instagram">' in t:
+            if 'id="ajustes-portal"' in t:
+                t = re.sub(r'<style id="ajustes-portal">.*?</style>', lambda _: AJUSTES_CSS, t, count=1, flags=re.S)
+            elif "</head>" in t:
+                t = t.replace("</head>", "  " + AJUSTES_CSS + "\n  </head>", 1)
+            if 'class="menu-secciones"' not in t:
+                t = t.replace('<div class="banda-instagram">', MENU + '<div class="banda-instagram">', 1)
+        if "/notas/" in ruta.replace(os.sep, "/"):
+            t = sin_cola_redes(t)
         if t == antes:
             continue
         with open(ruta, "w", encoding="utf-8") as f:

@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/villa-canas-balneario-virginia-de-diaz-abre-temporada-tarifas?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/villa-canas-balneario-virginia-de-diaz-abre-temporada-tarifas.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/villa-canas-balneario-virginia-de-diaz-abre-temporada-tarifas.jpg" width="1200" height="900" fetchpriority="high" alt="El Balneario Municipal Virginia L. de Díaz, de Villa Cañás, listo para la temporada de verano" referrerpolicy="no-referrer" /></picture><figcaption>El Balneario de Villa Cañás arranca la temporada de verano este domingo. Foto: vía Sur24. Fuente: Sur24, 28 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Villa Cañás, 29 de noviembre de 2026 — La Municipalidad de Villa Cañás abre este domingo la temporada de verano 2026-2027 en el Balneario Municipal «Virginia L. de Díaz», informó Sur24. La jornada inaugural tendrá DJ en vivo, la actuación de la agrupación folklórica «La Gauchito Gil» y una feria de artesanos y emprendedores locales.</p><p>El predio ofrece pileta, deportes acuáticos, avistaje de aves, mesas, juegos para chicos, dormis y sectores para acampar. En diálogo con Radio Venado Tuerto, el intendente Norberto «Tito» Gizzi contó que la laguna tiene buen nivel: «hay mucha cantidad de agua», dijo, y la definió como un espejo muy seguro para la actividad náutica.</p><p>Para esta temporada se hizo mantenimiento de los parrilleros, se plantaron árboles nuevos en el sector de quinchos y se compró una bomba de mayor caudal para llenar más rápido la pileta y renovar con frecuencia el agua salada. Además, el camino de acceso de cuatro kilómetros fue empedrado y compactado con escoria; por ahora no está prevista su pavimentación.</p><p>Las tarifas: la entrada general cuesta $3.000 por persona de lunes a jueves y $5.000 los viernes, sábados, domingos y feriados. Los menores de 12 años entran gratis. Lanchas y motos de agua pagan $20.000, el estacionamiento cuesta $3.000 los fines de semana y feriados, y los dormis, $30.000.</p><p>El camping es gratuito presentando la entrada paga del día, en los sectores habilitados. Para consultas, la Municipalidad atiende en el teléfono (03462) 308500.</p><p>Domingo 29 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#VillaCañás #Balneario #Verano2027 #SurSantafesino #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Villa Cañás, 29 de noviembre de 2026 — La Municipalidad de Villa Cañás abre este domingo la temporada de verano 2026-2027 en el Balneario Municipal «Virginia L. de Díaz», informó Sur24. La jornada inaugural tendrá DJ en vivo, la actuación de la agrupación folklórica «La Gauchito Gil» y una feria de artesanos y emprendedores locales.</p><p>El predio ofrece pileta, deportes acuáticos, avistaje de aves, mesas, juegos para chicos, dormis y sectores para acampar. En diálogo con Radio Venado Tuerto, el intendente Norberto «Tito» Gizzi contó que la laguna tiene buen nivel: «hay mucha cantidad de agua», dijo, y la definió como un espejo muy seguro para la actividad náutica.</p><p>Para esta temporada se hizo mantenimiento de los parrilleros, se plantaron árboles nuevos en el sector de quinchos y se compró una bomba de mayor caudal para llenar más rápido la pileta y renovar con frecuencia el agua salada. Además, el camino de acceso de cuatro kilómetros fue empedrado y compactado con escoria; por ahora no está prevista su pavimentación.</p><p>Las tarifas: la entrada general cuesta $3.000 por persona de lunes a jueves y $5.000 los viernes, sábados, domingos y feriados. Los menores de 12 años entran gratis. Lanchas y motos de agua pagan $20.000, el estacionamiento cuesta $3.000 los fines de semana y feriados, y los dormis, $30.000.</p><p>El camping es gratuito presentando la entrada paga del día, en los sectores habilitados. Para consultas, la Municipalidad atiende en el teléfono (03462) 308500.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/rufino-ruta-33-trasvase-gas-camion-volcado-desvios"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/rufino-ruta-33-trasvase-gas-camion-volcado-desvios.jpg" alt="Operativo junto al camión tanque volcado en el kilómetro 540 de la Ruta Nacional 33, en jurisdicción de Rufino" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Rufino: empezó el trasvase del gas del camión volcado en la Ruta 33 y los desvíos siguen vigentes</span></span></a><a class="seguir-card" href="/notas/labordeboy-ripio-camino-wheelwright-paneles-solares-42-millones"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/labordeboy-ripio-camino-wheelwright-paneles-solares-42-millones.jpg" alt="El presidente comunal de Labordeboy, Agustín Romegialli, reunido con el secretario provincial Federico Carballeira" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Labordeboy: Vialidad terminó de enripiar el camino a Wheelwright y la comuna tendrá paneles y termotanques solares por $42 millones</span></span></a><a class="seguir-card" href="/notas/barrio-norte-boquete-local-celulares-detenidos-hotel-once"><span class="seguir-foto"><img src="/img/notas/barrio-norte-boquete-local-celulares-detenidos-hotel-once.jpg" alt="El tablero abierto y los escombros del boquete, uno de los sospechosos en una escalera y el agujero en la pared del local de celulares de Barrio Norte" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Barrio Norte: hicieron un boquete desde un local vacío, robaron un comercio de celulares y cayeron en un hotel de Once con un botín de $50 millones</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

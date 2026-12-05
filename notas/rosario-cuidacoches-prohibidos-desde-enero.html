@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -557,7 +585,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/rosario-cuidacoches-prohibidos-desde-enero?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/rosario-cuidacoches-prohibidos-desde-enero.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/rosario-cuidacoches-prohibidos-desde-enero.jpg" width="1200" height="675" fetchpriority="high" alt="Cuidacoches en una calle de Rosario" referrerpolicy="no-referrer" /></picture><figcaption>El Concejo de Rosario adhirió a la ley provincial que prohíbe a los cuidacoches. Foto: La Capital / Archivo. Fuente: La Capital, 27 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Rosario, 27 de noviembre de 2026 — El Concejo Municipal aprobó este jueves la ordenanza con la que Rosario adhiere a la ley provincial que prohíbe la actividad de los cuidacoches, y la norma podría empezar a aplicarse a comienzos de 2027, informó La Capital. Antes, el intendente tiene que promulgarla y reglamentarla.</p><p>Diego Herrera, secretario de Control y Convivencia de la Municipalidad, estimó en LT8 que «a principios del año que viene ya tendríamos que estar aplicando la ley». También aclaró que eso no significa que la actividad desaparezca de un día para el otro.</p><p>Según explicó, seguirán los operativos conjuntos con el Ministerio de Justicia y Seguridad de la Provincia y se buscarán convenios con Desarrollo Social y con el Poder Judicial. Ya se acordó que las denuncias puedan ser anónimas, con intervención del fiscal de Faltas, y se podrán hacer por la línea 147, el munibot municipal o el 911.</p><p>La ley prevé que, ante una primera infracción, el cuidacoches sea retirado del lugar, haga trabajo comunitario y pague una multa. Si reincide, puede haber arresto, con penas mayores cuando hay extorsión o violencia.</p><p>Herrera adelantó que la prohibición se aplicará de forma progresiva, empezando por las zonas con más denuncias, como Pichincha o Pellegrini, y reconoció que en los alrededores de las canchas de fútbol el desafío es mayor. Por eso, dijo que para el partido del domingo entre Rosario Central y Central Barracas todavía no se puede garantizar su cumplimiento.</p><p>Viernes 27 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Rosario #Cuidacoches #Concejo #Seguridad #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Rosario, 27 de noviembre de 2026 — El Concejo Municipal aprobó este jueves la ordenanza con la que Rosario adhiere a la ley provincial que prohíbe la actividad de los cuidacoches, y la norma podría empezar a aplicarse a comienzos de 2027, informó La Capital. Antes, el intendente tiene que promulgarla y reglamentarla.</p><p>Diego Herrera, secretario de Control y Convivencia de la Municipalidad, estimó en LT8 que «a principios del año que viene ya tendríamos que estar aplicando la ley». También aclaró que eso no significa que la actividad desaparezca de un día para el otro.</p><p>Según explicó, seguirán los operativos conjuntos con el Ministerio de Justicia y Seguridad de la Provincia y se buscarán convenios con Desarrollo Social y con el Poder Judicial. Ya se acordó que las denuncias puedan ser anónimas, con intervención del fiscal de Faltas, y se podrán hacer por la línea 147, el munibot municipal o el 911.</p><p>La ley prevé que, ante una primera infracción, el cuidacoches sea retirado del lugar, haga trabajo comunitario y pague una multa. Si reincide, puede haber arresto, con penas mayores cuando hay extorsión o violencia.</p><p>Herrera adelantó que la prohibición se aplicará de forma progresiva, empezando por las zonas con más denuncias, como Pichincha o Pellegrini, y reconoció que en los alrededores de las canchas de fútbol el desafío es mayor. Por eso, dijo que para el partido del domingo entre Rosario Central y Central Barracas todavía no se puede garantizar su cumplimiento.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/casilda-encomiendas-marihuana-misiones-cuatro-imputados"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/casilda-encomiendas-marihuana-misiones-cuatro-imputados.jpg" alt="Encomiendas con marihuana interceptadas en una causa entre Misiones y Casilda" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Casilda: cuatro imputados por recibir encomiendas desde Misiones con más de 12 kilos de marihuana escondidos</span></span></a><a class="seguir-card" href="/notas/microtrafico-161-bunkeres-derribados-santa-fe"><span class="seguir-foto"><img src="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/11/2026-11-26NID_288019O_1.jpeg" alt="Derribo de búnkeres de venta de drogas en barrio Pompeya de la ciudad de Santa Fe" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Provincia</span><span class="seguir-tit">Microtráfico: la Provincia derribó cuatro búnkeres en barrio Pompeya y ya suma 161 en toda Santa Fe</span></span></a><a class="seguir-card" href="/notas/di-gregorio-concesionarias-rutas-8-33"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/di-gregorio-concesionarias-rutas-8-33.jpg" alt="Reunión de la senadora Leticia Di Gregorio con las concesionarias de las rutas 8 y 33" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Ruta 33: arrancó el bacheo entre Venado Tuerto, Murphy y Firmat tras la reunión de Di Gregorio con las concesionarias</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

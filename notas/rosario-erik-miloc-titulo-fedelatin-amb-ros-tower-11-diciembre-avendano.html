@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano.jpg" width="1200" height="630" fetchpriority="high" alt="El boxeador rosarino Erik Miloc" referrerpolicy="no-referrer" /></picture><figcaption>El rosarino Erik Miloc, invicto en 13 peleas. Foto: archivo Rosario3. Fuente: Rosario3, 4 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Rosario, 5 de diciembre de 2026 — El boxeador rosarino Erik Miloc, invicto con 12 victorias (11 por nocaut) y un empate, buscará el título vacante Fedelatin de la Asociación Mundial de Boxeo (AMB) en peso mediano el viernes 11 de diciembre, informó Rosario3. Su rival será el venezolano Samuel Alexander Avendaño, de Cumaná, que llega con 9 triunfos (7 por la vía rápida) y 2 derrotas.</p><p>La pelea, pactada a 10 rounds, encabezará una noche organizada por Morán Boxing Promotions dentro de Boxeo Federal Argentino, en el Salón de Convenciones del Hotel Ros Tower, en Catamarca 1140. El pesaje oficial será el jueves 10, cerca de las 15, en el mismo hotel.</p><p>La cartelera tendrá fuerte presencia local. En ligero, a 10 rounds, el rosarino Carlos María Alanis (16-2) enfrentará a Leonardo Uriel Ferreyra, de San Pedro. En gallo, la rosarina Ludmila Corbalán (7-0) se medirá con la uruguaya Julieta Núñez, y en superwelter Alex Alfonso, también de Rosario, chocará con el santafesino invicto Jorge Ismael Solís.</p><p>Completa la velada un combate de mediano a cuatro rounds entre los bonaerenses Fernando Bahhouri y Mariano Ezequiel Casco.</p><p>La transmisión en vivo será por ESPN KnockOut y Disney+ desde las 22.</p><p>Sábado 5 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Rosario #Boxeo #ErikMiloc #AMB #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Rosario, 5 de diciembre de 2026 — El boxeador rosarino Erik Miloc, invicto con 12 victorias (11 por nocaut) y un empate, buscará el título vacante Fedelatin de la Asociación Mundial de Boxeo (AMB) en peso mediano el viernes 11 de diciembre, informó Rosario3. Su rival será el venezolano Samuel Alexander Avendaño, de Cumaná, que llega con 9 triunfos (7 por la vía rápida) y 2 derrotas.</p><p>La pelea, pactada a 10 rounds, encabezará una noche organizada por Morán Boxing Promotions dentro de Boxeo Federal Argentino, en el Salón de Convenciones del Hotel Ros Tower, en Catamarca 1140. El pesaje oficial será el jueves 10, cerca de las 15, en el mismo hotel.</p><p>La cartelera tendrá fuerte presencia local. En ligero, a 10 rounds, el rosarino Carlos María Alanis (16-2) enfrentará a Leonardo Uriel Ferreyra, de San Pedro. En gallo, la rosarina Ludmila Corbalán (7-0) se medirá con la uruguaya Julieta Núñez, y en superwelter Alex Alfonso, también de Rosario, chocará con el santafesino invicto Jorge Ismael Solís.</p><p>Completa la velada un combate de mediano a cuatro rounds entre los bonaerenses Fernando Bahhouri y Mariano Ezequiel Casco.</p><p>La transmisión en vivo será por ESPN KnockOut y Disney+ desde las 22.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones.jpg" alt="Reunión entre concejales de Venado Tuerto y autoridades de la Cooperativa de Obras Sanitarias" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto: la Cooperativa de Obras Sanitarias admitió ante el Concejo más de 500 facturas de agua con errores de medición</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor.jpg" alt="La fiscal Susana Pepino, a cargo de la investigación" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: imputaron a un productor, su esposa y una escribana por la compra de 447 hectáreas en Cafferata y Chañar Ladeado a una mujer mayor</span></span></a><a class="seguir-card" href="/notas/rosario-linea-129-trece-colectivos-nuevos-gnc-movi"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/rosario-linea-129-trece-colectivos-nuevos-gnc-movi.jpg" alt="Los nuevos colectivos a GNC de la línea 129 presentados en plaza El Triángulo de Rosario" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Rosario: la línea 129 ya funciona con 13 colectivos nuevos a gas natural y se convierte en la tercera totalmente a GNC</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

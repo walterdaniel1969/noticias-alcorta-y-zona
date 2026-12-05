@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/granadero-baigorria-hallaron-ford-raptor-robada-entradera-perez-millan?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/granadero-baigorria-hallaron-ford-raptor-robada-entradera-perez-millan.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/granadero-baigorria-hallaron-ford-raptor-robada-entradera-perez-millan.jpg" width="1200" height="630" fetchpriority="high" alt="La camioneta Ford Raptor encontrada en Granadero Baigorria" referrerpolicy="no-referrer" /></picture><figcaption>La Raptor localizada en Granadero Baigorria por rastreo satelital. Foto: vía Rosario3. Fuente: Rosario3, 3 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Granadero Baigorria, 3 de diciembre de 2026 — Una camioneta Ford Raptor 2026 robada en una entradera en Pérez Millán, provincia de Buenos Aires, apareció abandonada en la madrugada de este jueves en el sur de Granadero Baigorria, informó Rosario3.</p><p>El asalto ocurrió entre la 1 y las 2 en una casa de calle Güemes de Pérez Millán, un pueblo de unos 4.500 habitantes del partido de Ramallo, a una hora y media de Rosario. Un grupo de delincuentes armados entró forzando una puerta ventana y sorprendió a un matrimonio de 71 y 62 años.</p><p>Al hombre lo golpearon en la cabeza y a los dos los ataron. Los ladrones se llevaron dinero, joyas, armas de fuego y la camioneta de la familia.</p><p>Cerca de las 3, un empleado de la empresa de rastreo satelital avisó que la Raptor estaba abandonada en la esquina de Sucre y Pitágoras, en Granadero Baigorria.</p><p>La causa está en manos de la DDI y de la UFI N° 12 del Departamento Judicial San Nicolás, que trabajan en coordinación con los investigadores santafesinos para identificar a los autores.</p><p>Jueves 3 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#GranaderoBaigorria #Policiales #Rosario #PerezMillan #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Granadero Baigorria, 3 de diciembre de 2026 — Una camioneta Ford Raptor 2026 robada en una entradera en Pérez Millán, provincia de Buenos Aires, apareció abandonada en la madrugada de este jueves en el sur de Granadero Baigorria, informó Rosario3.</p><p>El asalto ocurrió entre la 1 y las 2 en una casa de calle Güemes de Pérez Millán, un pueblo de unos 4.500 habitantes del partido de Ramallo, a una hora y media de Rosario. Un grupo de delincuentes armados entró forzando una puerta ventana y sorprendió a un matrimonio de 71 y 62 años.</p><p>Al hombre lo golpearon en la cabeza y a los dos los ataron. Los ladrones se llevaron dinero, joyas, armas de fuego y la camioneta de la familia.</p><p>Cerca de las 3, un empleado de la empresa de rastreo satelital avisó que la Raptor estaba abandonada en la esquina de Sucre y Pitágoras, en Granadero Baigorria.</p><p>La causa está en manos de la DDI y de la UFI N° 12 del Departamento Judicial San Nicolás, que trabajan en coordinación con los investigadores santafesinos para identificar a los autores.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/venado-tuerto-fiscalia-sigue-ruta-del-dinero-balacera-derqui-argonz-detenido-rosario"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiscalia-sigue-ruta-del-dinero-balacera-derqui-argonz-detenido-rosario.jpg" alt="Procedimiento de la investigación por la balacera en Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: detuvieron en Rosario a un hombre que habría pagado $300.000 por la balacera con nota mafiosa de Derqui y Argonz</span></span></a><a class="seguir-card" href="/notas/firmat-vino-el-vende-humo-fernando-acosta-finca-cuadro-benegas"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/firmat-vino-el-vende-humo-fernando-acosta-finca-cuadro-benegas.jpg" alt="Fernando Acosta con el vino El Vende Humo" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Firmat: un vecino creó «El Vende Humo», un vino de alta gama de Mendoza que lleva el nombre de la ciudad en su etiqueta</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-muestra-instituciones-discapacidad-hospital-gutierrez-3-diciembre"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-muestra-instituciones-discapacidad-hospital-gutierrez-3-diciembre.jpg" alt="Muestra de instituciones de discapacidad en el hospital de Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto: instituciones que trabajan con personas con discapacidad mostraron su tarea en el hall del Hospital Gutiérrez</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

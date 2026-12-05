@@ -184,6 +184,21 @@ def portada_actual():
     return res
 
 
+COLA_REDES = re.compile(
+    r"(?:#.*|.*\(link en bio\).*|(?:Este\s+)?(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\.?)",
+    re.I | re.S,
+)
+
+
+def cuerpo_web(parrafos):
+    """El cuerpo para la página web: sin la cola pensada para Instagram (fecha suelta,
+    "Nota completa y audio en ... (link en bio)" y hashtags). Solo saca esos párrafos del final."""
+    ps = list(parrafos)
+    while len(ps) > 1 and COLA_REDES.fullmatch(ps[-1].strip()):
+        ps.pop()
+    return ps
+
+
 def crear_pagina(n, relacionadas):
     e = html.escape
     with open(PLANTILLA, encoding="utf-8") as f:
@@ -236,7 +251,7 @@ def crear_pagina(n, relacionadas):
         r'(<span class="lugar">[^<]*</span>\n\s*<span>)[^<]*(</span>)',
         lambda m: m.group(1) + e(n["fecha"]) + m.group(2), t, count=1,
     )
-    parrafos = [p for p in n["cuerpo"]]
+    parrafos = cuerpo_web(n["cuerpo"])
     palabras = len(" ".join([tit, baj] + parrafos).split())
     minutos = max(1, round(palabras / 200))
     articulo = (

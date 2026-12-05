@@ -221,10 +221,11 @@
     var ig = document.querySelector(".btn-instagram");
     if (!ig || document.querySelector(".nam-avisos-acceso")) return;
     var b = document.createElement("div");
+    b.className = "nam-avisos-envoltura";
     b.style.cssText = "text-align:center;flex:1 1 100%;width:100%";
     b.innerHTML = '<button class="nam-avisos-acceso" type="button" style="display:inline-block;margin:.45rem auto 0;' +
       'background:#c8102e;color:#fff;border:0;border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;' +
-      'font:800 .82rem \'Plus Jakarta Sans\',system-ui,sans-serif">🔔 Activar avisos de último momento</button>';
+      'font:800 .82rem \'Plus Jakarta Sans\',system-ui,sans-serif">🔔 Activar avisos<span class="nam-largo"> de último momento</span></button>';
     var despues = ig.parentNode.querySelector(".nam-app-acceso-envoltura") || ig;
     ig.parentNode.insertBefore(b, despues.nextSibling);
     if (getComputedStyle(ig.parentNode).display.indexOf("flex") !== -1) {
@@ -358,7 +359,7 @@
     ponerCss();
     var env = document.createElement("div");
     env.className = "nam-app-acceso-envoltura";
-    env.innerHTML = '<button class="nam-app-acceso" type="button">📲 Instalá la app del portal en tu celular</button>';
+    env.innerHTML = '<button class="nam-app-acceso" type="button">📲 Instalá la app<span class="nam-largo"> del portal en tu celular</span></button>';
     ig.parentNode.insertBefore(env, ig.nextSibling);
     if (getComputedStyle(ig.parentNode).display.indexOf("flex") !== -1) {
       ig.parentNode.style.flexWrap = "wrap";

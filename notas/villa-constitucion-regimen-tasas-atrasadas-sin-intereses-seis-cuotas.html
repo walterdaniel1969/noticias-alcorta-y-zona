@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/villa-constitucion-regimen-tasas-atrasadas-sin-intereses-seis-cuotas?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/villa-constitucion-regimen-tasas-atrasadas-sin-intereses-seis-cuotas.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/villa-constitucion-regimen-tasas-atrasadas-sin-intereses-seis-cuotas.jpg" width="1200" height="900" fetchpriority="high" alt="Municipalidad de Villa Constitución" referrerpolicy="no-referrer" /></picture><figcaption>Régimen especial de pago de tasas en Villa Constitución. Foto: vía Diario La Ciudad. Fuente: Diario La Ciudad, 1 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Villa Constitución, 2 de diciembre de 2026 — La Municipalidad de Villa Constitución lanzó un régimen especial para que vecinos y comerciantes regularicen tasas atrasadas sin pagar intereses, informó Diario La Ciudad. La Ordenanza N° 5.470, enviada por el intendente y aprobada por el Concejo, rige hasta el 31 de diciembre de 2026.</p><p>Se puede pagar al contado o en hasta seis cuotas mensuales sin interés, con un mínimo de 10.000 pesos por cuota. El trámite es gratuito, no pide anticipo y permite cancelar el saldo antes sin recargos.</p><p>Entran la Tasa General de Inmuebles, la Tasa Única de Servicios, el Derecho de Registro e Inspección, el Derecho de Cementerio y otras tasas municipales. También pueden incluirse deudas en gestión judicial y saldos de planes de pago caducos, con algunas excepciones.</p><p>Para adherir hay que ir a la oficina municipal con el número de padrón o escribir a liquidaciones@villaconstitucion.gov.ar. Quienes ya tienen un convenio pueden pasarse a esta promoción o seguir con su plan. El secretario de Finanzas, Mauro Puccini, lo definió como «una oportunidad para la comunidad en una época muy complicada».</p><p>Además, quienes estén al día con la Tasa Única de Servicios, sin convenio de deuda y adheridos a la boleta electrónica participarán de un sorteo mensual de seis meses de tasa bonificada. El primer corte será el 31 de diciembre.</p><p>Miércoles 2 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#VillaConstitución #Tasas #Municipio #Vecinos #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Villa Constitución, 2 de diciembre de 2026 — La Municipalidad de Villa Constitución lanzó un régimen especial para que vecinos y comerciantes regularicen tasas atrasadas sin pagar intereses, informó Diario La Ciudad. La Ordenanza N° 5.470, enviada por el intendente y aprobada por el Concejo, rige hasta el 31 de diciembre de 2026.</p><p>Se puede pagar al contado o en hasta seis cuotas mensuales sin interés, con un mínimo de 10.000 pesos por cuota. El trámite es gratuito, no pide anticipo y permite cancelar el saldo antes sin recargos.</p><p>Entran la Tasa General de Inmuebles, la Tasa Única de Servicios, el Derecho de Registro e Inspección, el Derecho de Cementerio y otras tasas municipales. También pueden incluirse deudas en gestión judicial y saldos de planes de pago caducos, con algunas excepciones.</p><p>Para adherir hay que ir a la oficina municipal con el número de padrón o escribir a liquidaciones@villaconstitucion.gov.ar. Quienes ya tienen un convenio pueden pasarse a esta promoción o seguir con su plan. El secretario de Finanzas, Mauro Puccini, lo definió como «una oportunidad para la comunidad en una época muy complicada».</p><p>Además, quienes estén al día con la Tasa Única de Servicios, sin convenio de deuda y adheridos a la boleta electrónica participarán de un sorteo mensual de seis meses de tasa bonificada. El primer corte será el 31 de diciembre.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre.jpg" alt="Obras en el antiguo hospital de Venado Tuerto, donde se construyen el Centro de Justicia Penal y el Centro Integrado de Seguridad" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto: el sábado 12 habrá una nueva recorrida abierta a los vecinos por las obras del antiguo hospital</span></span></a><a class="seguir-card" href="/notas/firmat-cuf-acto-fin-cursada-2026-profesorado-educacion-fisica-2027"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/firmat-cuf-acto-fin-cursada-2026-profesorado-educacion-fisica-2027.jpg" alt="Acto de fin de cursada del Centro Universitario Firmat en la Sala Cultural Intendente Cardinali" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Firmat: el Centro Universitario despidió a sus nuevos egresados y anunció un Profesorado de Educación Física para 2027</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-firmat-capacitaciones-oficios-di-gregorio-construccion-en-seco"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-firmat-capacitaciones-oficios-di-gregorio-construccion-en-seco.jpg" alt="Participantes del curso de Construcción en Seco 2 en una clase práctica" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto y Firmat: cierran los cursos de oficios del año y los diplomas se entregarán el 11 y el 18 de diciembre</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

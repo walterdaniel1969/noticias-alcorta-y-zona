@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/canada-del-ucle-instalaron-cajero-automatico-aguardan-habilitacion?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/canada-del-ucle-instalaron-cajero-automatico-aguardan-habilitacion.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/canada-del-ucle-instalaron-cajero-automatico-aguardan-habilitacion.jpg" width="1200" height="675" fetchpriority="high" alt="El cajero automático ya instalado en Cañada del Ucle" referrerpolicy="no-referrer" /></picture><figcaption>El cajero ya está colocado en el pueblo. Foto: gentileza, vía El Correo de Firmat. Fuente: El Correo de Firmat, 1 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Cañada del Ucle, 1 de diciembre de 2026 — El cajero automático que esperaban los vecinos de Cañada del Ucle ya llegó a la localidad y quedó instalado, informó El Correo de Firmat. Ahora resta que se completen los trámites técnicos y la habilitación para que empiece a funcionar.</p><p>El equipo arribó el lunes y fue colocado en el espacio que se venía acondicionando desde fines de octubre, cuando comenzaron las obras previas. La colocación marca una etapa avanzada de un proyecto muy esperado en el pueblo.</p><p>Por ahora no se comunicó oficialmente la fecha de inauguración ni cuándo empezará a operar. Restan las etapas técnicas y de habilitación correspondientes.</p><p>Cuando esté en funcionamiento, el cajero sumará un punto de extracción y operaciones bancarias en la localidad y evitará que los vecinos tengan que viajar a otros pueblos o ciudades de la región para sacar dinero.</p><p>Martes 1 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#CañadaDelUcle #Cajero #Servicios #SurSantafesino #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Cañada del Ucle, 1 de diciembre de 2026 — El cajero automático que esperaban los vecinos de Cañada del Ucle ya llegó a la localidad y quedó instalado, informó El Correo de Firmat. Ahora resta que se completen los trámites técnicos y la habilitación para que empiece a funcionar.</p><p>El equipo arribó el lunes y fue colocado en el espacio que se venía acondicionando desde fines de octubre, cuando comenzaron las obras previas. La colocación marca una etapa avanzada de un proyecto muy esperado en el pueblo.</p><p>Por ahora no se comunicó oficialmente la fecha de inauguración ni cuándo empezará a operar. Restan las etapas técnicas y de habilitación correspondientes.</p><p>Cuando esté en funcionamiento, el cajero sumará un punto de extracción y operaciones bancarias en la localidad y evitará que los vecinos tengan que viajar a otros pueblos o ciudades de la región para sacar dinero.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/san-gregorio-allanamientos-amenazas-secuestran-12-armas-detenido"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/san-gregorio-allanamientos-amenazas-secuestran-12-armas-detenido.jpg" alt="Armas y municiones secuestradas en los allanamientos de San Gregorio" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">San Gregorio: secuestran más de una docena de armas en dos allanamientos por amenazas y detienen a un hombre de 60 años</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-joven-bigand-probation-fractura-mandibula-salida-boliche"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-joven-bigand-probation-fractura-mandibula-salida-boliche.jpg" alt="Imagen de la causa por la fractura de mandíbula a la salida de un boliche de Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: un joven de Bigand acordó una probation de un año por fracturarle la mandíbula a otro a la salida de un boliche</span></span></a><a class="seguir-card" href="/notas/firmat-noviembre-37-operativos-control-52-actas-12-remisiones"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/firmat-noviembre-37-operativos-control-52-actas-12-remisiones.jpg" alt="Control vehicular del Municipio de Firmat" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Firmat: el Municipio hizo 37 operativos de tránsito en noviembre, con 52 actas, 12 motos y autos remitidos y dos alcoholemias positivas</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/patagonia-alerta-agujero-ozono-radiacion-uv-extrema-indice-15?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/patagonia-alerta-agujero-ozono-radiacion-uv-extrema-indice-15.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/patagonia-alerta-agujero-ozono-radiacion-uv-extrema-indice-15.jpg" width="1200" height="630" fetchpriority="high" alt="Mapa del Cono Sur con la zona de bajo ozono marcada sobre el sur de Argentina y Chile" referrerpolicy="no-referrer" /></picture><figcaption>La masa de aire con poco ozono, sobre el sur del país. Imagen: captura de video, vía Infobae. Fuente: Infobae, 4 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Patagonia, 4 de diciembre de 2026 — Cuatro provincias del sur del país, Tierra del Fuego, Santa Cruz, Chubut y Río Negro, están en alerta este viernes por radiación ultravioleta extrema, informó Infobae. El Servicio Meteorológico Nacional (SMN) pronosticó un índice UV de hasta 15 en zonas patagónicas, cuando a partir de 11 ya se considera la categoría de mayor riesgo.</p><p>El fenómeno se debe a restos del agujero de ozono antártico, que se forma cada primavera y se desplaza hacia el norte cuando el vórtice polar se debilita. En parte de la región, la capa de ozono bajó a unas 200 unidades Dobson, cuando el valor habitual ronda las 270.</p><p>Se espera que esa masa de aire afecte a la zona durante casi todo el viernes y empiece a dispersarse por la noche, para despejarse en unas 24 horas, con una baja gradual de la radiación. El meteorólogo Marcelo Madelón explicó a Infobae que se trata de algo normal de la primavera austral y que debería desaparecer rápido porque la temporada está terminando.</p><p>Con estos niveles, la piel puede quemarse en pocos minutos, y la exposición repetida aumenta el riesgo de lesiones en los ojos, cataratas y cáncer de piel. Madelón advirtió que también puede afectar la retina. Además, aunque el día esté nublado el riesgo sigue, porque parte de la radiación atraviesa las nubes.</p><p>Las recomendaciones son usar protector solar factor 40 o superior y renovarlo seguido, evitar el sol directo en las horas de mayor intensidad y usar sombrero o gorra, mangas largas y anteojos con filtro UV, sobre todo quienes trabajan, hacen deporte o caminan al aire libre.</p><p>Viernes 4 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Patagonia #Ozono #RadiaciónUV #SMN #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Patagonia, 4 de diciembre de 2026 — Cuatro provincias del sur del país, Tierra del Fuego, Santa Cruz, Chubut y Río Negro, están en alerta este viernes por radiación ultravioleta extrema, informó Infobae. El Servicio Meteorológico Nacional (SMN) pronosticó un índice UV de hasta 15 en zonas patagónicas, cuando a partir de 11 ya se considera la categoría de mayor riesgo.</p><p>El fenómeno se debe a restos del agujero de ozono antártico, que se forma cada primavera y se desplaza hacia el norte cuando el vórtice polar se debilita. En parte de la región, la capa de ozono bajó a unas 200 unidades Dobson, cuando el valor habitual ronda las 270.</p><p>Se espera que esa masa de aire afecte a la zona durante casi todo el viernes y empiece a dispersarse por la noche, para despejarse en unas 24 horas, con una baja gradual de la radiación. El meteorólogo Marcelo Madelón explicó a Infobae que se trata de algo normal de la primavera austral y que debería desaparecer rápido porque la temporada está terminando.</p><p>Con estos niveles, la piel puede quemarse en pocos minutos, y la exposición repetida aumenta el riesgo de lesiones en los ojos, cataratas y cáncer de piel. Madelón advirtió que también puede afectar la retina. Además, aunque el día esté nublado el riesgo sigue, porque parte de la radiación atraviesa las nubes.</p><p>Las recomendaciones son usar protector solar factor 40 o superior y renovarlo seguido, evitar el sol directo en las horas de mayor intensidad y usar sombrero o gorra, mangas largas y anteojos con filtro UV, sobre todo quienes trabajan, hacen deporte o caminan al aire libre.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/industria-argentina-quinta-peor-caida-mundo-desde-2023-lidera-retroceso-g20"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/industria-argentina-quinta-peor-caida-mundo-desde-2023-lidera-retroceso-g20.jpg" alt="Maquinaria en una línea de producción dentro de una fábrica" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Economía</span><span class="seguir-tit">La industria argentina cayó 10,7% desde 2023: es la quinta peor baja del mundo y la mayor del G20</span></span></a><a class="seguir-card" href="/notas/rusia-incendio-sarov-centro-nuclear-federal-cinco-muertos-ciudad-secreta-bomba-atomica"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/rusia-incendio-sarov-centro-nuclear-federal-cinco-muertos-ciudad-secreta-bomba-atomica.jpg" alt="Instalaciones del Centro Nuclear Federal de Rusia en Sarov" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Internacional</span><span class="seguir-tit">Rusia: cinco muertos por un incendio en Sarov, la ciudad secreta donde la URSS fabricó su primera bomba atómica</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-motociclista-murio-acoplado-camion-estacionado-colectora-ruta-33"><span class="seguir-foto"><img src="/img/notas/venado-tuerto-motociclista-murio-acoplado-camion-estacionado-colectora-ruta-33.jpg" alt="Lugar del choque en la colectora de la ruta 33, en Venado Tuerto, donde murió un motociclista" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: un motociclista murió de madrugada al chocar contra el acoplado de un camión estacionado en la colectora de la ruta 33</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

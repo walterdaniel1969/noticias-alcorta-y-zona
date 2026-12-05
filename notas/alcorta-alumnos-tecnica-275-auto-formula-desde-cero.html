@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/alcorta-alumnos-tecnica-275-auto-formula-desde-cero?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/alcorta-alumnos-tecnica-275-auto-formula-desde-cero.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/alcorta-alumnos-tecnica-275-auto-formula-desde-cero.jpg" width="1200" height="675" fetchpriority="high" alt="Alumnos de la escuela técnica de Alcorta junto al auto Fórmula que armaron en el taller" referrerpolicy="no-referrer" /></picture><figcaption>Los estudiantes de la EETP N°275 con el Fórmula que construyeron en el taller escolar. Foto: La Capital. Fuente: La Capital, 29 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Alcorta, 30 de noviembre de 2026 — Cuatro estudiantes de sexto año de la Escuela de Educación Técnico Profesional N°275 «Almirante Guillermo Brown» de Alcorta construyeron un auto tipo Fórmula prácticamente desde cero, con materiales reciclados, chatarra y un motor prestado, según informó el diario La Capital.</p><p>Los protagonistas son Juan Pablo Oriolo, Mateo Biancotti, Benicio Lorenzetti y Tristán Faccio, todos de 18 años, guiados por el profesor y mecánico Gustavo Girotto. El chasis lo había empezado en 2025 otro alumno, Dianel Martínez, que después dejó el proyecto.</p><p>La iniciativa nació en 2024, cuando la escuela la presentó al programa provincial Eureka, destinado a jóvenes de 15 a 30 años. Fue seleccionada y el trabajo arrancó en 2025. Todo se hizo en el taller de la escuela: el chasis se dobló y se soldó allí, y en la transmisión los alumnos fabricaron palieres, estrías y cardanes. «Siempre se hizo en horario escolar», remarcó Girotto.</p><p>El corazón del auto es un motor de Citroën 3CV que les prestó un exalumno y que llevaba unos cinco años sin funcionar. Un día antes de mostrarlo en la exposición por el día de las escuelas técnicas se les rompió una masa y se salió una rueda, pero lo repararon a tiempo y el Fórmula pudo exhibirse.</p><p>Todavía le falta la chapería, porque el presupuesto se terminó. El sueño del grupo es entrar con el auto a la fiesta de graduación. En la escuela, además, ya piensan en otro desafío: adaptar motores didácticos en desuso para usarlos como generadores durante los cortes de luz.</p><p>Lunes 30 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Alcorta #EscuelaTécnica #Eureka #Fórmula #Educación #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Alcorta, 30 de noviembre de 2026 — Cuatro estudiantes de sexto año de la Escuela de Educación Técnico Profesional N°275 «Almirante Guillermo Brown» de Alcorta construyeron un auto tipo Fórmula prácticamente desde cero, con materiales reciclados, chatarra y un motor prestado, según informó el diario La Capital.</p><p>Los protagonistas son Juan Pablo Oriolo, Mateo Biancotti, Benicio Lorenzetti y Tristán Faccio, todos de 18 años, guiados por el profesor y mecánico Gustavo Girotto. El chasis lo había empezado en 2025 otro alumno, Dianel Martínez, que después dejó el proyecto.</p><p>La iniciativa nació en 2024, cuando la escuela la presentó al programa provincial Eureka, destinado a jóvenes de 15 a 30 años. Fue seleccionada y el trabajo arrancó en 2025. Todo se hizo en el taller de la escuela: el chasis se dobló y se soldó allí, y en la transmisión los alumnos fabricaron palieres, estrías y cardanes. «Siempre se hizo en horario escolar», remarcó Girotto.</p><p>El corazón del auto es un motor de Citroën 3CV que les prestó un exalumno y que llevaba unos cinco años sin funcionar. Un día antes de mostrarlo en la exposición por el día de las escuelas técnicas se les rompió una masa y se salió una rueda, pero lo repararon a tiempo y el Fórmula pudo exhibirse.</p><p>Todavía le falta la chapería, porque el presupuesto se terminó. El sueño del grupo es entrar con el auto a la fiesta de graduación. En la escuela, además, ya piensan en otro desafío: adaptar motores didácticos en desuso para usarlos como generadores durante los cortes de luz.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/firmat-cecilia-zabala-orquesta-madreselva-premio-rosario-edita-fronda"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/firmat-cecilia-zabala-orquesta-madreselva-premio-rosario-edita-fronda.jpg" alt="Integrantes de la orquesta de tango Madreselva, entre ellas la contrabajista firmatense Cecilia Zabala" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Cultura</span><span class="seguir-tit">Firmat: la orquesta de tango Madreselva, con la contrabajista firmatense Cecilia Zabala, ganó un premio Rosario Edita por su disco «Fronda»</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-megaestafa-inmobiliaria-2-corte-anulo-prescripcion"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-megaestafa-inmobiliaria-2-corte-anulo-prescripcion.jpg" alt="Imagen vinculada a la causa Megaestafa Inmobiliaria 2 de Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: la Corte Suprema de Santa Fe anuló la prescripción de la Megaestafa Inmobiliaria 2 y otro tribunal deberá volver a resolver</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" alt="Tribunales de Venado Tuerto, donde se realizó la audiencia preliminar" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: la Fiscalía pidió 7 años y 6 meses de prisión efectiva para un hombre acusado de cinco hechos en barrio San Vicente</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

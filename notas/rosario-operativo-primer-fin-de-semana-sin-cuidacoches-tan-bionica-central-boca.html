@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/rosario-operativo-primer-fin-de-semana-sin-cuidacoches-tan-bionica-central-boca?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/rosario-operativo-primer-fin-de-semana-sin-cuidacoches-tan-bionica-central-boca.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/rosario-operativo-primer-fin-de-semana-sin-cuidacoches-tan-bionica-central-boca.jpg" width="1200" height="675" fetchpriority="high" alt="Federico Angelini y Gustavo Velázquez presentan el operativo de seguridad" referrerpolicy="no-referrer" /></picture><figcaption>Federico Angelini y Gustavo Velázquez, del Ministerio de Seguridad. Foto: Celina Mutti Lovera, La Capital. Fuente: La Capital, 4 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Rosario, 4 de diciembre de 2026 — Con la actividad de los cuidacoches ya prohibida, la ciudad vive este fin de semana una prueba de fuego: dos eventos masivos que solían ser terreno de los trapitos. El Ministerio de Seguridad provincial preparó un operativo especial y la Policía actuará si alguien se niega a retirarse, informó La Capital.</p><p>Por un lado, Tan Biónica toca en el Coloso Marcelo Bielsa ante unas 40.000 personas, con 140 efectivos de la Unidad Regional II; las puertas abren a las 19. Por el otro, Rosario Central y Boca juegan en Arroyito, a las 22, la semifinal del Torneo Clausura, con más de 50.000 personas esperadas en la zona y 514 policías afectados.</p><p>Como es una contravención municipal, la sanción le corresponde a la Municipalidad: la Policía labra el acta y la gira al municipio, cuyos inspectores ya pueden multar.</p><p>El secretario de Gestión Institucional de Seguridad, Federico Angelini, aclaró que la erradicación será gradual: «No va a ser de un día para otro», dijo, y pidió a los conductores no pagar.</p><p>La semana sigue cargada: el lunes se presenta Serú Girán en el Anfiteatro y el martes se enciende el árbol de Navidad del Parque Independencia, dos eventos que también tendrán cobertura especial, según el coordinador de Seguridad Deportiva, Gustavo Velázquez.</p><p>Viernes 4 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Rosario #Cuidacoches #CentralBoca #TanBiónica #Seguridad #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Rosario, 4 de diciembre de 2026 — Con la actividad de los cuidacoches ya prohibida, la ciudad vive este fin de semana una prueba de fuego: dos eventos masivos que solían ser terreno de los trapitos. El Ministerio de Seguridad provincial preparó un operativo especial y la Policía actuará si alguien se niega a retirarse, informó La Capital.</p><p>Por un lado, Tan Biónica toca en el Coloso Marcelo Bielsa ante unas 40.000 personas, con 140 efectivos de la Unidad Regional II; las puertas abren a las 19. Por el otro, Rosario Central y Boca juegan en Arroyito, a las 22, la semifinal del Torneo Clausura, con más de 50.000 personas esperadas en la zona y 514 policías afectados.</p><p>Como es una contravención municipal, la sanción le corresponde a la Municipalidad: la Policía labra el acta y la gira al municipio, cuyos inspectores ya pueden multar.</p><p>El secretario de Gestión Institucional de Seguridad, Federico Angelini, aclaró que la erradicación será gradual: «No va a ser de un día para otro», dijo, y pidió a los conductores no pagar.</p><p>La semana sigue cargada: el lunes se presenta Serú Girán en el Anfiteatro y el martes se enciende el árbol de Navidad del Parque Independencia, dos eventos que también tendrán cobertura especial, según el coordinador de Seguridad Deportiva, Gustavo Velázquez.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/venado-tuerto-justicia-federal-prorroga-prision-tres-imputados-red-narco-murphy-santa-isabel"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-justicia-federal-prorroga-prision-tres-imputados-red-narco-murphy-santa-isabel.jpg" alt="Imagen de la causa federal por venta de drogas en Venado Tuerto y la región" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: la Justicia Federal extendió 150 días la prisión preventiva de tres acusados de vender droga en la región</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-imputaron-mujer-maltrato-animal-galga-desnutrida-anzuelos-pedro-iturbide"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-imputaron-mujer-maltrato-animal-galga-desnutrida-anzuelos-pedro-iturbide.jpg" alt="Imagen de la causa por maltrato animal en Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: imputaron a una mujer por maltrato animal tras el rescate de una galga desnutrida y con dos anzuelos clavados</span></span></a><a class="seguir-card" href="/notas/carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo.jpg" alt="Recorrida por la obra de viviendas en Carreras" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Carreras: avanza la construcción de cuatro viviendas de la Provincia y la Comuna, y sigue abierta la inscripción para el sorteo</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

@@ -113,6 +113,11 @@ La **noticia principal** de la portada es rotativa: muestra las 5 notas más nue
 Las notas de categoría **Alcorta** (y las `ultimoMomento: true`) llevan aviso al celular de los
 suscriptos: lo mandás vos en el paso 7 bis (sección 7). Usá la categoría Alcorta solo para notas de
 Alcorta de verdad.
+El `cuerpo` del JSON sigue llevando al final la fecha, "📰 Nota completa y audio en ... (link en bio)" y
+los hashtags (sirven para Instagram), pero `publicar.py` no los pone en la página web de la nota.
+Todas las páginas tienen arriba el menú de secciones (`<nav class="menu-secciones">`) y el encabezado
+compacto en el celular (`<style id="ajustes-portal">`): lo pone `herramientas/mejoras_paginas.py`
+y las notas nuevas lo heredan de la plantilla. No lo saques.
 
 ## 5. Cotizaciones (automáticas)
 

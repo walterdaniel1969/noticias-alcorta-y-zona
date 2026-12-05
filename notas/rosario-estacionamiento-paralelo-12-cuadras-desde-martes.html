@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/rosario-estacionamiento-paralelo-12-cuadras-desde-martes?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/rosario-estacionamiento-paralelo-12-cuadras-desde-martes.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/rosario-estacionamiento-paralelo-12-cuadras-desde-martes.jpg" width="1200" height="630" fetchpriority="high" alt="Autos estacionados en una calle de Rosario" referrerpolicy="no-referrer" /></picture><figcaption>Desde el martes cambia la forma de estacionar en 12 cuadras de Rosario. Foto: Rosario3. Fuente: Rosario3, 29 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Rosario, 30 de noviembre de 2026 — A partir de las 0 del martes 1 de diciembre, la Municipalidad de Rosario cambiará la forma de estacionar en 12 cuadras de la ciudad: dejarán de tener estacionamiento a 45 grados y pasarán al sistema paralelo al cordón, informó Rosario3.</p><p>Los tramos alcanzados son: pasaje Simeoni al 1100 (entre Mitre y Sarmiento); Rueda al 1800 (entre Italia y Dorrego); Cochabamba al 600 (entre Juan Manuel de Rosas y Buenos Aires); 9 de Julio al 100 y 200 (entre Ayacucho y Necochea); San Luis al 3200 (entre Crespo y Vera Mujica); Tucumán al 900 y 1000 (entre Sarmiento y avenida Belgrano); Jorge Cura al 2200 y 2400 (entre Pueyrredón y bulevar Oroño) y La Paz al 400 (entre 1° de Mayo y Alem).</p><p>Según el Municipio, la medida busca mejorar la circulación, atender pedidos de vecinos y acompañar el crecimiento del parque automotor: el estacionamiento paralelo acorta las maniobras, evita interrupciones del tránsito y deja más espacio libre en la calzada.</p><p>El cambio se suma a las 23 modificaciones que se aplicaron en el área central el 1 de octubre de 2025. En los próximos días se colocará nueva señalización vertical y horizontal y habrá una campaña informativa con los vecinos de cada zona.</p><p>Lunes 30 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Rosario #Transito #Estacionamiento #Municipalidad #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Rosario, 30 de noviembre de 2026 — A partir de las 0 del martes 1 de diciembre, la Municipalidad de Rosario cambiará la forma de estacionar en 12 cuadras de la ciudad: dejarán de tener estacionamiento a 45 grados y pasarán al sistema paralelo al cordón, informó Rosario3.</p><p>Los tramos alcanzados son: pasaje Simeoni al 1100 (entre Mitre y Sarmiento); Rueda al 1800 (entre Italia y Dorrego); Cochabamba al 600 (entre Juan Manuel de Rosas y Buenos Aires); 9 de Julio al 100 y 200 (entre Ayacucho y Necochea); San Luis al 3200 (entre Crespo y Vera Mujica); Tucumán al 900 y 1000 (entre Sarmiento y avenida Belgrano); Jorge Cura al 2200 y 2400 (entre Pueyrredón y bulevar Oroño) y La Paz al 400 (entre 1° de Mayo y Alem).</p><p>Según el Municipio, la medida busca mejorar la circulación, atender pedidos de vecinos y acompañar el crecimiento del parque automotor: el estacionamiento paralelo acorta las maniobras, evita interrupciones del tránsito y deja más espacio libre en la calzada.</p><p>El cambio se suma a las 23 modificaciones que se aplicaron en el área central el 1 de octubre de 2025. En los próximos días se colocará nueva señalización vertical y horizontal y habrá una campaña informativa con los vecinos de cada zona.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/hughes-estacion-reguladora-gas-30-por-ciento-avance"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/hughes-estacion-reguladora-gas-30-por-ciento-avance.jpg" alt="Obras de la estación reguladora de gas en Hughes" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Hughes: la estación reguladora de gas ya tiene un 30% de avance y el gasoducto desde Wheelwright llegaría en 2027</span></span></a><a class="seguir-card" href="/notas/firmat-segundo-encuentro-nacional-helicopteros-aero-club-balance"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/firmat-segundo-encuentro-nacional-helicopteros-aero-club-balance.jpg" alt="Helicópteros en el Aero Club Firmat durante el encuentro nacional" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Firmat: el Aero Club recibió el 2º Encuentro Nacional de Helicópteros, con pilotos y aficionados de todo el país</span></span></a><a class="seguir-card" href="/notas/rosario-central-boca-semifinal-clausura-gigante-de-arroyito"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/rosario-central-boca-semifinal-clausura-gigante-de-arroyito.jpg" alt="Boca y Gimnasia en La Bombonera" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Deportes</span><span class="seguir-tit">Rosario Central ya tiene rival: enfrentará a Boca en el Gigante de Arroyito por las semifinales del Torneo Clausura</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

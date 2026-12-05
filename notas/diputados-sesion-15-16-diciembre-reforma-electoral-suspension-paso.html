@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/diputados-sesion-15-16-diciembre-reforma-electoral-suspension-paso?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/diputados-sesion-15-16-diciembre-reforma-electoral-suspension-paso.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/diputados-sesion-15-16-diciembre-reforma-electoral-suspension-paso.jpg" width="1200" height="675" fetchpriority="high" alt="Martín Menem, presidente de la Cámara de Diputados" referrerpolicy="no-referrer" /></picture><figcaption>Martín Menem, presidente de la Cámara de Diputados. Foto: archivo, vía La Capital. Fuente: La Capital, 1 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Buenos Aires, 2 de diciembre de 2026 — La Libertad Avanza y los bloques aliados acordaron que la Cámara de Diputados sesione el 15 o el 16 de diciembre para debatir los proyectos de reforma electoral, informó La Capital.</p><p>El principal objetivo del oficialismo es suspender las PASO; también busca incorporar el mecanismo de «ficha limpia». En el temario de las extraordinarias figuran además la ley de defensa de la soberanía y la de biocombustibles.</p><p>El acuerdo salió de una reunión encabezada por el presidente de la Cámara, Martín Menem, con representantes del PRO, la UCR, Provincias Unidas —entre ellos la santafesina Gisela Scaglia—, otros bloques provinciales y la conducción del bloque libertario.</p><p>Este miércoles a las 11 está prevista la sesión preparatoria, en la que Menem sería reelegido por tercer año consecutivo. A las 15, un plenario de las comisiones de Asuntos Constitucionales y Justicia empezará a discutir los proyectos, con la intención oficialista de firmar dictamen.</p><p>También se analiza otra sesión para el martes 22 de diciembre, por la marina mercante y el cabotaje. El Senado, en tanto, tratará el 17 de diciembre el proyecto conocido como «Súper RIGI».</p><p>Miércoles 2 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Diputados #ReformaElectoral #PASO #Congreso #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Buenos Aires, 2 de diciembre de 2026 — La Libertad Avanza y los bloques aliados acordaron que la Cámara de Diputados sesione el 15 o el 16 de diciembre para debatir los proyectos de reforma electoral, informó La Capital.</p><p>El principal objetivo del oficialismo es suspender las PASO; también busca incorporar el mecanismo de «ficha limpia». En el temario de las extraordinarias figuran además la ley de defensa de la soberanía y la de biocombustibles.</p><p>El acuerdo salió de una reunión encabezada por el presidente de la Cámara, Martín Menem, con representantes del PRO, la UCR, Provincias Unidas —entre ellos la santafesina Gisela Scaglia—, otros bloques provinciales y la conducción del bloque libertario.</p><p>Este miércoles a las 11 está prevista la sesión preparatoria, en la que Menem sería reelegido por tercer año consecutivo. A las 15, un plenario de las comisiones de Asuntos Constitucionales y Justicia empezará a discutir los proyectos, con la intención oficialista de firmar dictamen.</p><p>También se analiza otra sesión para el martes 22 de diciembre, por la marina mercante y el cabotaje. El Senado, en tanto, tratará el 17 de diciembre el proyecto conocido como «Súper RIGI».</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre.jpg" alt="Obras en el antiguo hospital de Venado Tuerto, donde se construyen el Centro de Justicia Penal y el Centro Integrado de Seguridad" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto: el sábado 12 habrá una nueva recorrida abierta a los vecinos por las obras del antiguo hospital</span></span></a><a class="seguir-card" href="/notas/firmat-cuf-acto-fin-cursada-2026-profesorado-educacion-fisica-2027"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/firmat-cuf-acto-fin-cursada-2026-profesorado-educacion-fisica-2027.jpg" alt="Acto de fin de cursada del Centro Universitario Firmat en la Sala Cultural Intendente Cardinali" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Firmat: el Centro Universitario despidió a sus nuevos egresados y anunció un Profesorado de Educación Física para 2027</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-firmat-capacitaciones-oficios-di-gregorio-construccion-en-seco"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-firmat-capacitaciones-oficios-di-gregorio-construccion-en-seco.jpg" alt="Participantes del curso de Construcción en Seco 2 en una clase práctica" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto y Firmat: cierran los cursos de oficios del año y los diplomas se entregarán el 11 y el 18 de diciembre</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

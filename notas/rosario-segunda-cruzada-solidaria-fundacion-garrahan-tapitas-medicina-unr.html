@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/rosario-segunda-cruzada-solidaria-fundacion-garrahan-tapitas-medicina-unr?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="https://noticiasalcortayzona.com/img/notas/rosario-segunda-cruzada-solidaria-fundacion-garrahan-tapitas-medicina-unr.webp" type="image/webp" /><img src="https://noticiasalcortayzona.com/img/notas/rosario-segunda-cruzada-solidaria-fundacion-garrahan-tapitas-medicina-unr.jpg" width="1200" height="675" fetchpriority="high" alt="Bolsones con tapitas y materiales reciclables para la Fundación Garrahan" referrerpolicy="no-referrer" /></picture><figcaption>El año pasado salieron desde Rosario más de diez bolsones de reciclables para la Fundación Garrahan. Foto: La Capital. Fuente: La Capital, 2 de diciembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Rosario, 2 de diciembre de 2026 — El grupo Voluntarios Garrahan Rosario organiza este jueves 3 de diciembre la segunda cruzada solidaria para ayudar a la Fundación Garrahan, con una gran recolección de materiales reciclables en la Facultad de Ciencias Médicas de la UNR, de 8.30 a 17.30, informó La Capital.</p><p>Se reciben tapitas, papel, cartón, latas de aluminio, placas radiográficas y equipos informáticos en desuso. Con lo que se recicla, la fundación financia aportes al Hospital Garrahan y a la Casa Garrahan, donde se alojan las familias del interior mientras sus hijos se atienden en Buenos Aires.</p><p>La movida empezó a mediados de 2022 de la mano de Florencia Garicoche, su hermana María de los Ángeles y su tía Vanina, tres ex pacientes del hospital. La idea surgió de Ramón, el papá de las hermanas, que sostiene una iniciativa similar en Formosa. «Queríamos hacer lo mismo que mi papá», contó Florencia.</p><p>En la primera cruzada, Rosario juntó 160 mil tapitas, además de papel, cartón y latas. Durante todo el año también hay puntos fijos de recepción en la ciudad, como el Correo Urbano de bulevar Seguí 6901, y en Funes.</p><p>El programa de reciclado de la Fundación Garrahan nació en 1999 con papel y cartón, y con los años sumó tapitas, llaves de bronce, latas, CD, radiografías y equipos de informática.</p><p>Miércoles 2 de diciembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Rosario #Garrahan #Solidaridad #Reciclado #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Rosario, 2 de diciembre de 2026 — El grupo Voluntarios Garrahan Rosario organiza este jueves 3 de diciembre la segunda cruzada solidaria para ayudar a la Fundación Garrahan, con una gran recolección de materiales reciclables en la Facultad de Ciencias Médicas de la UNR, de 8.30 a 17.30, informó La Capital.</p><p>Se reciben tapitas, papel, cartón, latas de aluminio, placas radiográficas y equipos informáticos en desuso. Con lo que se recicla, la fundación financia aportes al Hospital Garrahan y a la Casa Garrahan, donde se alojan las familias del interior mientras sus hijos se atienden en Buenos Aires.</p><p>La movida empezó a mediados de 2022 de la mano de Florencia Garicoche, su hermana María de los Ángeles y su tía Vanina, tres ex pacientes del hospital. La idea surgió de Ramón, el papá de las hermanas, que sostiene una iniciativa similar en Formosa. «Queríamos hacer lo mismo que mi papá», contó Florencia.</p><p>En la primera cruzada, Rosario juntó 160 mil tapitas, además de papel, cartón y latas. Durante todo el año también hay puntos fijos de recepción en la ciudad, como el Correo Urbano de bulevar Seguí 6901, y en Funes.</p><p>El programa de reciclado de la Fundación Garrahan nació en 1999 con papel y cartón, y con los años sumó tapitas, llaves de bronce, latas, CD, radiografías y equipos de informática.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/bigand-the-big-show-patin-artistico-subcampeon-mundial-facundo-nieva"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/bigand-the-big-show-patin-artistico-subcampeon-mundial-facundo-nieva.jpg" alt="Festival The Big Show de patín artístico en el Sporting Social Club de Bigand" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Deportes</span><span class="seguir-tit">Bigand: «The Big Show» llevó al Sporting a un subcampeón mundial, un medallista suramericano y una campeona nacional de patín artístico</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-prorroga-un-ano-concesion-cooperativa-obras-sanitarias-agua-cloacas"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-prorroga-un-ano-concesion-cooperativa-obras-sanitarias-agua-cloacas.jpg" alt="Cooperativa de Obras Sanitarias de Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Venado Tuerto: el Concejo prorrogará por un año la concesión de agua y cloacas con la Cooperativa de Obras Sanitarias, que vence en enero</span></span></a><a class="seguir-card" href="/notas/venado-tuerto-la-ciencia-tambien-pasa-aca-jornada-divulgacion-biblioteca-ameghino"><span class="seguir-foto"><img src="https://noticiasalcortayzona.com/img/notas/venado-tuerto-la-ciencia-tambien-pasa-aca-jornada-divulgacion-biblioteca-ameghino.jpg" alt="Érica Hynes, secretaria de Ciencia, Tecnología e Innovación de Santa Fe" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Cultura</span><span class="seguir-tit">Venado Tuerto: «La ciencia también pasa acá» reunirá este viernes en la Biblioteca Ameghino a los equipos que investigan en la ciudad y la región</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

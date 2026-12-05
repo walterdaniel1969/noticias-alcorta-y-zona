@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/disparos-persecucion-vgg?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="/img/disparos-persecucion-vgg.webp" type="image/webp" /><img src="/img/disparos-persecucion-vgg.jpg" width="720" height="1280" fetchpriority="high" alt="Pistola Bersa calibre .22 con la numeración suprimida, su cargador y cinco cartuchos, secuestrados por la Policía de Acción Táctica en Villa Gobernador Gálvez" /></picture><figcaption>La pistola Bersa calibre .22 con la numeración suprimida, el cargador y los cartuchos secuestrados. Fuente: VGG Noticias, 23 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Un operativo de la Policía de Acción Táctica (PAT) terminó este lunes por la mañana con cuatro personas aprehendidas y el secuestro de un arma de fuego con la numeración limada, tras un alerta por detonaciones en la zona de calle Misiones y José Ingeniero, en Villa Gobernador Gálvez.</p><p>Alrededor de las 9 de la mañana, un llamado al 911 advirtió sobre dos hombres armados en Misiones al 1. Al llegar, una vecina contó que había escuchado disparos y que vio a un hombre con ropa de la Selección Argentina saltar un tapial hacia una vivienda lindera.</p><p>En Misiones al 1, los efectivos hallaron una vaina servida en el patio delantero de una casa y aprehendieron a dos hombres de 40 y 46 años. A pocos metros, en Misiones y José Ingeniero, el personal de un móvil policial vio a dos jóvenes entrar corriendo a una finca precaria al notar la presencia del patrullero: los agentes ingresaron y aprehendieron a otros dos, de 22 y 29 años.</p><p>Lo secuestrado fue una pistola Bersa modelo 644 calibre .22 con la numeración suprimida y su cargador, cinco cartuchos calibre .22 y un cuaderno con anotaciones varias. El procedimiento fue caratulado como abuso de arma de fuego y tenencia ilegal de arma de fuego, con intervención de la Policía de Investigaciones y traslado de los aprehendidos a la Comisaría 29ª.</p><p>Lunes 23 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#VillaGobernadorGálvez #Policiales #Rosario #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Un operativo de la Policía de Acción Táctica (PAT) terminó este lunes por la mañana con cuatro personas aprehendidas y el secuestro de un arma de fuego con la numeración limada, tras un alerta por detonaciones en la zona de calle Misiones y José Ingeniero, en Villa Gobernador Gálvez.</p><p>Alrededor de las 9 de la mañana, un llamado al 911 advirtió sobre dos hombres armados en Misiones al 1. Al llegar, una vecina contó que había escuchado disparos y que vio a un hombre con ropa de la Selección Argentina saltar un tapial hacia una vivienda lindera.</p><p>En Misiones al 1, los efectivos hallaron una vaina servida en el patio delantero de una casa y aprehendieron a dos hombres de 40 y 46 años. A pocos metros, en Misiones y José Ingeniero, el personal de un móvil policial vio a dos jóvenes entrar corriendo a una finca precaria al notar la presencia del patrullero: los agentes ingresaron y aprehendieron a otros dos, de 22 y 29 años.</p><p>Lo secuestrado fue una pistola Bersa modelo 644 calibre .22 con la numeración suprimida y su cargador, cinco cartuchos calibre .22 y un cuaderno con anotaciones varias. El procedimiento fue caratulado como abuso de arma de fuego y tenencia ilegal de arma de fuego, con intervención de la Policía de Investigaciones y traslado de los aprehendidos a la Comisaría 29ª.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/choque-san-genaro-ruta34-65"><span class="seguir-foto"><img src="/img/choque-san-genaro-ruta34-65.jpg" alt="El automóvil blanco dañado junto al camión, con un patrullero y personal de emergencia en el cruce de las rutas 34 y 65 en San Genaro" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Fuerte choque en San Genaro: un auto y un camión colisionaron en el cruce de las rutas 34 y 65</span></span></a><a class="seguir-card" href="/notas/robo-dolares-venado-tuerto"><span class="seguir-foto"><img src="/img/robo-dolares-venado-tuerto.jpg" alt="Los 7.000 dólares recuperados, cuatro cuchillos criollos y un celular secuestrados por la Policía en Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Fue a vender 7.000 dólares y le pusieron una cuchilla en el pecho: recuperaron el dinero en Venado Tuerto</span></span></a><a class="seguir-card" href="/notas/pastor-firmat-condena"><span class="seguir-foto"><img src="/img/pastor-firmat-condena.jpg" alt="La fiscal Vanina Servidio Pozzi, del Ministerio Público de la Acusación, declarando ante un micrófono de El Correo" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Condenaron a 10 años de prisión a un pastor evangélico de Firmat por abuso sexual</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

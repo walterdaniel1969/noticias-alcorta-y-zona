@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/videojuego-firmat-mas?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="/img/videojuego-firmat-mas.webp" type="image/webp" /><img src="/img/videojuego-firmat-mas.jpg" width="1600" height="900" fetchpriority="high" alt="Captura del videojuego Ciro Corre, con el arco de acceso a Melincué" /></picture><figcaption>Captura del videojuego Ciro Corre, ambientado en localidades de la región. Foto: Región 360. Fuente: Región 360, 25 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Firmat, 25 de noviembre de 2026 — La empresa firmatense FOCUS+, impulsada por Marcos Irigoyen, incorporó referencias locales y regionales a «más», su red social presentada a mediados de octubre con el propósito de mostrar la vida cotidiana sin presiones estéticas ni exigencias de perfección, publicó Región 360.</p><p>Entre las propuestas de la plataforma destaca Ciro Corre, un videojuego ambientado en localidades de la región: el recorrido propone ir desde Venado Tuerto hasta Rosario por la Ruta Nacional 33 y regresar por la Ruta Provincial 14. Cada pueblo cuenta con su cartel de acceso, y el diseño suma guiños visuales para quienes conocen la zona: en el tramo de Firmat, por ejemplo, aparecen Vassalli y el muro de Walter Samuel.</p><p>La propuesta de «más» —que nació a partir de la inquietud de permitir compartir más de 20 fotos y mostrar lo cotidiano— habilita álbumes de hasta 100 fotografías, publicaciones, historias, dinámicas de juegos, un sistema de puntos y un reproductor propio con catálogo de artistas locales.</p><p>Desde su lanzamiento inicial, la red social reunió usuarios y emprendimientos de Firmat, Villada, Melincué, Rosario, Buenos Aires y otras localidades del país. El acceso es gratuito y puede utilizarse en dispositivos móviles mediante descarga en focusamp.com/mas, mientras que las novedades también se difunden en su cuenta oficial de Instagram, @mas.redsocial.</p><p>Miércoles 25 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Firmat #Videojuegos #Región #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Firmat, 25 de noviembre de 2026 — La empresa firmatense FOCUS+, impulsada por Marcos Irigoyen, incorporó referencias locales y regionales a «más», su red social presentada a mediados de octubre con el propósito de mostrar la vida cotidiana sin presiones estéticas ni exigencias de perfección, publicó Región 360.</p><p>Entre las propuestas de la plataforma destaca Ciro Corre, un videojuego ambientado en localidades de la región: el recorrido propone ir desde Venado Tuerto hasta Rosario por la Ruta Nacional 33 y regresar por la Ruta Provincial 14. Cada pueblo cuenta con su cartel de acceso, y el diseño suma guiños visuales para quienes conocen la zona: en el tramo de Firmat, por ejemplo, aparecen Vassalli y el muro de Walter Samuel.</p><p>La propuesta de «más» —que nació a partir de la inquietud de permitir compartir más de 20 fotos y mostrar lo cotidiano— habilita álbumes de hasta 100 fotografías, publicaciones, historias, dinámicas de juegos, un sistema de puntos y un reproductor propio con catálogo de artistas locales.</p><p>Desde su lanzamiento inicial, la red social reunió usuarios y emprendimientos de Firmat, Villada, Melincué, Rosario, Buenos Aires y otras localidades del país. El acceso es gratuito y puede utilizarse en dispositivos móviles mediante descarga en focusamp.com/mas, mientras que las novedades también se difunden en su cuenta oficial de Instagram, @mas.redsocial.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/inspecciones-laborales"><span class="seguir-foto"><img src="/img/inspecciones-laborales.jpg" alt="Inspectores de la UATRE, el Ministerio de Trabajo y el RENATRE durante una fiscalización rural en el sur de Santa Fe" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Inspecciones laborales en Carreras y Wheelwright detectaron trabajadores rurales mal categorizados y viviendas precarias</span></span></a><a class="seguir-card" href="/notas/semana-invencible"><span class="seguir-foto"><img src="/img/semana-invencible.jpg" alt="Autoridades provinciales y estudiantes durante la entrega de premios del certamen «¿Por qué invencible?»" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Semana Invencible: estudiantes de Acebal, Máximo Paz, Chovet y Venado Tuerto entre los premiados por sus trabajos sobre Estanislao López</span></span></a><a class="seguir-card" href="/notas/paro-unr-25n"><span class="seguir-foto"><img src="/img/paro-unr-25n.jpg" alt="Marcha de la Universidad Nacional de Rosario con una bandera rosa que dice «Universidad pública siempre»" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Docentes de la UNR se suman al paro nacional universitario del 25 de noviembre contra el Presupuesto 2027</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>

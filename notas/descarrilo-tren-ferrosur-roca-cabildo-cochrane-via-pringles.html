@@ -526,7 +526,34 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
-    <script src="/app.js?v=0f9b1e8d" defer></script>
+    <script src="/app.js?v=ac5c26ea" defer></script>
+    <style id="ajustes-portal">
+      .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
+      .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
+        justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+      .menu-secciones .contenedor::-webkit-scrollbar{ display:none; }
+      .menu-secciones a{ flex:none; color:#1e1e20; text-decoration:none; font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif;
+        padding:.8rem 0 .65rem; border-bottom:3px solid transparent; }
+      .menu-secciones a:hover, .menu-secciones a[aria-current]{ color:#c8102e; border-bottom-color:#c8102e; }
+      @media (max-width:600px){
+        .menu-secciones .contenedor{ justify-content:flex-start; gap:0 1.05rem;
+          -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); }
+        .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
+        .portada img{ max-height:50vw; object-position:center 36%; }
+        .nota-cabecera .contenedor{ padding:.45rem 0; }
+        .nota-cabecera img{ max-height:64px; }
+        .banda-instagram{ padding:.55rem 0; }
+        .banda-instagram .contenedor{ flex-wrap:wrap; justify-content:center; gap:.45rem .5rem; }
+        .banda-instagram .btn-instagram{ font-size:.8rem; padding:.5rem 1rem; box-shadow:none; }
+        .banda-instagram .nam-app-acceso-envoltura, .banda-instagram .nam-avisos-envoltura{ flex:0 0 auto !important; width:auto !important; }
+        .nam-app-acceso, .nam-avisos-acceso{ margin:0 !important; font-size:.76rem !important; }
+        .nam-app-acceso{ padding:.42rem .2rem !important; }
+        .nam-avisos-acceso{ padding:.42rem .85rem !important; }
+        .nam-largo{ display:none; }
+        .hero{ min-height:380px; }
+        .hero .texto{ padding-top:3.5rem; }
+      }
+    </style>
   </head>
   <body>
     <div class="barra-fecha">
@@ -541,6 +568,7 @@
         <a href="/"><img src="/img/og-portada.jpg" alt="Noticias Alcorta y Zona — Al instante y de cerca" /></a>
       </div>
     </header>
+    <nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor"><a href="/">Inicio</a><a href="/seccion/alcorta">Alcorta</a><a href="/seccion/region">Región</a><a href="/seccion/policiales">Policiales</a><a href="/seccion/provincia">Provincia</a><a href="/seccion/nacion">Nación</a><a href="/seccion/internacional">Internacional</a><a href="/seccion/deportes">Deportes</a><a href="/seccion/economia">Economía</a><a href="/seccion/cultura">Cultura</a><a href="/quinielas">Quinielas</a><a href="/archivo">Archivo</a></div></nav><script>(function(){var p=location.pathname.replace(/\.html$/,"").replace(/\/$/,"")||"/";document.querySelectorAll(".menu-secciones a").forEach(function(a){if(a.getAttribute("href")===p)a.setAttribute("aria-current","page")})})()</script>
     <div class="banda-instagram">
       <div class="contenedor">
         <a class="btn-instagram" href="https://www.instagram.com/noticias.alcorta" target="_blank" rel="noopener">Seguinos en Instagram @noticias.alcorta</a>
@@ -558,7 +586,7 @@
           <button class="compartir-copiar" type="button" id="btn-copiar-enlace" data-enlace="https://noticiasalcortayzona.com/notas/descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles?utm_source=compartido&amp;utm_medium=copiar_enlace">Copiar enlace</button>
         </div>
         <figure><picture><source srcset="/img/notas/descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles.webp" type="image/webp" /><img src="/img/notas/descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles.jpg" width="1059" height="963" fetchpriority="high" alt="La locomotora y varios vagones del tren de cargas de Ferrosur Roca volcados junto a las vías entre Cabildo y Cochrane" referrerpolicy="no-referrer" /></picture><figcaption>La locomotora GT22 N° 9013 y parte de la formación, volcadas junto a la Vía Pringles. Fotos: imágenes difundidas en redes sociales, vía El Desvío. Fuente: Noticias Argentinas, Cadena 3 y Diario Popular, 29 de noviembre de 2026.</figcaption></figure>
-        <div class="texto-nota"><p>Cabildo, 29 de noviembre de 2026 — Un tren de cargas de la empresa Ferrosur Roca descarriló el sábado en el sur de la provincia de Buenos Aires, en el tramo de la Vía Pringles entre Cabildo y Cochrane, informaron la agencia Noticias Argentinas, Cadena 3 y Diario Popular. La locomotora y parte de la formación terminaron volcadas al costado de las vías.</p><p>Según las fotos que publicó el sitio especializado El Desvío, la máquina que salió del riel es una General Motors GT22, la N° 9013. Junto con ella descarrilaron varios vagones, aunque los informes no precisan cuántos ni qué carga llevaban.</p><p>No se registraron víctimas ni heridos y el personal de conducción quedó a salvo. Las primeras imágenes las difundió en redes el periodista Marcelo Mascarini.</p><p>Sobre la causa todavía no hay una versión oficial. Una de las hipótesis que circula es que las altas temperaturas de estos días dilataron los rieles, sumado al estado general de la infraestructura. Fuentes del sector ferroviario indicaron que en las próximas horas empezarían los trabajos para retirar la locomotora y los vagones, y después las inspecciones técnicas.</p><p>Es el segundo descarrilamiento en diez días en la misma línea: el 18 de noviembre otro tren de cargas de Ferrosur Roca había descarrilado entre Saldungaray y Cabildo, con varios vagones semivolcados. Los dos episodios volvieron a poner en discusión el mantenimiento de las vías en el sur bonaerense, y se espera un informe de la concesionaria y de los organismos de seguridad ferroviaria.</p><p>Domingo 29 de noviembre de 2026.</p><p>📰 Nota completa y audio en noticiasalcortayzona.com (link en bio)</p><p>#Trenes #FerrosurRoca #Descarrilamiento #BuenosAires #NoticiasAlcorta</p></div>
+        <div class="texto-nota"><p>Cabildo, 29 de noviembre de 2026 — Un tren de cargas de la empresa Ferrosur Roca descarriló el sábado en el sur de la provincia de Buenos Aires, en el tramo de la Vía Pringles entre Cabildo y Cochrane, informaron la agencia Noticias Argentinas, Cadena 3 y Diario Popular. La locomotora y parte de la formación terminaron volcadas al costado de las vías.</p><p>Según las fotos que publicó el sitio especializado El Desvío, la máquina que salió del riel es una General Motors GT22, la N° 9013. Junto con ella descarrilaron varios vagones, aunque los informes no precisan cuántos ni qué carga llevaban.</p><p>No se registraron víctimas ni heridos y el personal de conducción quedó a salvo. Las primeras imágenes las difundió en redes el periodista Marcelo Mascarini.</p><p>Sobre la causa todavía no hay una versión oficial. Una de las hipótesis que circula es que las altas temperaturas de estos días dilataron los rieles, sumado al estado general de la infraestructura. Fuentes del sector ferroviario indicaron que en las próximas horas empezarían los trabajos para retirar la locomotora y los vagones, y después las inspecciones técnicas.</p><p>Es el segundo descarrilamiento en diez días en la misma línea: el 18 de noviembre otro tren de cargas de Ferrosur Roca había descarrilado entre Saldungaray y Cabildo, con varios vagones semivolcados. Los dos episodios volvieron a poner en discusión el mantenimiento de las vías en el sur bonaerense, y se espera un informe de la concesionaria y de los organismos de seguridad ferroviaria.</p></div>
         <div class="vitrina" data-espacio="nota"></div>
         <section class="seguir" aria-label="Seguir leyendo"><h2>Seguir leyendo</h2><div class="seguir-grilla"><a class="seguir-card" href="/notas/venado-tuerto-dos-autos-cunetas-fin-de-semana-guemes-moreno"><span class="seguir-foto"><img src="/img/notas/venado-tuerto-dos-autos-cunetas-fin-de-semana-guemes-moreno.jpg" alt="Bomberos y personal de emergencias junto al Renault Clio que volcó en una cuneta de calle Güemes, en Venado Tuerto" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Policiales</span><span class="seguir-tit">Venado Tuerto: dos autos se despistaron y terminaron en cunetas durante el fin de semana, en Güemes y en Moreno y calle 37</span></span></a><a class="seguir-card" href="/notas/rosario-unr-cumple-58-anos-paseo-costanera-nuevas-carreras"><span class="seguir-foto"><img src="/img/notas/rosario-unr-cumple-58-anos-paseo-costanera-nuevas-carreras.jpg" alt="Estudiantes de Diseño Gráfico en la Facultad de Arquitectura, Planeamiento y Diseño de la UNR" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Región</span><span class="seguir-tit">Rosario: la UNR cumple 58 años con 70 carreras nuevas desde 2019 y lo celebra con un paseo propio en la costanera</span></span></a><a class="seguir-card" href="/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa"><span class="seguir-foto"><img src="/img/notas/rosario-lo-lumvrise-cierra-festival-roberto-fontanarrosa.jpg" alt="Los integrantes del grupo de humor rosarino Lo Lumvrise" loading="lazy" /></span><span class="seguir-cuerpo"><span class="seguir-cat">Cultura</span><span class="seguir-tit">Rosario: Lo Lumvrise cierra este domingo a las 20.30 el Festival Roberto Fontanarrosa, con sus sketches clásicos y material nuevo</span></span></a></div></section>
         <a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>
