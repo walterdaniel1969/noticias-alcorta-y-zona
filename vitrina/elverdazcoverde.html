@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>elverdazcoverde – Poda y Tala Profesional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  /* Anuncio animado en HTML (espacio de publicidad del portal, dentro de un iframe):
+     PC = proporción 4:1, celular = 8:5. Todo se mide con vh/vw del propio espacio.
+     El video es el reel del anunciante (sin sonido hasta que tocan el parlante). */
+  :root { --lima: #8BE21A; --verde: #0B3A14; --oscuro: #04210B; --wa: #25D366; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--oscuro); color: #fff; font-family: Inter, system-ui, sans-serif; overflow: hidden; }
+  a.ad { position: relative; height: 100%; display: grid; grid-template-columns: auto 1fr auto; align-items: center;
+         gap: 3.2vw; padding: 6vh 3vw 6vh 2.2vw; overflow: hidden; color: inherit; text-decoration: none;
+         background: radial-gradient(120% 140% at 30% 50%, #0F5A1E 0%, var(--verde) 45%, var(--oscuro) 100%); }
+  .hojas { position: absolute; inset: 0; pointer-events: none; opacity: .5;
+           background-image: radial-gradient(circle, rgba(139,226,26,.55) 0 2px, transparent 3px),
+                             radial-gradient(circle, rgba(255,255,255,.35) 0 1.5px, transparent 2.5px);
+           background-size: 120px 120px, 170px 170px; background-position: 0 0, 60px 80px;
+           animation: subir 14s linear infinite; }
+  .diagonal { position: absolute; top: -10%; bottom: -10%; width: 2.2vw; right: 27%; background: var(--lima);
+              transform: skewX(-18deg); opacity: .16; }
+
+  .video { position: relative; height: 88vh; aspect-ratio: 9 / 16; border-radius: 3vh; overflow: hidden;
+           border: .9vh solid var(--lima); box-shadow: 0 2vh 6vh rgba(0,0,0,.5); background: #000; }
+  .video video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .sonido { position: absolute; right: 3vh; bottom: 3vh; width: 13vh; height: 13vh; border-radius: 50%; border: 0;
+            background: rgba(0,0,0,.6); color: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .sonido svg { width: 60%; height: 60%; }
+  .sonido .on { display: none; } .sonido.activo .on { display: block; } .sonido.activo .off { display: none; }
+
+  .info { display: flex; flex-direction: column; gap: 4vh; min-width: 0; position: relative; }
+  .logo { display: block; height: 30vh; width: auto; max-width: 100%; object-fit: contain; align-self: flex-start;
+          border-radius: 2vh; border: .6vh solid #fff; box-shadow: 0 0 4vh rgba(139,226,26,.45); }
+  .servicios { position: relative; height: 13vh; }
+  .servicio { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 1.4vw; white-space: nowrap;
+              font-weight: 800; font-size: 9.5vh; opacity: 0; animation: rotar 15s infinite; }
+  .servicio::before { content: "✓"; display: grid; place-items: center; flex: none; width: 11vh; height: 11vh; border-radius: 50%;
+                      background: #3CAA1E; border: .6vh solid #fff; font-size: 7vh; }
+  .servicio:nth-child(2) { animation-delay: 2.5s } .servicio:nth-child(3) { animation-delay: 5s }
+  .servicio:nth-child(4) { animation-delay: 7.5s } .servicio:nth-child(5) { animation-delay: 10s }
+  .servicio:nth-child(6) { animation-delay: 12.5s }
+  .lema { font-size: 6.4vh; font-style: italic; font-weight: 600; color: #DDF7C4; }
+
+  .accion { display: flex; flex-direction: column; align-items: center; gap: 3vh; position: relative; }
+  .tel { display: flex; align-items: center; gap: 1vw; font-family: Anton, Impact, 'Arial Narrow', sans-serif;
+         font-size: 17vh; line-height: 1; white-space: nowrap; text-shadow: 0 .6vh 0 #052A0C; }
+  .tel svg { width: 15vh; height: 15vh; flex: none; animation: latir 1.6s ease-in-out infinite; }
+  .boton { position: relative; overflow: hidden; display: inline-block; background: var(--lima); color: #062B0D;
+           font-weight: 800; font-size: 7.2vh; padding: 4vh 2.6vw; border-radius: 2.6vh; white-space: nowrap;
+           animation: pulso 2.2s ease-in-out infinite; }
+  .boton::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; transform: skewX(-20deg);
+                  background: linear-gradient(90deg, transparent, rgba(255,255,255,.8), transparent);
+                  animation: brillo 2.8s ease-in-out infinite; }
+
+  /* Celular (8:5): video a la izquierda, el resto en columna */
+  @media (max-aspect-ratio: 2/1) {
+    a.ad { grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 1fr auto; gap: 3vh 3.5vw;
+           padding: 4vh 3.5vw 4vh 3vw; }
+    .diagonal { display: none; }
+    .video { grid-row: 1 / 3; height: 92vh; border-width: .7vh; }
+    .sonido { width: 9vh; height: 9vh; right: 2vh; bottom: 2vh; }
+    .info { gap: 3vh; align-self: center; }
+    .logo { height: auto; width: 100%; border-width: .5vh; }
+    .servicios { height: 16vh; }
+    .servicio { font-size: 4.1vw; gap: 2vw; white-space: normal; line-height: 1.1; right: 0; }
+    .servicio::before { width: 7.5vh; height: 7.5vh; font-size: 4.6vh; border-width: .4vh; }
+    .lema { display: none; }
+    .accion { grid-column: 2; grid-row: 2; align-items: stretch; gap: 2.4vh; }
+    .tel { font-size: 8vw; justify-content: center; }
+    .tel svg { width: 8vw; height: 8vw; }
+    .boton { font-size: 3.7vw; padding: 2.6vh 2vw; text-align: center; border-radius: 1.6vw; }
+  }
+
+  @keyframes rotar { 0% { opacity: 0; transform: translateX(-6%) } 3%, 15% { opacity: 1; transform: none }
+                     18%, 100% { opacity: 0; transform: translateX(4%) } }
+  @keyframes subir { to { background-position: 0 -120px, 60px -90px } }
+  @keyframes latir { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.12) } }
+  @keyframes brillo { 0%, 55% { left: -60% } 100% { left: 140% } }
+  @keyframes pulso { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.05) } }
+  @media (prefers-reduced-motion: reduce) { *, *::after { animation: none !important; } .servicio:first-child { opacity: 1; } }
+</style>
+</head>
+<body>
+<a class="ad" href="https://wa.me/5493462550353?text=Hola!%20Vi%20su%20publicidad%20en%20Noticias%20Alcorta%20y%20Zona%20y%20quiero%20consultar."
+   target="_blank" rel="noopener sponsored">
+  <span class="hojas" aria-hidden="true"></span>
+  <span class="diagonal" aria-hidden="true"></span>
+
+  <div class="video">
+    <video src="/video/elverdazcoverde.mp4" poster="/img/vitrina/elverdazcoverde-portada.jpg"
+           autoplay muted loop playsinline preload="auto"></video>
+    <button class="sonido" type="button" aria-label="Activar sonido">
+      <svg class="off" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m23 9-6 6M17 9l6 6"/></svg>
+      <svg class="on" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+    </button>
+  </div>
+
+  <div class="info">
+    <img class="logo" src="/img/vitrina/elverdazcoverde-logo.jpg" alt="elverdazcoverde – Poda y Tala Profesional">
+    <div class="servicios">
+      <span class="servicio">Poda en altura</span>
+      <span class="servicio">Tala controlada</span>
+      <span class="servicio">Extracción de árboles</span>
+      <span class="servicio">Desmalezado</span>
+      <span class="servicio">Limpieza de terrenos</span>
+      <span class="servicio">Servicios forestales en general</span>
+    </div>
+    <div class="lema">Trabajo seguro, con experiencia y compromiso</div>
+  </div>
+
+  <div class="accion">
+    <div class="tel">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#25D366"/><path fill="#fff" d="M16 6.5A9.5 9.5 0 0 0 7.8 20.8L6.5 25.5l4.8-1.3A9.5 9.5 0 1 0 16 6.5zm0 17.3a7.8 7.8 0 0 1-4-1.1l-.3-.2-2.8.8.8-2.8-.2-.3A7.8 7.8 0 1 1 16 23.8zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.4 6.4 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.5 10.7 10.7 0 0 0 4.1 3.6c1.5.7 2.1.7 2.9.6a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.2-.2-.3-.4-.4z"/></svg>
+      3462 550353
+    </div>
+    <span class="boton">Consultanos sin compromiso</span>
+  </div>
+</a>
+<script>
+  var v = document.querySelector("video"), b = document.querySelector(".sonido");
+  // Parlante: activa/desactiva el sonido sin abrir WhatsApp.
+  b.addEventListener("click", function (e) {
+    e.preventDefault(); e.stopPropagation();
+    v.muted = !v.muted;
+    if (!v.muted) { try { v.currentTime = 0; } catch (x) {} v.play(); }
+    b.classList.toggle("activo", !v.muted);
+    b.setAttribute("aria-label", v.muted ? "Activar sonido" : "Silenciar");
+  });
+  // Ahorra datos: el video corre solo mientras el espacio se ve en pantalla.
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (e) {
+      if (e[0].isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause();
+    }).observe(v);
+  }
+  // Avisa al portal cuando tocan el anuncio, para contarlo en Analytics (clic_anuncio).
+  document.querySelector("a.ad").addEventListener("click", function () {
+    try { parent.postMessage({ nam: "clic_anuncio" }, location.origin); } catch (e) {}
+  });
+</script>
+</body>
+</html>

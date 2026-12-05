@@ -27,6 +27,12 @@
    con el nombre del anunciante y el espacio. */
 var ANUNCIOS = [
   {
+    anunciante: "elverdazcoverde",
+    espacio: ["portada-1", "portada-2", "nota"],
+    html: "/vitrina/elverdazcoverde.html",
+    desde: "2026-12-05"
+  },
+  {
     anunciante: "NODO Fibra (ejemplo)",
     espacio: "portada-1",
     html: "/vitrina/nodo-fibra.html"
