@@ -1,0 +1,52 @@
+name: Nota manual
+
+# Publica las notas que el dueño carga a mano desde https://noticiasalcortayzona.com/cargar
+# (la página deja herramientas/manuales/<id>.json y la foto en img/notas/). Corre
+# herramientas/publicar_manual.py y después lanza audios, fotos, avisos y placas.
+# Si el push choca con una tanda del agente, vuelve a empezar desde la versión nueva.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "herramientas/manuales/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: nota-manual
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar
+        run: |
+          git config user.name "nota-manual-bot"
+          git config user.email "nota-manual-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            python3 herramientas/publicar_manual.py
+            git add -A
+            if git diff --cached --quiet; then echo "Nada para publicar"; exit 0; fi
+            git commit -q -m "Nota manual publicada"
+            if git push; then echo "PUBLICADA=1" >> "$GITHUB_ENV"; break; fi
+            echo "El push chocó con otro cambio: se vuelve a publicar sobre la versión nueva"
+            sleep $((i * 7))
+            git fetch -q --depth 1 origin main && git reset -q --hard origin/main
+          done
+      - name: Audios, fotos, avisos y placas
+        if: env.PUBLICADA == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for w in audios.yml fotos.yml avisos.yml placas.yml; do gh workflow run "$w" --ref main || true; done

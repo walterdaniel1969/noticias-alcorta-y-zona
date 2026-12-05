@@ -104,7 +104,14 @@ previas). Después del push, GitHub Actions ("Fotos en el portal") guarda una co
 externa en `img/notas/<id>.jpg` y cambia las referencias solo; no hay que hacer nada.
 También genera solo el audio "Escuchar noticia" de cada nota nueva ("Audios de las notas", voz Piper
 es_AR) y le agrega el reproductor a su página. Como estos procesos suben cambios al repositorio, si
-el `git push` de la tanda es rechazado, hacé `git pull --rebase` y volvé a empujar.
+el `git push` de la tanda es rechazado, hacé `git pull --rebase` y volvé a empujar. Si el `pull --rebase`
+da conflicto (por ejemplo en `index.html`, porque el dueño cargó una nota a mano en ese momento), hacé
+`git rebase --abort`, `git fetch origin main`, `git reset --hard origin/main` y volvé a correr `publicar.py`
+con tu mismo JSON (tus fotos y tu JSON están fuera del repo, así que no se pierde nada); después commit y push.
+
+**Notas cargadas a mano por el dueño:** las carga desde https://noticiasalcortayzona.com/cargar (página
+privada). Las publica solo GitHub Actions ("Nota manual", `herramientas/publicar_manual.py`). Cuentan como
+ya publicadas: no las repitas ni las edites.
 `publicar.py` pone en cada nota la hora real de publicación (hora argentina) y actualiza solo el
 feed RSS (`feed.xml`) y el mapa de noticias para Google News (`sitemap-noticias.xml`, notas de los
 últimos 2 días) con `herramientas/feeds.py`. "Fotos en el portal" además hace una copia WebP más

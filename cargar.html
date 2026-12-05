@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script>/* una sola dirección: sin www */if(location.hostname.indexOf("www.")===0)location.replace("https://noticiasalcortayzona.com"+location.pathname+location.search+location.hash);</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Cargar nota — Noticias Alcorta y Zona</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
+  <link rel="stylesheet" href="/fuentes/fuentes.css?v=8155be23" />
+  <style>
+    :root{ --rojo:#c8102e; --rojo-osc:#9a0b23; --negro:#131313; --tinta:#1e1e20; --gris:#5b5b5e; --linea:#e4e1da; --fondo:#f6f5f2; --verde:#1c7a45; }
+    *{ box-sizing:border-box; }
+    body{ margin:0; background:var(--fondo); color:var(--tinta); font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header{ background:#101820; color:#fff; padding:.8rem 1rem; display:flex; align-items:center; gap:.7rem; }
+    header img{ width:42px; height:42px; border-radius:50%; }
+    header b{ font-family:"Playfair Display",Georgia,serif; font-size:1.1rem; }
+    header span{ display:block; font-size:.75rem; color:#c9c5bd; }
+    main{ width:min(680px,100% - 2rem); margin:1.2rem auto 3rem; }
+    h1{ font-family:"Playfair Display",Georgia,serif; font-size:1.6rem; margin:.2rem 0 .3rem; color:var(--negro); }
+    p.ayuda{ color:var(--gris); font-size:.92rem; line-height:1.5; margin:.2rem 0 1rem; }
+    .caja{ background:#fff; border:1px solid var(--linea); border-radius:12px; padding:1.1rem; margin-bottom:1rem; }
+    label{ display:block; font-weight:800; font-size:.86rem; margin:1rem 0 .35rem; }
+    label small{ font-weight:500; color:var(--gris); }
+    input[type=text], input[type=password], textarea, select{ width:100%; font:500 1rem "Plus Jakarta Sans",system-ui,sans-serif; padding:.75rem .85rem;
+      border:1.5px solid #cfcbc2; border-radius:10px; background:#fff; color:var(--tinta); }
+    textarea{ min-height:220px; line-height:1.5; resize:vertical; }
+    input:focus, textarea:focus, select:focus{ outline:none; border-color:var(--rojo); box-shadow:0 0 0 3px rgba(200,16,46,.15); }
+    .contador{ text-align:right; font-size:.75rem; color:var(--gris); margin-top:.25rem; }
+    .foto-prev{ margin-top:.6rem; max-width:100%; border-radius:8px; display:none; }
+    .check{ display:flex; gap:.6rem; align-items:flex-start; margin-top:1rem; font-size:.92rem; }
+    .check input{ width:1.2rem; height:1.2rem; margin-top:.15rem; accent-color:var(--rojo); }
+    button{ font:800 1rem "Plus Jakarta Sans",system-ui,sans-serif; border:0; border-radius:999px; padding:.9rem 1.4rem; cursor:pointer; background:var(--rojo); color:#fff; width:100%; margin-top:1.3rem; }
+    button:hover{ background:var(--rojo-osc); }
+    button:disabled{ opacity:.55; cursor:wait; }
+    button.secundario{ background:#fff; color:var(--tinta); border:1.5px solid #cfcbc2; width:auto; padding:.55rem 1rem; font-size:.85rem; margin-top:.6rem; }
+    .estado{ border-radius:10px; padding:.9rem 1rem; margin-top:1rem; font-size:.95rem; line-height:1.5; display:none; }
+    .estado.info{ display:block; background:#eef3fb; border:1px solid #c9d8ef; }
+    .estado.ok{ display:block; background:#e8f3ec; border:1px solid #b9dcc6; }
+    .estado.mal{ display:block; background:#fbecee; border:1px solid #efc2c9; }
+    .estado a{ color:var(--rojo); font-weight:800; }
+    .lista a{ display:block; padding:.55rem 0; border-top:1px solid var(--linea); color:var(--tinta); text-decoration:none; font-size:.92rem; }
+    .lista a:first-child{ border-top:0; }
+    .lista small{ color:var(--gris); }
+    .pie{ text-align:center; margin-top:1.5rem; font-size:.85rem; }
+    .pie a{ color:var(--gris); }
+    ol.pasos{ padding-left:1.2rem; line-height:1.6; font-size:.93rem; }
+    code{ background:#f1efea; padding:.1rem .35rem; border-radius:4px; font-size:.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="/img/marca/logo-128.jpg" alt="" />
+    <div><b>Noticias Alcorta y Zona</b><span>Cargar una nota (página privada)</span></div>
+  </header>
+  <main>
+    <!-- Primera vez: clave de GitHub -->
+    <section id="vista-clave" hidden>
+      <h1>Conectar este celular o esta PC</h1>
+      <p class="ayuda">Se hace una sola vez en cada dispositivo (el celular y la PC). Podés usar la misma clave en los dos. La clave queda guardada solo en este navegador y sirve para que la nota
+        se suba al portal. Sin ella, esta página no puede publicar nada.</p>
+      <div class="caja">
+        <ol class="pasos">
+          <li>Entrá a <b>github.com/settings/personal-access-tokens/new</b> con tu cuenta <b>walterdaniel1969</b>.</li>
+          <li>Nombre: <code>Cargar notas</code>. Vencimiento: <b>1 año</b> (o el máximo que te deje).</li>
+          <li>En <b>Repository access</b> elegí <b>Only select repositories</b> → <code>noticias-alcorta-y-zona</code>.</li>
+          <li>En <b>Permissions → Repository permissions → Contents</b> elegí <b>Read and write</b>.</li>
+          <li>Tocá <b>Generate token</b>, copiá la clave (empieza con <code>github_pat_</code>) y pegala acá abajo.</li>
+        </ol>
+        <label for="clave">Clave de GitHub</label>
+        <input type="password" id="clave" placeholder="github_pat_…" autocomplete="off" />
+        <button id="guardar-clave" type="button">Guardar y probar</button>
+        <div class="estado" id="estado-clave"></div>
+      </div>
+    </section>
+
+    <!-- Formulario -->
+    <section id="vista-form" hidden>
+      <h1>Cargar una nota</h1>
+      <p class="ayuda">Se publica sola en 3 o 4 minutos: arriba de todo en la portada, con su página, audio y todo
+        lo demás. No interfiere con las tandas automáticas.</p>
+      <form id="form" class="caja" autocomplete="off">
+        <label for="categoria">Categoría</label>
+        <select id="categoria">
+          <option>Alcorta</option><option>Región</option><option>Policiales</option><option>Deportes</option>
+          <option>Cultura</option><option>Provincia</option><option>Economía</option><option>Nación</option><option>Internacional</option>
+        </select>
+
+        <label for="titular">Título <small>(con el lugar adelante: «Alcorta: …»)</small></label>
+        <input type="text" id="titular" maxlength="160" required placeholder="Alcorta: …" />
+        <div class="contador" id="cont-titular">0 / 160</div>
+
+        <label for="bajada">Bajada <small>(1 o 2 oraciones con el dato principal; opcional)</small></label>
+        <input type="text" id="bajada" maxlength="260" />
+
+        <label for="texto">Texto de la nota <small>(un párrafo por renglón; dejá una línea en blanco entre párrafos)</small></label>
+        <textarea id="texto" required placeholder="Alcorta, 5 de diciembre de 2026 — …"></textarea>
+
+        <label for="foto">Foto</label>
+        <input type="file" id="foto" accept="image/*" required />
+        <img class="foto-prev" id="foto-prev" alt="" />
+
+        <label for="foto-de">Foto de <small>(opcional: quién la sacó o de dónde es)</small></label>
+        <input type="text" id="foto-de" placeholder="Municipio de Alcorta" />
+
+        <label for="fuente">Fuente</label>
+        <input type="text" id="fuente" value="Noticias Alcorta y Zona" />
+
+        <div class="check"><input type="checkbox" id="redes" checked /><label for="redes" style="margin:0;font-weight:500">
+          Armar la <b>placa para redes</b> (queda lista en unos minutos, abajo en «Tus últimas notas»)</label></div>
+
+        <button type="submit" id="publicar">Publicar en el portal</button>
+        <div class="estado" id="estado"></div>
+      </form>
+
+      <div class="caja lista" id="ultimas" hidden></div>
+      <p class="pie"><a href="#" id="olvidar">Desconectar este dispositivo</a></p>
+    </section>
+  </main>
+
+<script>
+(function () {
+  var REPO = "walterdaniel1969/noticias-alcorta-y-zona";
+  var API = "https://api.github.com/repos/" + REPO + "/contents/";
+  var CLAVE_K = "nam-cargar-clave", ULT_K = "nam-cargar-ultimas";
+  function $(id) { return document.getElementById(id); }
+  function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function poner(k, v) { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} }
+  var clave = leer(CLAVE_K);
+
+  function estado(el, tipo, html) { el.className = "estado " + tipo; el.innerHTML = html; }
+  function gh(ruta, opciones) {
+    opciones = opciones || {};
+    opciones.headers = { "Authorization": "Bearer " + clave, "Accept": "application/vnd.github+json" };
+    return fetch(ruta.indexOf("http") === 0 ? ruta : API + ruta, opciones);
+  }
+  function mostrar() {
+    $("vista-clave").hidden = !!clave;
+    $("vista-form").hidden = !clave;
+    if (clave) pintarUltimas();
+  }
+
+  /* ---- Clave ---- */
+  $("guardar-clave").addEventListener("click", function () {
+    var v = $("clave").value.trim();
+    if (!v) return;
+    clave = v;
+    estado($("estado-clave"), "info", "Probando la clave…");
+    gh("https://api.github.com/repos/" + REPO).then(function (r) { return r.json().then(function (d) { return [r.ok, d]; }); })
+      .then(function (x) {
+        if (!x[0]) throw new Error("La clave no funciona (" + (x[1].message || "error") + ").");
+        if (x[1].permissions && !x[1].permissions.push) throw new Error("La clave no tiene permiso de escritura: revisá el paso 4.");
+        poner(CLAVE_K, clave); mostrar();
+      })
+      .catch(function (e) { clave = null; estado($("estado-clave"), "mal", e.message); });
+  });
+  $("olvidar").addEventListener("click", function (e) {
+    e.preventDefault();
+    if (confirm("¿Desconectar este dispositivo? Vas a tener que volver a pegar la clave.")) { poner(CLAVE_K, null); clave = null; mostrar(); }
+  });
+
+  /* ---- Formulario ---- */
+  $("titular").addEventListener("input", function () { $("cont-titular").textContent = this.value.length + " / 160"; });
+  var fotoDatos = null;
+  $("foto").addEventListener("change", function () {
+    var f = this.files && this.files[0];
+    fotoDatos = null;
+    if (!f) return;
+    var img = new Image(), url = URL.createObjectURL(f);
+    img.onload = function () {
+      var max = 1600, w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, max / Math.max(w, h));
+      var c = document.createElement("canvas");
+      c.width = Math.round(w * k); c.height = Math.round(h * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      fotoDatos = c.toDataURL("image/jpeg", 0.86);
+      $("foto-prev").src = fotoDatos; $("foto-prev").style.display = "block";
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { alert("No se pudo leer esa foto. Probá con otra (JPG o PNG)."); };
+    img.src = url;
+  });
+  $("categoria").addEventListener("change", function () {
+    $("redes").checked = ["Alcorta", "Región", "Policiales", "Deportes", "Cultura"].indexOf(this.value) !== -1;
+  });
+
+  function slug(t) {
+    var s = t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ñ/g, "n")
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    if (s.length > 70) s = s.slice(0, 70).replace(/-[^-]*$/, "");
+    return s || "nota";
+  }
+  function existe(ruta) { return gh(ruta).then(function (r) { return r.status === 200; }); }
+  function idLibre(base, n) {
+    var id = n > 1 ? base + "-" + n : base;
+    return Promise.all([existe("notas/" + id + ".html"), existe("herramientas/manuales/" + id + ".json"),
+      existe("herramientas/manuales/hechas/" + id + ".json")])
+      .then(function (r) { return r.some(Boolean) ? idLibre(base, n + 1) : id; });
+  }
+  function b64Texto(t) {
+    var bytes = new TextEncoder().encode(t), s = "";
+    for (var i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(s);
+  }
+  function subir(ruta, b64, mensaje) {
+    return gh(ruta, { method: "PUT", body: JSON.stringify({ message: mensaje, content: b64, branch: "main" }) })
+      .then(function (r) { if (!r.ok) return r.json().then(function (d) { throw new Error(d.message || ("error " + r.status)); }); });
+  }
+
+  $("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var el = $("estado"), btn = $("publicar");
+    var titular = $("titular").value.trim(), texto = $("texto").value.trim();
+    var parrafos = texto.split(/\n\s*\n|\n/).map(function (p) { return p.trim(); }).filter(Boolean);
+    if (titular.length < 15) return estado(el, "mal", "El título es muy corto.");
+    if (!parrafos.length) return estado(el, "mal", "Falta el texto de la nota.");
+    if (!fotoDatos) return estado(el, "mal", "Falta la foto (o todavía se está cargando: esperá un segundo).");
+    btn.disabled = true;
+    estado(el, "info", "Subiendo la foto…");
+    var id;
+    idLibre(slug(titular), 1).then(function (x) {
+      id = x;
+      return subir("img/notas/" + id + ".jpg", fotoDatos.split(",")[1], "Foto de nota manual: " + id);
+    }).then(function () {
+      estado(el, "info", "Subiendo la nota…");
+      var nota = {
+        id: id, categoria: $("categoria").value, titular: titular, bajada: $("bajada").value.trim(),
+        parrafos: parrafos, foto: "img/notas/" + id + ".jpg", foto_de: $("foto-de").value.trim(),
+        fuente: $("fuente").value.trim(), redes: $("redes").checked
+      };
+      return subir("herramientas/manuales/" + id + ".json", b64Texto(JSON.stringify(nota, null, 1)), "Nota manual: " + titular.slice(0, 60));
+    }).then(function () {
+      var ult = JSON.parse(leer(ULT_K) || "[]");
+      ult.unshift({ id: id, t: titular, f: Date.now(), redes: $("redes").checked });
+      poner(ULT_K, JSON.stringify(ult.slice(0, 15)));
+      pintarUltimas();
+      estado(el, "info", "✅ Nota enviada. Ahora se está publicando (tarda 3 o 4 minutos). Podés cerrar esta página: se publica igual.");
+      $("form").reset(); $("cont-titular").textContent = "0 / 160"; fotoDatos = null; $("foto-prev").style.display = "none";
+      esperar(id, 0);
+    }).catch(function (err) {
+      estado(el, "mal", "No se pudo enviar: " + err.message + ". Probá de nuevo; si sigue, avisale a Claude.");
+    }).then(function () { btn.disabled = false; });
+  });
+
+  function esperar(id, n) {
+    if (n > 40) return;
+    setTimeout(function () {
+      existe("herramientas/manuales/hechas/" + id + ".json").then(function (ok) {
+        if (!ok) return esperar(id, n + 1);
+        estado($("estado"), "ok", "✅ ¡Publicada! En uno o dos minutos más aparece en la portada.<br>" +
+          '<a href="/notas/' + id + '" target="_blank">Ver la nota</a>');
+      });
+    }, 15000);
+  }
+  function pintarUltimas() {
+    var ult = JSON.parse(leer(ULT_K) || "[]"), box = $("ultimas");
+    box.hidden = !ult.length;
+    box.innerHTML = "<b>Tus últimas notas cargadas</b>" + ult.map(function (u) {
+      var d = new Date(u.f);
+      return '<a href="/notas/' + u.id + '" target="_blank">' + u.t.replace(/</g, "&lt;") + "<br><small>" +
+        d.toLocaleDateString("es-AR") + " " + d.toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" }) +
+        (u.redes ? ' · <span>placa: /redes/' + u.id + ".jpg</span>" : "") + "</small></a>";
+    }).join("");
+  }
+  mostrar();
+})();
+</script>
+</body>
+</html>
