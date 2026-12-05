@@ -30,7 +30,8 @@ var ANUNCIOS = [
     anunciante: "elverdazcoverde",
     espacio: ["portada-1", "portada-2", "nota"],
     html: "/vitrina/elverdazcoverde.html",
-    desde: "2026-12-05"
+    desde: "2026-12-05",
+    hasta: "2027-01-05"
   },
   {
     anunciante: "NODO Fibra (ejemplo)",
