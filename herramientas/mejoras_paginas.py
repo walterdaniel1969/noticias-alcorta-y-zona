@@ -56,6 +56,7 @@ MENU = ('<nav class="menu-secciones" aria-label="Secciones del portal"><div clas
 
 # Estilos del menú y encabezado compacto en el celular (la primera noticia se ve sin bajar).
 AJUSTES_CSS = """<style id="ajustes-portal">
+      body{ overflow-x:clip; }
       .menu-secciones{ background:#fff; border-bottom:1px solid #e4e1da; }
       .menu-secciones .contenedor{ display:flex; gap:0 1.2rem; overflow-x:auto; white-space:nowrap;
         justify-content:safe center; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
@@ -69,6 +70,8 @@ AJUSTES_CSS = """<style id="ajustes-portal">
         .menu-secciones a{ font-size:.84rem; padding:.75rem 0 .6rem; }
         .barra-fecha .contenedor > span:first-child:not(#fecha-hoy){ display:none; }
         .barra-fecha .contenedor > span{ white-space:nowrap; }
+        .barra-fecha{ letter-spacing:.04em; }
+        .barra-fecha .contenedor{ flex-wrap:wrap; column-gap:.8rem; row-gap:0; }
         .portada img{ max-height:50vw; object-position:center 36%; }
         .nota-cabecera .contenedor{ padding:.45rem 0; }
         .nota-cabecera img{ max-height:64px; }
