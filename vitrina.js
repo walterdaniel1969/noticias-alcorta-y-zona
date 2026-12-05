@@ -35,7 +35,8 @@ var ANUNCIOS = [
   {
     anunciante: "NODO Fibra (ejemplo)",
     espacio: "portada-1",
-    html: "/vitrina/nodo-fibra.html"
+    html: "/vitrina/nodo-fibra.html",
+    demo: true
   }
 ];
 
