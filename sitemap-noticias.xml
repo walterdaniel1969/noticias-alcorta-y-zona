@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T16:42:04-03:00</news:publication_date>
+      <news:title>Alcorta: el martes 8 a las 21 se enciende el tradicional arbolito de Navidad en la plazoleta Albert Sabin</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

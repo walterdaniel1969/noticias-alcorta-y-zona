@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:38:43 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:42:04 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: el martes 8 a las 21 se enciende el tradicional arbolito de Navidad en la plazoleta Albert Sabin</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin</guid>
+      <description>El Municipio invita a los vecinos a compartir en familia el encendido, que da comienzo a las fiestas de fin de año en el pueblo.</description>
+      <category>Alcorta</category>
+      <pubDate>Sat, 05 Dec 2026 16:42:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: cómo funcionan la recolección de residuos, el reciclado y los regadores durante el fin de semana largo</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 04 Dec 2026 11:41:41 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-cruce-alberdi-demuelen-exfabrica-minetti-500-viviendas-calle-cafferata.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-cruce-alberdi-demuelen-exfabrica-minetti-500-viviendas-calle-cafferata.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Roldán: el martes 8 a las 19 se enciende el arbolito de Navidad en el Paseo de la Estación, con la Banda Policial y feria de emprendedores</title>
-      <link>https://noticiasalcortayzona.com/notas/roldan-encendido-arbolito-navidad-paseo-de-la-estacion-martes-8-banda-policial?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/roldan-encendido-arbolito-navidad-paseo-de-la-estacion-martes-8-banda-policial</guid>
-      <description>Un duende de Papá Noel recibirá las cartitas de los chicos y la Banda Policial tocará villancicos y otros géneros.</description>
-      <category>Región</category>
-      <pubDate>Fri, 04 Dec 2026 11:41:41 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/roldan-encendido-arbolito-navidad-paseo-de-la-estacion-martes-8-banda-policial.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/roldan-encendido-arbolito-navidad-paseo-de-la-estacion-martes-8-banda-policial.jpg" medium="image" />
     </item>
   </channel>
 </rss>
