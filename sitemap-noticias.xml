@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Venado Tuerto: la Cooperativa de Obras Sanitarias admitió ante el Concejo más de 500 facturas de agua con errores de medición</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Venado Tuerto: imputaron a un productor, su esposa y una escribana por la compra de 447 hectáreas en Cafferata y Chañar Ladeado a una mujer mayor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-linea-129-trece-colectivos-nuevos-gnc-movi</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Rosario: la línea 129 ya funciona con 13 colectivos nuevos a gas natural y se convierte en la tercera totalmente a GNC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Rosario: el invicto Erik Miloc pelea el viernes 11 por el título Fedelatin de la AMB ante el venezolano Samuel Avendaño</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-milei-cierra-congreso-juventud-lla-parque-espana-catt-movilizacion-en-contra</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Milei cierra este sábado en el Parque España de Rosario el congreso de la juventud libertaria, con una marcha en contra a la misma hora</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-ley-tributaria-2027-campo-sin-ingresos-brutos-fondo-caminos-rurales-logistica</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Santa Fe: la Ley Tributaria 2027 mantiene al campo sin Ingresos Brutos y destina todo el Inmobiliario Rural a arreglar caminos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/mercosur-respaldo-reclamo-argentino-exploracion-petrolera-malvinas-sea-lion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Malvinas: los presidentes del Mercosur respaldaron el reclamo argentino contra la explotación petrolera británica en las islas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/navidad-jugueterias-no-suben-precios-300-cierres-ruta-de-las-jugueterias-caij</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
+      <news:title>Navidad: las jugueterías congelan precios y apuestan a ofertas y cuotas después de un año con 300 locales cerrados en el país</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-justicia-federal-prorroga-prision-tres-imputados-red-narco-murphy-santa-isabel</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -326,62 +390,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-03T08:17:04-03:00</news:publication_date>
       <news:title>Alcorta: el SAMCo Hospital Dr. Julio Maiztegui saluda a los médicos en su día, con un mensaje de agradecimiento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/chabas-vientos-argentinos-plataforma-clima-inteligencia-artificial-agro</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T06:37:50-03:00</news:publication_date>
-      <news:title>Chabás y Firmat: dos vecinos crearon Vientos Argentinos, una plataforma que une estaciones meteorológicas en red e inteligencia artificial para el campo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/chabas-recuperaron-renault-9-robado-aprehendieron-hombre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T06:37:50-03:00</news:publication_date>
-      <news:title>Chabás: la policía recuperó un Renault 9 minutos después de que lo robaran y aprehendió a un hombre que estaba sentado adentro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-inspectores-ya-pueden-multar-cuidacoches-ordenanza-promulgada</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T06:37:50-03:00</news:publication_date>
-      <news:title>Rosario: desde este miércoles los inspectores municipales ya pueden labrar actas a los cuidacoches, con multas o tareas comunitarias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/puerto-san-martin-350-egresados-cecla-137-cursos-oficios</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T06:37:50-03:00</news:publication_date>
-      <news:title>Puerto General San Martín: 350 vecinos recibieron su certificado en los cursos de oficios del Cecla 137 y del área municipal de Formación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/pullaro-entrego-65-vehiculos-epe-el-nino-plan-174-unidades</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T06:37:50-03:00</news:publication_date>
-      <news:title>Santa Fe: Pullaro entregó 65 vehículos nuevos a la EPE para reforzar las sucursales ante las tormentas que se esperan por El Niño</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-aumento-suplementos-policias-penitenciarios-plus-pdi</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T06:37:50-03:00</news:publication_date>
-      <news:title>Santa Fe subió los suplementos de los policías que hacen tareas de calle y creó un plus de $300.000 para los investigadores de la PDI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/roldan-ocho-allanamientos-tres-aprehendidos-mujer-baleada</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03T06:37:50-03:00</news:publication_date>
-      <news:title>Roldán: tres aprehendidos en ocho allanamientos por el caso de una mujer que recibió un balazo en la espalda cuando pasaba cerca de una pelea</news:title>
     </news:news>
   </url>
 </urlset>
