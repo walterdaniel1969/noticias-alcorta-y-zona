@@ -12,6 +12,7 @@
   y en la portada, debajo de las últimas noticias, el enlace "Ver todas las notas".
 - Arriba de todas las páginas (debajo del logo), el menú de secciones; y en el celular, el encabezado
   compacto para que la primera noticia se vea sin bajar (estilos en <style id="ajustes-portal">).
+- En el pie de todas las páginas, el TikTok del portal (@noticias.alcorta).
 - En todas las páginas, <script src="/portal.js">: clima, "Hace 2 h", buscador, lo más leído y "Sumate".
 - En las notas, saca del final del texto la cola pensada para Instagram (fecha suelta,
   "Nota completa y audio en ... (link en bio)" y hashtags). publicar.py ya no la pone en la web.
@@ -111,6 +112,27 @@ def sin_cola_redes(t):
     return t[:m.start(2)] + nuevo + t[m.end(2):]
 
 
+# TikTok del portal en el pie, junto a WhatsApp, Instagram y Facebook.
+TIKTOK = "https://www.tiktok.com/@noticias.alcorta"
+TIKTOK_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67'
+              'a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05'
+              'A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>')
+
+
+def con_tiktok(t):
+    if TIKTOK in t:
+        return t
+    m = re.search(r'<a class="contacto" href="https://www\.facebook\.com/61577795571598"[^>]*>(.*?)</a>', t, re.S)
+    if not m:
+        return t
+    con_icono = "<svg" in m.group(1)
+    enlace = (f'<a class="contacto" href="{TIKTOK}" target="_blank" rel="noopener">'
+              + ("\n            " + TIKTOK_SVG + "\n            @noticias.alcorta\n          " if con_icono else "TikTok @noticias.alcorta")
+              + "</a>")
+    sep = "\n          " if con_icono else ""
+    return t[:m.end()] + sep + enlace + t[m.end():]
+
+
 VER_TODAS = ('<p style="text-align:center;margin:1.6rem 0 0"><a href="/archivo" style="display:inline-block;'
              'font-weight:800;color:var(--rojo);text-decoration:none;border:2px solid var(--rojo);border-radius:999px;'
              'padding:.6rem 1.3rem">Ver todas las notas →</a></p>')
@@ -148,6 +170,7 @@ def main():
             t = re.sub(r'(<script src="/app\.js[^"]*" defer></script>)', lambda m: m.group(1) + '\n    <script src="/portal.js" defer></script>', t, count=1)
         if "/notas/" in ruta.replace(os.sep, "/"):
             t = sin_cola_redes(t)
+        t = con_tiktok(t)
         if t == antes:
             continue
         with open(ruta, "w", encoding="utf-8") as f:

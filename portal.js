@@ -13,6 +13,7 @@
   var CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9hbkbAO7RJG1RSPc3r";            // ej.: "https://whatsapp.com/channel/0029Va..."; vacío = no se muestra
   var WHATSAPP = "5493465533243";     // número que recibe las noticias de los vecinos
   var SITIO = "noticiasalcortayzona.com";
+  var TIKTOK = "https://www.tiktok.com/@noticias.alcorta";
   var LAT = -33.534, LON = -61.124;   // Alcorta, Santa Fe
 
   function $(s, r) { return (r || document).querySelector(s); }
@@ -228,6 +229,7 @@
       '<div class="sumate-botones">' +
         '<a class="ws" data-sumate="noticia" href="https://wa.me/' + WHATSAPP + "?text=" + msj + '" target="_blank" rel="noopener">📣 Mandanos tu noticia</a>' +
         (CANAL_WHATSAPP ? '<a data-sumate="canal" href="' + esc(CANAL_WHATSAPP) + '" target="_blank" rel="noopener">💬 Seguí el canal de WhatsApp</a>' : "") +
+        '<a data-sumate="tiktok" href="' + TIKTOK + '" target="_blank" rel="noopener">🎵 Seguinos en TikTok</a>' +
         '<a data-sumate="google" href="https://www.google.com/preferences/favorites?q=' + SITIO + '" target="_blank" rel="noopener">⭐ Agreganos a tus favoritos de Google</a>' +
       "</div>";
     s.addEventListener("click", function (e) {
