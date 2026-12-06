@@ -655,6 +655,10 @@
         .ev-video{ max-width:340px; margin:0 auto; width:100%; }
       }
       @media (prefers-reduced-motion: reduce){ .ev-sello{ animation:none; } }
+      /* Modo oscuro del portal: los bloques verdes y el video mantienen sus colores */
+      html.oscuro :is(.ev-portada, .ev-pie, .ev-video, .ev-visor, .ev-tarjeta > div > .ev-boton, form.ev-solicitud .ev-boton,
+        .ev-pestanas button[aria-selected="true"], .ev-ok .ev-boton){ filter:invert(1) hue-rotate(180deg); }
+      html.oscuro :is(.ev-portada, .ev-video, .ev-visor) :is(img, video){ filter:none; }
     </style>
   </head>
   <body>
