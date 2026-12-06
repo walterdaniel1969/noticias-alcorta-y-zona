@@ -11,7 +11,7 @@
 <style>
   /* Anuncio animado en HTML (espacio de publicidad del portal, dentro de un iframe):
      PC = proporción 4:1, celular = 8:5. Todo se mide con vh/vw del propio espacio.
-     El video es el reel del anunciante (sin sonido hasta que tocan el parlante). */
+     Pasan los dos videos del anunciante uno detrás del otro (sin sonido hasta que tocan el parlante). */
   :root { --lima: #8BE21A; --verde: #0B3A14; --oscuro: #04210B; --wa: #25D366; }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; }
@@ -123,8 +123,8 @@
   <span class="diagonal" aria-hidden="true"></span>
 
   <div class="video">
-    <video src="/video/elverdazcoverde.mp4" poster="/img/vitrina/elverdazcoverde-portada.jpg"
-           autoplay muted loop playsinline preload="auto"></video>
+    <video src="/video/elverdazcoverde-trabajos.mp4" poster="/img/vitrina/elverdazcoverde-trabajos-portada.jpg"
+           autoplay muted playsinline preload="auto"></video>
     <button class="sonido" type="button" aria-label="Activar sonido">
       <svg class="off" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m23 9-6 6M17 9l6 6"/></svg>
       <svg class="on" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
@@ -154,6 +154,13 @@
 </a>
 <script>
   var v = document.querySelector("video"), b = document.querySelector(".sonido");
+  // Los dos videos del anunciante, uno detrás del otro: primero el de los trabajos, después el reel.
+  var VIDEOS = ["/video/elverdazcoverde-trabajos.mp4", "/video/elverdazcoverde.mp4"], cual = 0;
+  v.addEventListener("ended", function () {
+    cual = (cual + 1) % VIDEOS.length;
+    v.src = VIDEOS[cual];
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  });
   // Parlante: activa/desactiva el sonido sin abrir WhatsApp.
   b.addEventListener("click", function (e) {
     e.preventDefault(); e.stopPropagation();
