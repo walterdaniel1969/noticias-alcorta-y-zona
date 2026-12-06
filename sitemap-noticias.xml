@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/cafferata-stramesi-utn-venado-tuerto-inteligencia-artificial-reclamos-corte-de-pasto</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
+      <news:title>Cafferata: el presidente comunal mostró en la UTN de Venado Tuerto las herramientas con inteligencia artificial para reclamos y corte de pasto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-asumieron-autoridades-27-vecinales-2026-2028-21-presidentes-nuevos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
+      <news:title>Venado Tuerto: asumieron las nuevas comisiones de las 27 vecinales de la ciudad y 21 de los presidentes estrenan el cargo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-servicios-municipales-lunes-7-no-laborable-martes-8-feriado-colectivos-recoleccion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
+      <news:title>Rosario: cómo funcionan los colectivos, la recolección, la salud y los trámites el lunes 7 no laborable y el martes 8 feriado</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/funes-salon-del-automovil-2027-ciudad-industria-22000-metros-mayo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
+      <news:title>Funes: presentaron el Salón del Automóvil 2027, que será del 6 al 9 de mayo en Ciudad Industria con más de 22.000 metros cuadrados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-la-esmeralda-rescato-rehabilito-libero-700-animales-silvestres-aguara-guazu</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
+      <news:title>Santa Fe: la Provincia rescató, rehabilitó y liberó en 2026 más de 700 animales silvestres, entre ellos varios aguará guazú</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-los-andes-define-hoy-bombal-final-reserva-finalista</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -278,86 +318,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
       <news:title>Navidad: las jugueterías congelan precios y apuestan a ofertas y cuotas después de un año con 300 locales cerrados en el país</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-justicia-federal-prorroga-prision-tres-imputados-red-narco-murphy-santa-isabel</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:17-03:00</news:publication_date>
-      <news:title>Venado Tuerto: la Justicia Federal extendió 150 días la prisión preventiva de tres acusados de vender droga en la región</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-imputaron-mujer-maltrato-animal-galga-desnutrida-anzuelos-pedro-iturbide</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:17-03:00</news:publication_date>
-      <news:title>Venado Tuerto: imputaron a una mujer por maltrato animal tras el rescate de una galga desnutrida y con dos anzuelos clavados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:17-03:00</news:publication_date>
-      <news:title>Carreras: avanza la construcción de cuatro viviendas de la Provincia y la Comuna, y sigue abierta la inscripción para el sorteo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/wheelwright-hallaron-vibora-y-huevos-dentro-de-una-casa-barrio-30-de-octubre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:17-03:00</news:publication_date>
-      <news:title>Wheelwright: vecinos del barrio 30 de Octubre encontraron una víbora y sus huevos dentro de una vivienda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-premios-venado-2026-deporte-10-diciembre-estadio-olimpia-31-ternas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:17-03:00</news:publication_date>
-      <news:title>Venado Tuerto: los Premios Venado 2026 al deporte se entregan el jueves 10 en el estadio de Olimpia, con 31 ternas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-fin-de-semana-largo-como-funcionan-servicios-municipales-7-y-8-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:17-03:00</news:publication_date>
-      <news:title>Venado Tuerto: cómo funcionan la recolección, el transporte y la salud municipal durante el fin de semana largo del 7 y 8 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-operativo-primer-fin-de-semana-sin-cuidacoches-tan-bionica-central-boca</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:17-03:00</news:publication_date>
-      <news:title>Rosario: operativo especial para el primer fin de semana sin cuidacoches, con Tan Biónica en el Coloso y Central-Boca en Arroyito</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/industria-argentina-quinta-peor-caida-mundo-desde-2023-lidera-retroceso-g20</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T12:07:03-03:00</news:publication_date>
-      <news:title>La industria argentina cayó 10,7% desde 2023: es la quinta peor baja del mundo y la mayor del G20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/patagonia-alerta-agujero-ozono-radiacion-uv-extrema-indice-15</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T12:07:03-03:00</news:publication_date>
-      <news:title>Patagonia: alerta por el agujero de ozono, con radiación ultravioleta extrema y un índice UV de hasta 15</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rusia-incendio-sarov-centro-nuclear-federal-cinco-muertos-ciudad-secreta-bomba-atomica</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04T12:07:03-03:00</news:publication_date>
-      <news:title>Rusia: cinco muertos por un incendio en Sarov, la ciudad secreta donde la URSS fabricó su primera bomba atómica</news:title>
     </news:news>
   </url>
 </urlset>
