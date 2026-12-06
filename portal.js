@@ -391,7 +391,140 @@
     }).catch(function () { listaEl.innerHTML = '<p class="pc-ayuda">No se pudieron cargar las notas. Probá de nuevo en un rato.</p>'; });
   }
 
+  /* ---------- Comodidad de lectura ----------
+     - Menú inferior fijo en el celular: Inicio, Alcorta, Servicios (clima, farmacia, cotizaciones
+       y quinielas de la portada), Buscar y Modo oscuro. En la PC el botón del modo oscuro va al final
+       del menú de secciones. Estilos en <style id="ajustes-portal"> (herramientas/mejoras_paginas.py).
+     - Modo oscuro: se guarda en el navegador del lector ("nam-tema"). Si nunca lo tocó, sigue el
+       modo del teléfono. El <script id="nam-tema"> del <head> lo aplica antes de dibujar la página.
+     - A− / A+ en las notas: tamaño de letra del texto, guardado en "nam-letra". */
+  var ICONOS = {
+    inicio: '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/>',
+    alcorta: '<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>',
+    servicios: '<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>',
+    buscar: '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>',
+    luna: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+    sol: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>'
+  };
+  function svg(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONOS[n] + "</svg>"; }
+  function oscuro() { return document.documentElement.classList.contains("oscuro"); }
+
+  function pintarBotonesTema() {
+    var os = oscuro();
+    $$(".nam-tema").forEach(function (b) {
+      b.innerHTML = (b.classList.contains("nam-tema-menu") ? "" : svg(os ? "sol" : "luna")) + (os ? "Modo claro" : "Modo oscuro");
+      b.setAttribute("aria-pressed", os ? "true" : "false");
+    });
+  }
+  function cambiarTema() {
+    var os = !oscuro();
+    document.documentElement.classList.toggle("oscuro", os);
+    try { localStorage.setItem("nam-tema", os ? "oscuro" : "claro"); } catch (e) {}
+    pintarBotonesTema();
+    evento("modo_oscuro", { activo: os ? "si" : "no" });
+  }
+
+  function irAServicios() {
+    var intentos = 0;
+    (function buscar() {
+      var destino = $(".banda-clima") || $(".banda-farmacia") || $("#farmacia");
+      if (!destino && intentos++ < 20) return setTimeout(buscar, 150);
+      if (destino) destino.scrollIntoView({ behavior: "smooth", block: "start" });
+    })();
+  }
+
+  function iniciarBarra() {
+    if ($(".nam-barra") || !$(".menu-secciones")) return;
+    var ruta = location.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+    var enArticulo = esPortada && /^#\/?nota|^#\//.test(location.hash);
+    var items = [
+      ["/", "inicio", "Inicio", ruta === "/" && !enArticulo],
+      ["/seccion/alcorta", "alcorta", "Alcorta", ruta === "/seccion/alcorta"],
+      ["/#servicios", "servicios", "Servicios", false],
+      ["/buscar", "buscar", "Buscar", ruta === "/buscar"]
+    ];
+    var nav = document.createElement("nav");
+    nav.className = "nam-barra";
+    nav.setAttribute("aria-label", "Menú principal");
+    nav.innerHTML = items.map(function (i) {
+      return '<a href="' + i[0] + '" data-ir="' + i[1] + '"' + (i[3] ? ' aria-current="page"' : "") + ">" + svg(i[1]) + i[2] + "</a>";
+    }).join("") + '<button type="button" class="nam-tema"></button>';
+    document.body.appendChild(nav);
+    document.body.classList.add("nam-con-barra");
+
+    // En la PC, el botón del modo oscuro va al final del menú de secciones.
+    var menu = $(".menu-secciones .contenedor");
+    if (menu && !$(".nam-tema-menu")) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "nam-tema nam-tema-menu";
+      menu.appendChild(b);
+    }
+    $$(".nam-tema").forEach(function (b) { b.addEventListener("click", cambiarTema); });
+    pintarBotonesTema();
+
+    var serv = $('.nam-barra [data-ir="servicios"]');
+    serv.addEventListener("click", function (e) {
+      evento("menu_inferior", { destino: "servicios" });
+      if (esPortada) { e.preventDefault(); if (location.hash) history.replaceState(null, "", "/"); irAServicios(); }
+    });
+    $$('.nam-barra a:not([data-ir="servicios"])').forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        evento("menu_inferior", { destino: a.getAttribute("data-ir") });
+        if (a.getAttribute("data-ir") === "inicio" && esPortada && !location.hash) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+      });
+    });
+    if (esPortada && location.hash === "#servicios") { history.replaceState(null, "", "/"); irAServicios(); }
+
+    // Si el lector cambia el modo del teléfono y nunca tocó el botón, el portal lo sigue.
+    try {
+      matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function (m) {
+        if (localStorage.getItem("nam-tema")) return;
+        document.documentElement.classList.toggle("oscuro", m.matches); pintarBotonesTema();
+      });
+    } catch (e) {}
+  }
+
+  var LETRAS = [0.9, 1, 1.12, 1.25, 1.4];
+  function letraActual() {
+    var l = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nam-letra")) || 1;
+    var mejor = 1; LETRAS.forEach(function (x) { if (Math.abs(x - l) < Math.abs(mejor - l)) mejor = x; });
+    return mejor;
+  }
+  function ponerBotonesLetra() {
+    var comp = $(".articulo .compartir");
+    if (!comp || $(".articulo .nam-letra")) return;
+    var caja = document.createElement("div");
+    caja.className = "nam-letra"; caja.setAttribute("role", "group"); caja.setAttribute("aria-label", "Tamaño de letra");
+    caja.innerHTML = '<span>Tamaño de letra</span><button type="button" data-d="-1" aria-label="Letra más chica">A−</button>' +
+      '<button type="button" data-d="1" aria-label="Letra más grande">A+</button>';
+    comp.parentNode.insertBefore(caja, comp.nextSibling);
+    function pintar() {
+      var i = LETRAS.indexOf(letraActual());
+      $('[data-d="-1"]', caja).disabled = i <= 0;
+      $('[data-d="1"]', caja).disabled = i >= LETRAS.length - 1;
+    }
+    $$("button", caja).forEach(function (b) {
+      b.addEventListener("click", function () {
+        var i = LETRAS.indexOf(letraActual()) + parseInt(b.getAttribute("data-d"), 10);
+        i = Math.max(0, Math.min(LETRAS.length - 1, i));
+        document.documentElement.style.setProperty("--nam-letra", LETRAS[i]);
+        try { localStorage.setItem("nam-letra", String(LETRAS[i])); } catch (e) {}
+        pintar();
+        evento("tamano_letra", { nivel: String(LETRAS[i]) });
+      });
+    });
+    pintar();
+  }
+  function iniciarLetra() {
+    ponerBotonesLetra();
+    // En la portada la nota se abre adentro de la misma página: se ponen los botones cuando aparece.
+    var art = $("#articulo");
+    if (art && window.MutationObserver) new MutationObserver(ponerBotonesLetra).observe(art, { childList: true });
+  }
+
   function iniciar() {
+    try { iniciarBarra(); } catch (e) {}
+    try { iniciarLetra(); } catch (e) {}
     iniciarParaCanal();
     iniciarCanalArriba();
     iniciarClima();

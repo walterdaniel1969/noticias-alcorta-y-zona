@@ -15,6 +15,7 @@
     <script src="/vitrina.js?v=24e4faa4" defer></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script id="nam-tema">try{var d=document.documentElement,t=localStorage.getItem("nam-tema");if(t==="oscuro"||(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches))d.classList.add("oscuro");var l=parseFloat(localStorage.getItem("nam-letra"));if(l>0)d.style.setProperty("--nam-letra",l)}catch(e){}</script>
     <meta name="text-scale" content="scale" />
     <link rel="stylesheet" href="/fuentes/fuentes.css?v=8155be23" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -517,7 +518,7 @@
     <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
     <link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.jpg" />
     <script src="/app.js?v=ac5c26ea" defer></script>
-    <script src="/portal.js?v=9ca55dba" defer></script>
+    <script src="/portal.js?v=2b018df1" defer></script>
     <style>
       .quinielas-tabla-envoltura{ overflow-x:auto; margin:.6rem 0 1.6rem; }
       .quinielas-tabla{ width:100%; border-collapse:collapse; font-size:1rem; min-width:30rem; }
@@ -557,6 +558,38 @@
         .nam-app-acceso{ padding:.42rem .2rem !important; }
         .nam-avisos-acceso{ padding:.42rem .85rem !important; }
         .nam-largo{ display:none; }
+      }
+      /* Tamaño de letra de las notas (botones A− / A+ de portal.js) */
+      .articulo .texto-nota p{ font-size:calc(1.05rem * var(--nam-letra,1)); }
+      .nam-letra{ display:flex; align-items:center; gap:.45rem; margin:-.4rem 0 1.3rem;
+        font:700 .8rem 'Plus Jakarta Sans',system-ui,sans-serif; color:#5b5b5e; }
+      .nam-letra button{ min-width:46px; height:40px; border:1px solid #d9d5cc; border-radius:999px; background:#fff;
+        color:#1e1e20; font:800 .98rem 'Plus Jakarta Sans',system-ui,sans-serif; cursor:pointer; }
+      .nam-letra button:disabled{ opacity:.35; cursor:default; }
+      /* Modo oscuro: se da vuelta la página y se vuelven a dar vuelta fotos, videos y publicidad */
+      html.oscuro{ filter:invert(1) hue-rotate(180deg); background:#fff; }
+      html.oscuro img, html.oscuro video, html.oscuro iframe,
+      html.oscuro :is(.barra-fecha, .cinta, footer, #repro-musica, .chip, .marca-roja, .audio-nota, .nam-avisos-acceso,
+        .menu-secciones a[aria-current], .nam-barra [aria-current]){ filter:invert(1) hue-rotate(180deg); }
+      html.oscuro :is(.barra-fecha, .cinta, footer, #repro-musica, .chip) :is(img, video, iframe){ filter:none; }
+      html.oscuro .articulo .texto-nota p:first-of-type::first-letter{ color:#ff859c; }
+      .nam-tema-menu{ flex:none; border:0; background:none; cursor:pointer; color:#1e1e20;
+        font:700 .86rem 'Plus Jakarta Sans',system-ui,sans-serif; padding:.8rem 0 .65rem; }
+      /* Menú inferior fijo, solo en el celular */
+      .nam-barra{ display:none; }
+      @media (max-width:760px){
+        .nam-tema-menu{ display:none; }
+        .nam-barra{ position:fixed; left:0; right:0; bottom:0; z-index:9000; display:flex; background:#fff;
+          border-top:1px solid #e4e1da; box-shadow:0 -3px 14px rgba(0,0,0,.07);
+          padding:4px 2px calc(4px + env(safe-area-inset-bottom,0px)); }
+        .nam-barra a, .nam-barra button{ flex:1; min-height:52px; display:flex; flex-direction:column; align-items:center;
+          justify-content:center; gap:3px; color:#5b5b5e; text-decoration:none; background:none; border:0; padding:0;
+          font:700 .68rem 'Plus Jakarta Sans',system-ui,sans-serif; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+        .nam-barra svg{ width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+        .nam-barra [aria-current]{ color:#c8102e; }
+        body.nam-con-barra{ padding-bottom:calc(62px + env(safe-area-inset-bottom,0px)); }
+        body.nam-con-barra #repro-musica, body.nam-con-barra #nam-app,
+        body.nam-con-barra #nam-avisos-msj{ bottom:calc(72px + env(safe-area-inset-bottom,0px)) !important; }
       }
     </style>
   </head>
