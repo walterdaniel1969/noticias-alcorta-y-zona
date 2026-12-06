@@ -43,13 +43,13 @@ PIE = ('<nav class="pie-secciones" aria-label="Secciones" style="display:flex;fl
            ("/seccion/alcorta", "Alcorta"), ("/seccion/region", "Región"), ("/seccion/policiales", "Policiales"),
            ("/seccion/provincia", "Provincia"), ("/seccion/nacion", "Nación"), ("/seccion/internacional", "Internacional"),
            ("/seccion/deportes", "Deportes"), ("/seccion/cultura", "Cultura"), ("/seccion/economia", "Economía"),
-           ("/archivo", "Archivo"), ("/quienes-somos", "Quiénes somos")])
+           ("/archivo", "Archivo"), ("/servicios", "Servicios"), ("/quienes-somos", "Quiénes somos")])
        + "</nav>")
 
 # Menú de secciones arriba (debajo del logo), en todas las páginas. En el celular se desliza de costado.
 MENU = ('<nav class="menu-secciones" aria-label="Secciones del portal"><div class="contenedor">'
         + "".join(f'<a href="{h}">{t}</a>' for h, t in [
-            ("/", "Inicio"), ("/buscar", "🔍 Buscar"), ("/seccion/alcorta", "Alcorta"), ("/seccion/region", "Región"),
+            ("/", "Inicio"), ("/buscar", "🔍 Buscar"), ("/servicios", "Servicios"), ("/seccion/alcorta", "Alcorta"), ("/seccion/region", "Región"),
             ("/seccion/policiales", "Policiales"), ("/seccion/provincia", "Provincia"), ("/seccion/nacion", "Nación"),
             ("/seccion/internacional", "Internacional"), ("/seccion/deportes", "Deportes"),
             ("/seccion/economia", "Economía"), ("/seccion/cultura", "Cultura"), ("/quinielas", "Quinielas"),

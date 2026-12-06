@@ -146,11 +146,12 @@
       '<div class="clima-dias">' + dias + "</div>";
     banda.hidden = false;
   }
-  function iniciarClima() {
+  function iniciarClima(forzar) {
     var farmacia = $(".banda-farmacia");
-    if (!esPortada || !farmacia || $(".banda-clima")) return;
+    if ((!esPortada && forzar !== true) || !farmacia || $(".banda-clima")) return;
     var banda = document.createElement("div");
     banda.className = "banda-clima";
+    if (forzar === true) banda.id = "s-clima";
     banda.hidden = true;
     banda.innerHTML = '<div class="contenedor"><section class="clima" aria-label="El tiempo en Alcorta"></section></div>';
     farmacia.parentNode.insertBefore(banda, farmacia);
@@ -163,6 +164,9 @@
       .then(function (d) { guardar("portal-clima", { t: Date.now(), d: d }); pintarClima(d); })
       .catch(function () { if (g) pintarClima(g.d); else banda.remove(); });
   }
+
+  // La página /servicios lo pide cuando ya puso la farmacia (los datos los toma de la portada).
+  window.namClima = function () { iniciarClima(true); };
 
   /* ---------------- "Hace 2 h" ---------------- */
   var HORAS = null;
@@ -392,8 +396,8 @@
   }
 
   /* ---------- Comodidad de lectura ----------
-     - Menú inferior fijo en el celular: Inicio, Alcorta, Servicios (clima, farmacia, cotizaciones
-       y quinielas de la portada), Buscar y Modo oscuro. En la PC el botón del modo oscuro va al final
+     - Menú inferior fijo en el celular: Inicio, Alcorta, Servicios (página /servicios: clima, farmacia,
+       cotizaciones y quinielas), Buscar y Modo oscuro. En la PC el botón del modo oscuro va al final
        del menú de secciones. Estilos en <style id="ajustes-portal"> (herramientas/mejoras_paginas.py).
      - Modo oscuro: se guarda en el navegador del lector ("nam-tema"). Si nunca lo tocó, sigue el
        modo del teléfono. El <script id="nam-tema"> del <head> lo aplica antes de dibujar la página.
@@ -424,15 +428,6 @@
     evento("modo_oscuro", { activo: os ? "si" : "no" });
   }
 
-  function irAServicios() {
-    var intentos = 0;
-    (function buscar() {
-      var destino = $(".banda-clima") || $(".banda-farmacia") || $("#farmacia");
-      if (!destino && intentos++ < 20) return setTimeout(buscar, 150);
-      if (destino) destino.scrollIntoView({ behavior: "smooth", block: "start" });
-    })();
-  }
-
   function iniciarBarra() {
     if ($(".nam-barra") || !$(".menu-secciones")) return;
     var ruta = location.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
@@ -440,7 +435,7 @@
     var items = [
       ["/", "inicio", "Inicio", ruta === "/" && !enArticulo],
       ["/seccion/alcorta", "alcorta", "Alcorta", ruta === "/seccion/alcorta"],
-      ["/#servicios", "servicios", "Servicios", false],
+      ["/servicios", "servicios", "Servicios", ruta === "/servicios"],
       ["/buscar", "buscar", "Buscar", ruta === "/buscar"]
     ];
     var nav = document.createElement("nav");
@@ -462,18 +457,12 @@
     $$(".nam-tema").forEach(function (b) { b.addEventListener("click", cambiarTema); });
     pintarBotonesTema();
 
-    var serv = $('.nam-barra [data-ir="servicios"]');
-    serv.addEventListener("click", function (e) {
-      evento("menu_inferior", { destino: "servicios" });
-      if (esPortada) { e.preventDefault(); if (location.hash) history.replaceState(null, "", "/"); irAServicios(); }
-    });
-    $$('.nam-barra a:not([data-ir="servicios"])').forEach(function (a) {
+    $$(".nam-barra a").forEach(function (a) {
       a.addEventListener("click", function (e) {
         evento("menu_inferior", { destino: a.getAttribute("data-ir") });
         if (a.getAttribute("data-ir") === "inicio" && esPortada && !location.hash) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }
       });
     });
-    if (esPortada && location.hash === "#servicios") { history.replaceState(null, "", "/"); irAServicios(); }
 
     // Si el lector cambia el modo del teléfono y nunca tocó el botón, el portal lo sigue.
     try {
