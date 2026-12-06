@@ -1893,11 +1893,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://noticiasalcortayzona.com/elverdazcoverde</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://noticiasalcortayzona.com/servicios</loc>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
