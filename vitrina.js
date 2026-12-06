@@ -30,6 +30,7 @@ var ANUNCIOS = [
     anunciante: "elverdazcoverde",
     espacio: ["portada-1", "portada-2", "nota"],
     html: "/vitrina/elverdazcoverde.html",
+    tamano: "grande",
     desde: "2026-12-05",
     hasta: "2027-01-05"
   },
@@ -53,6 +54,7 @@ var ANUNCIOS = [
     ".vitrina-pieza img{display:block;width:100%;height:auto}" +
     ".vitrina-html{aspect-ratio:4/1}.vitrina-html iframe{display:block;width:100%;height:100%;border:0}" +
     "@media (max-width:600px){.vitrina-html{aspect-ratio:8/5}}" +
+    ".vitrina-html.vitrina-grande{aspect-ratio:3/1}@media (max-width:600px){.vitrina-html.vitrina-grande{aspect-ratio:1/1}}" +
     ".vitrina-libre{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;" +
       "text-decoration:none;color:#1e1e20;background:#fff;border:1px solid #e4e1da;border-left:5px solid #c8102e;" +
       "border-radius:8px;padding:1.15rem 1.3rem;transition:box-shadow .2s}" +
@@ -95,7 +97,7 @@ var ANUNCIOS = [
       var a = lista[Math.floor(Math.random() * lista.length)];
       if (a.html) {
         return '<span class="vitrina-etq">Publicidad</span>' +
-          '<div class="vitrina-pieza vitrina-html" data-anunciante="' + esc(a.anunciante) + '" data-ubicacion="' + espacio + '">' +
+          '<div class="vitrina-pieza vitrina-html' + (a.tamano === "grande" ? " vitrina-grande" : "") + '" data-anunciante="' + esc(a.anunciante) + '" data-ubicacion="' + espacio + '">' +
           '<iframe src="' + esc(a.html) + '" title="Publicidad: ' + esc(a.anunciante) + '" loading="lazy" scrolling="no"></iframe></div>';
       }
       var img = a.imagenMovil

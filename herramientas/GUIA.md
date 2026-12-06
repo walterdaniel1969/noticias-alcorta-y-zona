@@ -266,6 +266,8 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
 - Un anuncio también puede ser HTML animado (`html: "/vitrina/archivo.html"`, en la carpeta
   `vitrina/`), en proporción 4:1 en PC y 8:5 en celular. Con `demo: true` solo se ve abriendo
   el sitio con `?demo=1` (sirve para mostrarle ejemplos a posibles anunciantes).
+- Con `tamano: "grande"` el espacio de ese anuncio HTML es más alto: 3:1 en PC y cuadrado (1:1) en celular.
+  El HTML del anuncio tiene que adaptarse a esa medida (ver `vitrina/elverdazcoverde.html`).
 - Los nombres son neutros a propósito (nada de "anuncio", "ads" ni "pub" en archivos, carpetas ni
   clases): los bloqueadores de anuncios de las PC los ocultan. Mantenelo así.
 - Los scripts y estilos se cargan con `?v=<huella>` (lo pone `herramientas/versiones.py`, que corre solo en
