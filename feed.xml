@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:37:41 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:42:48 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -47,16 +47,6 @@
       <pubDate>Mon, 07 Dec 2026 06:37:40 -0300</pubDate>
       <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Teodelina-TAPA.jpg" type="image/jpeg" length="0" />
       <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Teodelina-TAPA.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Chabás y Firmat: crearon Vientos Argentinos, una plataforma que une estaciones meteorológicas e inteligencia artificial para el campo</title>
-      <link>https://noticiasalcortayzona.com/notas/vientos-argentinos-plataforma-clima-inteligencia-artificial-agro-chabas-firmat?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/vientos-argentinos-plataforma-clima-inteligencia-artificial-agro-chabas-firmat</guid>
-      <description>Avisa en tiempo real sobre tormentas, granizo, heladas y golpe de calor, y calcula hacia dónde se mueve una tormenta. El registro básico es gratuito.</description>
-      <category>Economía</category>
-      <pubDate>Mon, 07 Dec 2026 06:37:40 -0300</pubDate>
-      <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Viento1-scaled.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Viento1-scaled.jpeg" medium="image" />
     </item>
     <item>
       <title>Rosario: David Lebón y Pedro Aznar tocan esta noche las canciones de Serú Girán en el Anfiteatro Municipal, con las últimas entradas a la venta</title>
@@ -307,6 +297,16 @@
       <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
       <enclosure url="https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png" type="image/png" length="0" />
       <media:content url="https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png" medium="image" />
+    </item>
+    <item>
+      <title>Alcorta: el martes 8 a las 21 se enciende el tradicional arbolito de Navidad en la plazoleta Albert Sabin</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin</guid>
+      <description>El Municipio invita a los vecinos a compartir en familia el encendido, que da comienzo a las fiestas de fin de año en el pueblo.</description>
+      <category>Alcorta</category>
+      <pubDate>Sat, 05 Dec 2026 16:42:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" medium="image" />
     </item>
   </channel>
 </rss>

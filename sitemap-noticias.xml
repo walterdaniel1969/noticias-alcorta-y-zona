@@ -33,14 +33,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://noticiasalcortayzona.com/notas/vientos-argentinos-plataforma-clima-inteligencia-artificial-agro-chabas-firmat</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T06:37:40-03:00</news:publication_date>
-      <news:title>Chabás y Firmat: crearon Vientos Argentinos, una plataforma que une estaciones meteorológicas e inteligencia artificial para el campo</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://noticiasalcortayzona.com/notas/rosario-lebon-y-aznar-tocan-seru-giran-esta-noche-en-el-anfiteatro-municipal</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -302,70 +294,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-05T11:31:27-03:00</news:publication_date>
       <news:title>Santa Fe: Diputados abre el miércoles las extraordinarias con el Presupuesto 2027, la Laguna El Hinojo y los jueces para Venado Tuerto en agenda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-cos-reconocio-mas-de-500-facturas-con-errores-concejo-devoluciones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Venado Tuerto: la Cooperativa de Obras Sanitarias admitió ante el Concejo más de 500 facturas de agua con errores de medición</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-imputados-productor-esposa-escribana-campos-cafferata-chanar-ladeado-mujer-mayor</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Venado Tuerto: imputaron a un productor, su esposa y una escribana por la compra de 447 hectáreas en Cafferata y Chañar Ladeado a una mujer mayor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-linea-129-trece-colectivos-nuevos-gnc-movi</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Rosario: la línea 129 ya funciona con 13 colectivos nuevos a gas natural y se convierte en la tercera totalmente a GNC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-erik-miloc-titulo-fedelatin-amb-ros-tower-11-diciembre-avendano</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Rosario: el invicto Erik Miloc pelea el viernes 11 por el título Fedelatin de la AMB ante el venezolano Samuel Avendaño</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-milei-cierra-congreso-juventud-lla-parque-espana-catt-movilizacion-en-contra</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Milei cierra este sábado en el Parque España de Rosario el congreso de la juventud libertaria, con una marcha en contra a la misma hora</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-ley-tributaria-2027-campo-sin-ingresos-brutos-fondo-caminos-rurales-logistica</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Santa Fe: la Ley Tributaria 2027 mantiene al campo sin Ingresos Brutos y destina todo el Inmobiliario Rural a arreglar caminos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/mercosur-respaldo-reclamo-argentino-exploracion-petrolera-malvinas-sea-lion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Malvinas: los presidentes del Mercosur respaldaron el reclamo argentino contra la explotación petrolera británica en las islas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/navidad-jugueterias-no-suben-precios-300-cierres-ruta-de-las-jugueterias-caij</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:38:57-03:00</news:publication_date>
-      <news:title>Navidad: las jugueterías congelan precios y apuestan a ofertas y cuotas después de un año con 300 locales cerrados en el país</news:title>
     </news:news>
   </url>
 </urlset>
