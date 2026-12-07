@@ -1340,7 +1340,7 @@ def render(escenas, cortes, cfg, salida, hasta=None, palabras=None, subtitulos=T
         escritor = subprocess.Popen(
             ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
              "-i", "-", "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium",
-             "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+             "-crf", "23", "-maxrate", "1300k", "-bufsize", "2600k", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
              "-shortest", "-movflags", "+faststart", salida], stdin=subprocess.PIPE)
         base = cuadros_de_escenas(escenas, silencioso=bool(hasta))
         ultimo, fondos = np.zeros((H, W, 3), np.uint8), None
