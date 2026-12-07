@@ -5,9 +5,49 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:34:24 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:30:18 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: murió a los 97 años el padre Santiago Kenny, con más de siete décadas de sacerdocio en la región</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio</guid>
+      <description>Nacido en Sancti Spiritu, fue párroco de Nuestra Señora de la Misericordia durante 22 años y capellán del Hospital Gutiérrez. Lo despidieron este lunes con una misa.</description>
+      <category>Región</category>
+      <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
+      <enclosure url="https://sur24.cdnartic.ar/media/2026/12/kenny.webp" type="image/webp" length="0" />
+      <media:content url="https://sur24.cdnartic.ar/media/2026/12/kenny.webp" medium="image" />
+    </item>
+    <item>
+      <title>Venado Tuerto: chocaron dos motos en Comandante Espora y Corrientes y sus conductores terminaron en el hospital</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital</guid>
+      <description>El choque fue a las 13.35 de este lunes. Bomberos y el SIES inmovilizaron a los dos motociclistas, de 35 y 30 años, que fueron trasladados en ambulancia.</description>
+      <category>Policiales</category>
+      <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
+      <enclosure url="https://sur24.cdnartic.ar/media/2026/12/motos_choque.webp" type="image/webp" length="0" />
+      <media:content url="https://sur24.cdnartic.ar/media/2026/12/motos_choque.webp" medium="image" />
+    </item>
+    <item>
+      <title>Santa Fe define los caminos rurales prioritarios ante El Niño para que la leche y la producción puedan salir de los campos</title>
+      <link>https://noticiasalcortayzona.com/notas/santa-fe-el-nino-caminos-rurales-prioritarios-lecheria-salida-produccion?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-el-nino-caminos-rurales-prioritarios-lecheria-salida-produccion</guid>
+      <description>La Provincia pidió a comunas, municipios y empresas lácteas que marquen sus rutas clave. Ya llegaron los planes de 23 localidades.</description>
+      <category>Provincia</category>
+      <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
+      <enclosure url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.41.55.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.41.55.jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Rosario: presentan el viernes un Observatorio de Economías Regionales que seguirá 26 cadenas productivas del país</title>
+      <link>https://noticiasalcortayzona.com/notas/rosario-cepa-lanza-observatorio-economias-regionales-unr-11-diciembre-calzada-strada?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-cepa-lanza-observatorio-economias-regionales-unr-11-diciembre-calzada-strada</guid>
+      <description>Lo lanza el Centro de Economía Política Argentina en la UNR, con un panel que reunirá a Julia Strada, Julio Calzada (BCR) y el CEO de Cofco.</description>
+      <category>Economía</category>
+      <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
+      <enclosure url="https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg" medium="image" />
+    </item>
     <item>
       <title>Bombal: murió un joven de 20 años al chocar con su moto contra una camioneta en la Ruta 14, en el límite con Bigand</title>
       <link>https://noticiasalcortayzona.com/notas/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71?utm_source=rss&amp;utm_medium=feed</link>
@@ -267,46 +307,6 @@
       <pubDate>Sun, 06 Dec 2026 11:48:42 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/inauguracion-samco-2711.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/inauguracion-samco-2711.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: piden ropa y artículos de uso diario para Belén y su hijo, que perdieron todo en el incendio del barrio Centenario</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-campana-solidaria-belen-hijo-incendio-barrio-centenario-donaciones?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-campana-solidaria-belen-hijo-incendio-barrio-centenario-donaciones</guid>
-      <description>Las donaciones se reciben en Corrientes 1498. Hacen falta zapatillas número 37 para los dos, y remeras y pantalones talle 18 para el chico.</description>
-      <category>Región</category>
-      <pubDate>Sun, 06 Dec 2026 11:48:42 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/28289a78ca9c458d8286d73a1b91d5ed.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/28289a78ca9c458d8286d73a1b91d5ed.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Funes: cierra el 24 de diciembre la churrería que se hizo famosa en 2023 por un pedido para la casa de Lionel Messi</title>
-      <link>https://noticiasalcortayzona.com/notas/funes-cierra-churreria-famosa-pedido-messi-24-diciembre-alquiler?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/funes-cierra-churreria-famosa-pedido-messi-24-diciembre-alquiler</guid>
-      <description>La dueña contó que deben dos meses de alquiler, unos 5,2 millones de pesos, y que ya no pueden sostener el local. La familia seguirá con panificados en su casa, pero dejará de hacer churros.</description>
-      <category>Región</category>
-      <pubDate>Sun, 06 Dec 2026 11:48:42 -0300</pubDate>
-      <enclosure url="https://www.rosario3.com/__export/1796474559830/sites/rosario3/img/2026/12/05/image_-35-.jpg_928314580.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.rosario3.com/__export/1796474559830/sites/rosario3/img/2026/12/05/image_-35-.jpg_928314580.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: la Policía Federal detuvo a once personas de la estructura narco que heredó el negocio de «Sapo» Saravia en Villa Banana</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-villa-banana-pfa-once-detenidos-estructura-sapo-saravia?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-villa-banana-pfa-once-detenidos-estructura-sapo-saravia</guid>
-      <description>Entre los detenidos hay familiares directos del jefe del clan, que cumple una condena de ocho años. Hubo allanamientos en Rosario y en Roldán.</description>
-      <category>Policiales</category>
-      <pubDate>Sun, 06 Dec 2026 11:48:42 -0300</pubDate>
-      <enclosure url="https://www.rosario3.com/__export/1796477593646/sites/rosario3/img/2026/12/05/villa_banana_pfa.jpeg_672794304.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.rosario3.com/__export/1796477593646/sites/rosario3/img/2026/12/05/villa_banana_pfa.jpeg_672794304.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Colón visita esta noche a Tristán Suárez en Ezeiza con un gol de ventaja y un empate lo deja en la final por el ascenso</title>
-      <link>https://noticiasalcortayzona.com/notas/colon-visita-tristan-suarez-vuelta-semifinal-reducido-21-horas?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/colon-visita-tristan-suarez-vuelta-semifinal-reducido-21-horas</guid>
-      <description>El Sabalero ganó 1 a 0 la ida con un penal de Ignacio Lago. Si pierde por un gol, pasa Tristán Suárez por la ventaja deportiva. Juegan a las 21, con Yael Falcón Pérez como árbitro.</description>
-      <category>Deportes</category>
-      <pubDate>Sun, 06 Dec 2026 11:48:42 -0300</pubDate>
-      <enclosure url="https://media.airedesantafe.com.ar/p/e289e19af8a2bc95c39ca568243e0f92/adjuntos/268/imagenes/003/979/0003979644/1200x675/smart/colon-vs-tristan-suarez-nacho-lago.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://media.airedesantafe.com.ar/p/e289e19af8a2bc95c39ca568243e0f92/adjuntos/268/imagenes/003/979/0003979644/1200x675/smart/colon-vs-tristan-suarez-nacho-lago.jpg" medium="image" />
     </item>
   </channel>
 </rss>

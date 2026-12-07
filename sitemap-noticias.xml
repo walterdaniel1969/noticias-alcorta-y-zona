@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
+      <news:title>Venado Tuerto: murió a los 97 años el padre Santiago Kenny, con más de siete décadas de sacerdocio en la región</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
+      <news:title>Venado Tuerto: chocaron dos motos en Comandante Espora y Corrientes y sus conductores terminaron en el hospital</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-el-nino-caminos-rurales-prioritarios-lecheria-salida-produccion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
+      <news:title>Santa Fe define los caminos rurales prioritarios ante El Niño para que la leche y la producción puedan salir de los campos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-cepa-lanza-observatorio-economias-regionales-unr-11-diciembre-calzada-strada</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
+      <news:title>Rosario: presentan el viernes un Observatorio de Economías Regionales que seguirá 26 cadenas productivas del país</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

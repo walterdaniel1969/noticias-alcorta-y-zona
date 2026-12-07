@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio",
+    "categoria": "Región",
+    "fecha": "Lunes 7 de diciembre de 2026",
+    "titular": "Venado Tuerto: murió a los 97 años el padre Santiago Kenny, con más de siete décadas de sacerdocio en la región",
+    "bajada": "Nacido en Sancti Spiritu, fue párroco de Nuestra Señora de la Misericordia durante 22 años y capellán del Hospital Gutiérrez. Lo despidieron este lunes con una misa.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/kenny.webp"
+  },
+  {
+    "id": "venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital",
+    "categoria": "Policiales",
+    "fecha": "Lunes 7 de diciembre de 2026",
+    "titular": "Venado Tuerto: chocaron dos motos en Comandante Espora y Corrientes y sus conductores terminaron en el hospital",
+    "bajada": "El choque fue a las 13.35 de este lunes. Bomberos y el SIES inmovilizaron a los dos motociclistas, de 35 y 30 años, que fueron trasladados en ambulancia.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/motos_choque.webp"
+  }
+]
