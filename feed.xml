@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:45:27 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:48:44 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>🚛 DOS CAMIONES CHOCARON Y UNO TERMINÓ SOBRE LA BANQUINA EN GENERAL LAGOS</title>
+      <link>https://noticiasalcortayzona.com/notas/general-lagos-chocaron-dos-camiones-banquina?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/general-lagos-chocaron-dos-camiones-banquina</guid>
+      <description>El siniestro vial ocurrió este domingo por la noche, en el kilómetro 274, cerca del peaje de General Lagos.</description>
+      <category>Región</category>
+      <pubDate>Mon, 07 Dec 2026 10:48:43 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/general-lagos-chocaron-dos-camiones-banquina.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/general-lagos-chocaron-dos-camiones-banquina.jpg" medium="image" />
+    </item>
     <item>
       <title>Los jóvenes libertarios en contra de la reelección de Milei</title>
       <link>https://noticiasalcortayzona.com/notas/doman-jovenes-libertarios-reeleccion-milei?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
       <enclosure url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/cosecha-de-trigo-principal-ok-e1796404268795.jpg" type="image/jpeg" length="0" />
       <media:content url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/cosecha-de-trigo-principal-ok-e1796404268795.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Casilda: después de 94 años, cierra la escuela rural «Luis Crenna» de Colonia Desmochado Afuera y piden que el edificio siga siendo educativo</title>
-      <link>https://noticiasalcortayzona.com/notas/casilda-cierra-escuela-rural-luis-crenna-94-anos-desmochado-afuera?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-cierra-escuela-rural-luis-crenna-94-anos-desmochado-afuera</guid>
-      <description>El secundario rural N° 383 dejará de funcionar en 2027. Los últimos tres alumnos ya tuvieron su acto de cierre y los docentes fueron reubicados.</description>
-      <category>Región</category>
-      <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
-      <enclosure url="https://lanuevasenda.com.ar/wp-content/uploads/2026/12/crennachau1.webp" type="image/webp" length="0" />
-      <media:content url="https://lanuevasenda.com.ar/wp-content/uploads/2026/12/crennachau1.webp" medium="image" />
     </item>
   </channel>
 </rss>
