@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:48:44 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:25:17 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>🚨 ALARMA EN LOS MERCADOS: EL PESO SUFRIÓ SU MAYOR CAÍDA EN MÁS DE UN AÑO FRENTE AL DÓLAR 🔥</title>
+      <link>https://noticiasalcortayzona.com/notas/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar</guid>
+      <description>Durante noviembre, el peso registró su peor retroceso mensual frente al dólar financiero en 14 meses.</description>
+      <category>Economía</category>
+      <pubDate>Mon, 07 Dec 2026 11:25:17 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar.jpg" medium="image" />
+    </item>
     <item>
       <title>🚛 DOS CAMIONES CHOCARON Y UNO TERMINÓ SOBRE LA BANQUINA EN GENERAL LAGOS</title>
       <link>https://noticiasalcortayzona.com/notas/general-lagos-chocaron-dos-camiones-banquina?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
       <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-2.48.48-PM.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-2.48.48-PM.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Trigo: en Alcorta, Wheelwright y Venado Tuerto los rindes caen cerca de un 20% frente a la campaña pasada, según la Bolsa de Rosario</title>
-      <link>https://noticiasalcortayzona.com/notas/alcorta-wheelwright-venado-tuerto-trigo-rindes-caen-20-por-ciento-informe-bcr?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-wheelwright-venado-tuerto-trigo-rindes-caen-20-por-ciento-informe-bcr</guid>
-      <description>El sur santafesino ya cosechó el 68% del trigo, con promedios de 44 a 46 quintales por hectárea. El 90% de los suelos tiene humedad regular a escasa.</description>
-      <category>Economía</category>
-      <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
-      <enclosure url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/cosecha-de-trigo-principal-ok-e1796404268795.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/cosecha-de-trigo-principal-ok-e1796404268795.jpg" medium="image" />
     </item>
   </channel>
 </rss>

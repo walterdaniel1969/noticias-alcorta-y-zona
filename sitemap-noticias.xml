@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-07T11:25:17-03:00</news:publication_date>
+      <news:title>🚨 ALARMA EN LOS MERCADOS: EL PESO SUFRIÓ SU MAYOR CAÍDA EN MÁS DE UN AÑO FRENTE AL DÓLAR 🔥</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/general-lagos-chocaron-dos-camiones-banquina</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

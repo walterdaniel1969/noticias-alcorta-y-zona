@@ -56,3 +56,4 @@
 2026-12-07 10:34 | notas: 1 (vera-policia-imputado-vender-datos-narcos) | cargadas a mano por el dueño desde /cargar | redes: 0 a cola.json para placa
 2026-12-07 10:45 | notas: 1 (doman-jovenes-libertarios-reeleccion-milei) | cargadas a mano por el dueño desde /cargar | redes: 0 a cola.json para placa
 2026-12-07 10:48 | notas: 1 (general-lagos-chocaron-dos-camiones-banquina) | cargadas a mano por el dueño desde /cargar | redes: 1 a cola.json para placa
+2026-12-07 11:25 | notas: 1 (peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar) | cargadas a mano por el dueño desde /cargar | redes: 0 a cola.json para placa
