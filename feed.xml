@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:34:57 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:45:27 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Los jóvenes libertarios en contra de la reelección de Milei</title>
+      <link>https://noticiasalcortayzona.com/notas/doman-jovenes-libertarios-reeleccion-milei?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/doman-jovenes-libertarios-reeleccion-milei</guid>
+      <description>La opinión de Fabián Doman sobre los videos de esta semana.</description>
+      <category>Nación</category>
+      <pubDate>Mon, 07 Dec 2026 10:45:27 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/doman-jovenes-libertarios-reeleccion-milei.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/doman-jovenes-libertarios-reeleccion-milei.jpg" medium="image" />
+    </item>
     <item>
       <title>IMPUTAN A UN POLICÍA EN SANTA FE POR VENDER DATOS A NARCOS 🚨</title>
       <link>https://noticiasalcortayzona.com/notas/vera-policia-imputado-vender-datos-narcos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
       <enclosure url="https://lanuevasenda.com.ar/wp-content/uploads/2026/12/crennachau1.webp" type="image/webp" length="0" />
       <media:content url="https://lanuevasenda.com.ar/wp-content/uploads/2026/12/crennachau1.webp" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: el artista Sergio Passerini pintó el frente de la Escuela Técnica en un gran cuadro que ahora decora la dirección</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-sergio-passerini-pinto-frente-escuela-tecnica-cuadro-direccion?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-sergio-passerini-pinto-frente-escuela-tecnica-cuadro-direccion</guid>
-      <description>La obra suma figuras de alumnos que parecen entrar a la escuela, dejadas a propósito como bocetos sin terminar, y fórmulas y dibujos técnicos en los bordes.</description>
-      <category>Cultura</category>
-      <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
-      <enclosure url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_6317-scaled.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_6317-scaled.jpg" medium="image" />
     </item>
   </channel>
 </rss>
