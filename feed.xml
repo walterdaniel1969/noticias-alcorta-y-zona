@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:42:48 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:35:37 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>River goleó 6 a 1 a Independiente con cuatro goles de Ángel Correa y jugará la final del Clausura ante Rosario Central</title>
+      <link>https://noticiasalcortayzona.com/notas/river-golea-6-1-a-independiente-y-es-finalista-del-clausura-correa-cuatro-goles?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/river-golea-6-1-a-independiente-y-es-finalista-del-clausura-correa-cuatro-goles</guid>
+      <description>El equipo de Leonardo Ponzio aplastó al Rojo en el Monumental y el sábado 12 buscará el título frente al Canalla en el estadio Diego Maradona de La Plata.</description>
+      <category>Deportes</category>
+      <pubDate>Mon, 07 Dec 2026 08:35:37 -0300</pubDate>
+      <enclosure url="https://media.losandes.com.ar/p/9563993f450f3ae3a80688d0e97d1a4d/adjuntos/368/imagenes/100/773/0100773665/1200x675/smart/gran-festejo.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://media.losandes.com.ar/p/9563993f450f3ae3a80688d0e97d1a4d/adjuntos/368/imagenes/100/773/0100773665/1200x675/smart/gran-festejo.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: Los Andes le ganó 1 a 0 a Sportivo Bombal y jugará la final del Clausura de la Liga del Sur ante Independiente de Bigand</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
       <enclosure url="https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png" type="image/png" length="0" />
       <media:content url="https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png" medium="image" />
-    </item>
-    <item>
-      <title>Alcorta: el martes 8 a las 21 se enciende el tradicional arbolito de Navidad en la plazoleta Albert Sabin</title>
-      <link>https://noticiasalcortayzona.com/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin</guid>
-      <description>El Municipio invita a los vecinos a compartir en familia el encendido, que da comienzo a las fiestas de fin de año en el pueblo.</description>
-      <category>Alcorta</category>
-      <pubDate>Sat, 05 Dec 2026 16:42:04 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" medium="image" />
     </item>
   </channel>
 </rss>

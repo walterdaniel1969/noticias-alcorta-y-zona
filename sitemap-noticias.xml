@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/river-golea-6-1-a-independiente-y-es-finalista-del-clausura-correa-cuatro-goles</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-07T08:35:37-03:00</news:publication_date>
+      <news:title>River goleó 6 a 1 a Independiente con cuatro goles de Ángel Correa y jugará la final del Clausura ante Rosario Central</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
