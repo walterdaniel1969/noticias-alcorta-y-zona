@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:35:37 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:34:57 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>IMPUTAN A UN POLICÍA EN SANTA FE POR VENDER DATOS A NARCOS 🚨</title>
+      <link>https://noticiasalcortayzona.com/notas/vera-policia-imputado-vender-datos-narcos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/vera-policia-imputado-vender-datos-narcos</guid>
+      <description>Un efectivo de Vera cayó detenido acusado de avisar sobre allanamientos a bandas criminales del norte provincial.</description>
+      <category>Policiales</category>
+      <pubDate>Mon, 07 Dec 2026 10:34:56 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/vera-policia-imputado-vender-datos-narcos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/vera-policia-imputado-vender-datos-narcos.jpg" medium="image" />
+    </item>
     <item>
       <title>River goleó 6 a 1 a Independiente con cuatro goles de Ángel Correa y jugará la final del Clausura ante Rosario Central</title>
       <link>https://noticiasalcortayzona.com/notas/river-golea-6-1-a-independiente-y-es-finalista-del-clausura-correa-cuatro-goles?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
       <enclosure url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_6317-scaled.jpg" type="image/jpeg" length="0" />
       <media:content url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_6317-scaled.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Álvarez: capturaron a un prófugo buscado desde abril de 2025 por una tentativa de homicidio, por el que se ofrecían 10 millones de pesos</title>
-      <link>https://noticiasalcortayzona.com/notas/alvarez-capturaron-profugo-buscado-20-meses-recompensa-10-millones-vgg?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alvarez-capturaron-profugo-buscado-20-meses-recompensa-10-millones-vgg</guid>
-      <description>Estaba escondido en una casa de alquiler temporario. Los investigadores analizan si tiene relación con dos crímenes recientes en Fray Luis Beltrán y la zona sur de Rosario.</description>
-      <category>Policiales</category>
-      <pubDate>Sat, 05 Dec 2026 18:30:58 -0300</pubDate>
-      <enclosure url="https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png" type="image/png" length="0" />
-      <media:content url="https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png" medium="image" />
     </item>
   </channel>
 </rss>
