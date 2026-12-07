@@ -5,9 +5,49 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:30:12 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:34:24 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Bombal: murió un joven de 20 años al chocar con su moto contra una camioneta en la Ruta 14, en el límite con Bigand</title>
+      <link>https://noticiasalcortayzona.com/notas/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71</guid>
+      <description>El choque fue el domingo cerca de las 21.30 en el kilómetro 71. El SIES lo trasladó hacia el hospital de Firmat, pero murió en el camino.</description>
+      <category>Policiales</category>
+      <pubDate>Mon, 07 Dec 2026 17:34:24 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-1.18.07-AM-1.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-1.18.07-AM-1.jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Ruta 33: volcó un camión con cereal entre Firmat y Villada y, en medio de las demoras, un auto chocó contra otro camión</title>
+      <link>https://noticiasalcortayzona.com/notas/ruta-33-firmat-villada-volco-camion-cereal-segundo-choque-dos-heridos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/ruta-33-firmat-villada-volco-camion-cereal-segundo-choque-dos-heridos</guid>
+      <description>El vuelco fue cerca de las 2.40 y la carga bloqueó la ruta. El chofer y el conductor del auto fueron llevados al hospital de Firmat.</description>
+      <category>Región</category>
+      <pubDate>Mon, 07 Dec 2026 17:34:24 -0300</pubDate>
+      <enclosure url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-4.41.25-PM.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-4.41.25-PM.jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Venado Tuerto: dos policías del Comando le salvaron la vida a una beba de 39 días que se ahogaba, camino al hospital</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-policias-comando-salvaron-beba-39-dias-se-ahogaba-patrullero?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-policias-comando-salvaron-beba-39-dias-se-ahogaba-patrullero</guid>
+      <description>Uno de los suboficiales le hizo maniobras de desobstrucción en el patrullero y la beba volvió a llorar antes de llegar al Hospital Gutiérrez. Está fuera de peligro.</description>
+      <category>Región</category>
+      <pubDate>Mon, 07 Dec 2026 17:34:24 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-8.28.00-AM.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-8.28.00-AM.jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Elortondo: la película «Encantador» se proyecta el jueves 10 en el Galpón del Ferrocarril, con su director y una de sus protagonistas</title>
+      <link>https://noticiasalcortayzona.com/notas/elortondo-pelicula-encantador-proyeccion-jueves-10-galpon-ferrocarril-director-cicala?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/elortondo-pelicula-encantador-proyeccion-jueves-10-galpon-ferrocarril-director-cicala</guid>
+      <description>Es un policial de suspenso y terror psicológico dirigido por José María Cicala. La entrada es libre y gratuita, solo para mayores de 18 años.</description>
+      <category>Cultura</category>
+      <pubDate>Mon, 07 Dec 2026 17:34:24 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-11.12.35-AM.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-11.12.35-AM.jpeg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: un camión cargado con trigo y una camioneta chocaron en la Ruta 33 y un vecino de Gödeken fue llevado al hospital</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-camion-camioneta-ruta-33-km-625-vecino-godeken-hospital?utm_source=rss&amp;utm_medium=feed</link>
@@ -267,46 +307,6 @@
       <pubDate>Sun, 06 Dec 2026 11:48:42 -0300</pubDate>
       <enclosure url="https://media.airedesantafe.com.ar/p/e289e19af8a2bc95c39ca568243e0f92/adjuntos/268/imagenes/003/979/0003979644/1200x675/smart/colon-vs-tristan-suarez-nacho-lago.jpg" type="image/jpeg" length="0" />
       <media:content url="https://media.airedesantafe.com.ar/p/e289e19af8a2bc95c39ca568243e0f92/adjuntos/268/imagenes/003/979/0003979644/1200x675/smart/colon-vs-tristan-suarez-nacho-lago.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Fórmula 1: Franco Colapinto terminó 11° en el Gran Premio de Abu Dhabi, la última carrera de la temporada, que ganó Verstappen</title>
-      <link>https://noticiasalcortayzona.com/notas/colapinto-termino-11-gran-premio-abu-dhabi-cierre-temporada-2026?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/colapinto-termino-11-gran-premio-abu-dhabi-cierre-temporada-2026</guid>
-      <description>El piloto argentino de Alpine largó 13° en Yas Marina y quedó a un paso de los puntos. Su compañero Pierre Gasly fue noveno.</description>
-      <category>Deportes</category>
-      <pubDate>Sun, 06 Dec 2026 11:48:42 -0300</pubDate>
-      <enclosure url="https://www.ellitoral.com/images/2026/12/06/Najr-V9E3_1300x655__1.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.ellitoral.com/images/2026/12/06/Najr-V9E3_1300x655__1.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Chovet: volcó un camión cargado en la Ruta 33 y sus tres ocupantes, vecinos de Villa Eloísa, fueron llevados al hospital de Firmat</title>
-      <link>https://noticiasalcortayzona.com/notas/chovet-volco-camion-ruta-33-km-671-tres-heridos-villa-eloisa?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/chovet-volco-camion-ruta-33-km-671-tres-heridos-villa-eloisa</guid>
-      <description>Entre los heridos hay un menor. Los tres tuvieron lesiones leves y fueron atendidos en el Hospital General San Martín de Firmat.</description>
-      <category>Región</category>
-      <pubDate>Sun, 06 Dec 2026 06:36:28 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-9.22.34-PM2.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-9.22.34-PM2.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: el Municipio denunciará ante la Fiscalía el caso del galgo tirado atado a un canal y el de dos pitbulls abandonados</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-municipio-denunciara-maltrato-animal-galgo-canal-ovidio-lagos-pitbulls?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-municipio-denunciara-maltrato-animal-galgo-canal-ovidio-lagos-pitbulls</guid>
-      <description>El galgo fue rescatado con el hocico y las patas atadas en el canal de Ovidio Lagos y Cuyo. Los dos perros estaban solos hacía días, con cadenas cortas y lastimados.</description>
-      <category>Región</category>
-      <pubDate>Sun, 06 Dec 2026 06:36:28 -0300</pubDate>
-      <enclosure url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.17.03-PM.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.17.03-PM.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Elortondo: Atlético le ganó por penales la Promoción a Independiente de Amenábar y seguirá jugando en la Primera A de la Liga Venadense</title>
-      <link>https://noticiasalcortayzona.com/notas/elortondo-atletico-gano-promocion-penales-independiente-amenabar-sigue-primera-a?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/elortondo-atletico-gano-promocion-penales-independiente-amenabar-sigue-primera-a</guid>
-      <description>Tras el 0 a 0 en el estadio Pancho Fiori, ganó 4 a 2 desde los once metros. El arquero Juan Pablo Romero atajó tres penales en el partido.</description>
-      <category>Deportes</category>
-      <pubDate>Sun, 06 Dec 2026 06:36:28 -0300</pubDate>
-      <enclosure url="https://sur24.cdnartic.ar/media/2026/12/cae.webp" type="image/webp" length="0" />
-      <media:content url="https://sur24.cdnartic.ar/media/2026/12/cae.webp" medium="image" />
     </item>
   </channel>
 </rss>
