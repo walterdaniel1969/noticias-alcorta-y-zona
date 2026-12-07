@@ -1536,5 +1536,25 @@
     "bajada": "Los Andes cerró la serie 5 a 2 en el global. La ida de la final será en Alcorta y la vuelta en Bigand, ante el último campeón de la liga.",
     "foto": "img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg",
     "archivo": "redes/alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand.jpg"
+  },
+  {
+    "id": "doman-jovenes-libertarios-reeleccion-milei",
+    "categoria": "Nación",
+    "fecha": "Lunes 7 de diciembre de 2026",
+    "titular": "Los jóvenes libertarios en contra de la reelección de Milei",
+    "bajada": "La opinión de Fabián Doman sobre los videos de esta semana.",
+    "foto": "img/notas/doman-jovenes-libertarios-reeleccion-milei.jpg",
+    "video": "video/doman-jovenes-libertarios-reeleccion-milei.mp4",
+    "sin_subtitulos": true,
+    "archivo": "redes/doman-jovenes-libertarios-reeleccion-milei.mp4"
+  },
+  {
+    "id": "general-lagos-chocaron-dos-camiones-banquina",
+    "categoria": "Región",
+    "fecha": "Lunes 7 de diciembre de 2026",
+    "titular": "🚛 DOS CAMIONES CHOCARON Y UNO TERMINÓ SOBRE LA BANQUINA EN GENERAL LAGOS",
+    "bajada": "El siniestro vial ocurrió este domingo por la noche, en el kilómetro 274, cerca del peaje de General Lagos.",
+    "foto": "img/notas/general-lagos-chocaron-dos-camiones-banquina.jpg",
+    "archivo": "redes/general-lagos-chocaron-dos-camiones-banquina.jpg"
   }
 ]
