@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/canada-del-ucle-feria-navidena-suelta-de-globos-encendido-arbolito-plaza</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-08T06:44:32-03:00</news:publication_date>
+      <news:title>Cañada del Ucle: la Feria Navideña llenó la plaza con ballets, suelta de globos y el encendido del arbolito</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/bigand-encuentro-culturas-colectividades-plaza-san-martin-declaracion-legislatura</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-08T06:44:32-03:00</news:publication_date>
+      <news:title>Bigand: el Encuentro de Culturas y Colectividades reunió a España, Italia, Brasil y Argentina en la plaza San Martín</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-incendio-explosion-barrio-centenario-joven-29-anos-65-por-ciento-quemaduras</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-08T06:44:32-03:00</news:publication_date>
+      <news:title>Firmat: el joven herido en la explosión del barrio Centenario tiene el 65% del cuerpo con quemaduras y sigue internado en Venado Tuerto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/villa-gobernador-galvez-secuestran-corsa-balacera-plaza-de-la-curva-cinta-policia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-08T06:44:32-03:00</news:publication_date>
+      <news:title>Villa Gobernador Gálvez: secuestraron un Corsa sin patente vinculado a una balacera y hallaron una cinta de «Policía de Santa Fe»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-actividad-economica-casi-20-por-ciento-abajo-fines-2023-informe-cepa</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-08T06:44:32-03:00</news:publication_date>
+      <news:title>Rosario: la actividad económica está casi 20% por debajo de fines de 2023 y la industria factura 40% menos, según el Cepa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-olivares-actividad-economica-se-meseto-espera-recuperacion-2027</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-08T06:44:32-03:00</news:publication_date>
+      <news:title>Santa Fe: el ministro Pablo Olivares admitió que la actividad «se ha mesetado» y apuesta a una recuperación en 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -278,102 +326,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-06T11:48:42-03:00</news:publication_date>
       <news:title>Fórmula 1: Franco Colapinto terminó 11° en el Gran Premio de Abu Dhabi, la última carrera de la temporada, que ganó Verstappen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/chovet-volco-camion-ruta-33-km-671-tres-heridos-villa-eloisa</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T06:36:28-03:00</news:publication_date>
-      <news:title>Chovet: volcó un camión cargado en la Ruta 33 y sus tres ocupantes, vecinos de Villa Eloísa, fueron llevados al hospital de Firmat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-municipio-denunciara-maltrato-animal-galgo-canal-ovidio-lagos-pitbulls</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T06:36:28-03:00</news:publication_date>
-      <news:title>Firmat: el Municipio denunciará ante la Fiscalía el caso del galgo tirado atado a un canal y el de dos pitbulls abandonados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/elortondo-atletico-gano-promocion-penales-independiente-amenabar-sigue-primera-a</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T06:36:28-03:00</news:publication_date>
-      <news:title>Elortondo: Atlético le ganó por penales la Promoción a Independiente de Amenábar y seguirá jugando en la Primera A de la Liga Venadense</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villa-constitucion-pre-cosquin-final-domingo-predio-dos-rutas-la-callejera</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T06:36:28-03:00</news:publication_date>
-      <news:title>Villa Constitución: el Pre Cosquín define hoy a sus ganadores en el Predio Dos Rutas, con entrada libre y La Callejera como número especial</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-olimpia-gano-82-81-centenario-primera-final-clausura-basquet</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T06:36:28-03:00</news:publication_date>
-      <news:title>Venado Tuerto: Olimpia le dio vuelta el partido a Centenario en el último cuarto y ganó 82 a 81 la primera final del Clausura de básquet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/milei-rosario-parque-espana-juventud-libertaria-no-volver-al-pasado-reeleccion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T06:36:28-03:00</news:publication_date>
-      <news:title>Milei cerró en Rosario el encuentro de la juventud libertaria, pidió «decirle que no al pasado» y aseguró que ganará la reelección en primera vuelta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-central-boca-semifinal-clausura-gigante-22-horas-tello-di-maria</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T06:36:28-03:00</news:publication_date>
-      <news:title>Rosario Central recibe esta noche a Boca en el Gigante por la semifinal del Clausura, con Ovando y Ávila en duda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/hughes-se-quemo-cosechadora-vassalli-trigo-en-pie-y-otro-foco-en-rastrojo-ruta-8</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T18:30:58-03:00</news:publication_date>
-      <news:title>Hughes: se quemó una cosechadora Vassalli 170 junto con trigo en pie y horas después los bomberos apagaron otro foco en un rastrojo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-wheelwright-venado-tuerto-trigo-rindes-caen-20-por-ciento-informe-bcr</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T18:30:58-03:00</news:publication_date>
-      <news:title>Trigo: en Alcorta, Wheelwright y Venado Tuerto los rindes caen cerca de un 20% frente a la campaña pasada, según la Bolsa de Rosario</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-cierra-escuela-rural-luis-crenna-94-anos-desmochado-afuera</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T18:30:58-03:00</news:publication_date>
-      <news:title>Casilda: después de 94 años, cierra la escuela rural «Luis Crenna» de Colonia Desmochado Afuera y piden que el edificio siga siendo educativo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-sergio-passerini-pinto-frente-escuela-tecnica-cuadro-direccion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T18:30:58-03:00</news:publication_date>
-      <news:title>Firmat: el artista Sergio Passerini pintó el frente de la Escuela Técnica en un gran cuadro que ahora decora la dirección</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alvarez-capturaron-profugo-buscado-20-meses-recompensa-10-millones-vgg</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-05T18:30:58-03:00</news:publication_date>
-      <news:title>Álvarez: capturaron a un prófugo buscado desde abril de 2025 por una tentativa de homicidio, por el que se ofrecían 10 millones de pesos</news:title>
     </news:news>
   </url>
 </urlset>
