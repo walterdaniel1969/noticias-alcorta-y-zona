@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:35:10 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:04:57 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Los Molinos: murió un motociclista al chocar contra la parte trasera de un camión en la Ruta Nacional 178</title>
+      <link>https://noticiasalcortayzona.com/notas/los-molinos-motociclista-murio-ruta-178-choque-camion?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/los-molinos-motociclista-murio-ruta-178-choque-camion</guid>
+      <description>Fue alrededor de las 8 de este miércoles, en el kilómetro 128. Hay media calzada reducida entre el acceso a Villa Eloísa y el cruce con la Ruta 92.</description>
+      <category>Región</category>
+      <pubDate>Wed, 09 Dec 2026 11:04:56 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/los-molinos-motociclista-murio-ruta-178-choque-camion.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/los-molinos-motociclista-murio-ruta-178-choque-camion.jpg" medium="image" />
+    </item>
     <item>
       <title>San Eduardo y Venado Tuerto: Pedro Peger quedó al frente de la Uatre nacional tras la intervención judicial que apartó a Voytenco</title>
       <link>https://noticiasalcortayzona.com/notas/san-eduardo-pedro-peger-queda-al-frente-uatre-nacional-tras-intervencion-judicial-voytenco?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
       <enclosure url="https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg" type="image/jpeg" length="0" />
       <media:content url="https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Bombal: murió un joven de 20 años al chocar con su moto contra una camioneta en la Ruta 14, en el límite con Bigand</title>
-      <link>https://noticiasalcortayzona.com/notas/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71</guid>
-      <description>El choque fue el domingo cerca de las 21.30 en el kilómetro 71. El SIES lo trasladó hacia el hospital de Firmat, pero murió en el camino.</description>
-      <category>Policiales</category>
-      <pubDate>Mon, 07 Dec 2026 17:34:24 -0300</pubDate>
-      <enclosure url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-3.39.33-PM.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-3.39.33-PM.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
