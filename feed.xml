@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:37:55 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:05:04 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>🌧️ 45 MM DE LLUVIA EN ALCORTA</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-45-mm-lluvia-9-diciembre-video?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-45-mm-lluvia-9-diciembre-video</guid>
+      <description>Hoy, miércoles 9 de diciembre, se registraron 45 milímetros de lluvia hasta las 18hs en Alcorta.</description>
+      <category>Alcorta</category>
+      <pubDate>Wed, 09 Dec 2026 18:05:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/alcorta-45-mm-lluvia-9-diciembre-video.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/alcorta-45-mm-lluvia-9-diciembre-video.jpg" medium="image" />
+    </item>
     <item>
       <title>General Lagos: Gendarmería encontró 225 kilos de marihuana en una camioneta que iba al Mercado Central de Buenos Aires</title>
       <link>https://noticiasalcortayzona.com/notas/general-lagos-gendarmeria-secuestro-225-kilos-marihuana-peaje-camioneta-mercado-central?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 08 Dec 2026 06:44:32 -0300</pubDate>
       <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-2.58.45-PM.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-2.58.45-PM.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: el joven herido en la explosión del barrio Centenario tiene el 65% del cuerpo con quemaduras y sigue internado en Venado Tuerto</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-incendio-explosion-barrio-centenario-joven-29-anos-65-por-ciento-quemaduras?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-incendio-explosion-barrio-centenario-joven-29-anos-65-por-ciento-quemaduras</guid>
-      <description>Tiene 29 años y está en el Hospital Gutiérrez. La Fiscalía todavía no sabe si el fuego fue accidental y no descarta que haya sido intencional.</description>
-      <category>Policiales</category>
-      <pubDate>Tue, 08 Dec 2026 06:44:32 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.26.46-AM.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.26.46-AM.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
