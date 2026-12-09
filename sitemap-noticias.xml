@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T11:22:46-03:00</news:publication_date>
+      <news:title>De patrimonio ferroviario a polo educativo: la nueva Escuela de Enfermería de Rosario alcanzó el 45 % de avance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-misterio-ruta-90-figura-blanca-carreras</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

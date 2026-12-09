@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:17:52 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:22:47 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>De patrimonio ferroviario a polo educativo: la nueva Escuela de Enfermería de Rosario alcanzó el 45 % de avance</title>
+      <link>https://noticiasalcortayzona.com/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance</guid>
+      <description>El Gobierno de Santa Fe aceleró la ejecución de las obras para levantar la nueva Escuela de Enfermería y el Centro de Simulación Clínica en el histórico predio ferroviario Scalabrini Ortiz de Rosario.</description>
+      <category>Región</category>
+      <pubDate>Wed, 09 Dec 2026 11:22:46 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance.jpg" medium="image" />
+    </item>
     <item>
       <title>Misterio en la Ruta Provincial 90: un vecino de Alcorta aseguró haber visto a la «figura blanca» rumbo a Carreras</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-misterio-ruta-90-figura-blanca-carreras?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
       <enclosure url="https://sur24.cdnartic.ar/media/2026/12/motos_choque.webp" type="image/webp" length="0" />
       <media:content url="https://sur24.cdnartic.ar/media/2026/12/motos_choque.webp" medium="image" />
-    </item>
-    <item>
-      <title>Santa Fe define los caminos rurales prioritarios ante El Niño para que la leche y la producción puedan salir de los campos</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-el-nino-caminos-rurales-prioritarios-lecheria-salida-produccion?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-el-nino-caminos-rurales-prioritarios-lecheria-salida-produccion</guid>
-      <description>La Provincia pidió a comunas, municipios y empresas lácteas que marquen sus rutas clave. Ya llegaron los planes de 23 localidades.</description>
-      <category>Provincia</category>
-      <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
-      <enclosure url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.41.55.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.41.55.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
