@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/general-lagos-gendarmeria-secuestro-225-kilos-marihuana-peaje-camioneta-mercado-central</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
+      <news:title>General Lagos: Gendarmería encontró 225 kilos de marihuana en una camioneta que iba al Mercado Central de Buenos Aires</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-central-river-final-clausura-yael-falcon-perez-arbitro-sabado-la-plata</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
+      <news:title>Rosario Central: Yael Falcón Pérez dirigirá la final del Clausura ante River, el sábado a las 19 en La Plata</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-sarampion-vigilancia-tres-santafesinos-vuelo-caso-neuquen-departamento-constitucion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
+      <news:title>Sarampión: Santa Fe sigue a tres santafesinos, uno del departamento Constitución, que viajaron en el vuelo de un caso confirmado</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-excasa-cuna-seis-ofertas-primera-etapa-polo-de-la-ninez</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
+      <news:title>Santa Fe: seis empresas ofertaron para la primera etapa del Polo de la Niñez en el edificio de la exCasa Cuna</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/chile-cuatro-argentinos-murieron-choque-camion-camioneta-ruta-60-guardia-vieja-los-andes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
+      <news:title>Chile: cuatro argentinos murieron al chocar un camión con una camioneta en la ruta que une Los Andes con Mendoza</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -286,54 +326,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-07T17:34:24-03:00</news:publication_date>
       <news:title>Elortondo: la película «Encantador» se proyecta el jueves 10 en el Galpón del Ferrocarril, con su director y una de sus protagonistas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-camion-camioneta-ruta-33-km-625-vecino-godeken-hospital</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T11:30:12-03:00</news:publication_date>
-      <news:title>Venado Tuerto: un camión cargado con trigo y una camioneta chocaron en la Ruta 33 y un vecino de Gödeken fue llevado al hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/canada-del-ucle-cajero-banco-santa-fe-se-inaugura-miercoles-16-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T11:30:12-03:00</news:publication_date>
-      <news:title>Cañada del Ucle: el cajero automático del Banco Santa Fe se inaugura el miércoles 16 de diciembre a las 19.30 en la Comuna</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-alerta-amarilla-tormentas-fuertes-martes-8-diciembre-rosario-70-mm</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T11:30:12-03:00</news:publication_date>
-      <news:title>Alerta amarilla por tormentas fuertes en toda la provincia de Santa Fe para la madrugada y la mañana del martes 8 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/pinero-carcel-el-infierno-95-por-ciento-obra-cadetes-penitenciarios-recorrieron</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T11:30:12-03:00</news:publication_date>
-      <news:title>Piñero: la cárcel de alto perfil «El Infierno» tiene el 95% de la obra civil terminada y abriría en el primer trimestre de 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-rosario-nuevos-vuelos-isla-margarita-florianopolis-verano-2027</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T11:30:12-03:00</news:publication_date>
-      <news:title>Santa Fe y Rosario suman vuelos directos a Isla Margarita y Florianópolis para el verano 2027 por la alta demanda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T11:25:17-03:00</news:publication_date>
-      <news:title>🚨 ALARMA EN LOS MERCADOS: EL PESO SUFRIÓ SU MAYOR CAÍDA EN MÁS DE UN AÑO FRENTE AL DÓLAR 🔥</news:title>
     </news:news>
   </url>
 </urlset>
