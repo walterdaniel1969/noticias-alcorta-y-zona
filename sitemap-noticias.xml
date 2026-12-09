@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/san-eduardo-pedro-peger-queda-al-frente-uatre-nacional-tras-intervencion-judicial-voytenco</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T06:35:09-03:00</news:publication_date>
+      <news:title>San Eduardo y Venado Tuerto: Pedro Peger quedó al frente de la Uatre nacional tras la intervención judicial que apartó a Voytenco</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-provincia-licita-estacion-transformadora-belgrano-25-millones-dolares-apertura-23-diciembre</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T06:35:09-03:00</news:publication_date>
+      <news:title>Rosario: la Provincia licita la Estación Transformadora Belgrano, una obra de unos 25 millones de dólares en Catamarca y San Martín</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-temperley-bicampeon-superliga-basquet-rosarina-70-62-gimnasia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T06:35:09-03:00</news:publication_date>
+      <news:title>Rosario: Temperley le ganó 70 a 62 a Gimnasia y Esgrima, barrió la final y es bicampeón de la Superliga de básquet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-pullaro-recibe-nueva-corte-suprema-siete-ministros-erbetta-presidente-2027</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T06:35:09-03:00</news:publication_date>
+      <news:title>Santa Fe: Pullaro recibe este miércoles a la nueva Corte Suprema, con siete ministros y Daniel Erbetta como presidente para 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/murio-vitico-bereciartua-bajista-riff-78-anos-el-canciller-del-rock</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T06:35:09-03:00</news:publication_date>
+      <news:title>Murió a los 78 años Vitico Bereciartúa, el legendario bajista de Riff al que el rock argentino conocía como «el Canciller»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/alemania-afd-gobernara-sajonia-anhalt-ulrich-siegmund-primera-vez-desde-nazismo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T06:35:09-03:00</news:publication_date>
+      <news:title>Alemania: por primera vez desde el nazismo, un partido de ultraderecha gobernará un estado, con Ulrich Siegmund en Sajonia-Anhalt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -334,46 +382,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-07T06:37:40-03:00</news:publication_date>
       <news:title>Rosario: David Lebón y Pedro Aznar tocan esta noche las canciones de Serú Girán en el Anfiteatro Municipal, con las últimas entradas a la venta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/cafferata-stramesi-utn-venado-tuerto-inteligencia-artificial-reclamos-corte-de-pasto</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
-      <news:title>Cafferata: el presidente comunal mostró en la UTN de Venado Tuerto las herramientas con inteligencia artificial para reclamos y corte de pasto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-asumieron-autoridades-27-vecinales-2026-2028-21-presidentes-nuevos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
-      <news:title>Venado Tuerto: asumieron las nuevas comisiones de las 27 vecinales de la ciudad y 21 de los presidentes estrenan el cargo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-servicios-municipales-lunes-7-no-laborable-martes-8-feriado-colectivos-recoleccion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
-      <news:title>Rosario: cómo funcionan los colectivos, la recolección, la salud y los trámites el lunes 7 no laborable y el martes 8 feriado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/funes-salon-del-automovil-2027-ciudad-industria-22000-metros-mayo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
-      <news:title>Funes: presentaron el Salón del Automóvil 2027, que será del 6 al 9 de mayo en Ciudad Industria con más de 22.000 metros cuadrados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-la-esmeralda-rescato-rehabilito-libero-700-animales-silvestres-aguara-guazu</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-06T18:37:20-03:00</news:publication_date>
-      <news:title>Santa Fe: la Provincia rescató, rehabilitó y liberó en 2026 más de 700 animales silvestres, entre ellos varios aguará guazú</news:title>
     </news:news>
   </url>
 </urlset>
