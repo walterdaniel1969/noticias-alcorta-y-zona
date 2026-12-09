@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:04:57 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:17:52 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterio en la Ruta Provincial 90: un vecino de Alcorta aseguró haber visto a la «figura blanca» rumbo a Carreras</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-misterio-ruta-90-figura-blanca-carreras?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-misterio-ruta-90-figura-blanca-carreras</guid>
+      <description>El conductor contó que la vio a la vera de la ruta durante la madrugada del domingo y que, cuando frenó para mirar, ya había desaparecido.</description>
+      <category>Alcorta</category>
+      <pubDate>Wed, 09 Dec 2026 11:17:50 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-misterio-ruta-90-figura-blanca-carreras.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-misterio-ruta-90-figura-blanca-carreras.jpg" medium="image" />
+    </item>
     <item>
       <title>Los Molinos: murió un motociclista al chocar contra la parte trasera de un camión en la Ruta Nacional 178</title>
       <link>https://noticiasalcortayzona.com/notas/los-molinos-motociclista-murio-ruta-178-choque-camion?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
       <enclosure url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.41.55.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-10.41.55.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: presentan el viernes un Observatorio de Economías Regionales que seguirá 26 cadenas productivas del país</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-cepa-lanza-observatorio-economias-regionales-unr-11-diciembre-calzada-strada?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-cepa-lanza-observatorio-economias-regionales-unr-11-diciembre-calzada-strada</guid>
-      <description>Lo lanza el Centro de Economía Política Argentina en la UNR, con un panel que reunirá a Julia Strada, Julio Calzada (BCR) y el CEO de Cofco.</description>
-      <category>Economía</category>
-      <pubDate>Mon, 07 Dec 2026 18:30:18 -0300</pubDate>
-      <enclosure url="https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg" medium="image" />
     </item>
   </channel>
 </rss>
