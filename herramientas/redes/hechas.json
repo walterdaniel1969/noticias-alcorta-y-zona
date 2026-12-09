@@ -1,15 +1,5 @@
 [
   {
-    "id": "inauguracion-samco-caps-alcorta",
-    "categoria": "Alcorta",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Hoy se inauguran las nuevas instalaciones del SAMCo y el CAPS de Alcorta",
-    "bajada": "El acto es a las 16:00.",
-    "foto": "img/inauguracion-samco-2711.jpg",
-    "video": "video/inauguracion-samco-2711.mp4",
-    "archivo": "redes/inauguracion-samco-caps-alcorta.mp4"
-  },
-  {
     "id": "basural-alcorta-fallo-cierre",
     "categoria": "Alcorta",
     "fecha": "Jueves 26 de noviembre de 2026",
@@ -1800,5 +1790,23 @@
     "bajada": "Lucas Novelli estará a cargo del VAR. El campeón se clasifica a la Copa Libertadores 2027 y jugará el Trofeo de Campeones ante Belgrano el sábado 19 en Córdoba.",
     "foto": "https://www.rosario3.com/__export/1796766235548/sites/rosario3/img/2026/12/08/yael.jpg_928314580.jpg",
     "archivo": "redes/rosario-central-river-final-clausura-yael-falcon-perez-arbitro-sabado-la-plata.jpg"
+  },
+  {
+    "id": "canasta-navidena-7990-pesos-72-supermercados-sur-santafesino-alcorta-bigand-firmat",
+    "categoria": "Región",
+    "fecha": "Miércoles 9 de diciembre de 2026",
+    "titular": "Canasta navideña a $7.990: se consigue en 72 supermercados del sur santafesino, entre ellos de Alcorta, Bigand y Firmat",
+    "bajada": "Trae sidra, pan dulce, budín, garrapiñada y turrón, y estará en las góndolas hasta fin de año o hasta que se agote.",
+    "foto": "https://sinmordaza.com/wp-content/uploads/2026/12/2026-12-09NID_288147O_2.jpeg",
+    "archivo": "redes/canasta-navidena-7990-pesos-72-supermercados-sur-santafesino-alcorta-bigand-firmat.jpg"
+  },
+  {
+    "id": "venado-tuerto-escuela-municipal-musica-cayetano-silva-muestra-cierre-anual-museo",
+    "categoria": "Cultura",
+    "fecha": "Miércoles 9 de diciembre de 2026",
+    "titular": "Venado Tuerto: la Escuela Municipal de Música «Cayetano Alberto Silva» cerró el año con una muestra en el patio del Museo Regional",
+    "bajada": "Alumnos de piano, clarinete y batería y el Gran Ensamble tocaron ante familias y vecinos; el director la definió como el semillero de la Banda Municipal.",
+    "foto": "https://media.lacapital.com.ar/p/57f34a911d85e5a47f09f2a8ef587f63/adjuntos/203/imagenes/103/581/0103581392/1200x675/smart/venadocierre-bandas.jpg",
+    "archivo": "redes/venado-tuerto-escuela-municipal-musica-cayetano-silva-muestra-cierre-anual-museo.jpg"
   }
 ]
