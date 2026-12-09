@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/canasta-navidena-7990-pesos-72-supermercados-sur-santafesino-alcorta-bigand-firmat</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
+      <news:title>Canasta navideña a $7.990: se consigue en 72 supermercados del sur santafesino, entre ellos de Alcorta, Bigand y Firmat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-escuela-municipal-musica-cayetano-silva-muestra-cierre-anual-museo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
+      <news:title>Venado Tuerto: la Escuela Municipal de Música «Cayetano Alberto Silva» cerró el año con una muestra en el patio del Museo Regional</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-central-river-final-entradas-precios-deportick-socios-jueves</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
+      <news:title>Rosario Central: arrancó la venta de entradas para la final ante River en La Plata, con generales desde 120 mil pesos para socios</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/entre-rios-arroyos-espinillo-crespo-rojos-contaminacion-rio-parana-unl</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
+      <news:title>Alerta ambiental en Entre Ríos: los arroyos Espinillo y Crespo, que terminan en el Paraná, volvieron a teñirse de rojo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-45-mm-lluvia-9-diciembre-video</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -270,38 +302,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-08T06:44:32-03:00</news:publication_date>
       <news:title>Santa Fe: el ministro Pablo Olivares admitió que la actividad «se ha mesetado» y apuesta a una recuperación en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
-      <news:title>Venado Tuerto: murió a los 97 años el padre Santiago Kenny, con más de siete décadas de sacerdocio en la región</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
-      <news:title>Venado Tuerto: chocaron dos motos en Comandante Espora y Corrientes y sus conductores terminaron en el hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-el-nino-caminos-rurales-prioritarios-lecheria-salida-produccion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
-      <news:title>Santa Fe define los caminos rurales prioritarios ante El Niño para que la leche y la producción puedan salir de los campos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-cepa-lanza-observatorio-economias-regionales-unr-11-diciembre-calzada-strada</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T18:30:18-03:00</news:publication_date>
-      <news:title>Rosario: presentan el viernes un Observatorio de Economías Regionales que seguirá 26 cadenas productivas del país</news:title>
     </news:news>
   </url>
 </urlset>
