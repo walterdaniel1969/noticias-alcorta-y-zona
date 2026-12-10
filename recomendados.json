@@ -1,6 +1,17 @@
 {
  "productos": [
   {
+   "id": "guirnalda-lluvia-meteoros-3m",
+   "titulo": "Guirnalda de luces LED lluvia de meteoros, 3 m",
+   "precio": "$ 19.518",
+   "extra": "Envío gratis",
+   "link": "https://meli.la/2HBefix",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_929445-MLA119033918832_112026-V.webp",
+   "tienda": "Mercado Libre",
+   "alta": "2026-12-10",
+   "hasta": "2027-01-06"
+  },
+  {
    "id": "guirnalda-estrellas-lunas-3m",
    "titulo": "Guirnalda de luces LED de estrellas y lunas, 3 m, luz cálida",
    "precio": "$ 24.854",
@@ -34,5 +45,5 @@
    "hasta": "2027-01-06"
   }
  ],
- "actualizado": "2026-12-10T21:27:11.892072+00:00"
+ "actualizado": "2026-12-10T21:27:55.785681+00:00"
 }
