@@ -1,32 +1,5 @@
 [
   {
-    "id": "basural-alcorta-fallo-cierre",
-    "categoria": "Alcorta",
-    "fecha": "Jueves 26 de noviembre de 2026",
-    "titular": "La Justicia ordenó cerrar el basural a cielo abierto de Alcorta: la Comuna tiene seis meses para dejar de tirar residuos",
-    "bajada": "Un fallo del juez civil y comercial de Villa Constitución obliga a vigilar el predio las 24 horas, prohíbe por completo las quemas y fija plazos para presentar un plan de cierre y saneamiento.",
-    "foto": "https://economiasustentable.com/wp-content/uploads/2026/11/basural-en-alcorta-1-1000x562.jpg",
-    "archivo": "redes/basural-alcorta-fallo-cierre.jpg"
-  },
-  {
-    "id": "robo-cooperativa-obras-sanitarias-vt",
-    "categoria": "Policiales",
-    "fecha": "Jueves 26 de noviembre de 2026",
-    "titular": "Venado Tuerto: detuvieron a dos personas y recuperaron todo lo robado a la Cooperativa de Obras Sanitarias",
-    "bajada": "Los allanamientos se hicieron este jueves. Uno de los sospechosos habría trabajado como sereno en el predio rural de la cooperativa, de donde se llevaron un aire acondicionado, aberturas de aluminio y cables.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-11.20.36-AM.jpeg",
-    "archivo": "redes/robo-cooperativa-obras-sanitarias-vt.jpg"
-  },
-  {
-    "id": "colonia-adultos-mayores-elortondo-viaje",
-    "categoria": "Región",
-    "fecha": "Jueves 26 de noviembre de 2026",
-    "titular": "Elortondo: la Colonia de Adultos Mayores viajó a Paraná y a Santa Fe, y hasta saludó al gobernador",
-    "bajada": "En dos días recorrieron el Parque Urquiza, la costanera paranaense y el casco histórico santafesino, y fueron recibidos por Maximiliano Pullaro en la Casa de Gobierno.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-5.50.21-PM.jpeg",
-    "archivo": "redes/colonia-adultos-mayores-elortondo-viaje.jpg"
-  },
-  {
     "id": "noche-museos-venado-tuerto-2026",
     "categoria": "Cultura",
     "fecha": "Viernes 27 de noviembre de 2026",
@@ -1808,5 +1781,32 @@
     "bajada": "Alumnos de piano, clarinete y batería y el Gran Ensamble tocaron ante familias y vecinos; el director la definió como el semillero de la Banda Municipal.",
     "foto": "https://media.lacapital.com.ar/p/57f34a911d85e5a47f09f2a8ef587f63/adjuntos/203/imagenes/103/581/0103581392/1200x675/smart/venadocierre-bandas.jpg",
     "archivo": "redes/venado-tuerto-escuela-municipal-musica-cayetano-silva-muestra-cierre-anual-museo.jpg"
+  },
+  {
+    "id": "venado-tuerto-gisela-pouillastrou-presidenta-concejo-primera-mujer-15-anos",
+    "categoria": "Región",
+    "fecha": "Jueves 10 de diciembre de 2026",
+    "titular": "Venado Tuerto: Gisela Pouillastrou presidirá el Concejo en 2027 y es la primera mujer en el cargo en 15 años",
+    "bajada": "La edil radical fue elegida por unanimidad. Bruno Taddia, de Ciudad Futura, será vicepresidente primero y la libertaria Marisel Fabiani sigue como vicepresidenta segunda.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/pouillastrou-gisela-2.jpg",
+    "archivo": "redes/venado-tuerto-gisela-pouillastrou-presidenta-concejo-primera-mujer-15-anos.jpg"
+  },
+  {
+    "id": "firmat-carolina-valoppi-primera-mujer-presidenta-centro-economico",
+    "categoria": "Región",
+    "fecha": "Jueves 10 de diciembre de 2026",
+    "titular": "Firmat: Carolina Valoppi asumió como la primera mujer presidenta del Centro Económico en toda su historia",
+    "bajada": "Reemplaza a Miguel Garrofé, que cumplió dos mandatos y seguirá como secretario. La nueva comisión directiva conducirá la entidad hasta 2028.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/garrofe-valoppi-e1796835012319.jpg",
+    "archivo": "redes/firmat-carolina-valoppi-primera-mujer-presidenta-centro-economico.jpg"
+  },
+  {
+    "id": "santa-isabel-obra-agua-potable-75-por-ciento-cuatro-perforaciones",
+    "categoria": "Región",
+    "fecha": "Jueves 10 de diciembre de 2026",
+    "titular": "Santa Isabel: la obra que mejora el abastecimiento de agua potable ya está al 75 % y suma cuatro perforaciones nuevas",
+    "bajada": "La Provincia invierte más de 125 millones de pesos y ya giró 110 millones. El proyecto incluye 1.160 metros de cañerías nuevas y una cisterna conectada al tanque elevado.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/santa-isabel-agua.jpg",
+    "archivo": "redes/santa-isabel-obra-agua-potable-75-por-ciento-cuatro-perforaciones.jpg"
   }
 ]
