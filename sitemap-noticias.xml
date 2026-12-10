@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/diego-de-alvear-choque-camioneta-tren-carga-ruta-14-km-206-herido</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T13:47:01-03:00</news:publication_date>
+      <news:title>Diego de Alvear: un hombre de 50 años quedó herido al chocar su camioneta con un tren de carga en la Ruta 14</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-postergan-inauguracion-parque-solar-cooperativa-electrica-lluvias</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

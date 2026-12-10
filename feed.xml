@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:36:52 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:47:01 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Diego de Alvear: un hombre de 50 años quedó herido al chocar su camioneta con un tren de carga en la Ruta 14</title>
+      <link>https://noticiasalcortayzona.com/notas/diego-de-alvear-choque-camioneta-tren-carga-ruta-14-km-206-herido?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/diego-de-alvear-choque-camioneta-tren-carga-ruta-14-km-206-herido</guid>
+      <description>Fue esta mañana en el paso a nivel del kilómetro 206. El conductor de la Hilux quedó estable y lo derivaron al hospital de Venado Tuerto.</description>
+      <category>Policiales</category>
+      <pubDate>Thu, 10 Dec 2026 13:47:01 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/diego-de-alvear-choque-camioneta-tren-carga-ruta-14-km-206-herido.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/diego-de-alvear-choque-camioneta-tren-carga-ruta-14-km-206-herido.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: por las lluvias, la Cooperativa Eléctrica postergó la inauguración de su parque solar prevista para este jueves</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-postergan-inauguracion-parque-solar-cooperativa-electrica-lluvias?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 09 Dec 2026 06:35:09 -0300</pubDate>
       <enclosure url="https://media.lacapital.com.ar/p/19e619b23091bee10bd37b01c0cf5029/adjuntos/203/imagenes/103/580/0103580700/1200x675/smart/13affbb5-336a-4607-80f7-32e34f41d6f0.jpg" type="image/jpeg" length="0" />
       <media:content url="https://media.lacapital.com.ar/p/19e619b23091bee10bd37b01c0cf5029/adjuntos/203/imagenes/103/580/0103580700/1200x675/smart/13affbb5-336a-4607-80f7-32e34f41d6f0.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Santa Fe: Pullaro recibe este miércoles a la nueva Corte Suprema, con siete ministros y Daniel Erbetta como presidente para 2027</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-pullaro-recibe-nueva-corte-suprema-siete-ministros-erbetta-presidente-2027?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-pullaro-recibe-nueva-corte-suprema-siete-ministros-erbetta-presidente-2027</guid>
-      <description>Es el primer encuentro con el tribunal completo tras las juras de Aldo Alurralde y Jorgelina Genghini. El gobernador designó a seis de sus siete integrantes.</description>
-      <category>Provincia</category>
-      <pubDate>Wed, 09 Dec 2026 06:35:09 -0300</pubDate>
-      <enclosure url="https://media.lacapital.com.ar/p/0fe2970b61b50d15fb9749097962fbdd/adjuntos/203/imagenes/103/580/0103580427/1200x675/smart/nueva-corte-suprema-justicia-santa-fe-web.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://media.lacapital.com.ar/p/0fe2970b61b50d15fb9749097962fbdd/adjuntos/203/imagenes/103/580/0103580427/1200x675/smart/nueva-corte-suprema-justicia-santa-fe-web.jpg" medium="image" />
     </item>
   </channel>
 </rss>
