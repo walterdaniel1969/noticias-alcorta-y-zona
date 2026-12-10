@@ -1,6 +1,16 @@
 {
  "productos": [
   {
+   "id": "bomba-solar-250w-pozos-60m",
+   "titulo": "Bomba solar 250W 24V para pozos de hasta 60 metros",
+   "precio": "$ 292.057",
+   "extra": "30% OFF · Envío gratis",
+   "link": "https://meli.la/22h5Jqd",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_951522-MLA122397519317_112026-V.webp",
+   "tienda": "Mercado Libre",
+   "alta": "2026-12-10"
+  },
+  {
    "id": "pileta-pelopincho-1010-500l",
    "titulo": "Pileta estructural Pelopincho 1010, 500 litros, 1,55 x 1,07 m",
    "precio": "$ 93.999",
@@ -75,5 +85,5 @@
    "hasta": "2027-01-06"
   }
  ],
- "actualizado": "2026-12-10T21:34:55.574765+00:00"
+ "actualizado": "2026-12-10T21:36:44.801207+00:00"
 }
