@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:31:20 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:38:45 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Cambio histórico en Israel</title>
+      <link>https://noticiasalcortayzona.com/notas/israel-gadi-eisenkot-nuevo-primer-ministro-fin-gobierno-netanyahu?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/israel-gadi-eisenkot-nuevo-primer-ministro-fin-gobierno-netanyahu</guid>
+      <description>La Knéset votó este jueves 10 de diciembre y Gadi Eisenkot es el nuevo primer ministro de Israel: 58 votos a favor y 50 en contra.</description>
+      <category>Internacional</category>
+      <pubDate>Thu, 10 Dec 2026 20:38:45 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/israel-gadi-eisenkot-nuevo-primer-ministro-fin-gobierno-netanyahu.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/israel-gadi-eisenkot-nuevo-primer-ministro-fin-gobierno-netanyahu.jpg" medium="image" />
+    </item>
     <item>
       <title>Firmat: un vecino juntó más de 2.700 firmas en dos semanas para pedir un helicóptero sanitario y el viernes lo lleva al Concejo</title>
       <link>https://noticiasalcortayzona.com/notas/firmat-helicoptero-sanitario-2700-firmas-concejo-banca-ciudadana-alfano?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 09 Dec 2026 11:37:55 -0300</pubDate>
       <enclosure url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-08NID_288137O_1.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-08NID_288137O_1.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Santa Fe: seis empresas ofertaron para la primera etapa del Polo de la Niñez en el edificio de la exCasa Cuna</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-excasa-cuna-seis-ofertas-primera-etapa-polo-de-la-ninez?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-excasa-cuna-seis-ofertas-primera-etapa-polo-de-la-ninez</guid>
-      <description>El presupuesto oficial es de unos 246,6 millones de pesos y la oferta más baja fue de 206,6 millones. Será el segundo polo de la provincia, después del de Rosario.</description>
-      <category>Provincia</category>
-      <pubDate>Wed, 09 Dec 2026 11:37:55 -0300</pubDate>
-      <enclosure url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-08NID_288139O_4.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-08NID_288139O_4.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
