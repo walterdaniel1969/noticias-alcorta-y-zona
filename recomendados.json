@@ -1,6 +1,16 @@
 {
  "productos": [
   {
+   "id": "pileta-inflable-bestway-200",
+   "titulo": "Pileta inflable Bestway 200 x 146 x 48 cm",
+   "precio": "$ 67.414",
+   "extra": "34% OFF · Envío gratis",
+   "link": "https://meli.la/1XuBAsJ",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_627890-MLA118227243536_102026-V.webp",
+   "tienda": "Mercado Libre",
+   "alta": "2026-12-10"
+  },
+  {
    "id": "ventilador-pie-kanjihome-18",
    "titulo": "Ventilador de pie Kanjihome 18\" 90W, aspas de metal",
    "precio": "$ 63.199",
@@ -55,5 +65,5 @@
    "hasta": "2027-01-06"
   }
  ],
- "actualizado": "2026-12-10T21:32:09.170451+00:00"
+ "actualizado": "2026-12-10T21:33:45.808855+00:00"
 }
