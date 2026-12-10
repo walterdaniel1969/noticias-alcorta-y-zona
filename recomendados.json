@@ -1,6 +1,17 @@
 {
  "productos": [
   {
+   "id": "guirnalda-estrellas-lunas-3m",
+   "titulo": "Guirnalda de luces LED de estrellas y lunas, 3 m, luz cálida",
+   "precio": "$ 24.854",
+   "extra": "10% OFF",
+   "link": "https://meli.la/1oa5aaA",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_748929-MLA123127220703_122026-V.webp",
+   "tienda": "Mercado Libre",
+   "alta": "2026-12-10",
+   "hasta": "2027-01-06"
+  },
+  {
    "id": "guirnalda-cortina-led-3x3",
    "titulo": "Cortina de luces LED 3x3 m, 300 LEDs, 8 efectos, luz cálida",
    "precio": "$ 17.799",
@@ -23,5 +34,5 @@
    "hasta": "2027-01-06"
   }
  ],
- "actualizado": "2026-12-10T21:26:58.144629Z"
+ "actualizado": "2026-12-10T21:27:11.892072+00:00"
 }
