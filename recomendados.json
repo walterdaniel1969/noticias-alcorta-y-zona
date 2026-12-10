@@ -1,3 +1,27 @@
 {
- "productos": []
+ "productos": [
+  {
+   "id": "guirnalda-cortina-led-3x3",
+   "titulo": "Cortina de luces LED 3x3 m, 300 LEDs, 8 efectos, luz cálida",
+   "precio": "$ 17.799",
+   "extra": "28% OFF · Envío gratis",
+   "link": "https://meli.la/2koPdqb",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_777875-MLA98660536561_112025-V.webp",
+   "tienda": "Mercado Libre",
+   "alta": "2026-12-10",
+   "hasta": "2027-01-06"
+  },
+  {
+   "id": "manguera-led-navidad-10m",
+   "titulo": "Manguera de luces LED navideñas 10 m, blanco cálido",
+   "precio": "$ 20.792",
+   "extra": "20% OFF",
+   "link": "https://meli.la/2PFSNbD",
+   "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_852707-MLA123202288469_122026-V.webp",
+   "tienda": "Mercado Libre",
+   "alta": "2026-12-10",
+   "hasta": "2027-01-06"
+  }
+ ],
+ "actualizado": "2026-12-10T21:26:58.144629Z"
 }
