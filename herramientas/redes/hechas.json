@@ -1,42 +1,5 @@
 [
   {
-    "id": "noche-museos-venado-tuerto-2026",
-    "categoria": "Cultura",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Venado Tuerto: La Noche de los Museos abre 34 espacios este viernes y sábado, con entrada libre y colectivo gratis",
-    "bajada": "Las puertas se abren de 20 a 24 en museos, archivos, clubes, templos y hasta un molino; el transporte urbano no cobrará pasaje durante las dos noches.",
-    "foto": "https://n2.cdnartic.ar/O6M4a1DESDPor-ZdaLefY_fc8-k=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/11/museos_autos_antiguos.webp",
-    "archivo": "redes/noche-museos-venado-tuerto-2026.jpg"
-  },
-  {
-    "id": "sorteo-52-viviendas-venado-tuerto",
-    "categoria": "Región",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Venado Tuerto: casi 3.000 inscriptos participan este viernes del sorteo de 52 viviendas en el barrio Cayetano Silva",
-    "bajada": "El sorteo lo hace la Lotería de Santa Fe desde las 7.30 en el Centro Cultural Municipal, con transmisión en vivo; en diciembre habrá un segundo sorteo para asignar cada casa.",
-    "foto": "https://n2.cdnartic.ar/v_j6USNh3GdR4d7BwkvJWsb4vtw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/10/52_viviendas.webp",
-    "archivo": "redes/sorteo-52-viviendas-venado-tuerto.jpg"
-  },
-  {
-    "id": "rufino-parque-solar-cooperativa",
-    "categoria": "Región",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Rufino: la Cooperativa Eléctrica construirá su propio parque solar y usará parte de la energía para abaratar el alumbrado público",
-    "bajada": "El convenio con la Municipalidad cede un terreno de seis hectáreas y media sobre la ruta 33; a pleno, el parque cubriría cerca del 60% de la energía que hoy la cooperativa le compra a la EPE.",
-    "foto": "https://n2.cdnartic.ar/qLNHExZxk0EHj6a0U7SVwqZ2d-k=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/09/parque_solar.webp",
-    "archivo": "redes/rufino-parque-solar-cooperativa.jpg"
-  },
-  {
-    "id": "transformador-cobre-colonia-othil",
-    "categoria": "Región",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Máximo Paz: ladrones de cobre derribaron y desarmaron un transformador de 33.000 voltios en colonia Othil",
-    "bajada": "El robo ocurrió la semana pasada en el paraje rural y el sector afectado todavía no tiene luz. La denuncia se radicó en Máximo Paz.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/Transformador-1.jpg",
-    "intentos": 1,
-    "archivo": "redes/transformador-cobre-colonia-othil.jpg"
-  },
-  {
     "id": "baccega-liberado-reencuentro",
     "categoria": "Región",
     "fecha": "Viernes 27 de noviembre de 2026",
@@ -1808,5 +1771,41 @@
     "bajada": "La Provincia invierte más de 125 millones de pesos y ya giró 110 millones. El proyecto incluye 1.160 metros de cañerías nuevas y una cisterna conectada al tanque elevado.",
     "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/santa-isabel-agua.jpg",
     "archivo": "redes/santa-isabel-obra-agua-potable-75-por-ciento-cuatro-perforaciones.jpg"
+  },
+  {
+    "id": "venado-tuerto-postergan-inauguracion-parque-solar-cooperativa-electrica-lluvias",
+    "categoria": "Región",
+    "fecha": "Jueves 10 de diciembre de 2026",
+    "titular": "Venado Tuerto: por las lluvias, la Cooperativa Eléctrica postergó la inauguración de su parque solar prevista para este jueves",
+    "bajada": "El acto estaba programado para las 19 en el predio de la Ruta 8, pero el terreno quedó en malas condiciones tras el temporal del miércoles. La nueva fecha se anunciará más adelante.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/09/parque_solar_2.webp",
+    "archivo": "redes/venado-tuerto-postergan-inauguracion-parque-solar-cooperativa-electrica-lluvias.jpg"
+  },
+  {
+    "id": "wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras",
+    "categoria": "Región",
+    "fecha": "Jueves 10 de diciembre de 2026",
+    "titular": "Wheelwright: avanza la reconstrucción de la Guardería Comunal con fondos de la Provincia y la Comuna explicó por qué la obra se demoró años",
+    "bajada": "Refuerzan la estructura con nuevas bases y columnas, limpian cañerías y compran aberturas. La gestión local atribuye el atraso a irregularidades de la administración anterior, que terminaron en una condena.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Guarderia-Wheel-1.jpg",
+    "archivo": "redes/wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras.jpg"
+  },
+  {
+    "id": "bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion",
+    "categoria": "Región",
+    "fecha": "Jueves 10 de diciembre de 2026",
+    "titular": "Bombal: este viernes 11 vence el plazo para presentar la documentación del loteo comunal de Alem y Vera Mujica",
+    "bajada": "La Comuna recordó que la preinscripción no garantiza un lote: después del cierre, los equipos revisarán cada carpeta para confirmar que se cumplan los requisitos.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2025/06/Loteo-Bombal-2.jpg",
+    "archivo": "redes/bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion.jpg"
+  },
+  {
+    "id": "venado-tuerto-taller-de-nazareth-premio-legislatura-30-anos-concejales-por-un-dia",
+    "categoria": "Cultura",
+    "fecha": "Jueves 10 de diciembre de 2026",
+    "titular": "Venado Tuerto: Diputados distinguió al Taller de Nazareth por los 30 años de «Concejales por un día», el programa que lleva alumnos al Concejo",
+    "bajada": "La escuela recibió el reconocimiento «Valores Democráticos Raúl Ricardo Alfonsín» a propuesta de la diputada Sofía Galnares. Algunas ideas de los estudiantes terminaron convertidas en ordenanzas.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-10.32.33-AM-e1796912210288.jpeg",
+    "archivo": "redes/venado-tuerto-taller-de-nazareth-premio-legislatura-30-anos-concejales-por-un-dia.jpg"
   }
 ]
