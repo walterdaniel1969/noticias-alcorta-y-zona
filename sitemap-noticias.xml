@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-gisela-pouillastrou-presidenta-concejo-primera-mujer-15-anos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T06:30:49-03:00</news:publication_date>
+      <news:title>Venado Tuerto: Gisela Pouillastrou presidirá el Concejo en 2027 y es la primera mujer en el cargo en 15 años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-carolina-valoppi-primera-mujer-presidenta-centro-economico</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T06:30:49-03:00</news:publication_date>
+      <news:title>Firmat: Carolina Valoppi asumió como la primera mujer presidenta del Centro Económico en toda su historia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-isabel-obra-agua-potable-75-por-ciento-cuatro-perforaciones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T06:30:49-03:00</news:publication_date>
+      <news:title>Santa Isabel: la obra que mejora el abastecimiento de agua potable ya está al 75 % y suma cuatro perforaciones nuevas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-fin-de-semana-largo-turismo-23698-millones-98-mil-visitantes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T06:30:49-03:00</news:publication_date>
+      <news:title>El último fin de semana largo del año dejó en Santa Fe un movimiento turístico de 23.698 millones de pesos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-tercera-mejor-ciudad-calidad-de-vida-indice-enclave-61-puntos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T06:30:49-03:00</news:publication_date>
+      <news:title>Rosario quedó tercera entre las grandes ciudades del país en calidad de vida y primera en actividad económica, según un índice</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/milei-promulgo-reforma-carta-organica-banco-central-unica-mision-valor-moneda</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T06:30:49-03:00</news:publication_date>
+      <news:title>Milei promulgó la reforma del Banco Central: la entidad tendrá como única misión preservar el valor de la moneda</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/canasta-navidena-7990-pesos-72-supermercados-sur-santafesino-alcorta-bigand-firmat</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
