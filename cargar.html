@@ -46,6 +46,9 @@
     .pie a{ color:var(--gris); }
     ol.pasos{ padding-left:1.2rem; line-height:1.6; font-size:.93rem; }
     code{ background:#f1efea; padding:.1rem .35rem; border-radius:4px; font-size:.88rem; }
+    .pestanas{ display:flex; gap:.5rem; margin:0 0 1rem; }
+    .pestanas a{ flex:1; text-align:center; padding:.6rem; border-radius:999px; border:1.5px solid #cfcbc2; color:var(--tinta); text-decoration:none; font-weight:800; font-size:.88rem; background:#fff; }
+    .pestanas a[aria-current]{ background:var(--rojo); border-color:var(--rojo); color:#fff; }
   </style>
 </head>
 <body>
@@ -76,6 +79,7 @@
 
     <!-- Formulario -->
     <section id="vista-form" hidden>
+      <nav class="pestanas"><a href="/cargar" aria-current="page">📝 Cargar nota</a><a href="/cargar-recomendados">🛒 Recomendados</a></nav>
       <h1>Cargar una nota</h1>
       <p class="ayuda">Se publica sola en 3 o 4 minutos: arriba de todo en la portada, con su página, audio y todo
         lo demás. No interfiere con las tandas automáticas.</p>

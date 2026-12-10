@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <script>/* una sola dirección: sin www */if(location.hostname.indexOf("www.")===0)location.replace("https://noticiasalcortayzona.com"+location.pathname+location.search+location.hash);</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Recomendados (afiliados) — Noticias Alcorta y Zona</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png" />
+  <link rel="stylesheet" href="/fuentes/fuentes.css?v=8155be23" />
+  <style>
+    :root{ --rojo:#c8102e; --rojo-osc:#9a0b23; --negro:#131313; --tinta:#1e1e20; --gris:#5b5b5e; --linea:#e4e1da; --fondo:#f6f5f2; --verde:#1c7a45; }
+    *{ box-sizing:border-box; }
+    body{ margin:0; background:var(--fondo); color:var(--tinta); font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header{ background:#101820; color:#fff; padding:.8rem 1rem; display:flex; align-items:center; gap:.7rem; }
+    header img{ width:42px; height:42px; border-radius:50%; }
+    header b{ font-family:"Playfair Display",Georgia,serif; font-size:1.1rem; }
+    header span{ display:block; font-size:.75rem; color:#c9c5bd; }
+    main{ width:min(680px,100% - 2rem); margin:1.2rem auto 3rem; }
+    h1{ font-family:"Playfair Display",Georgia,serif; font-size:1.6rem; margin:.2rem 0 .3rem; color:var(--negro); }
+    p.ayuda{ color:var(--gris); font-size:.92rem; line-height:1.5; margin:.2rem 0 1rem; }
+    .caja{ background:#fff; border:1px solid var(--linea); border-radius:12px; padding:1.1rem; margin-bottom:1rem; }
+    label{ display:block; font-weight:800; font-size:.86rem; margin:1rem 0 .35rem; }
+    label small{ font-weight:500; color:var(--gris); }
+    input[type=text], input[type=password], input[type=date], textarea, select{ width:100%; font:500 1rem "Plus Jakarta Sans",system-ui,sans-serif; padding:.75rem .85rem;
+      border:1.5px solid #cfcbc2; border-radius:10px; background:#fff; color:var(--tinta); }
+    textarea{ min-height:220px; line-height:1.5; resize:vertical; }
+    input:focus, textarea:focus, select:focus{ outline:none; border-color:var(--rojo); box-shadow:0 0 0 3px rgba(200,16,46,.15); }
+    .contador{ text-align:right; font-size:.75rem; color:var(--gris); margin-top:.25rem; }
+    .foto-prev{ margin-top:.6rem; max-width:100%; border-radius:8px; display:none; }
+    .check{ display:flex; gap:.6rem; align-items:flex-start; margin-top:1rem; font-size:.92rem; }
+    .check input{ width:1.2rem; height:1.2rem; margin-top:.15rem; accent-color:var(--rojo); }
+    button{ font:800 1rem "Plus Jakarta Sans",system-ui,sans-serif; border:0; border-radius:999px; padding:.9rem 1.4rem; cursor:pointer; background:var(--rojo); color:#fff; width:100%; margin-top:1.3rem; }
+    button:hover{ background:var(--rojo-osc); }
+    button:disabled{ opacity:.55; cursor:wait; }
+    button.secundario{ background:#fff; color:var(--tinta); border:1.5px solid #cfcbc2; width:auto; padding:.55rem 1rem; font-size:.85rem; margin-top:.6rem; }
+    .estado{ border-radius:10px; padding:.9rem 1rem; margin-top:1rem; font-size:.95rem; line-height:1.5; display:none; }
+    .estado.info{ display:block; background:#eef3fb; border:1px solid #c9d8ef; }
+    .estado.ok{ display:block; background:#e8f3ec; border:1px solid #b9dcc6; }
+    .estado.mal{ display:block; background:#fbecee; border:1px solid #efc2c9; }
+    .estado a{ color:var(--rojo); font-weight:800; }
+    .lista a{ display:block; padding:.55rem 0; border-top:1px solid var(--linea); color:var(--tinta); text-decoration:none; font-size:.92rem; }
+    .lista a:first-child{ border-top:0; }
+    .lista small{ color:var(--gris); }
+    .pie{ text-align:center; margin-top:1.5rem; font-size:.85rem; }
+    .pie a{ color:var(--gris); }
+    ol.pasos{ padding-left:1.2rem; line-height:1.6; font-size:.93rem; }
+    code{ background:#f1efea; padding:.1rem .35rem; border-radius:4px; font-size:.88rem; }
+      .fila{ display:flex; gap:.8rem; } .fila > div{ flex:1; min-width:0; }
+    .prod{ display:flex; gap:.75rem; align-items:center; padding:.7rem 0; border-top:1px solid var(--linea); }
+    .prod:first-of-type{ border-top:0; }
+    .prod img{ width:56px; height:56px; object-fit:contain; border:1px solid var(--linea); border-radius:8px; background:#fff; flex:none; }
+    .prod .datos{ flex:1; min-width:0; font-size:.9rem; line-height:1.35; }
+    .prod .datos small{ color:var(--gris); display:block; }
+    .prod.pausado{ opacity:.5; }
+    .prod .acciones{ display:flex; flex-direction:column; gap:.3rem; flex:none; }
+    .prod .acciones button{ margin:0; padding:.35rem .7rem; font-size:.78rem; width:auto; }
+    .prod .acciones button.borrar{ background:#fff; color:var(--rojo); border:1.5px solid #efc2c9; }
+    .pestanas{ display:flex; gap:.5rem; margin:0 0 1rem; }
+    .pestanas a{ flex:1; text-align:center; padding:.6rem; border-radius:999px; border:1.5px solid #cfcbc2; color:var(--tinta); text-decoration:none; font-weight:800; font-size:.88rem; background:#fff; }
+    .pestanas a[aria-current]{ background:var(--rojo); border-color:var(--rojo); color:#fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="/img/marca/logo-128.jpg" alt="" />
+    <div><b>Noticias Alcorta y Zona</b><span>Recomendados con enlace de afiliado (página privada)</span></div>
+  </header>
+  <main>
+    <nav class="pestanas"><a href="/cargar">📝 Cargar nota</a><a href="/cargar-recomendados" aria-current="page">🛒 Recomendados</a></nav>
+
+    <section id="vista-sin-clave" hidden>
+      <div class="caja">
+        <p>Este dispositivo todavía no está conectado. Entrá primero a <a href="/cargar"><b>Cargar nota</b></a>, pegá la clave de GitHub
+          una sola vez y después volvé acá.</p>
+      </div>
+    </section>
+
+    <section id="vista-form" hidden>
+      <h1>Agregar un producto</h1>
+      <p class="ayuda">Los productos aparecen al final de cada nota (3 al azar, siempre debajo de la publicidad paga) y en la página
+        <b>Servicios</b>. Se ven en el portal en 1 o 2 minutos.</p>
+      <form id="form" class="caja" autocomplete="off">
+        <label for="link">Enlace de afiliado <small>(el que te da Mercado Libre: «Compartir» → copiar link)</small></label>
+        <input type="text" id="link" required placeholder="https://meli.la/…" inputmode="url" />
+        <div class="contador" id="aviso-link"></div>
+
+        <label for="titulo">Nombre del producto <small>(corto y claro)</small></label>
+        <input type="text" id="titulo" maxlength="90" required placeholder="Ventilador de pie 20 pulgadas" />
+
+        <div class="fila">
+          <div>
+            <label for="precio">Precio <small>(opcional)</small></label>
+            <input type="text" id="precio" maxlength="30" placeholder="$ 89.999" />
+          </div>
+          <div>
+            <label for="extra">Detalle <small>(opcional)</small></label>
+            <input type="text" id="extra" maxlength="40" placeholder="Envío gratis" />
+          </div>
+        </div>
+
+        <label for="foto">Foto del producto <small>(captura o foto de la publicación)</small></label>
+        <input type="file" id="foto" accept="image/*" required />
+        <img class="foto-prev" id="foto-prev" alt="" style="max-width:220px" />
+
+        <label for="hasta">Mostrar hasta <small>(opcional: para ofertas que vencen)</small></label>
+        <input type="date" id="hasta" />
+
+        <button type="submit" id="guardar">Agregar al portal</button>
+        <div class="estado" id="estado"></div>
+      </form>
+
+      <div class="caja">
+        <b>Productos cargados</b>
+        <div id="lista"><p class="ayuda">Cargando…</p></div>
+      </div>
+    </section>
+  </main>
+
+<script>
+(function () {
+  var REPO = "walterdaniel1969/noticias-alcorta-y-zona";
+  var API = "https://api.github.com/repos/" + REPO + "/contents/";
+  var ARCHIVO = "recomendados.json";
+  var clave = null;
+  try { clave = localStorage.getItem("nam-cargar-clave"); } catch (e) {}
+  function $(id) { return document.getElementById(id); }
+  function estado(tipo, html) { var el = $("estado"); el.className = "estado " + tipo; el.innerHTML = html; }
+  function esc(s) { return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function gh(ruta, op) {
+    op = op || {};
+    op.headers = { "Authorization": "Bearer " + clave, "Accept": "application/vnd.github+json" };
+    op.cache = "no-store";
+    return fetch(API + ruta, op);
+  }
+  function b64Texto(t) {
+    var b = new TextEncoder().encode(t), s = "";
+    for (var i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000));
+    return btoa(s);
+  }
+  function textoB64(b64) {
+    var s = atob(b64.replace(/\s/g, "")), b = new Uint8Array(s.length);
+    for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+    return new TextDecoder().decode(b);
+  }
+  function subir(ruta, b64, mensaje, sha) {
+    var cuerpo = { message: mensaje, content: b64, branch: "main" };
+    if (sha) cuerpo.sha = sha;
+    return gh(ruta, { method: "PUT", body: JSON.stringify(cuerpo) }).then(function (r) {
+      return r.json().then(function (d) { if (!r.ok) throw new Error(d.message || ("error " + r.status)); return d; });
+    });
+  }
+  // Lee la lista actual (con su sha, para no pisar otro cambio).
+  function leerLista() {
+    return gh(ARCHIVO + "?ref=main").then(function (r) {
+      if (r.status === 404) return { sha: null, datos: { productos: [] } };
+      if (!r.ok) throw new Error("no pude leer la lista (" + r.status + ")");
+      return r.json().then(function (d) { return { sha: d.sha, datos: JSON.parse(textoB64(d.content)) }; });
+    });
+  }
+  // Aplica un cambio a la lista y la guarda; si alguien la cambió justo antes, reintenta una vez.
+  function cambiarLista(cambio, mensaje, intento) {
+    return leerLista().then(function (x) {
+      x.datos.productos = x.datos.productos || [];
+      cambio(x.datos.productos);
+      x.datos.actualizado = new Date().toISOString();
+      return subir(ARCHIVO, b64Texto(JSON.stringify(x.datos, null, 1) + "\n"), mensaje, x.sha).then(function () { return x.datos.productos; });
+    }).catch(function (e) {
+      if (!intento && /sha|conflict|409/i.test(e.message)) return cambiarLista(cambio, mensaje, 1);
+      throw e;
+    });
+  }
+
+  function pintarLista(productos) {
+    var box = $("lista");
+    if (!productos.length) { box.innerHTML = '<p class="ayuda">Todavía no cargaste ningún producto.</p>'; return; }
+    var hoy = new Date().toISOString().slice(0, 10);
+    box.innerHTML = productos.map(function (p) {
+      var vencido = p.hasta && p.hasta < hoy;
+      var pausado = p.activo === false || vencido;
+      return '<div class="prod' + (pausado ? " pausado" : "") + '">' +
+        (p.imagen ? '<img src="' + esc(p.imagen) + '" alt="" />' : "") +
+        '<div class="datos"><b>' + esc(p.titulo) + "</b>" +
+        "<small>" + esc(p.precio || "sin precio") + (p.hasta ? " · hasta " + esc(p.hasta) : "") +
+        (vencido ? " · VENCIDO" : p.activo === false ? " · PAUSADO" : " · se muestra") + "</small>" +
+        '<small><a href="' + esc(p.link) + '" target="_blank" rel="noopener">abrir enlace</a></small></div>' +
+        '<div class="acciones"><button type="button" data-accion="pausa" data-id="' + esc(p.id) + '">' + (p.activo === false ? "Mostrar" : "Pausar") + "</button>" +
+        '<button type="button" class="borrar" data-accion="borrar" data-id="' + esc(p.id) + '">Borrar</button></div></div>';
+    }).join("");
+  }
+  function refrescar() {
+    leerLista().then(function (x) { pintarLista(x.datos.productos || []); })
+      .catch(function (e) { $("lista").innerHTML = '<p class="ayuda">' + esc(e.message) + "</p>"; });
+  }
+
+  $("lista").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-accion]");
+    if (!b) return;
+    var id = b.getAttribute("data-id"), accion = b.getAttribute("data-accion");
+    if (accion === "borrar" && !confirm("¿Borrar este producto del portal?")) return;
+    b.disabled = true;
+    cambiarLista(function (lista) {
+      for (var i = 0; i < lista.length; i++) {
+        if (lista[i].id !== id) continue;
+        if (accion === "borrar") lista.splice(i, 1);
+        else lista[i].activo = lista[i].activo === false;
+        break;
+      }
+    }, (accion === "borrar" ? "Recomendados: borrar " : "Recomendados: pausar/mostrar ") + id)
+      .then(pintarLista)
+      .catch(function (err) { alert("No se pudo guardar: " + err.message); b.disabled = false; });
+  });
+
+  $("link").addEventListener("input", function () {
+    var v = this.value.trim(), av = $("aviso-link");
+    if (!v) { av.textContent = ""; return; }
+    if (!/^https:\/\//.test(v)) av.textContent = "⚠️ Tiene que empezar con https://";
+    else if (/meli\.la\/|mercadolibre\.com\.ar\/.*(matt_|tool=)/i.test(v)) av.textContent = "✅ Parece un enlace de afiliado";
+    else av.textContent = "⚠️ No parece un enlace de afiliado: usá el que te da la Central de Afiliados, así cobrás la comisión";
+  });
+
+  // Foto: se achica a 600 px sobre fondo blanco.
+  var fotoDatos = null;
+  $("foto").addEventListener("change", function () {
+    var f = this.files && this.files[0];
+    fotoDatos = null;
+    if (!f) return;
+    var img = new Image(), url = URL.createObjectURL(f);
+    img.onload = function () {
+      var max = 600, w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, max / Math.max(w, h));
+      var c = document.createElement("canvas"), x = c.getContext("2d");
+      c.width = Math.round(w * k); c.height = Math.round(h * k);
+      x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height);
+      x.drawImage(img, 0, 0, c.width, c.height);
+      fotoDatos = c.toDataURL("image/jpeg", 0.85);
+      $("foto-prev").src = fotoDatos; $("foto-prev").style.display = "block";
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { alert("No se pudo leer esa foto. Probá con otra (JPG o PNG)."); };
+    img.src = url;
+  });
+
+  function slug(t) {
+    var s = t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return (s.slice(0, 40).replace(/-[^-]*$/, "") || "producto") + "-" + Date.now().toString(36);
+  }
+
+  $("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var link = $("link").value.trim(), titulo = $("titulo").value.trim(), hasta = $("hasta").value.trim(), btn = $("guardar");
+    if (!/^https:\/\/\S+$/.test(link)) return estado("mal", "El enlace tiene que empezar con https://");
+    if (titulo.length < 4) return estado("mal", "Falta el nombre del producto.");
+    if (hasta && !/^\d{4}-\d{2}-\d{2}$/.test(hasta)) return estado("mal", "La fecha va así: 2026-12-24 (o dejala vacía).");
+    if (!fotoDatos) return estado("mal", "Falta la foto (o todavía se está cargando: esperá un segundo).");
+    btn.disabled = true;
+    var id = slug(titulo), ruta = "img/recomendados/" + id + ".jpg";
+    estado("info", "Subiendo la foto…");
+    subir(ruta, fotoDatos.split(",")[1], "Recomendados: foto " + id).then(function () {
+      estado("info", "Guardando el producto…");
+      var p = { id: id, titulo: titulo, link: link, imagen: "/" + ruta, tienda: "Mercado Libre",
+        alta: new Date().toISOString().slice(0, 10) };
+      if ($("precio").value.trim()) p.precio = $("precio").value.trim();
+      if ($("extra").value.trim()) p.extra = $("extra").value.trim();
+      if (hasta) p.hasta = hasta;
+      return cambiarLista(function (lista) { lista.unshift(p); }, "Recomendados: agregar " + titulo.slice(0, 50));
+    }).then(function (productos) {
+      pintarLista(productos);
+      estado("ok", "✅ Listo. En 1 o 2 minutos aparece en el portal (al final de las notas y en <a href=\"/servicios#s-recomendados\" target=\"_blank\">Servicios</a>).");
+      $("form").reset(); fotoDatos = null; $("foto-prev").style.display = "none"; $("aviso-link").textContent = "";
+    }).catch(function (err) {
+      estado("mal", "No se pudo guardar: " + esc(err.message) + ". Probá de nuevo; si sigue, avisale a Claude.");
+    }).then(function () { btn.disabled = false; });
+  });
+
+  $("vista-sin-clave").hidden = !!clave;
+  $("vista-form").hidden = !clave;
+  if (clave) refrescar();
+})();
+</script>
+</body>
+</html>
