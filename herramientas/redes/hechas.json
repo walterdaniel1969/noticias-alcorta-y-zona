@@ -1,14 +1,5 @@
 [
   {
-    "id": "melincue-prision-preventiva-robo-los-madereros",
-    "categoria": "Policiales",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Melincué: dictaron prisión preventiva para el hombre acusado de robar en la casa de un vecino de Firmat en Los Madereros",
-    "bajada": "La medida la ordenó la jueza Silvina Marinucci a pedido de la fiscal Luciana Del Grecco. Al acusado, un rosarino que vive en Melincué, se le imputó robo en despoblado.",
-    "foto": "img/melincue-madereros.jpg",
-    "archivo": "redes/melincue-prision-preventiva-robo-los-madereros.jpg"
-  },
-  {
     "id": "bombal-ambulancia-107-gabbi-10-millones-salud",
     "categoria": "Región",
     "fecha": "Sábado 28 de noviembre de 2026",
@@ -1804,5 +1795,14 @@
     "bajada": "Según el diario británico The Telegraph, Londres redacta una ley para responder a las penalidades que el gobierno de Milei anunció contra empresas vinculadas a la explotación del yacimiento, al norte de las islas.",
     "foto": "img/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg",
     "archivo": "redes/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg"
+  },
+  {
+    "id": "boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy",
+    "categoria": "Deportes",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Boxeo: Fury y Joshua, el duelo británico que tardó una década, se pelea esta noche y lo transmite Netflix",
+    "bajada": "Los dos excampeones de los pesados se enfrentan por primera vez en el Principality Stadium de Cardiff, en una pelea que llega tarde para lo deportivo pero que es un negocio millonario.",
+    "foto": "img/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg",
+    "archivo": "redes/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg"
   }
 ]
