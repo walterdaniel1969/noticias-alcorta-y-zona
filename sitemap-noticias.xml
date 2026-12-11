@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-mesa-provincial-gas-petroleo-mineria-mas-de-90-empresas-galpon-del-pueblo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:31:57-03:00</news:publication_date>
+      <news:title>Firmat: más de 90 empresas se anotaron para la Mesa Provincial de Gas, Petróleo y Minería que se hace hoy en el Galpón del Pueblo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-premios-venado-2026-turdo-massotti-venado-dorado-ciclismo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:31:57-03:00</news:publication_date>
+      <news:title>Venado Tuerto: el ciclista Benjamín Turdó Massotti ganó el Venado Dorado 2026 y el Quimera Team se llevó el premio internacional</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-colectivo-choco-de-atras-a-una-moto-ruta-8-y-rivadavia-joven-herido</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:31:57-03:00</news:publication_date>
+      <news:title>Venado Tuerto: un colectivo chocó de atrás a una moto en Ruta 8 y Rivadavia y un joven de 27 años terminó en el hospital</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-municipio-denuncia-penal-maltrato-animal-galgo-herido-dos-pitbulls-abandonados</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:31:57-03:00</news:publication_date>
+      <news:title>Firmat: la Municipalidad hizo la denuncia penal por un galgo herido y abandonado y por dos pitbulls que quedaron solos varios días</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-controles-sanitarios-pileta-parque-municipal-cloro-ph-temporada</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:31:57-03:00</news:publication_date>
+      <news:title>Venado Tuerto: controlaron el agua de la pileta del Parque Municipal y repartieron kits de análisis a clubes y gremios para la temporada</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/villa-canas-studebaker-union-y-cultura-definen-domingo-final-liga-venadense</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:31:57-03:00</news:publication_date>
+      <news:title>Villa Cañás: Studebaker y Unión y Cultura de Murphy definen el domingo la final de la Liga Venadense después del 0 a 0 de la ida</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/trigo-bolsa-rosario-sube-estimacion-25-8-millones-toneladas-santa-fe-40-9-quintales</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:31:57-03:00</news:publication_date>
+      <news:title>Trigo: la Bolsa de Comercio de Rosario subió su estimación a 25,8 millones de toneladas y Santa Fe promedia 40,9 quintales por hectárea</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -342,30 +398,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
       <news:title>Chile: cuatro argentinos murieron al chocar un camión con una camioneta en la ruta que une Los Andes con Mendoza</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:22:46-03:00</news:publication_date>
-      <news:title>De patrimonio ferroviario a polo educativo: la nueva Escuela de Enfermería de Rosario alcanzó el 45 % de avance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-misterio-ruta-90-figura-blanca-carreras</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:17:50-03:00</news:publication_date>
-      <news:title>Misterio en la Ruta Provincial 90: un vecino de Alcorta aseguró haber visto a la «figura blanca» rumbo a Carreras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/los-molinos-motociclista-murio-ruta-178-choque-camion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:04:56-03:00</news:publication_date>
-      <news:title>Los Molinos: murió un motociclista al chocar contra la parte trasera de un camión en la Ruta Nacional 178</news:title>
     </news:news>
   </url>
 </urlset>
