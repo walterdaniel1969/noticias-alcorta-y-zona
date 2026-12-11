@@ -296,6 +296,13 @@
     a.textContent = "📣 Publicitá tu emprendimiento";
     a.style.fontWeight = "800";
     c.insertBefore(a, c.firstChild);
+    var r = document.createElement("a");
+    r.className = "contacto nam-resena";
+    r.href = "https://g.page/r/CazBhbRgYxX7EBM/review";
+    r.target = "_blank"; r.rel = "noopener";
+    r.textContent = "⭐ Dejanos tu reseña en Google";
+    r.addEventListener("click", function () { evento("clic_resena_google", { ubicacion: "pie" }); });
+    c.insertBefore(r, a.nextSibling);
   }
 
   function evento(n, d) { try { if (typeof window.gtag === "function") window.gtag("event", n, d || {}); } catch (e) {} }
