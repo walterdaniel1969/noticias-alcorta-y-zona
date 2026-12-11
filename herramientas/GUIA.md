@@ -50,6 +50,19 @@ Reglas para Alcorta:
   notas de `index.html`. Si el tema ya está publicado, solo vale si hay un dato nuevo importante.
 - Evitá notas sobre menores identificables, víctimas de delitos sexuales o suicidios.
 
+### 1 ter. Historias con gancho (misterios, curiosidades, vecinos)
+
+La nota «Misterio en la Ruta Provincial 90» (dama de blanco, dic 2026) fue la más leída del portal por
+lejos: más de 240 lectores en un día, casi todos desde Facebook. En cada tanda buscá también (WebSearch)
+historias locales llamativas de Alcorta y la zona: apariciones y leyendas de ruta, luces u objetos
+extraños en el cielo, hallazgos raros en el campo, animales insólitos, vecinos con historias fuera de lo
+común, videos virales grabados en la zona. Si hay una nueva, entra en la tanda (con «Alcorta:» o la
+localidad al principio del título) y en las placas de redes.
+- Contalas como relato de lo que dicen los vecinos o testigos («asegura», «según contó»), sin afirmar
+  que lo sobrenatural es real ni burlarse del testigo. Sumá, si existe, la explicación posible.
+- Nunca inventes testigos, fotos ni datos. Solo historias publicadas por una fuente o contadas por un vecino.
+- No las uses si hay una tragedia reciente con víctimas: no se le atribuye un choque o una muerte a un mito.
+
 ## 2. Cómo escribir
 
 - Redactá **con palabras propias**. No copies párrafos de la fuente. Las citas textuales, cortas
