@@ -53,4 +53,4 @@ jobs:
           git add audio/notas notas
           if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
           git commit -m "Audios de las notas generados"
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push && break; sleep 5; done
