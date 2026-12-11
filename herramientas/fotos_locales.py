@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 from PIL import Image
@@ -71,8 +72,19 @@ def bajar(url):
                       "Chrome/124.0 Safari/537.36",
         "Accept": "image/avif,image/webp,image/jpeg,image/png,image/*;q=0.8",
     })
-    with urllib.request.urlopen(req, timeout=40) as r:
-        datos = r.read()
+    limite = time.time() + 25  # ninguna descarga puede tardar más de 25 s en total
+    partes = []
+    with urllib.request.urlopen(req, timeout=15) as r:
+        while True:
+            trozo = r.read(65536)
+            if not trozo:
+                break
+            partes.append(trozo)
+            if time.time() > limite:
+                raise TimeoutError("descarga demasiado lenta")
+            if sum(len(p) for p in partes) > 15_000_000:
+                raise ValueError("archivo demasiado grande")
+    datos = b"".join(partes)
     im = Image.open(io.BytesIO(datos))
     im.load()
     if im.width < 300:
@@ -159,18 +171,37 @@ def fotos_rapidas():
     print(f"Fotos rápidas (WebP + medidas): {cambiadas} notas actualizadas.")
 
 
+FALLIDAS = os.path.join(RAIZ, "herramientas", "fotos_fallidas.json")
+INTENTOS_MAX = 2          # una foto que falló 2 veces no se vuelve a intentar (queda externa)
+PRESUPUESTO_S = 8 * 60    # tiempo máximo de descargas por corrida (el workflow corta a los 15 min)
+
+
 def main():
+    inicio = time.time()
+    try:
+        with open(FALLIDAS, encoding="utf-8") as f:
+            fallidas = json.load(f)
+    except Exception:
+        fallidas = {}
     lista = externas()
-    print(f"Fotos externas: {len(lista)}")
+    pendientes = [(n, u) for n, u in lista if fallidas.get(u, 0) < INTENTOS_MAX]
+    print(f"Fotos externas: {len(lista)} ({len(lista) - len(pendientes)} descartadas por fallar antes)")
     ok = 0
-    for nid, url in lista:
+    for nid, url in pendientes:
+        if time.time() - inicio > PRESUPUESTO_S:
+            print("Tiempo agotado: el resto queda para la próxima corrida.")
+            break
         try:
             local = guardar(nid, bajar(url))
             reemplazar(url, local)
+            fallidas.pop(url, None)
             ok += 1
             print("OK   ", nid, "<-", url[:90])
         except Exception as e:
+            fallidas[url] = fallidas.get(url, 0) + 1
             print("FALLÓ", nid, "<-", url[:90], "|", str(e)[:120], file=sys.stderr)
+    with open(FALLIDAS, "w", encoding="utf-8") as f:
+        json.dump(fallidas, f, ensure_ascii=False, indent=0, sort_keys=True)
     print(f"Listo: {ok} guardadas, {len(lista) - ok} quedan externas.")
     fotos_rapidas()
     try:
