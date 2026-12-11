@@ -38,4 +38,5 @@ jobs:
           git add img herramientas/fotos_fallidas.json index.html notas feed.xml sitemap-noticias.xml seccion archivo.html quienes-somos.html 404.html
           if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
           git commit -m "Fotos guardadas en el portal"
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          ok=0; for i in 1 2 3; do git pull --rebase --autostash -q && git push && ok=1 && break; sleep 5; done
+          [ "$ok" = 1 ] || { echo "No se pudieron subir las fotos"; exit 1; }
