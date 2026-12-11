@@ -235,7 +235,60 @@
     b.querySelector("button").addEventListener("click", activarAvisos);
   }
 
+  /* ---------- Invitación a volver, al final de cada nota (/notas/...) ----------
+     La mayoría llega desde Facebook, lee una nota y se va. Al terminar el texto se le ofrece:
+     dentro de Facebook → seguir la página; dentro de Instagram → seguir la cuenta;
+     en el navegador o la app → activar los avisos de último momento.
+     Analytics recibe "invitacion_final" (accion: facebook / instagram / avisos). */
+  function ponerInvitacionFinal() {
+    if (!/\/notas\//.test(location.pathname) || document.getElementById("nam-invitacion")) return;
+    var texto = document.querySelector(".texto-nota");
+    if (!texto) return;
+    var uaC = navigator.userAgent || "";
+    var enFacebook = /FBAN|FBAV|FB_IAB|FBIOS/.test(uaC);
+    var enInstagram = /Instagram/.test(uaC);
+    var titulo, boton, accion, enlace = null;
+    if (enFacebook) {
+      titulo = "¿Te gustó la nota? Seguinos en Facebook y enterate primero de lo que pasa en Alcorta y la zona.";
+      boton = "👍 Seguir a Noticias Alcorta y Zona"; accion = "facebook";
+      enlace = "https://www.facebook.com/61577795571598";
+    } else if (enInstagram) {
+      titulo = "¿Te gustó la nota? Seguinos en Instagram para no perderte nada de Alcorta y la zona.";
+      boton = "📸 Seguir @noticias.alcorta"; accion = "instagram";
+      enlace = "https://www.instagram.com/noticias.alcorta/";
+    } else {
+      try {
+        if (typeof Notification !== "undefined" && Notification.permission === "granted") return;
+      } catch (e) {}
+      titulo = "¿Querés enterarte antes que nadie de lo que pasa en Alcorta y la zona?";
+      boton = "🔔 Activar avisos de último momento"; accion = "avisos";
+    }
+    var caja = document.createElement("aside");
+    caja.id = "nam-invitacion";
+    caja.style.cssText = "margin:1.6rem 0 2rem;padding:1.1rem 1.2rem;border-radius:16px;background:#fff4f5;" +
+      "border:1.5px solid #f3c6cd;text-align:center;font-family:'Plus Jakarta Sans',system-ui,sans-serif";
+    var p = document.createElement("p");
+    p.textContent = titulo;
+    p.style.cssText = "margin:0 0 .8rem;font-weight:700;font-size:1rem;line-height:1.4;color:#26262a";
+    var b = document.createElement(enlace ? "a" : "button");
+    b.textContent = boton;
+    if (enlace) { b.href = enlace; b.target = "_blank"; b.rel = "noopener"; } else { b.type = "button"; }
+    b.style.cssText = "display:inline-block;background:#c8102e;color:#fff;border:0;border-radius:999px;" +
+      "padding:.7rem 1.3rem;font:800 .9rem 'Plus Jakarta Sans',system-ui,sans-serif;text-decoration:none;cursor:pointer";
+    b.addEventListener("click", function () {
+      evento("invitacion_final", { accion: accion });
+      if (!enlace) activarAvisos();
+    });
+    caja.appendChild(p); caja.appendChild(b);
+    if (document.documentElement.classList.contains("oscuro")) {
+      caja.style.background = "#2a1d20"; caja.style.borderColor = "#5a2a33"; p.style.color = "#f2f2f2";
+    }
+    texto.parentNode.insertBefore(caja, texto.nextSibling);
+  }
+
   function evento(n, d) { try { if (typeof window.gtag === "function") window.gtag("event", n, d || {}); } catch (e) {} }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ponerInvitacionFinal);
+  else ponerInvitacionFinal();
   var instalada = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
     window.navigator.standalone === true;
   iniciarAvisos();
