@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:31:57 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:40:04 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Malvinas: el Reino Unido prepara embargar activos argentinos si avanzan las sanciones por el petróleo de Sea Lion</title>
+      <link>https://noticiasalcortayzona.com/notas/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion</guid>
+      <description>Según el diario británico The Telegraph, Londres redacta una ley para responder a las penalidades que el gobierno de Milei anunció contra empresas vinculadas a la explotación del yacimiento, al norte de las islas.</description>
+      <category>Nación</category>
+      <pubDate>Fri, 11 Dec 2026 11:40:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg" medium="image" />
+    </item>
     <item>
       <title>Firmat: más de 90 empresas se anotaron para la Mesa Provincial de Gas, Petróleo y Minería que se hace hoy en el Galpón del Pueblo</title>
       <link>https://noticiasalcortayzona.com/notas/firmat-mesa-provincial-gas-petroleo-mineria-mas-de-90-empresas-galpon-del-pueblo?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 10 Dec 2026 11:36:51 -0300</pubDate>
       <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/Guarderia-Wheel-1.jpg" type="image/jpeg" length="0" />
       <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/Guarderia-Wheel-1.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Bombal: este viernes 11 vence el plazo para presentar la documentación del loteo comunal de Alem y Vera Mujica</title>
-      <link>https://noticiasalcortayzona.com/notas/bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion</guid>
-      <description>La Comuna recordó que la preinscripción no garantiza un lote: después del cierre, los equipos revisarán cada carpeta para confirmar que se cumplan los requisitos.</description>
-      <category>Región</category>
-      <pubDate>Thu, 10 Dec 2026 11:36:51 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2025/06/Loteo-Bombal-2.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2025/06/Loteo-Bombal-2.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T11:40:04-03:00</news:publication_date>
+      <news:title>Malvinas: el Reino Unido prepara embargar activos argentinos si avanzan las sanciones por el petróleo de Sea Lion</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-mesa-provincial-gas-petroleo-mineria-mas-de-90-empresas-galpon-del-pueblo</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -358,46 +366,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-09T18:05:04-03:00</news:publication_date>
       <news:title>🌧️ 45 MM DE LLUVIA EN ALCORTA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/general-lagos-gendarmeria-secuestro-225-kilos-marihuana-peaje-camioneta-mercado-central</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
-      <news:title>General Lagos: Gendarmería encontró 225 kilos de marihuana en una camioneta que iba al Mercado Central de Buenos Aires</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-central-river-final-clausura-yael-falcon-perez-arbitro-sabado-la-plata</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
-      <news:title>Rosario Central: Yael Falcón Pérez dirigirá la final del Clausura ante River, el sábado a las 19 en La Plata</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-sarampion-vigilancia-tres-santafesinos-vuelo-caso-neuquen-departamento-constitucion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
-      <news:title>Sarampión: Santa Fe sigue a tres santafesinos, uno del departamento Constitución, que viajaron en el vuelo de un caso confirmado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-excasa-cuna-seis-ofertas-primera-etapa-polo-de-la-ninez</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
-      <news:title>Santa Fe: seis empresas ofertaron para la primera etapa del Polo de la Niñez en el edificio de la exCasa Cuna</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/chile-cuatro-argentinos-murieron-choque-camion-camioneta-ruta-60-guardia-vieja-los-andes</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T11:37:55-03:00</news:publication_date>
-      <news:title>Chile: cuatro argentinos murieron al chocar un camión con una camioneta en la ruta que une Los Andes con Mendoza</news:title>
     </news:news>
   </url>
 </urlset>
