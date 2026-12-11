@@ -108,11 +108,11 @@ var ANUNCIOS = [
         'data-anunciante="' + esc(a.anunciante) + '" data-ubicacion="' + espacio + '">' + img + "</a>";
     }
     return '<span class="vitrina-etq">Publicidad</span>' +
-      '<a class="vitrina-libre" href="https://wa.me/' + WHATSAPP + "?text=" + encodeURIComponent(MENSAJE) + '" target="_blank" rel="noopener" ' +
+      '<a class="vitrina-libre" href="/tu-comercio?utm_source=portal&utm_medium=espacio-libre" ' +
       'data-anunciante="Espacio libre" data-ubicacion="' + espacio + '">' +
         "<span><p class=\"vitrina-libre-titulo\">Tu comercio, acá.</p>" +
         '<p class="vitrina-libre-texto">Llegá todos los días a los vecinos de Alcorta y la zona. Anunciá en el portal y en nuestras redes.</p></span>' +
-        '<span class="vitrina-libre-boton">Consultar por WhatsApp</span>' +
+        '<span class="vitrina-libre-boton">Quiero anunciar</span>' +
       "</a>";
   }
 

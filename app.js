@@ -286,9 +286,23 @@
     texto.parentNode.insertBefore(caja, texto.nextSibling);
   }
 
+  /* Enlace "Publicitá tu emprendimiento" en el pie de todas las páginas → /tu-comercio */
+  function ponerEnlaceComercio() {
+    var c = document.querySelector("footer .contactos");
+    if (!c || c.querySelector(".nam-tu-comercio") || /\/tu-comercio/.test(location.pathname)) return;
+    var a = document.createElement("a");
+    a.className = "contacto nam-tu-comercio";
+    a.href = "/tu-comercio?utm_source=portal&utm_medium=pie";
+    a.textContent = "📣 Publicitá tu emprendimiento";
+    a.style.fontWeight = "800";
+    c.insertBefore(a, c.firstChild);
+  }
+
   function evento(n, d) { try { if (typeof window.gtag === "function") window.gtag("event", n, d || {}); } catch (e) {} }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ponerInvitacionFinal);
   else ponerInvitacionFinal();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ponerEnlaceComercio);
+  else ponerEnlaceComercio();
   var instalada = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
     window.navigator.standalone === true;
   iniciarAvisos();
