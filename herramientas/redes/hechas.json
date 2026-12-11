@@ -1,14 +1,5 @@
 [
   {
-    "id": "rufino-ruta-33-corte-total-camion-gas-propano",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Rufino: la Ruta 33 está totalmente cortada por un contenedor de gas propano-butano inclinado tras un vuelco",
-    "bajada": "Los Bomberos de Rufino informaron que el corte, entre los kilómetros 538 y 541, seguirá hasta que se haga el trasvase de la carga, previsto para este sábado. El tránsito se desvía por caminos rurales.",
-    "foto": "img/rufino-ruta33-corte-gas.jpg",
-    "archivo": "redes/rufino-ruta-33-corte-total-camion-gas-propano.jpg"
-  },
-  {
     "id": "melincue-prision-preventiva-robo-los-madereros",
     "categoria": "Policiales",
     "fecha": "Sábado 28 de noviembre de 2026",
@@ -1804,5 +1795,14 @@
     "bajada": "El partido es a las 18 en el estadio «Pilín» Montoto. A la misma hora, Ciudad Nueva y Centenario juegan la final de Reserva B.",
     "foto": "https://sur24.cdnartic.ar/media/2026/12/studebaker_1.webp",
     "archivo": "redes/villa-canas-studebaker-union-y-cultura-definen-domingo-final-liga-venadense.jpg"
+  },
+  {
+    "id": "malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion",
+    "categoria": "Nación",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Malvinas: el Reino Unido prepara embargar activos argentinos si avanzan las sanciones por el petróleo de Sea Lion",
+    "bajada": "Según el diario británico The Telegraph, Londres redacta una ley para responder a las penalidades que el gobierno de Milei anunció contra empresas vinculadas a la explotación del yacimiento, al norte de las islas.",
+    "foto": "img/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg",
+    "archivo": "redes/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg"
   }
 ]
