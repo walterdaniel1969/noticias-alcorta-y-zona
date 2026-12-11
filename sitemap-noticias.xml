@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:55:37-03:00</news:publication_date>
+      <news:title>Boxeo: Fury y Joshua, el duelo británico que tardó una década, se pelea esta noche y lo transmite Netflix</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

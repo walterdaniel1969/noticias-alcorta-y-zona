@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:40:04 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:55:37 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Boxeo: Fury y Joshua, el duelo británico que tardó una década, se pelea esta noche y lo transmite Netflix</title>
+      <link>https://noticiasalcortayzona.com/notas/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy</guid>
+      <description>Los dos excampeones de los pesados se enfrentan por primera vez en el Principality Stadium de Cardiff, en una pelea que llega tarde para lo deportivo pero que es un negocio millonario.</description>
+      <category>Deportes</category>
+      <pubDate>Fri, 11 Dec 2026 13:55:37 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg" medium="image" />
+    </item>
     <item>
       <title>Malvinas: el Reino Unido prepara embargar activos argentinos si avanzan las sanciones por el petróleo de Sea Lion</title>
       <link>https://noticiasalcortayzona.com/notas/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 10 Dec 2026 11:36:51 -0300</pubDate>
       <enclosure url="https://sur24.cdnartic.ar/media/2026/09/parque_solar_2.webp" type="image/webp" length="0" />
       <media:content url="https://sur24.cdnartic.ar/media/2026/09/parque_solar_2.webp" medium="image" />
-    </item>
-    <item>
-      <title>Wheelwright: avanza la reconstrucción de la Guardería Comunal con fondos de la Provincia y la Comuna explicó por qué la obra se demoró años</title>
-      <link>https://noticiasalcortayzona.com/notas/wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras</guid>
-      <description>Refuerzan la estructura con nuevas bases y columnas, limpian cañerías y compran aberturas. La gestión local atribuye el atraso a irregularidades de la administración anterior, que terminaron en una condena.</description>
-      <category>Región</category>
-      <pubDate>Thu, 10 Dec 2026 11:36:51 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/Guarderia-Wheel-1.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/Guarderia-Wheel-1.jpg" medium="image" />
     </item>
   </channel>
 </rss>
