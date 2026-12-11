@@ -1,59 +1,5 @@
 [
   {
-    "id": "bigand-cooperativa-dos-hermanos-imputados-334-millones",
-    "categoria": "Policiales",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Bigand: imputaron a dos hermanos por presuntas maniobras que le habrían costado 334 millones de pesos a la Cooperativa",
-    "bajada": "La Fiscalía los acusa de cargar facturas de seguros apócrifas y sobrefacturar servicios. No irán presos por ahora, pero no pueden salir del país ni entrar a la cooperativa.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/2026-06-16NID_286359O_3.jpeg",
-    "archivo": "redes/bigand-cooperativa-dos-hermanos-imputados-334-millones.jpg"
-  },
-  {
-    "id": "elortondo-54-toneladas-reciclables-desde-julio",
-    "categoria": "Región",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Elortondo: con un nuevo envío de 12 toneladas, el pueblo ya recuperó más de 54 toneladas de reciclables desde julio",
-    "bajada": "Cartón, plástico, aluminio, papel y vidrio salen de la planta de tratamiento local hacia Venado Tuerto y Rosario, y así se achica lo que termina en el basural.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-12.19.52-PM.jpeg",
-    "archivo": "redes/elortondo-54-toneladas-reciclables-desde-julio.jpg"
-  },
-  {
-    "id": "firmat-orquesta-universo-conservatorio-debut",
-    "categoria": "Cultura",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Firmat: la Orquesta Universo Conservatorio debuta este domingo en la Sala Cardinali con «Construyendo Sonidos»",
-    "bajada": "El estreno es el domingo 29 a las 20:30. Las entradas anticipadas cuestan $7.000 y en puerta, $10.000.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/Conservatorio.jpeg",
-    "archivo": "redes/firmat-orquesta-universo-conservatorio-debut.jpg"
-  },
-  {
-    "id": "los-andes-alcorta-sportivo-bombal-semifinal-ida",
-    "categoria": "Deportes",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Alcorta: Los Andes recibe a Sportivo Bombal este domingo a las 19.30 en la ida de las semifinales del Clausura",
-    "bajada": "La Liga Deportiva del Sur fijó los horarios de las semifinales de ida. En la otra llave, Independiente de Bigand y Fredriksson juegan a las 17 en Bigand.",
-    "foto": "img/liga-deportiva-sur-semifinalistas.jpg",
-    "archivo": "redes/los-andes-alcorta-sportivo-bombal-semifinal-ida.jpg"
-  },
-  {
-    "id": "ruta-96-inaugurado-primer-tramo-chovet-miguel-torres",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Chovet y Miguel Torres: quedó inaugurado el primer tramo de la nueva Ruta Provincial 96, una traza hecha desde cero",
-    "bajada": "La habilitación se hizo el viernes al caer la tarde. La Provincia ya apunta al segundo y tercer tramo, que llevarán la ruta hasta Venado Tuerto.",
-    "foto": "img/ruta-provincial-96.jpg",
-    "archivo": "redes/ruta-96-inaugurado-primer-tramo-chovet-miguel-torres.jpg"
-  },
-  {
-    "id": "venado-tuerto-sorteo-52-viviendas-cayetano-silva-resultado",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Venado Tuerto: ya se sortearon las 52 viviendas del barrio Cayetano Silva y en diciembre se asignará cada casa",
-    "bajada": "La Provincia invierte 5.262 millones de pesos en el plan. Ahora se verificará que los preseleccionados cumplan los requisitos y las listas se publicarán en la web oficial.",
-    "foto": "https://media.lacapital.com.ar/p/f6e9d0b71edb75470551ef3d9e0f080f/adjuntos/203/imagenes/103/557/0103557710/1200x675/smart/venado-sorteo-viviendas.jpeg",
-    "archivo": "redes/venado-tuerto-sorteo-52-viviendas-cayetano-silva-resultado.jpg"
-  },
-  {
     "id": "rufino-ruta-33-corte-total-camion-gas-propano",
     "categoria": "Región",
     "fecha": "Sábado 28 de noviembre de 2026",
@@ -1804,5 +1750,59 @@
     "bajada": "En 2019, una foto de la vieja planta de Induswheel tomada de madrugada recorrió las redes: en una ventana del piso alto se ve una silueta. La policía revisó el edificio y no encontró a nadie.",
     "foto": "https://www.ellitoral.com/images/2022/03/09/gf2lJIste_1300x655__1.jpg",
     "archivo": "redes/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg"
+  },
+  {
+    "id": "firmat-mesa-provincial-gas-petroleo-mineria-mas-de-90-empresas-galpon-del-pueblo",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Firmat: más de 90 empresas se anotaron para la Mesa Provincial de Gas, Petróleo y Minería que se hace hoy en el Galpón del Pueblo",
+    "bajada": "El encuentro, organizado por la Provincia, la Municipalidad y la Cámara de la Industria, arranca a las 9.30 y por primera vez suma un espacio de rondas de negocios entre empresas.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/firmat_mesa.webp",
+    "archivo": "redes/firmat-mesa-provincial-gas-petroleo-mineria-mas-de-90-empresas-galpon-del-pueblo.jpg"
+  },
+  {
+    "id": "venado-tuerto-premios-venado-2026-turdo-massotti-venado-dorado-ciclismo",
+    "categoria": "Deportes",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Venado Tuerto: el ciclista Benjamín Turdó Massotti ganó el Venado Dorado 2026 y el Quimera Team se llevó el premio internacional",
+    "bajada": "La gala del Círculo de Periodistas Deportivos repartió 76 distinciones entre ternas, méritos y reconocimientos especiales, con el tenista Federico Coria como padrino.",
+    "foto": "https://venadotuerto.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-09.51.21.jpeg",
+    "archivo": "redes/venado-tuerto-premios-venado-2026-turdo-massotti-venado-dorado-ciclismo.jpg"
+  },
+  {
+    "id": "venado-tuerto-colectivo-choco-de-atras-a-una-moto-ruta-8-y-rivadavia-joven-herido",
+    "categoria": "Policiales",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Venado Tuerto: un colectivo chocó de atrás a una moto en Ruta 8 y Rivadavia y un joven de 27 años terminó en el hospital",
+    "bajada": "Fue antes de las 6 de la mañana de este viernes. El motociclista quedó tendido sobre el asfalto y lo trasladó una ambulancia del SIES.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/moto.webp",
+    "archivo": "redes/venado-tuerto-colectivo-choco-de-atras-a-una-moto-ruta-8-y-rivadavia-joven-herido.jpg"
+  },
+  {
+    "id": "firmat-municipio-denuncia-penal-maltrato-animal-galgo-herido-dos-pitbulls-abandonados",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Firmat: la Municipalidad hizo la denuncia penal por un galgo herido y abandonado y por dos pitbulls que quedaron solos varios días",
+    "bajada": "El Gobierno local llevó los dos casos a la Fiscalía para que la Justicia busque a los responsables y recordó que el abandono y el maltrato animal son delitos.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-9.24.28-PM-scaled.jpeg",
+    "archivo": "redes/firmat-municipio-denuncia-penal-maltrato-animal-galgo-herido-dos-pitbulls-abandonados.jpg"
+  },
+  {
+    "id": "venado-tuerto-controles-sanitarios-pileta-parque-municipal-cloro-ph-temporada",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Venado Tuerto: controlaron el agua de la pileta del Parque Municipal y repartieron kits de análisis a clubes y gremios para la temporada",
+    "bajada": "Seguridad Alimentaria midió cloro y pH en la pileta que abrió la temporada 2026-2027. Camioneros, Soiva y el Jorge Newbery recibieron kits y pronto se suma la colonia de Club Ciudad.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/pileta_control_1.webp",
+    "archivo": "redes/venado-tuerto-controles-sanitarios-pileta-parque-municipal-cloro-ph-temporada.jpg"
+  },
+  {
+    "id": "villa-canas-studebaker-union-y-cultura-definen-domingo-final-liga-venadense",
+    "categoria": "Deportes",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Villa Cañás: Studebaker y Unión y Cultura de Murphy definen el domingo la final de la Liga Venadense después del 0 a 0 de la ida",
+    "bajada": "El partido es a las 18 en el estadio «Pilín» Montoto. A la misma hora, Ciudad Nueva y Centenario juegan la final de Reserva B.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/studebaker_1.webp",
+    "archivo": "redes/villa-canas-studebaker-union-y-cultura-definen-domingo-final-liga-venadense.jpg"
   }
 ]
