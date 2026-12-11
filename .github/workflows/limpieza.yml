@@ -1,0 +1,35 @@
+name: Limpieza semanal
+
+# Borra audios de notas viejas (más de 30 días y fuera de la portada) y placas de redes
+# de más de 10 días (herramientas/limpieza.py). Las notas, fotos y videos no se tocan.
+on:
+  schedule:
+    - cron: "13 7 * * 1"   # lunes 4:13 (hora argentina)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: limpieza
+  cancel-in-progress: false
+
+jobs:
+  limpieza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Limpiar
+        run: python3 herramientas/limpieza.py
+      - name: Guardar
+        run: |
+          git config user.name "limpieza-bot"
+          git config user.email "limpieza-bot@users.noreply.github.com"
+          git add -A audio/notas redes notas
+          if git diff --cached --quiet; then echo "Nada para limpiar"; exit 0; fi
+          git commit -m "Limpieza semanal: audios y placas viejas"
+          ok=0; for i in 1 2 3; do git pull --rebase --autostash -q && git push && ok=1 && break; sleep 5; done
+          [ "$ok" = 1 ] || { echo "No se pudo subir la limpieza"; exit 1; }
