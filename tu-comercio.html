@@ -22,6 +22,7 @@
 <meta property="og:description" content="Visibilidad en Instagram, publicidad en el portal, videos publicitarios, flyers y asesoramiento personalizado. Consultá por WhatsApp.">
 <meta property="og:url" content="https://noticiasalcortayzona.com/tu-comercio">
 <meta property="og:image" content="https://noticiasalcortayzona.com/img/og-portada.jpg">
+<meta property="og:video" content="https://noticiasalcortayzona.com/video/tu-comercio.mp4">
 <meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="48x48" href="/img/marca/favicon-48.png">
@@ -49,7 +50,7 @@
   .servicios li span{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:10px;background:#fff4f5;font-size:1.1rem}
   .servicios small{display:block;font-weight:500;color:var(--gris)}
   .reel{display:flex;justify-content:center}
-  .reel .instagram-media{margin:0!important;min-width:0!important;width:100%!important;max-width:420px!important}
+  .reel .video{display:block;width:100%;max-width:420px;aspect-ratio:9/16;border-radius:12px;background:#000}
   .boton{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.12rem;padding:16px 18px;border-radius:12px;text-align:center;margin:18px 0 6px}
   .wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.35)}
   .boton svg{width:26px;height:26px;flex:none}
@@ -92,9 +93,7 @@
       </a>
     </section>
     <section class="caja reel">
-      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgvC2qOshGn/" data-instgrm-version="14">
-        <a href="https://www.instagram.com/reel/DgvC2qOshGn/" target="_blank" rel="noopener">Mirá el video en Instagram</a>
-      </blockquote>
+      <video class="video" controls playsinline preload="metadata" poster="/img/promo/tu-comercio-poster.jpg" src="/video/tu-comercio.mp4"></video>
     </section>
   </div>
 
@@ -118,7 +117,6 @@
   <a href="/?utm_source=tu-comercio&amp;utm_medium=referral">Ir a las noticias de Noticias Alcorta y Zona</a><br>
   WhatsApp 3465 53-3243 · @noticias.alcorta
 </footer>
-<script async src="https://www.instagram.com/embed.js"></script>
 <script>
   document.getElementById("wa").addEventListener("click", function () {
     try { gtag("event", "clic_whatsapp", { ubicacion: "tu-comercio" }); } catch (e) {}
