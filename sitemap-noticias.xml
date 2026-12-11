@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T09:06:25-03:00</news:publication_date>
+      <news:title>Misterios de la zona: la «mujer» que dicen haber fotografiado en la ventana de la fábrica abandonada de Wheelwright</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T09:06:25-03:00</news:publication_date>
+      <news:title>Misterios de la zona: las hamacas de Firmat que se mueven solas y que ni una TV de Estados Unidos pudo explicar del todo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/santa-fe-polemica-autos-oficiales-acto-radicales-unidos-pullaro</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
