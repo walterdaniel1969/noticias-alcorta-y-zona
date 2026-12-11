@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:12:39 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:48:33 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Santa Fe: polémica por la cantidad de autos oficiales que llevaron asistentes al acto «Radicales Unidos» de Pullaro</title>
+      <link>https://noticiasalcortayzona.com/notas/santa-fe-polemica-autos-oficiales-acto-radicales-unidos-pullaro?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-polemica-autos-oficiales-acto-radicales-unidos-pullaro</guid>
+      <description>El encuentro por los tres años de gestión juntó a militantes, intendentes, legisladores y funcionarios, pero las camionetas y autos del Estado estacionados en la zona abrieron la pregunta sobre quién pagó los traslados.</description>
+      <category>Provincia</category>
+      <pubDate>Fri, 11 Dec 2026 08:48:33 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/santa-fe-polemica-autos-oficiales-acto-radicales-unidos-pullaro.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/santa-fe-polemica-autos-oficiales-acto-radicales-unidos-pullaro.jpg" medium="image" />
+    </item>
     <item>
       <title>Misterios de la zona: la curva de Pastorino, cerca de Venado Tuerto, donde dicen que un malón fantasma cruza la Ruta 8</title>
       <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 10 Dec 2026 06:30:49 -0300</pubDate>
       <enclosure url="https://www.santafe.gov.ar/noticias/recursos/fotos/2026/12/2026-12-09NID_288143O_1.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://www.santafe.gov.ar/noticias/recursos/fotos/2026/12/2026-12-09NID_288143O_1.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Milei promulgó la reforma del Banco Central: la entidad tendrá como única misión preservar el valor de la moneda</title>
-      <link>https://noticiasalcortayzona.com/notas/milei-promulgo-reforma-carta-organica-banco-central-unica-mision-valor-moneda?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-promulgo-reforma-carta-organica-banco-central-unica-mision-valor-moneda</guid>
-      <description>En un acto en la sede del BCRA, el Presidente retiró el cartel con el viejo artículo que hablaba de empleo y desarrollo. Lo acompañaron Luis Caputo y Patricia Bullrich.</description>
-      <category>Nación</category>
-      <pubDate>Thu, 10 Dec 2026 06:30:49 -0300</pubDate>
-      <enclosure url="https://www.infobae.com/resizer/v2/VTX4WFJJ5RBBDPT2MEELZROUGA.jpg?auth=a26ae8cb6ca7817076cca774c2ef8a0d2eb7f57b30fae6cf5a44c20e754754fe&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
-      <media:content url="https://www.infobae.com/resizer/v2/VTX4WFJJ5RBBDPT2MEELZROUGA.jpg?auth=a26ae8cb6ca7817076cca774c2ef8a0d2eb7f57b30fae6cf5a44c20e754754fe&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
     </item>
   </channel>
 </rss>

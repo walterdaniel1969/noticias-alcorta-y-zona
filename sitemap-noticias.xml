@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-polemica-autos-oficiales-acto-radicales-unidos-pullaro</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T08:48:33-03:00</news:publication_date>
+      <news:title>Santa Fe: polémica por la cantidad de autos oficiales que llevaron asistentes al acto «Radicales Unidos» de Pullaro</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
