@@ -392,36 +392,4 @@
       <news:title>Milei promulgó la reforma del Banco Central: la entidad tendrá como única misión preservar el valor de la moneda</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/canasta-navidena-7990-pesos-72-supermercados-sur-santafesino-alcorta-bigand-firmat</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
-      <news:title>Canasta navideña a $7.990: se consigue en 72 supermercados del sur santafesino, entre ellos de Alcorta, Bigand y Firmat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-escuela-municipal-musica-cayetano-silva-muestra-cierre-anual-museo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
-      <news:title>Venado Tuerto: la Escuela Municipal de Música «Cayetano Alberto Silva» cerró el año con una muestra en el patio del Museo Regional</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-central-river-final-entradas-precios-deportick-socios-jueves</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
-      <news:title>Rosario Central: arrancó la venta de entradas para la final ante River en La Plata, con generales desde 120 mil pesos para socios</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/entre-rios-arroyos-espinillo-crespo-rojos-contaminacion-rio-parana-unl</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
-      <news:title>Alerta ambiental en Entre Ríos: los arroyos Espinillo y Crespo, que terminan en el Paraná, volvieron a teñirse de rojo</news:title>
-    </news:news>
-  </url>
 </urlset>
