@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-assa-tercera-laguna-planta-cloacal-1890-millones-nadal-la-hermosa-fredriksson</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:36:27-03:00</news:publication_date>
+      <news:title>Firmat: Aguas Santafesinas amplía la planta cloacal con una inversión de más de $1.890 millones, primer paso para llevar cloacas a tres barrios</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/elortondo-pelicula-encantador-sala-llena-galpon-ferrocarril-cicala</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:36:27-03:00</news:publication_date>
+      <news:title>Elortondo: a sala llena, el pueblo vio «Encantador», la película filmada en sus calles, con su director y vecinos que hicieron de extras</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/wheelwright-nuevos-avistajes-serpientes-barrio-alonso-ferrocarril-recomendaciones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:36:27-03:00</news:publication_date>
+      <news:title>Wheelwright: vecinos del barrio Alonso y de la zona del ferrocarril vieron nuevas serpientes y crecen los reportes en la región</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-sembrando-valores-premio-valores-democraticos-alfonsin-calaianov</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:36:27-03:00</news:publication_date>
+      <news:title>Venado Tuerto: la asociación Sembrando Valores recibió el premio a los Valores Democráticos «Raúl Alfonsín» de la Cámara de Diputados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-condenado-robo-billetera-auto-san-martin-camaras-abreviado</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:36:27-03:00</news:publication_date>
+      <news:title>Firmat: condenaron a prisión efectiva al hombre que robó una billetera de un auto estacionado en calle San Martín</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/la-clasica-ciclismo-santa-fe-rosario-domingo-110-corredores-cortes-autopista</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:36:27-03:00</news:publication_date>
+      <news:title>Ciclismo: el domingo se corre la 66ª «Clásica» Santa Fe–Rosario por la autopista, con 110 corredores y cortes parciales al paso del pelotón</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venezuela-condeno-30-anos-abogado-argentino-german-giuliani-cancilleria</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:36:27-03:00</news:publication_date>
+      <news:title>Venezuela condenó a 30 años de prisión al abogado argentino Germán Giuliani y la Cancillería dice que trabaja para traerlo de vuelta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -366,14 +422,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-09T18:55:35-03:00</news:publication_date>
       <news:title>Alerta ambiental en Entre Ríos: los arroyos Espinillo y Crespo, que terminan en el Paraná, volvieron a teñirse de rojo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-45-mm-lluvia-9-diciembre-video</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:05:04-03:00</news:publication_date>
-      <news:title>🌧️ 45 MM DE LLUVIA EN ALCORTA</news:title>
     </news:news>
   </url>
 </urlset>
