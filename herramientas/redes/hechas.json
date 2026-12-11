@@ -1,32 +1,5 @@
 [
   {
-    "id": "camionero-firmat-ruta33-cuatro-anos",
-    "categoria": "Policiales",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Firmat: piden cuatro años de prisión efectiva para el camionero acusado por la muerte de un joven en la Ruta 33",
-    "bajada": "La fiscal Susana Pepino lo acusa de homicidio culposo por el choque de marzo de 2023 entre Firmat y Chovet y además pidió siete años de inhabilitación para conducir.",
-    "foto": "img/camionero-firmat-ruta33-cuatro-anos.jpg",
-    "archivo": "redes/camionero-firmat-ruta33-cuatro-anos.jpg"
-  },
-  {
-    "id": "castellani-proyectos-jovenes-amenabar-rufino",
-    "categoria": "Región",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Amenábar y Rufino: estudiantes de dos colegios inspiraron los proyectos que Fernanda Castellani presentó en la Legislatura",
-    "bajada": "Uno propone un programa provincial de talleres culturales para jóvenes; el otro, modernizar con tecnología a las escuelas agrotécnicas. Ambos nacieron en la jornada «Diputados por un Día».",
-    "foto": "img/castellani-diputados.jpg",
-    "archivo": "redes/castellani-proyectos-jovenes-amenabar-rufino.jpg"
-  },
-  {
-    "id": "di-gregorio-concesionarias-rutas-8-33",
-    "categoria": "Región",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Ruta 33: arrancó el bacheo entre Venado Tuerto, Murphy y Firmat tras la reunión de Di Gregorio con las concesionarias",
-    "bajada": "La senadora por General López se reunió en Buenos Aires con las empresas que manejan las rutas 8 y 33. Desde el jueves hay bacheo de seguridad, limpieza de banquinas y corte de pasto en el sur santafesino.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-8.21.12-AM1-scaled.jpeg",
-    "archivo": "redes/di-gregorio-concesionarias-rutas-8-33.jpg"
-  },
-  {
     "id": "venado-tuerto-san-eduardo-tres-detenidos",
     "categoria": "Policiales",
     "fecha": "Viernes 27 de noviembre de 2026",
@@ -1804,5 +1777,32 @@
     "bajada": "La pieza, del proyecto «Dos Rosas por la Paz», quedará expuesta de forma permanente en la Sala de las Banderas. Además, los rosarinos pudieron dar golpes de cincel al próximo bastón presidencial.",
     "foto": "https://www.rosario3.com/__export/1796925471029/sites/rosario3/img/2026/12/10/pallarols_rosa_monumento_am_-8-.jpeg_982625323.jpeg",
     "archivo": "redes/rosario-pallarols-dono-rosa-de-la-paz-monumento-bandera-vainas-malvinas.jpg"
+  },
+  {
+    "id": "venado-tuerto-pellegrini-deja-presidencia-concejo-candidato-intendente-2027",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Venado Tuerto: Pellegrini dejó la presidencia del Concejo tras seis años y confirmó que quiere ser candidato a intendente",
+    "bajada": "El concejal radical dijo que todavía faltan acuerdos dentro de Unidos. Además adelantó que el Presupuesto 2027 podría aprobarse el miércoles 23 de diciembre en una sesión extraordinaria.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/juan_ignacio_pellegrini.webp",
+    "archivo": "redes/venado-tuerto-pellegrini-deja-presidencia-concejo-candidato-intendente-2027.jpg"
+  },
+  {
+    "id": "firmat-alfredo-cecchi-distincion-valores-democraticos-alfonsin-legislatura",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Firmat: Alfredo Cecchi recibió en la Legislatura la distinción Valores Democráticos Raúl Ricardo Alfonsín 2026",
+    "bajada": "La diputada Rosana Bellatti le entregó el reconocimiento al dirigente socialista e historiador firmatense, que fue cuatro veces diputado provincial y cubrió como periodista el Juicio a las Juntas.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-09-at-22.52.04.jpeg",
+    "archivo": "redes/firmat-alfredo-cecchi-distincion-valores-democraticos-alfonsin-legislatura.jpg"
+  },
+  {
+    "id": "alvarez-se-enciende-la-navidad-feria-emprendedores-papa-noel-domingo-13",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Álvarez: el domingo 13 habrá feria de emprendedores, visita de Papá Noel y set de fotos en la Plazoleta del Ferrocarril",
+    "bajada": "La jornada «Se enciende la Navidad» arranca a las 19.30, con entrada libre y gratuita, después del encendido del arbolito.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-6.31.20-PM.jpeg",
+    "archivo": "redes/alvarez-se-enciende-la-navidad-feria-emprendedores-papa-noel-domingo-13.jpg"
   }
 ]
