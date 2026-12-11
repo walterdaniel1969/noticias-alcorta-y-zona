@@ -1,41 +1,5 @@
 [
   {
-    "id": "venado-tuerto-san-eduardo-tres-detenidos",
-    "categoria": "Policiales",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Venado Tuerto y San Eduardo: cinco allanamientos y tres detenidos en una causa que cruza venta de drogas y robos",
-    "bajada": "Uno de los detenidos está acusado de un asalto a mano armada de 2024; una mujer que cumplía prisión domiciliaria fue apresada con droga en su casa de calle Matassi.",
-    "foto": "https://www.leguas.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-11.55.26-scaled.jpeg",
-    "archivo": "redes/venado-tuerto-san-eduardo-tres-detenidos.jpg"
-  },
-  {
-    "id": "casilda-encomiendas-marihuana-misiones-cuatro-imputados",
-    "categoria": "Policiales",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Casilda: cuatro imputados por recibir encomiendas desde Misiones con más de 12 kilos de marihuana escondidos",
-    "bajada": "Prefectura detectó los paquetes, cambió la droga por material inocuo y siguió el envío hasta dos viviendas casildenses, donde detuvo a dos hombres.",
-    "foto": "https://media.lacapital.com.ar/p/bf4be5f6afafdaf7421a6e9a02111f79/adjuntos/203/imagenes/103/556/0103556745/1200x675/smart/encomienda_composicion.jpg",
-    "archivo": "redes/casilda-encomiendas-marihuana-misiones-cuatro-imputados.jpg"
-  },
-  {
-    "id": "rosario-cuidacoches-prohibidos-desde-enero",
-    "categoria": "Región",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Rosario: la prohibición de los cuidacoches empezaría a aplicarse a principios de enero, tras la adhesión del Concejo",
-    "bajada": "Falta que el intendente promulgue y reglamente la ordenanza. La primera infracción implica retiro del lugar, trabajo comunitario y multa; si hay reincidencia, puede haber arresto.",
-    "foto": "https://media.lacapital.com.ar/p/a65ad9b33ace3bc41331ce94937d2654/adjuntos/203/imagenes/100/878/0100878695/1200x675/smart/ciudacochesjpg.jpg",
-    "archivo": "redes/rosario-cuidacoches-prohibidos-desde-enero.jpg"
-  },
-  {
-    "id": "pullaro-alcorta-ambulancias-guardia-elortondo-hospital",
-    "categoria": "Alcorta",
-    "fecha": "Viernes 27 de noviembre de 2026",
-    "titular": "Alcorta: Pullaro entregó tres ambulancias 0 km, recorrió la nueva guardia del SAMCo y en Elortondo largó la obra del hospital",
-    "bajada": "En Alcorta se renovó por completo el sector de guardia del SAMCo. En Elortondo arrancó la construcción de un edificio de 2.600 metros cuadrados que costará 6.616 millones de pesos y estará listo en 18 meses.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-6.48.48-PM.jpeg",
-    "archivo": "redes/pullaro-alcorta-ambulancias-guardia-elortondo-hospital.jpg"
-  },
-  {
     "id": "bigand-cooperativa-dos-hermanos-imputados-334-millones",
     "categoria": "Policiales",
     "fecha": "Viernes 27 de noviembre de 2026",
@@ -1804,5 +1768,41 @@
     "bajada": "La jornada «Se enciende la Navidad» arranca a las 19.30, con entrada libre y gratuita, después del encendido del arbolito.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-6.31.20-PM.jpeg",
     "archivo": "redes/alvarez-se-enciende-la-navidad-feria-emprendedores-papa-noel-domingo-13.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Misterios de la zona: la curva de Pastorino, cerca de Venado Tuerto, donde dicen que un malón fantasma cruza la Ruta 8",
+    "bajada": "Conductores aseguran haber visto indios arreando ganado justo antes de perder el control. A pocos metros quedó en pie un motel de 1977 que nunca abrió sus puertas.",
+    "foto": "https://media.lacapital.com.ar/p/c0eef5560b1fb75f0053ee8fd86b10ee/adjuntos/203/imagenes/100/315/0100315987/1200x675/smart/imagepng.png",
+    "archivo": "redes/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Misterios de la zona: a 15 años de la foto del ovni con forma de «Y» sobre la plaza Italia de Venado Tuerto",
+    "bajada": "El 10 de diciembre de 2011, un fotógrafo venadense probaba su cámara apuntando a la luna y, al llegar a su casa, encontró un objeto luminoso que no había visto. Él asegura que la NASA le dijo que la imagen no tenía trucos.",
+    "foto": "https://media.airedesantafe.com.ar/adjuntos/268/migration/app/uploads/2018/08/OVNI-2.jpg",
+    "archivo": "redes/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Misterios de la zona: las hamacas de Firmat que se mueven solas y que ni una TV de Estados Unidos pudo explicar del todo",
+    "bajada": "En 2007, una hamaca de la plaza Belgrano empezó a balancearse sin que nadie la tocara mientras las otras quedaban quietas. Hubo multitudes, documentales y hasta una réplica exacta que nunca se movió.",
+    "foto": "https://media.lacapital.com.ar/p/e080596ad301f0d13b0b59e024e4d26e/adjuntos/203/imagenes/006/215/0006215428/1200x675/smart/09-14-hamacajpg.jpg",
+    "archivo": "redes/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Misterios de la zona: la «mujer» que dicen haber fotografiado en la ventana de la fábrica abandonada de Wheelwright",
+    "bajada": "En 2019, una foto de la vieja planta de Induswheel tomada de madrugada recorrió las redes: en una ventana del piso alto se ve una silueta. La policía revisó el edificio y no encontró a nadie.",
+    "foto": "https://www.ellitoral.com/images/2022/03/09/gf2lJIste_1300x655__1.jpg",
+    "archivo": "redes/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg"
   }
 ]
