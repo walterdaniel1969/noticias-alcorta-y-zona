@@ -1,41 +1,5 @@
 [
   {
-    "id": "bombal-ambulancia-107-gabbi-10-millones-salud",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Bombal: Carlos Gabbi celebró la llegada de una ambulancia del 107 y contó que la Comuna invierte más de 10 millones por mes en salud",
-    "bajada": "El móvil fue uno de los cinco redistribuidos en el acto que encabezó Pullaro en Alcorta y llega con choferes propios. Bombal ya tenía una ambulancia comunal de alta complejidad.",
-    "foto": "img/bombal-ambulancia-107-gabbi.jpg",
-    "archivo": "redes/bombal-ambulancia-107-gabbi-10-millones-salud.jpg"
-  },
-  {
-    "id": "los-quirquinchos-aplicacion-movil-comuna-servicios",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Los Quirquinchos: la Comuna lanzó su propia aplicación para celulares con emergencias, reclamos, recolección y bolsa de empleo",
-    "bajada": "Para usarla, cada vecino se registra con su DNI y su domicilio, y así queda vinculado al padrón local. La app incluye un mapa con el recorrido del camión recolector.",
-    "foto": "img/los-quirquinchos-app-comunal.jpg",
-    "archivo": "redes/los-quirquinchos-aplicacion-movil-comuna-servicios.jpg"
-  },
-  {
-    "id": "villada-puente-van-zuylen-habilitado",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Villada: ya se puede circular por el nuevo puente Van Zuylen, después de cinco meses de obra y casi diez años de restricciones",
-    "bajada": "La Provincia derribó la vieja estructura y levantó un puente más largo. El presidente comunal Diego Dealbera dijo que la obra terminó antes de lo que él esperaba.",
-    "foto": "img/villada-puente-van-zuylen.jpg",
-    "archivo": "redes/villada-puente-van-zuylen-habilitado.jpg"
-  },
-  {
-    "id": "san-jose-de-la-esquina-tercer-aniversario-ciudad-ciudadanos-ilustres",
-    "categoria": "Cultura",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "San José de la Esquina: el miércoles festeja su tercer aniversario como ciudad y nombra Ciudadanos Ilustres a dos referentes de la danza",
-    "bajada": "El acto será el 2 de diciembre a las 20.30 en la Casa de la Cultura. Serán distinguidos Maximiliano Faraoni y Mariela Mendoza por sus 40 años de trayectoria.",
-    "foto": "img/san-jose-esquina-aniversario-ciudad.jpg",
-    "archivo": "redes/san-jose-de-la-esquina-tercer-aniversario-ciudad-ciudadanos-ilustres.jpg"
-  },
-  {
     "id": "alcorta-fuente-plaza-belgrano-volvio-a-funcionar",
     "categoria": "Alcorta",
     "fecha": "Sábado 28 de noviembre de 2026",
@@ -1804,5 +1768,41 @@
     "bajada": "Los dos excampeones de los pesados se enfrentan por primera vez en el Principality Stadium de Cardiff, en una pelea que llega tarde para lo deportivo pero que es un negocio millonario.",
     "foto": "img/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg",
     "archivo": "redes/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg"
+  },
+  {
+    "id": "firmat-assa-tercera-laguna-planta-cloacal-1890-millones-nadal-la-hermosa-fredriksson",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Firmat: Aguas Santafesinas amplía la planta cloacal con una inversión de más de $1.890 millones, primer paso para llevar cloacas a tres barrios",
+    "bajada": "La obra completa la tercera línea de lagunas de tratamiento, tiene un plazo de diez meses y es la base para que Nadal, La Hermosa y Fredriksson tengan el servicio en el futuro.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-3.00.41-PM.jpeg",
+    "archivo": "redes/firmat-assa-tercera-laguna-planta-cloacal-1890-millones-nadal-la-hermosa-fredriksson.jpg"
+  },
+  {
+    "id": "elortondo-pelicula-encantador-sala-llena-galpon-ferrocarril-cicala",
+    "categoria": "Cultura",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Elortondo: a sala llena, el pueblo vio «Encantador», la película filmada en sus calles, con su director y vecinos que hicieron de extras",
+    "bajada": "Unas 130 personas asistieron a la función gratuita en el Galpón del Ferrocarril, donde el director José María Cicala recibió una distinción por la declaración de interés de Diputados.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-1.14.52-PM1.jpeg",
+    "archivo": "redes/elortondo-pelicula-encantador-sala-llena-galpon-ferrocarril-cicala.jpg"
+  },
+  {
+    "id": "wheelwright-nuevos-avistajes-serpientes-barrio-alonso-ferrocarril-recomendaciones",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Wheelwright: vecinos del barrio Alonso y de la zona del ferrocarril vieron nuevas serpientes y crecen los reportes en la región",
+    "bajada": "Llegan pocos días después de la víbora con huevos hallada en una casa del barrio 30 de Octubre; todavía no hay confirmación de qué especie son ni de si son venenosas.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-1.01.42-PM.jpeg",
+    "archivo": "redes/wheelwright-nuevos-avistajes-serpientes-barrio-alonso-ferrocarril-recomendaciones.jpg"
+  },
+  {
+    "id": "venado-tuerto-sembrando-valores-premio-valores-democraticos-alfonsin-calaianov",
+    "categoria": "Región",
+    "fecha": "Viernes 11 de diciembre de 2026",
+    "titular": "Venado Tuerto: la asociación Sembrando Valores recibió el premio a los Valores Democráticos «Raúl Alfonsín» de la Cámara de Diputados",
+    "bajada": "La distinción fue a propuesta del diputado Leo Calaianov y reconoce el trabajo de la entidad con chicos, adolescentes y jóvenes en situación de vulnerabilidad.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.34.41-AM.jpeg",
+    "archivo": "redes/venado-tuerto-sembrando-valores-premio-valores-democraticos-alfonsin-calaianov.jpg"
   }
 ]
