@@ -1,36 +1,6 @@
 {
- "actualizado": "2026-12-11T03:23:27-03:00",
+ "actualizado": "2026-12-11T13:02:13-03:00",
  "dias": {
-  "2026-12-02": {
-   "Ciudad (ex Nacional)": {
-    "Matutina": "6506",
-    "Nocturna": "8673",
-    "Previa": "6702",
-    "Primera": "3239",
-    "Vespertina": "6071"
-   },
-   "Córdoba": {
-    "Matutina": "1201",
-    "Nocturna": "0395",
-    "Previa": "7304",
-    "Primera": "1112",
-    "Vespertina": "5479"
-   },
-   "Provincia de Bs. As.": {
-    "Matutina": "8885",
-    "Nocturna": "8443",
-    "Previa": "9279",
-    "Primera": "9979",
-    "Vespertina": "3183"
-   },
-   "Santa Fe": {
-    "Matutina": "0694",
-    "Nocturna": "7124",
-    "Previa": "2577",
-    "Primera": "0768",
-    "Vespertina": "3354"
-   }
-  },
   "2026-12-03": {
    "Ciudad (ex Nacional)": {
     "Matutina": "4832",
@@ -208,6 +178,24 @@
     "Previa": "3998",
     "Primera": "8802",
     "Vespertina": "7175"
+   }
+  },
+  "2026-12-11": {
+   "Ciudad (ex Nacional)": {
+    "Previa": "7768",
+    "Primera": "0614"
+   },
+   "Córdoba": {
+    "Previa": "5959",
+    "Primera": "1740"
+   },
+   "Provincia de Bs. As.": {
+    "Previa": "6813",
+    "Primera": "5130"
+   },
+   "Santa Fe": {
+    "Previa": "2932",
+    "Primera": "5493"
    }
   }
  },
