@@ -1,14 +1,5 @@
 [
   {
-    "id": "murphy-no-mas-bolsas-28-comercios-adheridos",
-    "categoria": "Región",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Murphy: ya son 28 los comercios que dejaron de entregar bolsas descartables con la campaña «No más bolsas»",
-    "bajada": "La Comuna premió a 17 negocios con la eximición de la tasa de Derecho de Registro e Inspección y en esta etapa se sumaron otros 11.",
-    "foto": "img/murphy-no-mas-bolsas-comercios.jpg",
-    "archivo": "redes/murphy-no-mas-bolsas-28-comercios-adheridos.jpg"
-  },
-  {
     "id": "ruta-14-bombal-choque-camioneta-auto-sin-heridos",
     "categoria": "Policiales",
     "fecha": "Domingo 29 de noviembre de 2026",
@@ -1804,5 +1795,14 @@
     "bajada": "En calle Belgrano, una moto con dos ocupantes chocó de atrás a una Amarok estacionada. Antes, un motociclista de 39 años se cayó en Aufranc y Santa Fe.",
     "foto": "https://sur24.cdnartic.ar/media/2026/12/acc_moto.webp",
     "archivo": "redes/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital.jpg"
+  },
+  {
+    "id": "serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos",
+    "categoria": "Internacional",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Explosión en un complejo industrial en Serbia: al menos 11 personas murieron y 1.642 resultaron heridas",
+    "bajada": "La tragedia ocurrió en una fábrica de explosivos de Barič, a unos 30 kilómetros de Belgrado. Hubo incendios, casas dañadas y evacuación de vecinos.",
+    "foto": "https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&smart=true&width=1200&height=630&quality=85",
+    "archivo": "redes/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos.jpg"
   }
 ]
