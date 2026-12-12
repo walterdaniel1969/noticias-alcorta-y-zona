@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:09:17 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:10:25 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>La tragedia ocurrió en una fábrica de explosivos de Barič, a unos 30 kilómetros de Belgrado. Hubo incendios, casas dañadas y evacuación de vecinos.</description>
       <category>Internacional</category>
       <pubDate>Sat, 12 Dec 2026 12:09:17 -0300</pubDate>
-      <enclosure url="https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
-      <media:content url="https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: Olimpia le ganó 73 a 65 a Centenario, barrió la final 3 a 0 y es pentacampeón del básquet venadense</title>
