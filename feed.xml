@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:47:29 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:09:17 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Explosión en un complejo industrial en Serbia: al menos 11 personas murieron y 1.642 resultaron heridas</title>
+      <link>https://noticiasalcortayzona.com/notas/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos</guid>
+      <description>La tragedia ocurrió en una fábrica de explosivos de Barič, a unos 30 kilómetros de Belgrado. Hubo incendios, casas dañadas y evacuación de vecinos.</description>
+      <category>Internacional</category>
+      <pubDate>Sat, 12 Dec 2026 12:09:17 -0300</pubDate>
+      <enclosure url="https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
+      <media:content url="https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: Olimpia le ganó 73 a 65 a Centenario, barrió la final 3 a 0 y es pentacampeón del básquet venadense</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-olimpia-pentacampeon-clausura-avb-barrio-centenario-73-65?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 11 Dec 2026 09:06:25 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Misterios de la zona: las hamacas de Firmat que se mueven solas y que ni una TV de Estados Unidos pudo explicar del todo</title>
-      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas</guid>
-      <description>En 2007, una hamaca de la plaza Belgrano empezó a balancearse sin que nadie la tocara mientras las otras quedaban quietas. Hubo multitudes, documentales y hasta una réplica exacta que nunca se movió.</description>
-      <category>Región</category>
-      <pubDate>Fri, 11 Dec 2026 09:06:25 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg" medium="image" />
     </item>
   </channel>
 </rss>
