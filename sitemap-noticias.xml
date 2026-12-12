@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-olimpia-pentacampeon-clausura-avb-barrio-centenario-73-65</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T11:40:22-03:00</news:publication_date>
+      <news:title>Venado Tuerto: Olimpia le ganó 73 a 65 a Centenario, barrió la final 3 a 0 y es pentacampeón del básquet venadense</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-nuestro-terreno-6-casi-4-mil-inscriptos-diez-dias-perfil</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T11:40:22-03:00</news:publication_date>
+      <news:title>Venado Tuerto: casi 4 mil vecinos se anotaron en diez días para sortear los 100 lotes de Nuestro Terreno 6</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T11:40:22-03:00</news:publication_date>
+      <news:title>Venado Tuerto: el Presupuesto 2027 prevé 106.300 millones de pesos y pone el foco en el cierre del basural y el Área Recreativa Norte</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T11:40:22-03:00</news:publication_date>
+      <news:title>Venado Tuerto: dos accidentes de moto en menos de una hora el viernes a la noche; dos jóvenes terminaron en el hospital</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-derribaron-bunker-la-granada-calle-507-ya-son-163-en-la-provincia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T11:40:22-03:00</news:publication_date>
+      <news:title>Rosario: derribaron un búnker usado para acopiar droga en barrio La Granada y ya son 163 los inactivados en la provincia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/fuerza-aerea-valverde-deja-jefatura-cappabianca-nueva-cupula-militar-2027-magallanes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T11:40:22-03:00</news:publication_date>
+      <news:title>El Gobierno renueva la cúpula militar: Valverde, el jefe de la Fuerza Aérea que molestó a Chile por Magallanes, deja el cargo en 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-condenan-cuatro-personas-venta-organizada-cocaina-pension-proveedores-rosario</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -334,62 +382,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-10T13:47:01-03:00</news:publication_date>
       <news:title>Diego de Alvear: un hombre de 50 años quedó herido al chocar su camioneta con un tren de carga en la Ruta 14</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-postergan-inauguracion-parque-solar-cooperativa-electrica-lluvias</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T11:36:51-03:00</news:publication_date>
-      <news:title>Venado Tuerto: por las lluvias, la Cooperativa Eléctrica postergó la inauguración de su parque solar prevista para este jueves</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T11:36:51-03:00</news:publication_date>
-      <news:title>Wheelwright: avanza la reconstrucción de la Guardería Comunal con fondos de la Provincia y la Comuna explicó por qué la obra se demoró años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T11:36:51-03:00</news:publication_date>
-      <news:title>Bombal: este viernes 11 vence el plazo para presentar la documentación del loteo comunal de Alem y Vera Mujica</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-taller-de-nazareth-premio-legislatura-30-anos-concejales-por-un-dia</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T11:36:51-03:00</news:publication_date>
-      <news:title>Venado Tuerto: Diputados distinguió al Taller de Nazareth por los 30 años de «Concejales por un día», el programa que lleva alumnos al Concejo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-diputados-aprobo-presupuesto-2027-tributaria-29-a-18-define-senado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T11:36:51-03:00</news:publication_date>
-      <news:title>Santa Fe: Diputados aprobó el Presupuesto 2027 y la ley tributaria por 29 votos a 18 y ahora el Senado tendrá la última palabra</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-reactivan-planta-santa-clara-girasol-100-millones-dolares-elementa</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T11:36:51-03:00</news:publication_date>
-      <news:title>Rosario: arrancaron las obras para reactivar la aceitera Santa Clara, con 100 millones de dólares para procesar girasol</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-cgt-paro-cuatro-horas-lunes-21-diciembre-colectivos-en-duda-uta</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T11:36:51-03:00</news:publication_date>
-      <news:title>Paro de la CGT: será de cuatro horas el lunes 21 de diciembre y en Rosario todavía no se sabe si habrá colectivos</news:title>
     </news:news>
   </url>
 </urlset>

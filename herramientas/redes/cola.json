@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "venado-tuerto-olimpia-pentacampeon-clausura-avb-barrio-centenario-73-65",
+    "categoria": "Deportes",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: Olimpia le ganó 73 a 65 a Centenario, barrió la final 3 a 0 y es pentacampeón del básquet venadense",
+    "bajada": "El tercer juego se jugó el viernes en el Mateo Migliore. Sagardia, con 17 puntos, y Bautista Bazzetti, con 14, fueron los goleadores del campeón.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/olimpia_pentacampeon.webp"
+  },
+  {
+    "id": "venado-tuerto-nuestro-terreno-6-casi-4-mil-inscriptos-diez-dias-perfil",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: casi 4 mil vecinos se anotaron en diez días para sortear los 100 lotes de Nuestro Terreno 6",
+    "bajada": "Son 3.957 inscriptos: la mitad tiene 31 años o menos y el 46% alquila. La inscripción sigue abierta por internet hasta el 31 de diciembre.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/nuestro-terreno-lotes.jpg"
+  },
+  {
+    "id": "venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: el Presupuesto 2027 prevé 106.300 millones de pesos y pone el foco en el cierre del basural y el Área Recreativa Norte",
+    "bajada": "El equipo económico se reunió con los concejales y la idea es aprobarlo en una sesión extraordinaria el 23 de diciembre. El Municipio calcula una inflación de entre 25 y 30%.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/hacienda-2.jpg"
+  },
+  {
+    "id": "venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital",
+    "categoria": "Policiales",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: dos accidentes de moto en menos de una hora el viernes a la noche; dos jóvenes terminaron en el hospital",
+    "bajada": "En calle Belgrano, una moto con dos ocupantes chocó de atrás a una Amarok estacionada. Antes, un motociclista de 39 años se cayó en Aufranc y Santa Fe.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/acc_moto.webp"
+  }
+]
