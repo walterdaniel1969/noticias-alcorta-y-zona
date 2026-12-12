@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/elortondo-firmat-teko-gerez-damian-palacios-campeones-olimpia-venadense-basquet</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
+      <news:title>Elortondo y Firmat: Teko Gerez y Damián Palacios sumaron otro título con Olimpia y ya son campeones con varios clubes de la Venadense</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-venado-integra-casi-1400-preinscriptos-becas-2027-documentacion-16-diciembre</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
+      <news:title>Venado Tuerto: casi 1.400 estudiantes se preinscribieron en las becas municipales Venado Integra y desde el miércoles 16 se presenta la documentación</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/perez-vuelve-a-caer-el-negro-walter-ocho-allanamientos-narcomenudeo-siete-detenidos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
+      <news:title>Pérez: ocho allanamientos por venta de drogas y vuelve a quedar detenido «el Negro Walter», un condenado por narcotráfico</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/roldan-provincia-licito-rotonda-ruta-a012-y-ruta-9-vieja-12-ofertas-4063-millones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
+      <news:title>Roldán: la Provincia abrió los sobres para construir la rotonda del cruce de la Ruta A012 y la Ruta 9 vieja, con 12 empresas interesadas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-tres-ambulancias-0-km-departamento-san-martin-san-jorge-el-trebol-canada-rosquin</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
+      <news:title>Santa Fe: el departamento San Martín sumó tres ambulancias 0 km y la Provincia ya incorporó 277 móviles sanitarios en dos años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/deportados-ice-18-argentinos-varados-ecuador-falla-tecnica-llegarian-domingo-13</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
+      <news:title>Deportados por el ICE: el vuelo con 18 argentinos quedó varado en Ecuador por una falla técnica y llegarían recién el domingo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/espana-puigdemont-volvio-barcelona-despues-de-nueve-anos-amnistia-parlamento-cataluna</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
+      <news:title>España: Carles Puigdemont volvió a Barcelona después de nueve años en Bélgica, tras quedar alcanzado por la ley de amnistía</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -334,70 +390,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-10T20:38:45-03:00</news:publication_date>
       <news:title>Cambio histórico en Israel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-helicoptero-sanitario-2700-firmas-concejo-banca-ciudadana-alfano</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:31:20-03:00</news:publication_date>
-      <news:title>Firmat: un vecino juntó más de 2.700 firmas en dos semanas para pedir un helicóptero sanitario y el viernes lo lleva al Concejo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-doce-ofertas-instalacion-electrica-area-recreativa-norte</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:31:20-03:00</news:publication_date>
-      <news:title>Venado Tuerto: doce empresas se presentaron para hacer la instalación eléctrica del Área Recreativa Norte, con siete meses de obra</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/wheelwright-condenan-cinco-anos-ocho-meses-venta-cocaina-juicio-melincue</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:31:20-03:00</news:publication_date>
-      <news:title>Wheelwright: condenaron a cinco años y ocho meses de prisión a un hombre de 53 años que vendía cocaína en la región</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-pallarols-dono-rosa-de-la-paz-monumento-bandera-vainas-malvinas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:31:20-03:00</news:publication_date>
-      <news:title>Rosario: el orfebre Juan Carlos Pallarols donó al Monumento a la Bandera una rosa forjada con vainas de la guerra de Malvinas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/timbues-mas-de-20-mil-personas-fiesta-misa-criolla-20-edicion-raly-barrionuevo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:31:20-03:00</news:publication_date>
-      <news:title>Timbúes: más de 20 mil personas pasaron por las tres noches de la 20ª Fiesta Nacional de la Misa Criolla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-financiera-ciag-preventiva-seis-meses-allegranza-roatta-palacio-minetti</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:31:20-03:00</news:publication_date>
-      <news:title>Rosario: la dueña y el gerente de la financiera Ciag, acusados de hacer desaparecer ahorros por 4 millones de dólares, quedan seis meses presos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/universidades-bartolacci-cin-rechazo-oferta-9-3-billones-advierte-veto</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:31:20-03:00</news:publication_date>
-      <news:title>Universidades: el CIN rechazó la oferta de 9,3 billones del Gobierno y Bartolacci advirtió que un veto las dejaría sin fondos para funcionar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/diego-de-alvear-choque-camioneta-tren-carga-ruta-14-km-206-herido</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T13:47:01-03:00</news:publication_date>
-      <news:title>Diego de Alvear: un hombre de 50 años quedó herido al chocar su camioneta con un tren de carga en la Ruta 14</news:title>
     </news:news>
   </url>
 </urlset>
