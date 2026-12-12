@@ -1,32 +1,5 @@
 [
   {
-    "id": "venado-tuerto-corto-nos-estan-mirando-premiado-7siff",
-    "categoria": "Cultura",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Venado Tuerto: «Nos están mirando», un corto de estudiantes de la EPA N°3, ganó una mención en el Festival Internacional de Cine en 7 Segundos",
-    "bajada": "Se llevó la Mención a Mejor Corto Experimental entre 263 obras seleccionadas de más de 1.400 enviadas. Se filmó en un solo día, sin presupuesto, en la Biblioteca Ameghino.",
-    "foto": "img/venado-tuerto-corto-7siff-mencion.jpg",
-    "archivo": "redes/venado-tuerto-corto-nos-estan-mirando-premiado-7siff.jpg"
-  },
-  {
-    "id": "casilda-monopatines-motos-electricas-actas-desde-diciembre",
-    "categoria": "Región",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Casilda: desde diciembre labrarán actas a quienes circulen en monopatines y motos eléctricas sin casco, luces ni seguro",
-    "bajada": "La Municipalidad recordó los requisitos para estos vehículos y avisó que en enero de 2027 empezará a retirar los que sigan en infracción y quedarán prohibidas las bicimotos a explosión.",
-    "foto": "img/casilda-monopatines-motos-electricas-reglas.jpg",
-    "archivo": "redes/casilda-monopatines-motos-electricas-actas-desde-diciembre.jpg"
-  },
-  {
-    "id": "venado-tuerto-incineraron-43-kilos-droga-causas-federales",
-    "categoria": "Policiales",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Venado Tuerto: incineraron más de 42 kilos de marihuana y casi 800 gramos de cocaína secuestrados en causas federales",
-    "bajada": "La destrucción se hizo el viernes en el Cementerio Municipal, a cargo de Gendarmería, con la presencia de autoridades del Juzgado y la Fiscalía Federal de la ciudad.",
-    "foto": "img/venado-tuerto-incineracion-droga.jpg",
-    "archivo": "redes/venado-tuerto-incineraron-43-kilos-droga-causas-federales.jpg"
-  },
-  {
     "id": "pueblo-esther-calle-rivadavia-acceso-rio-90-por-ciento",
     "categoria": "Región",
     "fecha": "Domingo 29 de noviembre de 2026",
@@ -1804,5 +1777,32 @@
     "bajada": "El Servicio Meteorológico Nacional (SMN) lanzó a media mañana de este sábado un alerta amarillo para Rosario y la región, vigente durante la tarde.",
     "foto": "img/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg",
     "archivo": "redes/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg"
+  },
+  {
+    "id": "elortondo-firmat-teko-gerez-damian-palacios-campeones-olimpia-venadense-basquet",
+    "categoria": "Deportes",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Elortondo y Firmat: Teko Gerez y Damián Palacios sumaron otro título con Olimpia y ya son campeones con varios clubes de la Venadense",
+    "bajada": "El elortondense de 39 años ganó campeonatos con tres instituciones distintas: Peñarol, Argentino de Firmat y ahora Olimpia. Palacios, de 41, también levantó una copa con Firmat FBC.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-11.50.52-AM.jpeg",
+    "archivo": "redes/elortondo-firmat-teko-gerez-damian-palacios-campeones-olimpia-venadense-basquet.jpg"
+  },
+  {
+    "id": "venado-tuerto-venado-integra-casi-1400-preinscriptos-becas-2027-documentacion-16-diciembre",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: casi 1.400 estudiantes se preinscribieron en las becas municipales Venado Integra y desde el miércoles 16 se presenta la documentación",
+    "bajada": "Hubo 1.383 preinscriptos para el ciclo 2027: la mayoría cursa el secundario y casi 6 de cada 10 pedidos son de mujeres. La segunda etapa va hasta el 12 de febrero.",
+    "foto": "https://venadotuerto.gob.ar/wp-content/uploads/2026/12/486301374_1240804094717901_5152459636921335701_n.jpg",
+    "archivo": "redes/venado-tuerto-venado-integra-casi-1400-preinscriptos-becas-2027-documentacion-16-diciembre.jpg"
+  },
+  {
+    "id": "perez-vuelve-a-caer-el-negro-walter-ocho-allanamientos-narcomenudeo-siete-detenidos",
+    "categoria": "Policiales",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Pérez: ocho allanamientos por venta de drogas y vuelve a quedar detenido «el Negro Walter», un condenado por narcotráfico",
+    "bajada": "La PDI detuvo a siete adultos tras denuncias anónimas de vecinos. Secuestraron cocaína, casi medio millón de pesos, 14 celulares y una moto con pedido de captura.",
+    "foto": "https://media.lacapital.com.ar/p/ecaca295594ec78c22ec11d3938b1aa6/adjuntos/203/imagenes/103/587/0103587417/1200x675/smart/whatsapp-image-2026-12-11-at-140129.jpeg",
+    "archivo": "redes/perez-vuelve-a-caer-el-negro-walter-ocho-allanamientos-narcomenudeo-siete-detenidos.jpg"
   }
 ]
