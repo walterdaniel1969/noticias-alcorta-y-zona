@@ -1,41 +1,5 @@
 [
   {
-    "id": "alcorta-fuente-plaza-belgrano-volvio-a-funcionar",
-    "categoria": "Alcorta",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Alcorta: después de varios años apagada, volvió a funcionar la fuente de la Plaza Manuel Belgrano y piden cuidarla",
-    "bajada": "Se encendió el viernes al caer la tarde y convocó a muchas familias. La Comuna recordó que está prohibido meterse en el agua.",
-    "foto": "img/alcorta-fuente-plaza-belgrano.jpg",
-    "archivo": "redes/alcorta-fuente-plaza-belgrano-volvio-a-funcionar.jpg"
-  },
-  {
-    "id": "maximo-paz-santa-teresa-faenaron-nueve-novillos-robaron-terneros",
-    "categoria": "Policiales",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Máximo Paz: faenaron nueve novillos en un campo camino a Santa Teresa y además se llevaron cinco terneros vivos",
-    "bajada": "El productor encontró las vísceras y las cabezas desparramadas cuando llegó a hacer sus tareas de rutina. Ya hizo la denuncia.",
-    "foto": "img/abigeato-maximo-paz-santa-teresa.jpg",
-    "archivo": "redes/maximo-paz-santa-teresa-faenaron-nueve-novillos-robaron-terneros.jpg"
-  },
-  {
-    "id": "venado-tuerto-estadio-invencible-alem-y-circunvalacion",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Venado Tuerto: el estadio Invencible ya no irá al barrio Juan XXIII y se construirá en Alem y Circunvalación",
-    "bajada": "Lo confirmó el ministro Lisandro Enrico. El terreno, de tres hectáreas, lo dona la familia Iraola, del Grupo Corven.",
-    "foto": "img/estadio-invencible-venado-tuerto.jpg",
-    "archivo": "redes/venado-tuerto-estadio-invencible-alem-y-circunvalacion.jpg"
-  },
-  {
-    "id": "villa-mugueta-colecta-sangre-10-diciembre-cudaio",
-    "categoria": "Región",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Villa Mugueta: el jueves 10 de diciembre habrá una nueva colecta de sangre junto a CUDAIO en el Auditorio Municipal",
-    "bajada": "Será de 9 a 13 en Santa Fe 252. Para donar hay que anotarse antes mediante un formulario online.",
-    "foto": "img/villa-mugueta-colecta-sangre.jpg",
-    "archivo": "redes/villa-mugueta-colecta-sangre-10-diciembre-cudaio.jpg"
-  },
-  {
     "id": "avb-semifinales-firmat-elortondo-ganaron-tercer-juego",
     "categoria": "Deportes",
     "fecha": "Sábado 28 de noviembre de 2026",
@@ -1804,5 +1768,41 @@
     "bajada": "La distinción fue a propuesta del diputado Leo Calaianov y reconoce el trabajo de la entidad con chicos, adolescentes y jóvenes en situación de vulnerabilidad.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.34.41-AM.jpeg",
     "archivo": "redes/venado-tuerto-sembrando-valores-premio-valores-democraticos-alfonsin-calaianov.jpg"
+  },
+  {
+    "id": "firmat-condenan-cuatro-personas-venta-organizada-cocaina-pension-proveedores-rosario",
+    "categoria": "Policiales",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Firmat: condenaron a cuatro personas que vendían cocaína de manera organizada desde una pensión y se abastecían en Rosario",
+    "bajada": "Las penas llegan a seis años de prisión y salieron por juicio abreviado ante la Justicia federal de Venado Tuerto. En los allanamientos se secuestró casi un kilo y medio de cocaína y cinco armas de fuego.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/drogas_firmat2_1.webp",
+    "archivo": "redes/firmat-condenan-cuatro-personas-venta-organizada-cocaina-pension-proveedores-rosario.jpg"
+  },
+  {
+    "id": "villada-trece-familias-recibieron-escrituras-lotes-mi-primer-terreno-dealbera",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Villada: trece familias recibieron las escrituras de los terrenos que compraron con el plan comunal Mi Primer Terreno",
+    "bajada": "La Comuna hizo los trámites ante la Escribanía de Gobierno de la Provincia sin costo para los vecinos. «Hoy pueden saber que ese lugar ya es legalmente suyo», dijo el presidente comunal Diego Dealbera.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-8.36.58-PM-e1797042222495.jpeg",
+    "archivo": "redes/villada-trece-familias-recibieron-escrituras-lotes-mi-primer-terreno-dealbera.jpg"
+  },
+  {
+    "id": "general-lopez-37-familias-escrituras-diego-de-alvear-christophersen-amenabar-lazzarino-sancti-spiritu",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "General López: 37 familias de Diego de Alvear, Christophersen, Amenábar, Lazzarino y Sancti Spíritu ya tienen la escritura de su casa",
+    "bajada": "Las entregas se hicieron esta semana dentro del plan provincial de regularización dominial. Amenábar fue la localidad con más títulos: once.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-6.31.22-PM.jpeg",
+    "archivo": "redes/general-lopez-37-familias-escrituras-diego-de-alvear-christophersen-amenabar-lazzarino-sancti-spiritu.jpg"
+  },
+  {
+    "id": "venado-tuerto-33-profesores-colonias-capacitacion-manipulacion-alimentos-calor",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: 33 profesores de colonias de vacaciones se capacitaron para cuidar los alimentos de los chicos durante el calor",
+    "bajada": "La jornada del Municipio repasó qué colaciones conviene llevar, cómo conservar la comida con altas temperaturas y la importancia de tomar agua segura.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/profes_colonias.webp",
+    "archivo": "redes/venado-tuerto-33-profesores-colonias-capacitacion-manipulacion-alimentos-calor.jpg"
   }
 ]
