@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:10:25 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:48:44 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>🟡 Alerta amarillo para Rosario y la región 🟡</title>
+      <link>https://noticiasalcortayzona.com/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre</guid>
+      <description>El Servicio Meteorológico Nacional (SMN) lanzó a media mañana de este sábado un alerta amarillo para Rosario y la región, vigente durante la tarde.</description>
+      <category>Región</category>
+      <pubDate>Sat, 12 Dec 2026 12:48:44 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg" medium="image" />
+    </item>
     <item>
       <title>Explosión en un complejo industrial en Serbia: al menos 11 personas murieron y 1.642 resultaron heridas</title>
       <link>https://noticiasalcortayzona.com/notas/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 11 Dec 2026 11:31:57 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/trigo-2026-27-primeros-rindes-region-nucleo.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/trigo-2026-27-primeros-rindes-region-nucleo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Misterios de la zona: la «mujer» que dicen haber fotografiado en la ventana de la fábrica abandonada de Wheelwright</title>
-      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral</guid>
-      <description>En 2019, una foto de la vieja planta de Induswheel tomada de madrugada recorrió las redes: en una ventana del piso alto se ve una silueta. La policía revisó el edificio y no encontró a nadie.</description>
-      <category>Región</category>
-      <pubDate>Fri, 11 Dec 2026 09:06:25 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg" medium="image" />
     </item>
   </channel>
 </rss>
