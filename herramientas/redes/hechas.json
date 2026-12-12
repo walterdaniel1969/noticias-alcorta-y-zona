@@ -1,14 +1,5 @@
 [
   {
-    "id": "ruta-14-bombal-choque-camioneta-auto-sin-heridos",
-    "categoria": "Policiales",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Bombal: una camioneta y un auto chocaron en la Ruta 14, perdieron ruedas en el impacto y ninguno de los conductores resultó herido",
-    "bajada": "Fue el viernes a las 15.40, a la altura del kilómetro 86. Los dos vehículos eran manejados por hombres de Rosario, de 78 y 68 años, que viajaban solos.",
-    "foto": "img/ruta-14-bombal-choque-sin-heridos.jpg",
-    "archivo": "redes/ruta-14-bombal-choque-camioneta-auto-sin-heridos.jpg"
-  },
-  {
     "id": "maggiolo-allanamiento-microtrafico-cocaina-detenido",
     "categoria": "Policiales",
     "fecha": "Domingo 29 de noviembre de 2026",
@@ -1804,5 +1795,14 @@
     "bajada": "La tragedia ocurrió en una fábrica de explosivos de Barič, a unos 30 kilómetros de Belgrado. Hubo incendios, casas dañadas y evacuación de vecinos.",
     "foto": "https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&smart=true&width=1200&height=630&quality=85",
     "archivo": "redes/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos.jpg"
+  },
+  {
+    "id": "rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "🟡 Alerta amarillo para Rosario y la región 🟡",
+    "bajada": "El Servicio Meteorológico Nacional (SMN) lanzó a media mañana de este sábado un alerta amarillo para Rosario y la región, vigente durante la tarde.",
+    "foto": "img/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg",
+    "archivo": "redes/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg"
   }
 ]
