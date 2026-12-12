@@ -1,41 +1,5 @@
 [
   {
-    "id": "avb-semifinales-firmat-elortondo-ganaron-tercer-juego",
-    "categoria": "Deportes",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Básquet: Firmat FBC y Atlético Elortondo ganaron en casa y fuerzan un tercer partido en las semifinales de la AVB",
-    "bajada": "Firmat superó 77-56 a Centenario y Elortondo le ganó 79-76 a Olimpia. Las dos series quedaron 1-1 y se definen en Venado Tuerto.",
-    "foto": "img/avb-semifinales-firmat-elortondo.jpg",
-    "archivo": "redes/avb-semifinales-firmat-elortondo-ganaron-tercer-juego.jpg"
-  },
-  {
-    "id": "firmat-ruta-33-camionero-embistio-caballo-animales-sueltos",
-    "categoria": "Policiales",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Firmat: un camionero denunció que atropelló a un caballo cuando tres animales se le cruzaron en la Ruta 33",
-    "bajada": "Ocurrió el jueves a la noche, a la altura del kilómetro 688. El conductor, de 34 años, no tuvo espacio para esquivarlos y el animal escapó.",
-    "foto": "img/caballo-ruta-33-firmat.jpg",
-    "archivo": "redes/firmat-ruta-33-camionero-embistio-caballo-animales-sueltos.jpg"
-  },
-  {
-    "id": "los-andes-reserva-cayo-rivadavia-peyrano-semifinal-ida",
-    "categoria": "Deportes",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Alcorta: la Reserva de Los Andes perdió 2 a 1 con Rivadavia en Peyrano en la ida de la semifinal y define en casa",
-    "bajada": "Lana se puso en ventaja a los dos minutos con gol de Gabelich, pero el local lo dio vuelta. La revancha es en una semana en Alcorta: ganando por dos goles, Los Andes pasa directo a la final.",
-    "foto": "img/los-andes-reserva-rivadavia-peyrano.jpg",
-    "archivo": "redes/los-andes-reserva-cayo-rivadavia-peyrano-semifinal-ida.jpg"
-  },
-  {
-    "id": "bigand-despiste-camino-la-estrella-conductora-asistida",
-    "categoria": "Policiales",
-    "fecha": "Sábado 28 de noviembre de 2026",
-    "titular": "Bigand: una conductora de la localidad se despistó con su auto en el camino La Estrella y fue trasladada al SAMCo",
-    "bajada": "Bomberos Voluntarios acudieron por un posible vuelco el viernes a la tardecita. La mujer ya estaba fuera del vehículo y recibía los primeros auxilios de la Policía y el COB.",
-    "foto": "img/bigand-despiste-camino-la-estrella.jpg",
-    "archivo": "redes/bigand-despiste-camino-la-estrella-conductora-asistida.jpg"
-  },
-  {
     "id": "murphy-no-mas-bolsas-28-comercios-adheridos",
     "categoria": "Región",
     "fecha": "Domingo 29 de noviembre de 2026",
@@ -1804,5 +1768,41 @@
     "bajada": "La jornada del Municipio repasó qué colaciones conviene llevar, cómo conservar la comida con altas temperaturas y la importancia de tomar agua segura.",
     "foto": "https://sur24.cdnartic.ar/media/2026/12/profes_colonias.webp",
     "archivo": "redes/venado-tuerto-33-profesores-colonias-capacitacion-manipulacion-alimentos-calor.jpg"
+  },
+  {
+    "id": "venado-tuerto-olimpia-pentacampeon-clausura-avb-barrio-centenario-73-65",
+    "categoria": "Deportes",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: Olimpia le ganó 73 a 65 a Centenario, barrió la final 3 a 0 y es pentacampeón del básquet venadense",
+    "bajada": "El tercer juego se jugó el viernes en el Mateo Migliore. Sagardia, con 17 puntos, y Bautista Bazzetti, con 14, fueron los goleadores del campeón.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/olimpia_pentacampeon.webp",
+    "archivo": "redes/venado-tuerto-olimpia-pentacampeon-clausura-avb-barrio-centenario-73-65.jpg"
+  },
+  {
+    "id": "venado-tuerto-nuestro-terreno-6-casi-4-mil-inscriptos-diez-dias-perfil",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: casi 4 mil vecinos se anotaron en diez días para sortear los 100 lotes de Nuestro Terreno 6",
+    "bajada": "Son 3.957 inscriptos: la mitad tiene 31 años o menos y el 46% alquila. La inscripción sigue abierta por internet hasta el 31 de diciembre.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/nuestro-terreno-lotes.jpg",
+    "archivo": "redes/venado-tuerto-nuestro-terreno-6-casi-4-mil-inscriptos-diez-dias-perfil.jpg"
+  },
+  {
+    "id": "venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: el Presupuesto 2027 prevé 106.300 millones de pesos y pone el foco en el cierre del basural y el Área Recreativa Norte",
+    "bajada": "El equipo económico se reunió con los concejales y la idea es aprobarlo en una sesión extraordinaria el 23 de diciembre. El Municipio calcula una inflación de entre 25 y 30%.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/hacienda-2.jpg",
+    "archivo": "redes/venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento.jpg"
+  },
+  {
+    "id": "venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital",
+    "categoria": "Policiales",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: dos accidentes de moto en menos de una hora el viernes a la noche; dos jóvenes terminaron en el hospital",
+    "bajada": "En calle Belgrano, una moto con dos ocupantes chocó de atrás a una Amarok estacionada. Antes, un motociclista de 39 años se cayó en Aufranc y Santa Fe.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/acc_moto.webp",
+    "archivo": "redes/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital.jpg"
   }
 ]
