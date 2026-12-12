@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "firmat-condenan-cuatro-personas-venta-organizada-cocaina-pension-proveedores-rosario",
+    "categoria": "Policiales",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Firmat: condenaron a cuatro personas que vendían cocaína de manera organizada desde una pensión y se abastecían en Rosario",
+    "bajada": "Las penas llegan a seis años de prisión y salieron por juicio abreviado ante la Justicia federal de Venado Tuerto. En los allanamientos se secuestró casi un kilo y medio de cocaína y cinco armas de fuego.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/drogas_firmat2_1.webp"
+  },
+  {
+    "id": "villada-trece-familias-recibieron-escrituras-lotes-mi-primer-terreno-dealbera",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Villada: trece familias recibieron las escrituras de los terrenos que compraron con el plan comunal Mi Primer Terreno",
+    "bajada": "La Comuna hizo los trámites ante la Escribanía de Gobierno de la Provincia sin costo para los vecinos. «Hoy pueden saber que ese lugar ya es legalmente suyo», dijo el presidente comunal Diego Dealbera.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-8.36.58-PM-e1797042222495.jpeg"
+  },
+  {
+    "id": "general-lopez-37-familias-escrituras-diego-de-alvear-christophersen-amenabar-lazzarino-sancti-spiritu",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "General López: 37 familias de Diego de Alvear, Christophersen, Amenábar, Lazzarino y Sancti Spíritu ya tienen la escritura de su casa",
+    "bajada": "Las entregas se hicieron esta semana dentro del plan provincial de regularización dominial. Amenábar fue la localidad con más títulos: once.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-6.31.22-PM.jpeg"
+  },
+  {
+    "id": "venado-tuerto-33-profesores-colonias-capacitacion-manipulacion-alimentos-calor",
+    "categoria": "Región",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "Venado Tuerto: 33 profesores de colonias de vacaciones se capacitaron para cuidar los alimentos de los chicos durante el calor",
+    "bajada": "La jornada del Municipio repasó qué colaciones conviene llevar, cómo conservar la comida con altas temperaturas y la importancia de tomar agua segura.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/profes_colonias.webp"
+  }
+]
