@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "alcorta-bomberos-capacitaron-primeros-auxilios-anfitriones-turisticos",
+    "categoria": "Alcorta",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Alcorta: los Bomberos Voluntarios capacitaron en primeros auxilios a los futuros Anfitriones Turísticos del pueblo",
+    "bajada": "El curso intensivo, organizado por el Municipio, es obligatorio para quienes quieran trabajar formalmente como Anfitriones Turísticos de Alcorta.",
+    "foto": "https://lacimaimagen.com.ar/archivos/imagenes_/v3.jpeg"
+  },
+  {
+    "id": "venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos",
+    "categoria": "Región",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Venado Tuerto: la tormenta de la madrugada voló parte de un techo en calle Camarero y tiró árboles sobre Libertad y Las Heras",
+    "bajada": "Con alerta naranja para el sur santafesino, los Bomberos Voluntarios atendieron tres emergencias entre las 23.50 del sábado y las 0.30 del domingo. Por la tarde vuelven las chances de lluvia.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/techo_volado.webp"
+  },
+  {
+    "id": "firmat-joven-22-anos-amenazo-con-cuchilla-y-causo-danos-comisaria-13",
+    "categoria": "Policiales",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Firmat: un joven de 22 años amenazó con una cuchilla a los policías de la Comisaría 13ª, escapó y volvió para romper la puerta",
+    "bajada": "Quedó aprehendido y la Fiscalía le notificó una causa por atentado y resistencia a la autoridad, lesiones leves agravadas y daño agravado.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/photo-output-1.jpeg"
+  },
+  {
+    "id": "rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro",
+    "categoria": "Región",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Rosario: la tormenta de la madrugada tumbó un árbol de gran porte sobre un auto estacionado en 3 de Febrero al 600",
+    "bajada": "Pasó cerca de las 4 en pleno centro y obligó a cortar el tránsito por un rato. Para la tarde del domingo se pronostican tormentas fuertes y sigue el alerta amarillo.",
+    "foto": "https://media.lacapital.com.ar/p/956b614b734c289ada6a1de32d4e9bca/adjuntos/203/imagenes/103/589/0103589510/1200x675/smart/tormenta.jpg"
+  }
+]
