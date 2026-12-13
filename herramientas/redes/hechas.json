@@ -1,14 +1,5 @@
 [
   {
-    "id": "pueblo-esther-calle-rivadavia-acceso-rio-90-por-ciento",
-    "categoria": "Región",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Pueblo Esther: la renovación de calle Rivadavia, con adoquines, ciclovía y luces LED hasta la Costanera, ya tiene 90% de avance",
-    "bajada": "Son 1,3 kilómetros desde Santiago del Estero hasta el río, con una inversión provincial de más de 298 millones de pesos que beneficiará a más de 13.000 vecinos.",
-    "foto": "img/pueblo-esther-calle-rivadavia-acceso-rio.jpg",
-    "archivo": "redes/pueblo-esther-calle-rivadavia-acceso-rio-90-por-ciento.jpg"
-  },
-  {
     "id": "casilda-monopatines-motos-electricas-actas-desde-diciembre",
     "categoria": "Región",
     "fecha": "Domingo 29 de noviembre de 2026",
@@ -1804,5 +1795,14 @@
     "bajada": "La PDI detuvo a siete adultos tras denuncias anónimas de vecinos. Secuestraron cocaína, casi medio millón de pesos, 14 celulares y una moto con pedido de captura.",
     "foto": "https://media.lacapital.com.ar/p/ecaca295594ec78c22ec11d3938b1aa6/adjuntos/203/imagenes/103/587/0103587417/1200x675/smart/whatsapp-image-2026-12-11-at-140129.jpeg",
     "archivo": "redes/perez-vuelve-a-caer-el-negro-walter-ocho-allanamientos-narcomenudeo-siete-detenidos.jpg"
+  },
+  {
+    "id": "river-campeon-torneo-clausura-2026-penales-rosario-central-la-plata",
+    "categoria": "Deportes",
+    "fecha": "Sábado 12 de diciembre de 2026",
+    "titular": "¡River campeón! Le ganó a Rosario Central por penales y se quedó con el Torneo Clausura 2026",
+    "bajada": "Tras el 0-0 en 120 minutos, se impuso 4-2 en la tanda en La Plata. Beltrán atajó dos penales y Almada convirtió el del título.",
+    "foto": "https://www.lanacion.com.ar/resizer/v2/el-festejo-de-river-tras-consagrarse-del-torneo-PAMDEFHV5VARHAFKBU2IYEXU7A.JPG?auth=1b593f984d85293c8b9b74f4249db12bab518ccd86f84458604135e118702d0a&width=1200&height=675&quality=70&smart=true",
+    "archivo": "redes/river-campeon-torneo-clausura-2026-penales-rosario-central-la-plata.jpg"
   }
 ]
