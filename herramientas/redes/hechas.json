@@ -1,23 +1,5 @@
 [
   {
-    "id": "alcorta-incendio-vivienda-calle-san-martin-tres-personas-humo",
-    "categoria": "Alcorta",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Alcorta: se incendió una casa de calle San Martín y tres personas fueron llevadas al SAMCo por inhalar humo",
-    "bajada": "El fuego empezó en la galería, donde había una garrafa y un disco con aceite, y llegó al interior. Los tres ocupantes intentaron apagarlo solos antes de que llegaran los bomberos y ya están fuera de peligro.",
-    "foto": "img/notas/alcorta-incendio-vivienda-calle-san-martin-tres-personas-humo.jpg",
-    "archivo": "redes/alcorta-incendio-vivienda-calle-san-martin-tres-personas-humo.jpg"
-  },
-  {
-    "id": "rosario-hotel-pullman-propuestas-verano-escapadas-ciudad",
-    "categoria": "Región",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Rosario: el hotel Pullman lanzó sus propuestas de verano, con escapadas de una noche, fines de semana y paquetes para familias",
-    "bajada": "La idea es tomarse vacaciones sin salir de la ciudad: pileta, atardeceres, gastronomía y espacios de relax, tanto para turistas como para rosarinos y vecinos de la región.",
-    "foto": "img/notas/rosario-hotel-pullman-propuestas-verano-escapadas-ciudad.jpg",
-    "archivo": "redes/rosario-hotel-pullman-propuestas-verano-escapadas-ciudad.jpg"
-  },
-  {
     "id": "barrio-norte-boquete-local-celulares-detenidos-hotel-once",
     "categoria": "Policiales",
     "fecha": "Domingo 29 de noviembre de 2026",
@@ -1803,5 +1785,24 @@
     "bajada": "Pasó cerca de las 4 en pleno centro y obligó a cortar el tránsito por un rato. Para la tarde del domingo se pronostican tormentas fuertes y sigue el alerta amarillo.",
     "foto": "https://media.lacapital.com.ar/p/956b614b734c289ada6a1de32d4e9bca/adjuntos/203/imagenes/103/589/0103589510/1200x675/smart/tormenta.jpg",
     "archivo": "redes/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro.jpg"
+  },
+  {
+    "id": "firmat-joven-22-anos-amenazo-con-cuchilla-y-causo-danos-comisaria-13",
+    "categoria": "Policiales",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Firmat: un joven de 22 años amenazó con una cuchilla a los policías de la Comisaría 13ª, escapó y volvió para romper la puerta",
+    "bajada": "Quedó aprehendido y la Fiscalía le notificó una causa por atentado y resistencia a la autoridad, lesiones leves agravadas y daño agravado.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/photo-output-1.jpeg",
+    "intentos": 1,
+    "archivo": "redes/firmat-joven-22-anos-amenazo-con-cuchilla-y-causo-danos-comisaria-13.jpg"
+  },
+  {
+    "id": "fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico",
+    "categoria": "Policiales",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Fray Luis Beltrán: choque fatal en San Martín y Falucho, murió un hombre de 40 años y un nene de 7 está en estado crítico",
+    "bajada": "El accidente ocurrió este domingo entre un Fiat 128, una Renault Duster y una Volkswagen Amarok. Hay además otros cuatro heridos, tres de ellos menores.",
+    "foto": "img/notas/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico.jpg",
+    "archivo": "redes/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico.jpg"
   }
 ]
