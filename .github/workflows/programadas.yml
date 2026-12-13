@@ -1,0 +1,50 @@
+name: Notas programadas
+
+# Publica las notas de herramientas/programadas/ cuando llega su hora (herramientas/publicar_programadas.py)
+# y después lanza audios, fotos y avisos. Corre cada hora y con cada cambio del portal,
+# porque GitHub saltea muchas corridas programadas.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: programadas
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar
+        run: |
+          git config user.name "programadas-bot"
+          git config user.email "programadas-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            python3 herramientas/publicar_programadas.py
+            git add -A
+            if git diff --cached --quiet; then echo "Nada para publicar"; exit 0; fi
+            git commit -q -m "Nota programada publicada"
+            if git push; then echo "PUBLICADA=1" >> "$GITHUB_ENV"; break; fi
+            sleep $((i * 7))
+            git fetch -q --depth 1 origin main && git reset -q --hard origin/main
+          done
+      - name: Audios, fotos y avisos
+        if: env.PUBLICADA == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for w in audios.yml fotos.yml avisos.yml; do gh workflow run "$w" --ref main || true; done

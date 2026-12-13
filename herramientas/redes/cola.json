@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "id": "misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta",
+  "categoria": "Alcorta",
+  "fecha": "Domingo 20 de diciembre de 2026",
+  "titular": "Misterios de la zona: ¿quién mandó a matar a Francisco Netri, el abogado del Grito de Alcorta?",
+  "bajada": "En 1916, un joven lo mató a balazos en pleno centro de Rosario y dijo que fue por una deuda. Al otro día apareció el recibo que probaba que esa deuda estaba pagada. Más de cien años después, nadie sabe quién estuvo detrás.",
+  "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg"
+ },
+ {
+  "id": "misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886",
+  "categoria": "Región",
+  "fecha": "Domingo 27 de diciembre de 2026",
+  "titular": "Misterios de la zona: las siete cruces de hierro de Totoras y el crimen de 1886 que nunca se aclaró",
+  "bajada": "Una familia de agricultores y un peón fueron asesinados en la colonia que hoy es Totoras. Hubo presos durante más de treinta años, una confesión en el lecho de muerte y versiones que todavía no coinciden.",
+  "foto": "https://www.conclusion.com.ar/wp-content/uploads/2026/02/CRUZtotoDEF.jpg"
+ },
+ {
+  "id": "misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas",
+  "categoria": "Provincia",
+  "fecha": "Domingo 3 de enero de 2027",
+  "titular": "Misterios de la zona: el «fantasma desnudo» que revolucionó a la ciudad de Santa Fe en 1930",
+  "bajada": "Un hombre alto, desnudo, de ojos de fuego y bigote larguísimo. Un joven que se desmayó, una persecución con policías, bomberos, soldados y 200 vecinos, y un albañil detenido. El caso nunca se resolvió.",
+  "foto": "https://www.ellitoral.com/images/2022/03/15/5lvrybhgS_870x580__1.jpg"
+ },
+ {
+  "id": "misterios-de-la-zona-batalla-de-pavon-la-inexplicable-retirada-de-urquiza",
+  "categoria": "Región",
+  "fecha": "Domingo 10 de enero de 2027",
+  "titular": "Misterios de la zona: la Batalla de Pavón y la retirada de Urquiza que nadie pudo explicar",
+  "bajada": "En 1861, a orillas del arroyo Pavón, el jefe de la Confederación dejó el campo de batalla con 4.000 hombres sin usar cuando todavía podía ganar. Esa decisión cambió la historia argentina y sigue siendo un enigma.",
+  "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Batalla_de_Pavon.jpg"
+ }
+]
