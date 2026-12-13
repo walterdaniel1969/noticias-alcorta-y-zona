@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:32:10 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:33:03 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Desde el 1 de diciembre, tres estaciones de la Autopista Rosario-Santa Fe funcionan solo con TelePASE y quien pase sin el dispositivo puede recibir multas de hasta $300.000. Te contamos paso a paso cómo tramitarlo por la web o con Mercado Pago.</description>
       <category>Provincia</category>
       <pubDate>Sat, 12 Dec 2026 22:32:09 -0300</pubDate>
-      <enclosure url="https://elonce-media.elonce.com/fotos/2026/12/01/m_1796132404_58937.webp" type="image/webp" length="0" />
-      <media:content url="https://elonce-media.elonce.com/fotos/2026/12/01/m_1796132404_58937.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/telepase-santa-fe-como-adherirse-costo-peajes-autopista-rosario-santa-fe.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/telepase-santa-fe-como-adherirse-costo-peajes-autopista-rosario-santa-fe.jpg" medium="image" />
     </item>
     <item>
       <title>CIC de Venado Tuerto: cómo pedir turno, horarios, teléfonos y dirección del centro de salud</title>
@@ -25,8 +25,8 @@
       <description>El centro de salud del Centro Integrador Comunitario atiende de 8 a 20 en Vuelta de Obligado 298, en barrio Iturbide. Qué servicios ofrece y a qué números llamar.</description>
       <category>Región</category>
       <pubDate>Sat, 12 Dec 2026 22:32:09 -0300</pubDate>
-      <enclosure url="https://venadotuerto.gob.ar/wp-content/uploads/2022/12/CIC-2.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://venadotuerto.gob.ar/wp-content/uploads/2022/12/CIC-2.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/cic-venado-tuerto-turnos-horarios-telefono-direccion-centro-de-salud.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/cic-venado-tuerto-turnos-horarios-telefono-direccion-centro-de-salud.jpg" medium="image" />
     </item>
     <item>
       <title>¡River campeón! Le ganó a Rosario Central por penales y se quedó con el Torneo Clausura 2026</title>
