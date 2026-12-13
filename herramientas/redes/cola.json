@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen",
+    "categoria": "Región",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Firmat: cayeron 30 milímetros en 15 minutos y el agua arrastró varios metros un auto estacionado en Hipólito Yrigoyen al 1800",
+    "bajada": "Fue durante la tormenta que acompañó el alerta naranja. Un vecino de la zona rural midió 43 milímetros en el mismo lapso; el auto no tenía a nadie adentro y el agua bajó rápido.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/d259cd3d947343fa94e076690d2d5df4.jpg"
+  },
+  {
+    "id": "venado-tuerto-choque-auto-moto-chacabuco-y-belgrano-hombre-y-nena-heridos",
+    "categoria": "Policiales",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Venado Tuerto: un hombre de 48 años y una nena de 8 terminaron en el hospital tras chocar en moto con un auto en Chacabuco y Belgrano",
+    "bajada": "El choque fue este domingo cerca de las 11.10 entre un Fiat Cronos y una Motomel Blitz. El hombre tiene una lesión en la pierna y la nena, raspones en un brazo y una pierna.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/acc_vt.webp"
+  },
+  {
+    "id": "venado-tuerto-segunda-recorrida-antiguo-hospital-248-vecinos-centro-justicia-penal",
+    "categoria": "Región",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Venado Tuerto: 148 vecinos hicieron la segunda recorrida por la obra del antiguo hospital y ya son 248 los que conocieron por dentro el futuro Centro de Justicia Penal",
+    "bajada": "La visita la organizó la diputada Sofía Galnares a pedido de quienes no habían podido ir a la primera. El edificio tendrá oficinas judiciales, un centro de seguridad y laboratorios forenses.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-7.52.22-AM1.jpeg"
+  },
+  {
+    "id": "laguna-la-picasa-mortandad-de-peces-pejerrey-ruta-7-aaron-castellanos",
+    "categoria": "Región",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Laguna La Picasa: un pescador filmó cientos de peces muertos, sobre todo pejerreyes, en la costa junto a la Ruta 7",
+    "bajada": "Las imágenes son del jueves, en el tramo entre Aarón Castellanos y Diego de Alvear. Los cambios bruscos de temperatura y la falta de oxígeno en el agua aparecen entre las causas posibles.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/9cc03825b5b547babb0f24ec29adb608-1.jpg"
+  }
+]
