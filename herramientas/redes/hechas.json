@@ -1,33 +1,5 @@
 [
   {
-    "id": "venado-tuerto-dos-autos-cunetas-fin-de-semana-guemes-moreno",
-    "categoria": "Policiales",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Venado Tuerto: dos autos se despistaron y terminaron en cunetas durante el fin de semana, en Güemes y en Moreno y calle 37",
-    "bajada": "El sábado volcó un Renault Clio y sus dos ocupantes fueron llevados al hospital; el domingo de madrugada un Chevrolet Aveo cayó a una cuneta y su conductor salió por sus propios medios.",
-    "foto": "img/notas/venado-tuerto-dos-autos-cunetas-fin-de-semana-guemes-moreno.jpg",
-    "intentos": 1,
-    "archivo": "redes/venado-tuerto-dos-autos-cunetas-fin-de-semana-guemes-moreno.jpg"
-  },
-  {
-    "id": "descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles",
-    "categoria": "Nación",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Sur bonaerense: descarriló y volcó un tren de cargas de Ferrosur Roca entre Cabildo y Cochrane, el segundo en diez días",
-    "bajada": "La locomotora y varios vagones quedaron tumbados al costado de la Vía Pringles. No hubo heridos y una de las hipótesis es que el calor dilató los rieles.",
-    "foto": "img/notas/descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles.jpg",
-    "archivo": "redes/descarrilo-tren-ferrosur-roca-cabildo-cochrane-via-pringles.jpg"
-  },
-  {
-    "id": "caleta-olivia-nene-pidio-ayuda-policia-madre-detenida-campera",
-    "categoria": "Policiales",
-    "fecha": "Domingo 29 de noviembre de 2026",
-    "titular": "Caleta Olivia: un nene de 9 años se bajó de un auto para pedirle ayuda a la Policía y detuvieron a su madre por intentar ahorcarlo",
-    "bajada": "Pasó en la avenida Costanera. Según la Policía, la mujer, de 32 años, estaba alcoholizada y lo apretó del cuello con su propia campera cuando los efectivos intentaban separarlos. El chico quedó al cuidado de su papá.",
-    "foto": "img/notas/caleta-olivia-nene-pidio-ayuda-policia-madre-detenida-campera.jpg",
-    "archivo": "redes/caleta-olivia-nene-pidio-ayuda-policia-madre-detenida-campera.jpg"
-  },
-  {
     "id": "alcorta-incendio-vivienda-calle-san-martin-tres-personas-humo",
     "categoria": "Alcorta",
     "fecha": "Domingo 29 de noviembre de 2026",
@@ -1804,5 +1776,32 @@
     "bajada": "A fines de los 70, el dueño de la estación de servicio que le dio nombre a la famosa curva se detuvo de noche ante una luz que subía y bajaba sin hacer ruido. Al otro día, la radio contó que habían visto un plato volador en Amenábar.",
     "foto": "https://media.lacapital.com.ar/p/5c8f3b29db1994b25e7be696409adc34/adjuntos/203/imagenes/030/381/0030381437/motel12jpg.jpg",
     "archivo": "redes/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg"
+  },
+  {
+    "id": "alcorta-bomberos-capacitaron-primeros-auxilios-anfitriones-turisticos",
+    "categoria": "Alcorta",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Alcorta: los Bomberos Voluntarios capacitaron en primeros auxilios a los futuros Anfitriones Turísticos del pueblo",
+    "bajada": "El curso intensivo, organizado por el Municipio, es obligatorio para quienes quieran trabajar formalmente como Anfitriones Turísticos de Alcorta.",
+    "foto": "https://lacimaimagen.com.ar/archivos/imagenes_/v3.jpeg",
+    "archivo": "redes/alcorta-bomberos-capacitaron-primeros-auxilios-anfitriones-turisticos.jpg"
+  },
+  {
+    "id": "venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos",
+    "categoria": "Región",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Venado Tuerto: la tormenta de la madrugada voló parte de un techo en calle Camarero y tiró árboles sobre Libertad y Las Heras",
+    "bajada": "Con alerta naranja para el sur santafesino, los Bomberos Voluntarios atendieron tres emergencias entre las 23.50 del sábado y las 0.30 del domingo. Por la tarde vuelven las chances de lluvia.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/techo_volado.webp",
+    "archivo": "redes/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg"
+  },
+  {
+    "id": "rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro",
+    "categoria": "Región",
+    "fecha": "Domingo 13 de diciembre de 2026",
+    "titular": "Rosario: la tormenta de la madrugada tumbó un árbol de gran porte sobre un auto estacionado en 3 de Febrero al 600",
+    "bajada": "Pasó cerca de las 4 en pleno centro y obligó a cortar el tránsito por un rato. Para la tarde del domingo se pronostican tormentas fuertes y sigue el alerta amarillo.",
+    "foto": "https://media.lacapital.com.ar/p/956b614b734c289ada6a1de32d4e9bca/adjuntos/203/imagenes/103/589/0103589510/1200x675/smart/tormenta.jpg",
+    "archivo": "redes/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro.jpg"
   }
 ]
