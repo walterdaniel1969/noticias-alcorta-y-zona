@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 11:37:02 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:27:44 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Fray Luis Beltrán: choque fatal en San Martín y Falucho, murió un hombre de 40 años y un nene de 7 está en estado crítico</title>
+      <link>https://noticiasalcortayzona.com/notas/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico</guid>
+      <description>El accidente ocurrió este domingo entre un Fiat 128, una Renault Duster y una Volkswagen Amarok. Hay además otros cuatro heridos, tres de ellos menores.</description>
+      <category>Policiales</category>
+      <pubDate>Sun, 13 Dec 2026 18:27:44 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: los Bomberos Voluntarios capacitaron en primeros auxilios a los futuros Anfitriones Turísticos del pueblo</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-bomberos-capacitaron-primeros-auxilios-anfitriones-turisticos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 12 Dec 2026 11:40:22 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: dos accidentes de moto en menos de una hora el viernes a la noche; dos jóvenes terminaron en el hospital</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital</guid>
-      <description>En calle Belgrano, una moto con dos ocupantes chocó de atrás a una Amarok estacionada. Antes, un motociclista de 39 años se cayó en Aufranc y Santa Fe.</description>
-      <category>Policiales</category>
-      <pubDate>Sat, 12 Dec 2026 11:40:22 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital.jpg" medium="image" />
     </item>
   </channel>
 </rss>
