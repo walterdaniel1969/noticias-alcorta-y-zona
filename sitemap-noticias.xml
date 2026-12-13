@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/river-campeon-torneo-clausura-2026-penales-rosario-central-la-plata</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T22:18:49-03:00</news:publication_date>
+      <news:title>¡River campeón! Le ganó a Rosario Central por penales y se quedó con el Torneo Clausura 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/elortondo-firmat-teko-gerez-damian-palacios-campeones-olimpia-venadense-basquet</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -382,14 +390,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11T06:37:26-03:00</news:publication_date>
       <news:title>San Lorenzo: Raimundo cumplió 19 años como intendente y ratificó que no buscará otro mandato en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/israel-gadi-eisenkot-nuevo-primer-ministro-fin-gobierno-netanyahu</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T20:38:45-03:00</news:publication_date>
-      <news:title>Cambio histórico en Israel</news:title>
     </news:news>
   </url>
 </urlset>
