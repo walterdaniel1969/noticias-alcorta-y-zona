@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:41:50 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:13:50 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterios de la zona: la noche en que Roberto Pastorino vio una enorme bola de luz en la curva de la Ruta 8 y calló durante décadas</title>
+      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar</guid>
+      <description>A fines de los 70, el dueño de la estación de servicio que le dio nombre a la famosa curva se detuvo de noche ante una luz que subía y bajaba sin hacer ruido. Al otro día, la radio contó que habían visto un plato volador en Amenábar.</description>
+      <category>Región</category>
+      <pubDate>Sun, 13 Dec 2026 10:13:49 -0300</pubDate>
+      <enclosure url="https://media.lacapital.com.ar/p/5c8f3b29db1994b25e7be696409adc34/adjuntos/203/imagenes/030/381/0030381437/motel12jpg.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://media.lacapital.com.ar/p/5c8f3b29db1994b25e7be696409adc34/adjuntos/203/imagenes/030/381/0030381437/motel12jpg.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: un motociclista de 26 años terminó en el hospital tras chocar contra un perro en Falucho y Perón</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-motociclista-26-anos-herido-choco-contra-un-perro-falucho-y-peron?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 12 Dec 2026 06:38:51 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-central-river-final-clausura-hoy-la-plata-19-horas-antecedentes.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-central-river-final-clausura-hoy-la-plata-19-horas-antecedentes.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Santa Fe confirmó el calendario escolar 2027: las clases empiezan el 1 de marzo, habrá 190 días y el receso será del 12 al 23 de julio</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-calendario-escolar-2027-clases-1-de-marzo-190-dias-receso-12-al-23-julio?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-calendario-escolar-2027-clases-1-de-marzo-190-dias-receso-12-al-23-julio</guid>
-      <description>En la secundaria, primer año arranca el 1 de marzo y el resto de los cursos el 8. Primaria e inicial terminan el 17 de diciembre y la secundaria, el 10.</description>
-      <category>Provincia</category>
-      <pubDate>Sat, 12 Dec 2026 06:38:51 -0300</pubDate>
-      <enclosure url="https://www.santafe.gov.ar/noticias/recursos/fotos/2026/12/2026-12-11NID_288168O_1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.santafe.gov.ar/noticias/recursos/fotos/2026/12/2026-12-11NID_288168O_1.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
