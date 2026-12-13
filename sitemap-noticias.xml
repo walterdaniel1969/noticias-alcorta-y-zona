@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/telepase-santa-fe-como-adherirse-costo-peajes-autopista-rosario-santa-fe</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T22:32:09-03:00</news:publication_date>
+      <news:title>TelePASE en Santa Fe: cómo adherirse, cuánto cuesta y qué peajes ya no aceptan efectivo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/cic-venado-tuerto-turnos-horarios-telefono-direccion-centro-de-salud</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12T22:32:09-03:00</news:publication_date>
+      <news:title>CIC de Venado Tuerto: cómo pedir turno, horarios, teléfonos y dirección del centro de salud</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/river-campeon-torneo-clausura-2026-penales-rosario-central-la-plata</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
