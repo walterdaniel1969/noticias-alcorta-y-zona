@@ -119,6 +119,13 @@ def actualizar_pagina(datos):
     hoy = dt.datetime.now(AR).date()
     txt = re.sub(r'(<span class="lugar">[^<]*</span>\s*<span>)[^<]*(</span>)',
                  lambda m: m.group(1) + fecha_larga(hoy) + m.group(2), txt, count=1)
+    # Título con la fecha del último día con sorteos, para las búsquedas "quiniela de hoy".
+    f = fecha_larga(dt.date.fromisoformat(dias[0])).lower()
+    tit = f"Quiniela de hoy, {f}: Santa Fe, Nacional, Provincia y Córdoba — Noticias Alcorta y Zona"
+    txt = re.sub(r"<title>[^<]*</title>", lambda m: f"<title>{tit}</title>", txt, count=1)
+    txt = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*(")',
+                 lambda m: m.group(1) + tit + m.group(2), txt)
+    txt = re.sub(r"<h1>Quiniela de hoy[^<]*</h1>", lambda m: f"<h1>Quiniela de hoy, {f}</h1>", txt, count=1)
     with open(PAGINA, "w", encoding="utf-8") as f:
         f.write(txt)
 
