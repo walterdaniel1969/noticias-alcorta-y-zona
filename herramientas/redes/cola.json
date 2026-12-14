@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "bigand-asalto-rural-hallaron-la-hilux-robada-y-creen-que-la-banda-no-es-de-la-region",
+    "categoria": "Policiales",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "Bigand: encontraron abandonada la camioneta del asalto rural y los investigadores creen que la banda no es de la región",
+    "bajada": "Tres encapuchados armados ataron a un matrimonio en su casa de campo, a 12 kilómetros del pueblo, y se llevaron dólares, pesos y la Toyota Hilux.",
+    "foto": "https://lanuevasenda.com.ar/wp-content/uploads/2026/12/pelli.webp"
+  },
+  {
+    "id": "san-francisco-di-gregorio-canal-21-km-hasta-el-godeken-la-chispa-contra-anegamientos",
+    "categoria": "Región",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "San Francisco: la senadora Di Gregorio gestiona un canal de 21 kilómetros hasta el Gödeken-La Chispa para terminar con los anegamientos",
+    "bajada": "La obra moverá más de 193 mil metros cúbicos de tierra, sumará alcantarillas en caminos, en la Ruta 94 y en el ferrocarril, y beneficiará también a parte de Cafferata.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-9.21.38-AM2.jpeg"
+  },
+  {
+    "id": "venado-tuerto-el-ciclista-benjamin-turdo-gano-el-venado-dorado-2026-y-suena-con-europa",
+    "categoria": "Deportes",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "Venado Tuerto: el ciclista Benjamín Turdó ganó el Venado Dorado 2026 y ya sueña con correr en Europa",
+    "bajada": "Con cuatro títulos argentinos y siete medallas nacionales en la temporada, se llevó la máxima distinción del Círculo de Periodistas Deportivos.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/benjamin_turdo.webp"
+  },
+  {
+    "id": "venado-tuerto-juan-chiavassa-presenta-three-on-three-su-disco-de-jazz-el-miercoles-en-1927",
+    "categoria": "Cultura",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "Venado Tuerto: el baterista Juan Chiavassa presenta este miércoles «Three On Three», el disco que grabó con dos músicos de Nueva York",
+    "bajada": "El álbum salió en noviembre por un sello británico y se presenta en formato cena show en 1927 Multiespacio, desde las 21.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/chiavassa_trio.webp"
+  },
+  {
+    "id": "rosario-este-martes-no-habra-recoleccion-de-residuos-por-el-dia-del-camionero",
+    "categoria": "Región",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "Rosario: este martes no habrá recolección de residuos por el Día del Camionero y hoy el servicio nocturno se adelanta a las 18",
+    "bajada": "El municipio pide no sacar la basura el martes 15; el servicio se normaliza desde la medianoche del miércoles.",
+    "foto": "https://media.lacapital.com.ar/p/83b0f7e37c7dce625a24fee218ed46e1/adjuntos/203/imagenes/100/195/0100195194/1200x675/smart/recoleccion-residuosjpg.jpg"
+  }
+]
