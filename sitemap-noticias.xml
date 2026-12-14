@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/villada-trece-familias-recibieron-escrituras-lotes-plan-mi-primer-terreno</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>Villada: trece familias recibieron las escrituras de los lotes que compraron con el plan comunal «Mi Primer Terreno»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-chiarella-compactaran-moto-de-joven-que-hizo-willy-y-choco-tolerancia-cero</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>Venado Tuerto: el motociclista que hizo un «willy» y chocó se quedará sin moto, porque el municipio la mandará a compactar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-municipio-entrego-600-certificados-de-cursos-y-capacitaciones-2026</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>Firmat: el municipio entregó 600 certificados a vecinos que hicieron cursos de oficios, cultura y formación durante 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/ciclismo-firmatenses-campeones-y-subcampeones-revancha-interprovincial-maximo-paz</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>Máximo Paz y Firmat: ciclistas firmatenses ganaron tres títulos y dos subcampeonatos en el cierre del Campeonato Revancha Interprovincial</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-tres-obreros-heridos-por-electrocucion-en-rioja-entre-maipu-y-san-martin</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>Rosario: tres obreros que trabajaban en una conexión de agua sufrieron una descarga eléctrica en pleno microcentro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-locales-vacios-del-centro-9-por-ciento-nivel-mas-alto-en-cinco-anos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>Rosario: los locales vacíos en el centro llegaron al 9,1%, el nivel más alto de los últimos cinco años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/inflacion-de-noviembre-indec-la-publica-el-martes-y-consultoras-esperan-entre-1-6-y-1-8</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>Inflación de noviembre: el INDEC da a conocer el dato este martes y las consultoras esperan entre 1,6% y 1,8%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/china-terremoto-de-magnitud-5-8-en-gansu-deja-mas-de-60-muertos-y-120-heridos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
+      <news:title>China: un terremoto de magnitud 5,8 en la provincia de Gansu dejó más de 60 muertos y unos 120 heridos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -358,54 +422,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-12T11:40:22-03:00</news:publication_date>
       <news:title>El Gobierno renueva la cúpula militar: Valverde, el jefe de la Fuerza Aérea que molestó a Chile por Magallanes, deja el cargo en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-condenan-cuatro-personas-venta-organizada-cocaina-pension-proveedores-rosario</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T06:38:51-03:00</news:publication_date>
-      <news:title>Firmat: condenaron a cuatro personas que vendían cocaína de manera organizada desde una pensión y se abastecían en Rosario</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villada-trece-familias-recibieron-escrituras-lotes-mi-primer-terreno-dealbera</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T06:38:51-03:00</news:publication_date>
-      <news:title>Villada: trece familias recibieron las escrituras de los terrenos que compraron con el plan comunal Mi Primer Terreno</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/general-lopez-37-familias-escrituras-diego-de-alvear-christophersen-amenabar-lazzarino-sancti-spiritu</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T06:38:51-03:00</news:publication_date>
-      <news:title>General López: 37 familias de Diego de Alvear, Christophersen, Amenábar, Lazzarino y Sancti Spíritu ya tienen la escritura de su casa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-33-profesores-colonias-capacitacion-manipulacion-alimentos-calor</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T06:38:51-03:00</news:publication_date>
-      <news:title>Venado Tuerto: 33 profesores de colonias de vacaciones se capacitaron para cuidar los alimentos de los chicos durante el calor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-central-river-final-clausura-hoy-la-plata-19-horas-antecedentes</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T06:38:51-03:00</news:publication_date>
-      <news:title>Rosario Central juega hoy la final del Clausura ante River en La Plata: el historial de los mano a mano decisivos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-calendario-escolar-2027-clases-1-de-marzo-190-dias-receso-12-al-23-julio</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T06:38:51-03:00</news:publication_date>
-      <news:title>Santa Fe confirmó el calendario escolar 2027: las clases empiezan el 1 de marzo, habrá 190 días y el receso será del 12 al 23 de julio</news:title>
     </news:news>
   </url>
 </urlset>
