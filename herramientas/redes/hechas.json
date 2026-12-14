@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-estacionamiento-paralelo-12-cuadras-desde-martes",
-    "categoria": "Región",
-    "fecha": "Lunes 30 de noviembre de 2026",
-    "titular": "Rosario: desde este martes 1 de diciembre se estaciona en paralelo al cordón en 12 cuadras que hoy usan el sistema a 45 grados",
-    "bajada": "El cambio alcanza tramos de Tucumán, 9 de Julio, San Luis, Jorge Cura, Rueda, Cochabamba, La Paz y el pasaje Simeoni, y se suma a las 23 modificaciones ya hechas en el centro.",
-    "foto": "https://www.rosario3.com/__export/1795970861913/sites/rosario3/img/2026/11/29/estacionamiento.jpg_1825222445.jpg",
-    "archivo": "redes/rosario-estacionamiento-paralelo-12-cuadras-desde-martes.jpg"
-  },
-  {
     "id": "rosario-central-boca-semifinal-clausura-gigante-de-arroyito",
     "categoria": "Deportes",
     "fecha": "Lunes 30 de noviembre de 2026",
@@ -1804,5 +1795,18 @@
     "bajada": "Pasó este lunes alrededor de las 10.15 en Rioja entre Maipú y San Martín. Uno de los trabajadores quedó con pérdida de visión y dolor en el pecho.",
     "foto": "https://media.lacapital.com.ar/p/b5d2886f77f9c2d404681f699e753370/adjuntos/203/imagenes/103/591/0103591487/1200x675/smart/operarios-electrocutados-rioja-y-maipu.png",
     "archivo": "redes/rosario-tres-obreros-heridos-por-electrocucion-en-rioja-entre-maipu-y-san-martin.jpg"
+  },
+  {
+    "id": "recomendados-2026-12-14",
+    "tipo": "recomendados",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "Recomendados de la semana",
+    "productos": [
+      "ventilador-pie-kanjihome-18",
+      "pileta-pelopincho-1010-500l",
+      "guirnalda-cortina-led-3x3",
+      "bordeadora-inalambrica-telescopica"
+    ],
+    "archivo": "redes/recomendados-2026-12-14.jpg"
   }
 ]
