@@ -230,6 +230,40 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    en TikTok** (un horario libre de hoy o mañana, entre las 08:00 y las 23:30), con un máximo de **4
    publicaciones por día en TikTok**, contando las que ya haya. Así TikTok tiene contenido todos los días.
 
+### 7 ter. Recomendados (links de afiliado de Mercado Libre)
+
+Los productos los carga el dueño en https://noticiasalcortayzona.com/cargar-recomendados y quedan en
+`recomendados.json` (links `meli.la` sacados del generador de Mercado Libre). **No agregues, cambies ni
+inventes productos ni links**: usá solo los de esa lista que estén activos (sin `activo: false` y dentro de
+`desde`/`hasta`). La web ya los muestra sola (3 al pie de cada nota, Servicios y `/recomendados`).
+
+1. **Línea en Facebook (cada tanda).** Si una placa de la tanda encaja de verdad con un producto de la lista
+   (ej.: calor o verano → ventilador o pileta; Navidad o fiestas → luces; campo, sequía o agua → bomba solar;
+   jardín, poda o plazas → bordeadora), agregá al texto de **Facebook** de esa placa, justo antes de la línea del
+   canal de WhatsApp: `🛒 Recomendado: <nombre corto del producto> (link de afiliado): <link>`.
+   - Como máximo **2 por tanda**, uno por placa. Si no encaja ninguno, no pongas nada.
+   - **Nunca** en Policiales, choques, muertes, enfermedades, tragedias ni notas de Alcorta sobre vecinos en
+     problemas. Tampoco en Instagram ni TikTok (no admiten links).
+2. **Placa semanal «Recomendados de la semana».** En la **primera tanda de cada lunes**, si `hechas.json`
+   no tiene una placa `recomendados-...` de los últimos 6 días:
+   - Elegí 4 productos activos (3 si no hay más), variados y de temporada, rotando los de la semana anterior.
+   - Agregá a `cola.json`: `{"id": "recomendados-AAAA-MM-DD", "tipo": "recomendados", "fecha": "Lunes D de mes de AAAA",
+     "titular": "Recomendados de la semana", "productos": ["id1", "id2", "id3", "id4"]}` (ids de `recomendados.json`).
+     GitHub Actions arma `redes/recomendados-AAAA-MM-DD.jpg`; revisala como cualquier placa.
+   - Programala como una placa más (cuenta para el tope de 4 por día), de noche (19:00–22:30), en el primer
+     día con lugar de los próximos 3. Textos:
+     - Instagram: `🛒 Recomendados de la semana` / una línea por producto con nombre corto y precio /
+       `Todos los links en noticiasalcortayzona.com/recomendados (link en bio)` / `Enlaces de afiliado: si comprás
+       desde ahí, el portal recibe una comisión, sin costo extra para vos.` / `#Recomendados #Ofertas #NoticiasAlcorta`
+     - Facebook: lo mismo, pero cada producto con su link `meli.la` y `https://noticiasalcortayzona.com/recomendados`
+       en lugar de «(link en bio)»; sin la línea del canal de WhatsApp.
+     - TikTok (si hay lugar): un solo párrafo con «Links en noticiasalcortayzona.com/recomendados (link en el perfil)»,
+       «Enlaces de afiliado» y `tiktokData` con `"commercialContentThirdParty": true`.
+3. **Canal de WhatsApp:** `/para-el-canal` muestra solo un mensaje «Recomendados» para copiar (no hay que hacer nada).
+4. **Lista vieja:** si el producto más nuevo de `recomendados.json` tiene `alta` de hace más de 15 días, anotalo
+   en el registro («recomendados: lista de hace N días, conviene revisar precios y stock») y avisale al dueño.
+En el registro agregá `recomendados: N (ids de las placas donde se puso / placa semanal)`.
+
 ### 7 bis. Avisos al celular ("Último momento", OneSignal)
 
 Después de comprobar que las notas nuevas responden en el sitio (y antes del registro), mandá un aviso

@@ -7,6 +7,11 @@ herramientas/redes/cola.json. Para cada nota de la cola:
   - si no -> descarga "foto" (URL o ruta del repo) -> redes/<id>.jpg (placa 1080x1350)
 Las notas procesadas pasan a herramientas/redes/hechas.json.
 
+Placa semanal de recomendados (enlaces de afiliado de /recomendados.json):
+  {"id": "recomendados-AAAA-MM-DD", "tipo": "recomendados", "fecha": "...",
+   "titular": "Recomendados de la semana", "productos": ["id1", "id2", "id3", "id4"]}
+  -> redes/<id>.jpg con 2 a 4 productos (foto, nombre y precio tomados de recomendados.json).
+
 Formato de cada nota en cola.json:
   {"id": "...", "categoria": "Alcorta", "fecha": "Jueves 26 de noviembre de 2026",
    "titular": "...", "bajada": "...", "foto": "https://... o img/x.jpg", "video": "video/x.mp4" (opcional)}
@@ -141,6 +146,71 @@ def placa(n, salida):
     lienzo.convert("RGB").save(salida, quality=90)
 
 
+# ------------------------------------------------------ placa de recomendados
+def placa_recomendados(n, salida):
+    with open(os.path.join(RAIZ, "recomendados.json"), encoding="utf-8") as f:
+        todos = {p["id"]: p for p in json.load(f).get("productos", [])}
+    prods = [todos[i] for i in n.get("productos", []) if i in todos][:4]
+    if len(prods) < 2:
+        raise ValueError("hacen falta al menos 2 productos de recomendados.json")
+    W, H = 1080, 1350
+    lienzo = Image.new("RGBA", (W, H), OSCURO)
+    d = ImageDraw.Draw(lienzo)
+    d.rectangle((0, 0, W, 14), fill=ROJO)
+    pegar_con_sombra(lienzo, logo(150), (MARGEN - 16, 36))
+    fc = ImageFont.truetype(FUENTE_SANS_B, 28)
+    cat = "RECOMENDADOS"
+    wc = d.textlength(cat, font=fc)
+    x0 = MARGEN + 170
+    d.rounded_rectangle((x0, 60, x0 + wc + 40, 112), radius=10, fill=ROJO)
+    d.text((x0 + 20, 70), cat, font=fc, fill="white")
+    d.text((x0, 126), n.get("fecha", ""), font=ImageFont.truetype(FUENTE_SANS, 26), fill=(220, 220, 220))
+    ft = ImageFont.truetype(FUENTE_TIT, 56)
+    d.text((MARGEN, 210), n.get("titular") or "Recomendados de la semana", font=ft, fill="white")
+
+    pie_y = H - 120
+    top, gap = 300, 24
+    cols = 2
+    filas = (len(prods) + 1) // 2
+    cw = (W - 2 * MARGEN - gap) // cols
+    ch = (pie_y - 30 - top - gap * (filas - 1)) // filas
+    fn = ImageFont.truetype(FUENTE_SANS_B, 26)
+    fp = ImageFont.truetype(FUENTE_SANS_B, 38)
+    fx = ImageFont.truetype(FUENTE_SANS_B, 22)
+    for k, p in enumerate(prods):
+        cx = MARGEN + (k % cols) * (cw + gap)
+        cy = top + (k // cols) * (ch + gap)
+        if len(prods) == 3 and k == 2:  # el tercero centrado abajo
+            cx = (W - cw) // 2
+        d.rounded_rectangle((cx, cy, cx + cw, cy + ch), radius=18, fill="white")
+        alto_img = ch - 150
+        try:
+            im = abrir_foto(p["imagen"])
+            im.thumbnail((cw - 40, alto_img - 20), Image.LANCZOS)
+            lienzo.paste(im, (cx + (cw - im.width) // 2, cy + 10 + (alto_img - 20 - im.height) // 2))
+        except Exception as e:  # sin foto: queda la tarjeta con el texto
+            print("sin foto", p.get("id"), e, file=sys.stderr)
+        y = cy + alto_img
+        lt = envolver(d, p["titulo"], fn, cw - 36)
+        if len(lt) > 2:
+            lt = [lt[0], lt[1].rsplit(" ", 1)[0].rstrip(".,;:") + "…"]
+        for ln in lt:
+            d.text((cx + 18, y), ln, font=fn, fill=OSCURO)
+            y += 32
+        if p.get("precio"):
+            d.text((cx + 18, cy + ch - 56), p["precio"], font=fp, fill=OSCURO)
+        extra = (p.get("extra") or "").split("·")[0].strip()
+        if extra and "OFF" in extra:
+            we = d.textlength(extra, font=fx)
+            d.rounded_rectangle((cx + cw - we - 44, cy + ch - 52, cx + cw - 14, cy + ch - 16), radius=8, fill=(28, 122, 69))
+            d.text((cx + cw - we - 29, cy + ch - 48), extra, font=fx, fill="white")
+
+    d.rectangle((0, pie_y, W, H), fill=AMARILLO)
+    d.text((MARGEN, pie_y + 22), "noticiasalcortayzona.com/recomendados", font=ImageFont.truetype(FUENTE_SANS_B, 34), fill=OSCURO)
+    d.text((MARGEN, pie_y + 70), "Links en la bio · Enlaces de afiliado", font=ImageFont.truetype(FUENTE_SANS, 26), fill=(60, 50, 0))
+    lienzo.convert("RGB").save(salida, quality=90)
+
+
 # -------------------------------------------------------------------- reel
 def reel(n, salida):
     """Reel con la plantilla Premium (reel_premium.py); si falla, usa la plantilla anterior (reel_pro.py).
@@ -190,6 +260,9 @@ def main():
             if n.get("video") or n.get("guion"):
                 destino = os.path.join(SALIDA, n["id"] + ".mp4")
                 reel(n, destino)
+            elif n.get("tipo") == "recomendados":
+                destino = os.path.join(SALIDA, n["id"] + ".jpg")
+                placa_recomendados(n, destino)
             else:
                 destino = os.path.join(SALIDA, n["id"] + ".jpg")
                 placa(n, destino)

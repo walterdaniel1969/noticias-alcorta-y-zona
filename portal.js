@@ -355,6 +355,7 @@
       (CANAL_WHATSAPP ? '<a class="pc-abrir" href="' + esc(CANAL_WHATSAPP) + '" target="_blank" rel="noopener">💬 Abrir el canal</a>' : "") +
       '<div class="pc-lista"><p class="pc-ayuda">Cargando notas…</p></div>';
     var listaEl = $(".pc-lista", caja);
+    var reco = traer("/recomendados.json").catch(function () { return { productos: [] }; });
     traer("/buscar.json").then(function (d) {
       var limite = Date.now() - 48 * 3600 * 1000;
       var notas = d.filter(function (n) { var t = Date.parse(n.f); return !isNaN(t) && t >= limite; });
@@ -377,6 +378,21 @@
             '<span class="pc-estado">' + (enviadas[n.i] ? "Ya la copiaste" : "") + "</span></div></div>";
         }).join("");
       }).join("");
+      return reco.then(function (r) {
+        // Recomendados (enlaces de afiliado): un mensaje para copiar al canal, con hasta 3 productos.
+        var hoyIso = new Date().toISOString().slice(0, 10);
+        var prods = (r.productos || []).filter(function (p) {
+          return p.activo !== false && p.link && p.titulo && (!p.desde || p.desde <= hoyIso) && (!p.hasta || p.hasta >= hoyIso);
+        }).slice(0, 3);
+        if (!prods.length) return;
+        var txt = "🛒 *Recomendados de la semana*\n" + prods.map(function (p) {
+          return "• " + p.titulo + (p.precio ? " — " + p.precio : "") + "\n👉 " + p.link;
+        }).join("\n") + "\nMás en https://" + SITIO + "/recomendados\n(Enlaces de afiliado: si comprás desde acá, el portal recibe una comisión.)";
+        listaEl.insertAdjacentHTML("beforeend", '<h2 class="pc-dia">Recomendados</h2><div class="pc-nota" data-id="recomendados">' +
+          '<p class="pc-texto">' + esc(txt) + '</p><div class="pc-acciones"><button class="pc-copiar" type="button">Copiar</button>' +
+          '<span class="pc-estado"></span></div></div>');
+      });
+    }).then(function () {
       $$(".pc-copiar", listaEl).forEach(function (b) {
         b.addEventListener("click", function () {
           var nota = b.closest(".pc-nota"), id = nota.getAttribute("data-id");

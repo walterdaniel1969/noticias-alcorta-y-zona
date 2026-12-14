@@ -268,6 +268,12 @@ def main():
     pagina(plantilla, "/para-el-canal", "Para el canal de WhatsApp",
            "Notas del día listas para copiar al canal de WhatsApp.",
            '<div id="para-canal"><p>Cargando…</p></div>', indexar=False)
+    pagina(plantilla, "/recomendados", "Recomendados",
+           "Productos recomendados por Noticias Alcorta y Zona (enlaces de afiliado de Mercado Libre).",
+           '<p class="bajada">Los productos de la placa semanal y algunos más. Son enlaces de afiliado: '
+           'si comprás desde acá, el portal recibe una comisión, sin costo extra para vos.</p>'
+           '<div class="vitrina-reco" data-cantidad="60" data-lugar="recomendados" '
+           'data-titulo="Recomendados de la semana"></div>')
     datos_lectores(notas)
     portada_alcorta(notas)
     import versiones  # números de versión de scripts y estilos (después de escribir todas las páginas)
