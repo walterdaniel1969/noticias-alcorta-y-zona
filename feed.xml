@@ -5,19 +5,9 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:33:21 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:38:19 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
-    <item>
-      <title>Villada: trece familias recibieron las escrituras de los lotes que compraron con el plan comunal «Mi Primer Terreno»</title>
-      <link>https://noticiasalcortayzona.com/notas/villada-trece-familias-recibieron-escrituras-lotes-plan-mi-primer-terreno?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/villada-trece-familias-recibieron-escrituras-lotes-plan-mi-primer-terreno</guid>
-      <description>La Comuna hizo el trámite ante la Escribanía de Gobierno de la Provincia, así que los vecinos no tuvieron que pagar por la escrituración.</description>
-      <category>Región</category>
-      <pubDate>Mon, 14 Dec 2026 11:32:32 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/villada-trece-familias-recibieron-escrituras-lotes-plan-mi-primer-terreno.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/villada-trece-familias-recibieron-escrituras-lotes-plan-mi-primer-terreno.jpg" medium="image" />
-    </item>
     <item>
       <title>Venado Tuerto: el motociclista que hizo un «willy» y chocó se quedará sin moto, porque el municipio la mandará a compactar</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-chiarella-compactaran-moto-de-joven-que-hizo-willy-y-choco-tolerancia-cero?utm_source=rss&amp;utm_medium=feed</link>
@@ -307,6 +297,16 @@
       <pubDate>Sun, 13 Dec 2026 06:36:54 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-motociclista-26-anos-herido-choco-contra-un-perro-falucho-y-peron.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-motociclista-26-anos-herido-choco-contra-un-perro-falucho-y-peron.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Firmat: la Polifónica Mercedaria da hoy su concierto de villancicos de Navidad en la parroquia Virgen de la Merced</title>
+      <link>https://noticiasalcortayzona.com/notas/firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced</guid>
+      <description>Será después de la misa de las 19, en San Martín y Buenos Aires. Este año el coro suma a los chicos de las catequesis de las parroquias de la ciudad.</description>
+      <category>Cultura</category>
+      <pubDate>Sun, 13 Dec 2026 06:36:54 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced.jpg" medium="image" />
     </item>
   </channel>
 </rss>
