@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:31:35 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:37:18 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -27,16 +27,6 @@
       <pubDate>Mon, 14 Dec 2026 18:30:45 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/san-francisco-di-gregorio-canal-21-km-hasta-el-godeken-la-chispa-contra-anegamientos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/san-francisco-di-gregorio-canal-21-km-hasta-el-godeken-la-chispa-contra-anegamientos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: el ciclista Benjamín Turdó ganó el Venado Dorado 2026 y ya sueña con correr en Europa</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-el-ciclista-benjamin-turdo-gano-el-venado-dorado-2026-y-suena-con-europa?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-el-ciclista-benjamin-turdo-gano-el-venado-dorado-2026-y-suena-con-europa</guid>
-      <description>Con cuatro títulos argentinos y siete medallas nacionales en la temporada, se llevó la máxima distinción del Círculo de Periodistas Deportivos.</description>
-      <category>Deportes</category>
-      <pubDate>Mon, 14 Dec 2026 18:30:45 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-el-ciclista-benjamin-turdo-gano-el-venado-dorado-2026-y-suena-con-europa.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-el-ciclista-benjamin-turdo-gano-el-venado-dorado-2026-y-suena-con-europa.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: el baterista Juan Chiavassa presenta este miércoles «Three On Three», el disco que grabó con dos músicos de Nueva York</title>
@@ -307,6 +297,16 @@
       <pubDate>Sun, 13 Dec 2026 11:31:10 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-joven-22-anos-amenazo-con-cuchilla-y-causo-danos-comisaria-13.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-joven-22-anos-amenazo-con-cuchilla-y-causo-danos-comisaria-13.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Rosario: la tormenta de la madrugada tumbó un árbol de gran porte sobre un auto estacionado en 3 de Febrero al 600</title>
+      <link>https://noticiasalcortayzona.com/notas/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro</guid>
+      <description>Pasó cerca de las 4 en pleno centro y obligó a cortar el tránsito por un rato. Para la tarde del domingo se pronostican tormentas fuertes y sigue el alerta amarillo.</description>
+      <category>Región</category>
+      <pubDate>Sun, 13 Dec 2026 11:31:10 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro.jpg" medium="image" />
     </item>
   </channel>
 </rss>
