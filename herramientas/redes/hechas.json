@@ -1,23 +1,5 @@
 [
   {
-    "id": "alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida",
-    "categoria": "Deportes",
-    "fecha": "Lunes 30 de noviembre de 2026",
-    "titular": "Alcorta: Los Andes le ganó 4 a 2 a Sportivo Bombal en la ida y quedó a un paso de la final de la Liga del Sur",
-    "bajada": "En la otra semifinal, Independiente de Bigand y Fredriksson empataron 1 a 1. Las revanchas, el próximo fin de semana, definen a los finalistas del Clausura.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-7.14.00-PM.jpeg",
-    "archivo": "redes/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg"
-  },
-  {
-    "id": "rufino-ruta-33-rehabilitada-tras-48-horas-corte-camion-gas",
-    "categoria": "Región",
-    "fecha": "Lunes 30 de noviembre de 2026",
-    "titular": "Rufino: volvió a circular el tránsito por la Ruta 33 después de casi 48 horas de corte por el camión con gas volcado",
-    "bajada": "La Guardia Provincial confirmó a las 19.30 del domingo que terminaron el trasvase y el retiro de la cisterna, y se levantaron los desvíos en Venado Tuerto y Rufino.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-4.18.32-PM-e1795994128868.jpeg",
-    "archivo": "redes/rufino-ruta-33-rehabilitada-tras-48-horas-corte-camion-gas.jpg"
-  },
-  {
     "id": "firmat-azul-rolon-orgullo-unr-primera-graduada-sorda",
     "categoria": "Región",
     "fecha": "Lunes 30 de noviembre de 2026",
@@ -1804,5 +1786,23 @@
     "bajada": "Las imágenes son del jueves, en el tramo entre Aarón Castellanos y Diego de Alvear. Los cambios bruscos de temperatura y la falta de oxígeno en el agua aparecen entre las causas posibles.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/9cc03825b5b547babb0f24ec29adb608-1.jpg",
     "archivo": "redes/laguna-la-picasa-mortandad-de-peces-pejerrey-ruta-7-aaron-castellanos.jpg"
+  },
+  {
+    "id": "venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron",
+    "categoria": "Región",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "Venado Tuerto: encontraron una comadreja escondida dentro de un placard y Bomberos y Policía la devolvieron a su hábitat",
+    "bajada": "Pasó el domingo cerca del mediodía en una casa de calle Iturraspe al 1700. El animal fue capturado sin problemas y liberado lejos de la zona urbana.",
+    "foto": "img/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron.jpg",
+    "archivo": "redes/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron.jpg"
+  },
+  {
+    "id": "acebal-entradera-violenta-dos-detenidos-villa-gobernador-galvez-4-5-millones-camaras",
+    "categoria": "Policiales",
+    "fecha": "Lunes 14 de diciembre de 2026",
+    "titular": "Acebal: detuvieron a dos hombres por una violenta entradera y les secuestraron 4,5 millones de pesos gracias a las cámaras",
+    "bajada": "Tres delincuentes vestidos de trabajadores maniataron y golpearon a tres moradores, entre ellos un hombre mayor. La patente del auto, captada por las cámaras, llevó a la Policía hasta Villa Gobernador Gálvez.",
+    "foto": "img/notas/acebal-entradera-violenta-dos-detenidos-villa-gobernador-galvez-4-5-millones-camaras.jpg",
+    "archivo": "redes/acebal-entradera-violenta-dos-detenidos-villa-gobernador-galvez-4-5-millones-camaras.jpg"
   }
 ]
