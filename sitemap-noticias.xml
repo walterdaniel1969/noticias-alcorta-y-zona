@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T19:02:39-03:00</news:publication_date>
+      <news:title>Carreras: el recuerdo del «Tati» Angelini, el piloto que fue referente de Dodge en el TC y murió a los 31 años en un accidente aéreo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-clausuran-comercio-maxwell-435-venta-pirotecnia-allanamiento-pdi</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
