@@ -1,14 +1,5 @@
 [
   {
-    "id": "santa-isabel-comuna-reinicio-obra-sum-hospital-guarderia-fondos-propios",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Santa Isabel: la Comuna retomó con fondos propios la obra del SUM del hospital, donde funcionará la Guardería Isabelense",
-    "bajada": "Los trabajos se habían frenado porque, según la Comuna, la Provincia nunca giró el 50% restante del financiamiento. El espacio tendrá guardería, lugar para adultos mayores y talleres.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-6.07.59-PM-scaled.jpeg",
-    "archivo": "redes/santa-isabel-comuna-reinicio-obra-sum-hospital-guarderia-fondos-propios.jpg"
-  },
-  {
     "id": "san-jose-de-la-esquina-cruz-alta-firman-hermanamiento-miercoles",
     "categoria": "Región",
     "fecha": "Martes 1 de diciembre de 2026",
@@ -1808,5 +1799,14 @@
     "bajada": "Ocurrió poco después de la medianoche en el kilómetro 3. Iba en una Honda Wave, frenó de golpe detrás de un camión, cayó al asfalto y un Renault Sandero no pudo esquivarlo.",
     "foto": "img/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg",
     "archivo": "redes/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg"
+  },
+  {
+    "id": "rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Rosario: descarriló el tren a Buenos Aires en avenida Francia y Güemes, cuatro vagones quedaron fuera de las vías y hay corte total",
+    "bajada": "Iban 55 pasajeros y ninguno resultó herido. Se cayó el paso peatonal y volver a encarrilar la formación llevará varias horas: piden usar Suipacha, Ovidio Lagos o el túnel Illia.",
+    "foto": "img/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg",
+    "archivo": "redes/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg"
   }
 ]
