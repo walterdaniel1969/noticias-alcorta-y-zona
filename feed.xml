@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:07:43 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:38:44 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Tucumán: cuatro personas murieron en un choque frontal entre un auto y una camioneta en la nueva traza de la Ruta 38</title>
+      <link>https://noticiasalcortayzona.com/notas/tucuman-cuatro-muertos-choque-frontal-auto-camioneta-ruta-38-los-guchea?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/tucuman-cuatro-muertos-choque-frontal-auto-camioneta-ruta-38-los-guchea</guid>
+      <description>Viajaban en un Volkswagen Suran que impactó de frente contra una Amarok a la altura de Los Guchea. El conductor de la camioneta sobrevivió y fue llevado al hospital de Concepción.</description>
+      <category>Nación</category>
+      <pubDate>Tue, 15 Dec 2026 19:38:43 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/tucuman-cuatro-muertos-choque-frontal-auto-camioneta-ruta-38-los-guchea.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/tucuman-cuatro-muertos-choque-frontal-auto-camioneta-ruta-38-los-guchea.jpg" medium="image" />
+    </item>
     <item>
       <title>Carreras: el recuerdo del «Tati» Angelini, el piloto que fue referente de Dodge en el TC y murió a los 31 años en un accidente aéreo</title>
       <link>https://noticiasalcortayzona.com/notas/carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 14 Dec 2026 11:32:32 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-chiarella-compactaran-moto-de-joven-que-hizo-willy-y-choco-tolerancia-cero.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-chiarella-compactaran-moto-de-joven-que-hizo-willy-y-choco-tolerancia-cero.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: el municipio entregó 600 certificados a vecinos que hicieron cursos de oficios, cultura y formación durante 2026</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-municipio-entrego-600-certificados-de-cursos-y-capacitaciones-2026?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-municipio-entrego-600-certificados-de-cursos-y-capacitaciones-2026</guid>
-      <description>Hubo capacitaciones en electricidad, soldadura, gastronomía y mecánica, cursos con la UNR en diseño gráfico, fotografía y sonido, y talleres para adultos mayores.</description>
-      <category>Región</category>
-      <pubDate>Mon, 14 Dec 2026 11:32:32 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-municipio-entrego-600-certificados-de-cursos-y-capacitaciones-2026.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-municipio-entrego-600-certificados-de-cursos-y-capacitaciones-2026.jpg" medium="image" />
     </item>
   </channel>
 </rss>
