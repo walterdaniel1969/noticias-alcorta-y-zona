@@ -1,50 +1,5 @@
 [
   {
-    "id": "alcorta-incendio-casa-san-martin-600-disco-tres-personas-samco",
-    "categoria": "Alcorta",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Alcorta: se prendió fuego una casa de calle San Martín mientras cocinaban en el disco y tres personas fueron atendidas en el SAMCo",
-    "bajada": "Las llamas empezaron en la galería, con una garrafa y un disco con aceite, y llegaron al interior. Los tres ocupantes inhalaron humo al intentar apagarlo y están fuera de peligro.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/Incendio-1.jpg",
-    "archivo": "redes/alcorta-incendio-casa-san-martin-600-disco-tres-personas-samco.jpg"
-  },
-  {
-    "id": "venado-tuerto-jornada-regional-adicciones-31-localidades-general-lopez",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Venado Tuerto: equipos de las 31 localidades de General López se reunieron para planificar la prevención de adicciones en 2027",
-    "bajada": "La jornada regional, organizada por la Aprecod y el dispositivo Acompañarte, se hizo en el Centro de Día Creer. También se presentó la asociación «Volver a la Vida», que atiende en la ciudad desde octubre.",
-    "foto": "https://sur24cdn.eleco.com.ar/media/2026/11/jornada_adicciones2.webp",
-    "archivo": "redes/venado-tuerto-jornada-regional-adicciones-31-localidades-general-lopez.jpg"
-  },
-  {
-    "id": "villada-ivo-kovacevic-sacerdote-primera-misa-tras-40-anos",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Villada: después de 40 años, un joven del pueblo se ordenó sacerdote y volvió para celebrar su primera misa",
-    "bajada": "Ivo Jesús Kovacevic, de 27 años, fue ordenado el viernes en la Basílica de Lourdes de Rosario y el sábado ofició su primera misa en la iglesia San Carlos Borromeo.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.49.41-1024x709.jpeg",
-    "archivo": "redes/villada-ivo-kovacevic-sacerdote-primera-misa-tras-40-anos.jpg"
-  },
-  {
-    "id": "venado-tuerto-nuestro-terreno-6-inscripcion-100-lotes-municipales",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Venado Tuerto: abrió la inscripción de Nuestro Terreno 6 para sortear 100 lotes municipales en El Cruce, Cayetano Silva e Iturbide",
-    "bajada": "La inscripción es solo online y vence el 31 de diciembre. Se pide al menos cuatro años de residencia e ingresos de entre 1 y 12 salarios mínimos; el sorteo sería en los primeros meses de 2027.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/nuestro-terreno-lotes-2-1280x960.jpg",
-    "archivo": "redes/venado-tuerto-nuestro-terreno-6-inscripcion-100-lotes-municipales.jpg"
-  },
-  {
-    "id": "fighiera-motociclista-74-anos-murio-choque-camion-ruta-21",
-    "categoria": "Policiales",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Fighiera: un motociclista de 74 años murió al chocar con un camión en la Ruta 21 y el conductor quedó detenido",
-    "bajada": "La víctima fue identificada como Juan Hugo Lencina. El chofer del camión, de 52 años, fue imputado por homicidio culposo y el fiscal Alejandro Ferlazzo investiga cómo se produjo el choque.",
-    "foto": "https://media.lacapital.com.ar/p/68a7da050c5865920c5f6dac5ae9971f/adjuntos/203/imagenes/103/563/0103563460/siniestro-fighiera-3011-2.jpg",
-    "archivo": "redes/fighiera-motociclista-74-anos-murio-choque-camion-ruta-21.jpg"
-  },
-  {
     "id": "bigand-vialidad-nacional-corte-pasto-ruta-178-limite-buenos-aires",
     "categoria": "Región",
     "fecha": "Martes 1 de diciembre de 2026",
@@ -1808,5 +1763,50 @@
     "bajada": "En el operativo «Ammu-Nation» detuvieron a una pareja y secuestraron 12 armas, más de 6.000 municiones y nueve kilos de pólvora. Uno de los comercios fue clausurado.",
     "foto": "https://images-tools.cadena3.com/tools/r/c035a70a-44ca-4a0d-bfd6-00e5445bdfea.jpg?width=1200&height=740",
     "archivo": "redes/rosario-pfa-desarticulo-red-de-trafico-de-armas-por-encomiendas-cuatro-armerias-allanadas.jpg"
+  },
+  {
+    "id": "alcorta-samco-mas-de-72-mil-consultas-en-2026-y-80-mil-con-el-caps",
+    "categoria": "Alcorta",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Alcorta: el SAMCo ya superó las 72.000 consultas médicas en 2026 y con el CAPS las atenciones pasan las 80.000",
+    "bajada": "El hospital promedia unas 6.000 consultas por mes en el edificio central y cada vez atiende a más pacientes que llegan de localidades vecinas.",
+    "foto": "https://noticiasalcortayzona.com/img/alcorta-samco-fachada-hospital-maiztegui.jpg",
+    "archivo": "redes/alcorta-samco-mas-de-72-mil-consultas-en-2026-y-80-mil-con-el-caps.jpg"
+  },
+  {
+    "id": "venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Venado Tuerto: el ministro Enrico confirmó que la Circunvalación se inaugura este domingo 20 con un acto en la rotonda de calle Espora",
+    "bajada": "Son unos 12 kilómetros con cinco rotondas, bicisendas e iluminación LED que conectan la Ruta 8 con la Ruta 33 y se empalmarán con la nueva Ruta Provincial 96.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-9.01.34-PM.jpeg",
+    "archivo": "redes/venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora.jpg"
+  },
+  {
+    "id": "hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido",
+    "categoria": "Policiales",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Hughes: en un megaoperativo secuestraron un camión Ford Cargo que no tenía su número de identificación y aprehendieron al conductor",
+    "bajada": "A la unidad le faltaban la placa identificatoria y los stickers de seguridad con el número VIN, por lo que se investiga una posible adulteración.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-11.22.31-PM.jpeg",
+    "archivo": "redes/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido.jpg"
+  },
+  {
+    "id": "megavoltios-cierra-el-ano-en-venado-tuerto-viernes-18-y-noche-blanca-de-firmat",
+    "categoria": "Cultura",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Firmat y Venado Tuerto: la banda de rock Megavoltios cierra el año con un show el viernes en el 1927 y otro gratis en la Noche Blanca",
+    "bajada": "El grupo firmatense toca el viernes 18 en Venado junto a El Gordo Tramposo y el domingo 20 en la Noche Blanca de Firmat, con entrada libre.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-5.18.26-PM4.jpeg",
+    "archivo": "redes/megavoltios-cierra-el-ano-en-venado-tuerto-viernes-18-y-noche-blanca-de-firmat.jpg"
+  },
+  {
+    "id": "los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Los Quirquinchos: la Comuna prepara una «Noche Mágica» navideña con Papá Noel, música y feria el domingo 20 en el predio del ferrocarril",
+    "bajada": "El encuentro arranca a las 20 y habrá un buzón para cartas navideñas; además, la Comuna sortea premios entre los vecinos que decoren sus casas.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.05.25-PM.jpeg",
+    "archivo": "redes/los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril.jpg"
   }
 ]
