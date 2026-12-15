@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T10:57:52-03:00</news:publication_date>
+      <news:title>Rosario: descarriló el tren a Buenos Aires en avenida Francia y Güemes, cuatro vagones quedaron fuera de las vías y hay corte total</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/granadero-baigorria-camionero-atacado-por-tres-perros-autopista-rosario-santa-fe-km-4</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

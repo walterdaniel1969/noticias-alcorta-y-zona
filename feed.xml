@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:40:37 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:57:53 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Rosario: descarriló el tren a Buenos Aires en avenida Francia y Güemes, cuatro vagones quedaron fuera de las vías y hay corte total</title>
+      <link>https://noticiasalcortayzona.com/notas/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total</guid>
+      <description>Iban 55 pasajeros y ninguno resultó herido. Se cayó el paso peatonal y volver a encarrilar la formación llevará varias horas: piden usar Suipacha, Ovidio Lagos o el túnel Illia.</description>
+      <category>Región</category>
+      <pubDate>Tue, 15 Dec 2026 10:57:52 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg" medium="image" />
+    </item>
     <item>
       <title>Granadero Baigorria: tres perros atacaron a un camionero en plena autopista Rosario-Santa Fe y terminó con suturas en el HECA</title>
       <link>https://noticiasalcortayzona.com/notas/granadero-baigorria-camionero-atacado-por-tres-perros-autopista-rosario-santa-fe-km-4?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 14 Dec 2026 06:33:17 -0300</pubDate>
       <enclosure url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-14.21.52.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://diariocastellanos.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-14.21.52.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Santa Fe: la Ley Tributaria 2027 propone descontar de Ingresos Brutos el 50% de lo que las industrias inviertan</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-ley-tributaria-2027-credito-fiscal-50-inversiones-industriales-ingresos-brutos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-ley-tributaria-2027-credito-fiscal-50-inversiones-industriales-ingresos-brutos</guid>
-      <description>El proyecto del Gobierno provincial suma un crédito fiscal para obras, maquinaria, modernización y eficiencia energética, y estira hasta fines de 2027 la estabilidad fiscal para las pymes industriales.</description>
-      <category>Economía</category>
-      <pubDate>Mon, 14 Dec 2026 06:33:17 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-ley-tributaria-2027-credito-fiscal-50-inversiones-industriales-ingresos-brutos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-ley-tributaria-2027-credito-fiscal-50-inversiones-industriales-ingresos-brutos.jpg" medium="image" />
     </item>
   </channel>
 </rss>
