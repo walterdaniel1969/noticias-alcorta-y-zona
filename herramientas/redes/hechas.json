@@ -1,14 +1,5 @@
 [
   {
-    "id": "bigand-vialidad-nacional-corte-pasto-ruta-178-limite-buenos-aires",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Bigand: Vialidad Nacional corta el pasto de la Ruta 178 hacia el límite con Buenos Aires y prevé habilitar el tramo de Armstrong esta semana",
-    "bajada": "Las cuadrillas trabajan con desmalezadoras y tractor sin cortar carriles. Entre Villa Eloísa y Las Rosas rige una velocidad máxima recomendada de 80 km/h por reparaciones.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-11.42.21-AM1.jpeg",
-    "archivo": "redes/bigand-vialidad-nacional-corte-pasto-ruta-178-limite-buenos-aires.jpg"
-  },
-  {
     "id": "santa-isabel-comuna-reinicio-obra-sum-hospital-guarderia-fondos-propios",
     "categoria": "Región",
     "fecha": "Martes 1 de diciembre de 2026",
@@ -1808,5 +1799,14 @@
     "bajada": "El encuentro arranca a las 20 y habrá un buzón para cartas navideñas; además, la Comuna sortea premios entre los vecinos que decoren sus casas.",
     "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.05.25-PM.jpeg",
     "archivo": "redes/los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril.jpg"
+  },
+  {
+    "id": "granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3",
+    "categoria": "Policiales",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Granadero Baigorria: un motociclista murió en la autopista Rosario-Santa Fe tras chocar detrás de un camión y ser embestido por un auto",
+    "bajada": "Ocurrió poco después de la medianoche en el kilómetro 3. Iba en una Honda Wave, frenó de golpe detrás de un camión, cayó al asfalto y un Renault Sandero no pudo esquivarlo.",
+    "foto": "img/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg",
+    "archivo": "redes/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg"
   }
 ]
