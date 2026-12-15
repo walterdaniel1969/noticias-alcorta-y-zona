@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:37:41 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:58:16 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Granadero Baigorria: un motociclista murió en la autopista Rosario-Santa Fe tras chocar detrás de un camión y ser embestido por un auto</title>
+      <link>https://noticiasalcortayzona.com/notas/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3</guid>
+      <description>Ocurrió poco después de la medianoche en el kilómetro 3. Iba en una Honda Wave, frenó de golpe detrás de un camión, cayó al asfalto y un Renault Sandero no pudo esquivarlo.</description>
+      <category>Policiales</category>
+      <pubDate>Tue, 15 Dec 2026 07:58:15 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: el SAMCo ya superó las 72.000 consultas médicas en 2026 y con el CAPS las atenciones pasan las 80.000</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-samco-mas-de-72-mil-consultas-en-2026-y-80-mil-con-el-caps?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 14 Dec 2026 06:33:17 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: cayeron 30 milímetros en 15 minutos y el agua arrastró varios metros un auto estacionado en Hipólito Yrigoyen al 1800</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen</guid>
-      <description>Fue durante la tormenta que acompañó el alerta naranja. Un vecino de la zona rural midió 43 milímetros en el mismo lapso; el auto no tenía a nadie adentro y el agua bajó rápido.</description>
-      <category>Región</category>
-      <pubDate>Sun, 13 Dec 2026 18:31:11 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen.jpg" medium="image" />
     </item>
   </channel>
 </rss>
