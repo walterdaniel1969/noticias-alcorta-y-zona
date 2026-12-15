@@ -1,41 +1,5 @@
 [
   {
-    "id": "san-jose-de-la-esquina-cruz-alta-firman-hermanamiento-miercoles",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "San José de la Esquina y Cruz Alta firman este miércoles un acuerdo de hermanamiento en la Réplica del Fuerte Guardia de la Esquina",
-    "bajada": "El acto será el 2 de diciembre a las 10 en el Predio del Río y prevé intercambios en cultura, educación, turismo, historia y deporte entre las dos localidades.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-9.15.21-AM.jpeg",
-    "archivo": "redes/san-jose-de-la-esquina-cruz-alta-firman-hermanamiento-miercoles.jpg"
-  },
-  {
-    "id": "godeken-carnavales-2027-ensaya-batucada-inscripcion-comparsa-sol-naciente",
-    "categoria": "Cultura",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Gödeken ya palpita los Carnavales 2027: ensaya la batucada y está abierta la inscripción a la comparsa Sol Naciente",
-    "bajada": "La batucada para chicos y jóvenes ensaya los martes a las 18:30. Para sumarse a la comparsa hay tiempo hasta el 26 de diciembre.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-9.45.00-AM.jpeg",
-    "archivo": "redes/godeken-carnavales-2027-ensaya-batucada-inscripcion-comparsa-sol-naciente.jpg"
-  },
-  {
-    "id": "villada-nueva-aula-escuela-209-ameghino-abre-1000-aulas-dealbera",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Villada: la Comuna terminó en cuatro meses una nueva aula para la Escuela 209 y ya construye otra para el jardín",
-    "bajada": "La obra, del programa provincial Abre 1000 Aulas, mide 9 por 9 metros y tiene aire acondicionado, calefacción y muebles nuevos. Los alumnos la usarán desde el año próximo.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-9.15.37-AM.jpeg",
-    "archivo": "redes/villada-nueva-aula-escuela-209-ameghino-abre-1000-aulas-dealbera.jpg"
-  },
-  {
-    "id": "santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja",
-    "categoria": "Policiales",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Santiago del Estero: detienen a un hombre acusado de golpear a su hijo de 2 años y a su pareja",
-    "bajada": "Según la denuncia, le dio una cachetada al nene porque lo despertó sin querer, y después atacó a golpes a la madre cuando ella intentó defenderlo.",
-    "foto": "img/notas/santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja.jpg",
-    "archivo": "redes/santiago-del-estero-villa-robles-detenido-golpear-hijo-2-anos-pareja.jpg"
-  },
-  {
     "id": "san-gregorio-allanamientos-amenazas-secuestran-12-armas-detenido",
     "categoria": "Policiales",
     "fecha": "Martes 1 de diciembre de 2026",
@@ -1808,5 +1772,41 @@
     "bajada": "Iban 55 pasajeros y ninguno resultó herido. Se cayó el paso peatonal y volver a encarrilar la formación llevará varias horas: piden usar Suipacha, Ovidio Lagos o el túnel Illia.",
     "foto": "img/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg",
     "archivo": "redes/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg"
+  },
+  {
+    "id": "godeken-carnavales-2027-5-y-6-de-febrero-inscripcion-comparsa-sol-naciente",
+    "categoria": "Cultura",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Gödeken: los Carnavales 2027 serán el viernes 5 y el sábado 6 de febrero y la comparsa Sol Naciente abre la inscripción hasta el 26",
+    "bajada": "La Comuna confirmó las dos noches del corso y anticipó que la grilla artística se conocerá en las próximas semanas. La batucada ensaya los martes a las 18.30.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.12.10-PM.jpeg",
+    "archivo": "redes/godeken-carnavales-2027-5-y-6-de-febrero-inscripcion-comparsa-sol-naciente.jpg"
+  },
+  {
+    "id": "santa-isabel-150-vecinos-recibieron-certificados-cierre-talleres-educativos-y-culturales",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Santa Isabel: más de 150 vecinos participaron del cierre de los talleres educativos y culturales y recibieron sus certificados",
+    "bajada": "La jornada se hizo en El Centenario, con presentaciones artísticas y stands con los trabajos del año. El gobierno local anunció que en 2027 sumará más propuestas de formación y capacitación laboral.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-5.18.21-PM-e1797281912301.jpeg",
+    "archivo": "redes/santa-isabel-150-vecinos-recibieron-certificados-cierre-talleres-educativos-y-culturales.jpg"
+  },
+  {
+    "id": "caseros-porfiri-y-la-ministra-tejeda-arman-la-agenda-2027-para-las-localidades-del-departamento",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Departamento Caseros: el diputado Fido Porfiri y la ministra Victoria Tejeda empezaron a armar la agenda de trabajo 2027 para los pueblos",
+    "bajada": "La idea es planificar a partir de las necesidades de cada localidad, con programas provinciales como Santa Fe Nutre y Buenas Prácticas, que financia mejoras en espacios comunitarios.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.37.47-PM.jpeg",
+    "archivo": "redes/caseros-porfiri-y-la-ministra-tejeda-arman-la-agenda-2027-para-las-localidades-del-departamento.jpg"
+  },
+  {
+    "id": "rosario-vecinos-ayudaron-a-encontrar-una-lechuza-rescatada-que-se-habia-escapado",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Rosario: vecinos se sumaron a la búsqueda de una lechuza rescatada que se escapó durante un vuelo de práctica y apareció el domingo",
+    "bajada": "El ave, cuidada por una veterinaria desde enero, no puede valerse sola en libertad. La Provincia recuerda que ante fauna silvestre en riesgo hay que llamar al 911.",
+    "foto": "https://media.lacapital.com.ar/p/24a262addd52adb88be45e8d8be196ce/adjuntos/203/imagenes/103/591/0103591603/1200x675/smart/lechuza-campanario.png",
+    "archivo": "redes/rosario-vecinos-ayudaron-a-encontrar-una-lechuza-rescatada-que-se-habia-escapado.jpg"
   }
 ]
