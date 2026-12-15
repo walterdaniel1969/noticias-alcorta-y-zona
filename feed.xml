@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:31:32 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:36:56 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -27,16 +27,6 @@
       <pubDate>Tue, 15 Dec 2026 06:30:41 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Hughes: en un megaoperativo secuestraron un camión Ford Cargo que no tenía su número de identificación y aprehendieron al conductor</title>
-      <link>https://noticiasalcortayzona.com/notas/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido</guid>
-      <description>A la unidad le faltaban la placa identificatoria y los stickers de seguridad con el número VIN, por lo que se investiga una posible adulteración.</description>
-      <category>Policiales</category>
-      <pubDate>Tue, 15 Dec 2026 06:30:41 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido.jpg" medium="image" />
     </item>
     <item>
       <title>Firmat y Venado Tuerto: la banda de rock Megavoltios cierra el año con un show el viernes en el 1927 y otro gratis en la Noche Blanca</title>
@@ -307,6 +297,16 @@
       <pubDate>Mon, 14 Dec 2026 06:33:17 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Firmat: cayeron 30 milímetros en 15 minutos y el agua arrastró varios metros un auto estacionado en Hipólito Yrigoyen al 1800</title>
+      <link>https://noticiasalcortayzona.com/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen</guid>
+      <description>Fue durante la tormenta que acompañó el alerta naranja. Un vecino de la zona rural midió 43 milímetros en el mismo lapso; el auto no tenía a nadie adentro y el agua bajó rápido.</description>
+      <category>Región</category>
+      <pubDate>Sun, 13 Dec 2026 18:31:11 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen.jpg" medium="image" />
     </item>
   </channel>
 </rss>

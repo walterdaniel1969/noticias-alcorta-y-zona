@@ -17,14 +17,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://noticiasalcortayzona.com/notas/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
-      <news:title>Hughes: en un megaoperativo secuestraron un camión Ford Cargo que no tenía su número de identificación y aprehendieron al conductor</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://noticiasalcortayzona.com/notas/megavoltios-cierra-el-ano-en-venado-tuerto-viernes-18-y-noche-blanca-de-firmat</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -358,54 +350,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-13T10:13:49-03:00</news:publication_date>
       <news:title>Misterios de la zona: la noche en que Roberto Pastorino vio una enorme bola de luz en la curva de la Ruta 8 y calló durante décadas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-motociclista-26-anos-herido-choco-contra-un-perro-falucho-y-peron</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T06:36:54-03:00</news:publication_date>
-      <news:title>Venado Tuerto: un motociclista de 26 años terminó en el hospital tras chocar contra un perro en Falucho y Perón</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T06:36:54-03:00</news:publication_date>
-      <news:title>Firmat: la Polifónica Mercedaria da hoy su concierto de villancicos de Navidad en la parroquia Virgen de la Merced</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-expo-sabores-ultimo-dia-la-fluvial-100-emprendimientos-entrada-gratis</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T06:36:54-03:00</news:publication_date>
-      <news:title>Rosario: la Expo Sabores vive hoy su última jornada en La Fluvial con 100 emprendimientos santafesinos y entrada gratis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-pago-32-millones-dolares-deuda-acumula-538-millones-fitch-moodys</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T06:36:54-03:00</news:publication_date>
-      <news:title>Santa Fe pagó otros 32 millones de dólares de deuda con fondos propios y ya canceló 538 millones desde 2023</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/g20-miami-doral-cumbre-lunes-martes-milei-viaja-hoy-trump-xi-lula-sin-sudafrica</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T06:36:54-03:00</news:publication_date>
-      <news:title>G20 en Miami: Milei viaja hoy a la cumbre de Trump en Doral, donde se esperan reuniones con Xi y Lula y no estará Sudáfrica</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/paraguay-temporal-13-muertos-4000-familias-evacuadas-rio-paraguay-emergencia</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T06:36:54-03:00</news:publication_date>
-      <news:title>Paraguay: el temporal ya dejó 13 muertos, más de 4.000 familias evacuadas y el Gobierno amplió la emergencia nacional</news:title>
     </news:news>
   </url>
 </urlset>
