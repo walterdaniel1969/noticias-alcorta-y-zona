@@ -1,14 +1,5 @@
 [
   {
-    "id": "canada-del-ucle-instalaron-cajero-automatico-aguardan-habilitacion",
-    "categoria": "Región",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "Cañada del Ucle: ya instalaron el cajero automático en el pueblo y ahora esperan la habilitación para empezar a usarlo",
-    "bajada": "El equipo llegó el lunes y quedó colocado en el lugar preparado con obras desde fines de octubre. Falta completar las etapas técnicas y todavía no hay fecha de inauguración.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-9.44.55-AM.jpeg",
-    "archivo": "redes/canada-del-ucle-instalaron-cajero-automatico-aguardan-habilitacion.jpg"
-  },
-  {
     "id": "villa-constitucion-primera-fiesta-provincial-pati-10-mil-personas",
     "categoria": "Cultura",
     "fecha": "Martes 1 de diciembre de 2026",
@@ -1808,5 +1799,14 @@
     "bajada": "El intendente Lucas Fanelli cortó la cinta y destacó que en un año y medio se hicieron seis aulas y dos baños en la ciudad.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-4.24.04-PM.jpeg",
     "archivo": "redes/chabas-escuela-especial-2071-maria-montessori-inauguro-aula-mil-aulas-fanelli.jpg"
+  },
+  {
+    "id": "carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo",
+    "categoria": "Deportes",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Carreras: el recuerdo del «Tati» Angelini, el piloto que fue referente de Dodge en el TC y murió a los 31 años en un accidente aéreo",
+    "bajada": "Corrió 169 carreras en el Turismo Carretera, ganó tres finales y había sido segundo en Paraná dos semanas antes de estrellarse con su avioneta cerca de su pueblo, en septiembre de 2018.",
+    "foto": "img/carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo.jpg",
+    "archivo": "redes/carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo.jpg"
   }
 ]
