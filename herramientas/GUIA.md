@@ -122,6 +122,13 @@ da conflicto (por ejemplo en `index.html`, porque el dueño cargó una nota a ma
 `git rebase --abort`, `git fetch origin main`, `git reset --hard origin/main` y volvé a correr `publicar.py`
 con tu mismo JSON (tus fotos y tu JSON están fuera del repo, así que no se pierde nada); después commit y push.
 
+**Notas que manda el dueño (texto/capturas por WhatsApp) — SALEN AL INSTANTE (pedido del dueño, 15/12/2026):**
+cuando el dueño manda una nota para el portal (y siempre que diga «primicia»), es para publicarla YA, para no
+perder la primicia. No esperes a confirmarla con otros medios antes de publicar (se puede buscar después).
+Orden: publicar la nota (si dice «primicia», `destacada: true`) → push → cola de redes → apenas esté la placa,
+programarla en IG + FB + TikTok **a 2–3 minutos de ese momento** (la primera hora libre posible, aunque haya
+otras publicaciones cerca; sin tope diario ni separación de 1 hora). Nunca la dejes para un horario de más tarde.
+
 **Notas cargadas a mano por el dueño:** las carga desde https://noticiasalcortayzona.com/cargar (página
 privada). Las publica solo GitHub Actions ("Nota manual", `herramientas/publicar_manual.py`). Cuentan como
 ya publicadas: no las repitas ni las edites.
