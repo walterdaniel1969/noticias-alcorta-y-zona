@@ -1,14 +1,5 @@
 [
   {
-    "id": "san-gregorio-allanamientos-amenazas-secuestran-12-armas-detenido",
-    "categoria": "Policiales",
-    "fecha": "Martes 1 de diciembre de 2026",
-    "titular": "San Gregorio: secuestran más de una docena de armas en dos allanamientos por amenazas y detienen a un hombre de 60 años",
-    "bajada": "La PDI encontró escopetas, fusiles, revólveres, una carabina y gran cantidad de municiones en dos casas de calles Mitre y Rivadavia. La causa es por amenazas calificadas y tenencia ilegal de arma de fuego.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-8.48.31-AM1.jpeg",
-    "archivo": "redes/san-gregorio-allanamientos-amenazas-secuestran-12-armas-detenido.jpg"
-  },
-  {
     "id": "venado-tuerto-joven-bigand-probation-fractura-mandibula-salida-boliche",
     "categoria": "Policiales",
     "fecha": "Martes 1 de diciembre de 2026",
@@ -1808,5 +1799,14 @@
     "bajada": "El ave, cuidada por una veterinaria desde enero, no puede valerse sola en libertad. La Provincia recuerda que ante fauna silvestre en riesgo hay que llamar al 911.",
     "foto": "https://media.lacapital.com.ar/p/24a262addd52adb88be45e8d8be196ce/adjuntos/203/imagenes/103/591/0103591603/1200x675/smart/lechuza-campanario.png",
     "archivo": "redes/rosario-vecinos-ayudaron-a-encontrar-una-lechuza-rescatada-que-se-habia-escapado.jpg"
+  },
+  {
+    "id": "perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca",
+    "categoria": "Policiales",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Pérez: grave choque entre un auto y un camión en la Ruta 33, activaron el Código Rojo y un herido fue trasladado en helicóptero al HECA",
+    "bajada": "Fue esta tarde, metros antes del empalme con la Ruta Provincial 14. Uno de los ocupantes sufrió una fractura expuesta, pero está hemodinámicamente estable.",
+    "foto": "img/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca.jpg",
+    "archivo": "redes/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca.jpg"
   }
 ]
