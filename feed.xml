@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:58:51 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:39:57 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Granadero Baigorria: tres perros atacaron a un camionero en plena autopista Rosario-Santa Fe y terminó con suturas en el HECA</title>
+      <link>https://noticiasalcortayzona.com/notas/granadero-baigorria-camionero-atacado-por-tres-perros-autopista-rosario-santa-fe-km-4?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/granadero-baigorria-camionero-atacado-por-tres-perros-autopista-rosario-santa-fe-km-4</guid>
+      <description>El hombre, de 49 años, fue mordido el lunes a la altura del kilómetro 4. Lo asistió la Brigada Motorizada de la Guardia Provincial tras un aviso del monitoreo de corredores viales.</description>
+      <category>Policiales</category>
+      <pubDate>Tue, 15 Dec 2026 10:39:56 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/granadero-baigorria-camionero-atacado-por-tres-perros-autopista-rosario-santa-fe-km-4.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/granadero-baigorria-camionero-atacado-por-tres-perros-autopista-rosario-santa-fe-km-4.jpg" medium="image" />
+    </item>
     <item>
       <title>Granadero Baigorria: un motociclista murió en la autopista Rosario-Santa Fe tras chocar detrás de un camión y ser embestido por un auto</title>
       <link>https://noticiasalcortayzona.com/notas/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 14 Dec 2026 06:33:17 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-ley-tributaria-2027-credito-fiscal-50-inversiones-industriales-ingresos-brutos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-ley-tributaria-2027-credito-fiscal-50-inversiones-industriales-ingresos-brutos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Milei ya está en Miami para el G20: hoy expone sobre crecimiento y desregulación y a la noche va a la gala de Trump</title>
-      <link>https://noticiasalcortayzona.com/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump</guid>
-      <description>El Presidente viajó con el canciller Pablo Quirno y el ministro Luis Caputo. La reunión formal con Trump todavía no está confirmada por la Casa Blanca.</description>
-      <category>Nación</category>
-      <pubDate>Mon, 14 Dec 2026 06:33:17 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump.jpg" medium="image" />
     </item>
   </channel>
 </rss>

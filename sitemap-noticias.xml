@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/granadero-baigorria-camionero-atacado-por-tres-perros-autopista-rosario-santa-fe-km-4</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T10:39:56-03:00</news:publication_date>
+      <news:title>Granadero Baigorria: tres perros atacaron a un camionero en plena autopista Rosario-Santa Fe y terminó con suturas en el HECA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -350,14 +358,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-13T11:31:10-03:00</news:publication_date>
       <news:title>La caja chica para urgencias del Ministerio de Sturzenegger pagó 28 consumos en restaurantes por casi 2,4 millones de pesos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T10:13:49-03:00</news:publication_date>
-      <news:title>Misterios de la zona: la noche en que Roberto Pastorino vio una enorme bola de luz en la curva de la Ruta 8 y calló durante décadas</news:title>
     </news:news>
   </url>
 </urlset>
