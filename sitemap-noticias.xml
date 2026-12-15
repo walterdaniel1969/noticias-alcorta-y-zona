@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-samco-mas-de-72-mil-consultas-en-2026-y-80-mil-con-el-caps</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
+      <news:title>Alcorta: el SAMCo ya superó las 72.000 consultas médicas en 2026 y con el CAPS las atenciones pasan las 80.000</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
+      <news:title>Venado Tuerto: el ministro Enrico confirmó que la Circunvalación se inaugura este domingo 20 con un acto en la rotonda de calle Espora</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
+      <news:title>Hughes: en un megaoperativo secuestraron un camión Ford Cargo que no tenía su número de identificación y aprehendieron al conductor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/megavoltios-cierra-el-ano-en-venado-tuerto-viernes-18-y-noche-blanca-de-firmat</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
+      <news:title>Firmat y Venado Tuerto: la banda de rock Megavoltios cierra el año con un show el viernes en el 1927 y otro gratis en la Noche Blanca</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
+      <news:title>Los Quirquinchos: la Comuna prepara una «Noche Mágica» navideña con Papá Noel, música y feria el domingo 20 en el predio del ferrocarril</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/pullaro-5300-obras-recorrio-rosario-hospital-regional-sur-acueducto-gran-rosario</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
+      <news:title>Pullaro recorrió obras en el Gran Rosario, prometió terminar el Hospital Regional Sur en dos años y dijo que hay 5.300 obras en la provincia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-devolvio-9451-millones-ingresos-brutos-saldos-a-favor-tope-15-millones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:30:41-03:00</news:publication_date>
+      <news:title>Santa Fe devolvió casi 9.500 millones de pesos de Ingresos Brutos por saldos a favor en 2026 y subió el tope mensual a 15 millones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/bombal-leonardo-fayos-dejo-de-ser-el-dt-de-bombal-juniors-club</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -350,30 +406,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-13T06:36:54-03:00</news:publication_date>
       <news:title>Paraguay: el temporal ya dejó 13 muertos, más de 4.000 familias evacuadas y el Gobierno amplió la emergencia nacional</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/telepase-santa-fe-como-adherirse-costo-peajes-autopista-rosario-santa-fe</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T22:32:09-03:00</news:publication_date>
-      <news:title>TelePASE en Santa Fe: cómo adherirse, cuánto cuesta y qué peajes ya no aceptan efectivo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/cic-venado-tuerto-turnos-horarios-telefono-direccion-centro-de-salud</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T22:32:09-03:00</news:publication_date>
-      <news:title>CIC de Venado Tuerto: cómo pedir turno, horarios, teléfonos y dirección del centro de salud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/river-campeon-torneo-clausura-2026-penales-rosario-central-la-plata</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T22:18:49-03:00</news:publication_date>
-      <news:title>¡River campeón! Le ganó a Rosario Central por penales y se quedó con el Torneo Clausura 2026</news:title>
     </news:news>
   </url>
 </urlset>

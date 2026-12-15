@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "alcorta-samco-mas-de-72-mil-consultas-en-2026-y-80-mil-con-el-caps",
+    "categoria": "Alcorta",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Alcorta: el SAMCo ya superó las 72.000 consultas médicas en 2026 y con el CAPS las atenciones pasan las 80.000",
+    "bajada": "El hospital promedia unas 6.000 consultas por mes en el edificio central y cada vez atiende a más pacientes que llegan de localidades vecinas.",
+    "foto": "https://noticiasalcortayzona.com/img/alcorta-samco-fachada-hospital-maiztegui.jpg"
+  },
+  {
+    "id": "venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Venado Tuerto: el ministro Enrico confirmó que la Circunvalación se inaugura este domingo 20 con un acto en la rotonda de calle Espora",
+    "bajada": "Son unos 12 kilómetros con cinco rotondas, bicisendas e iluminación LED que conectan la Ruta 8 con la Ruta 33 y se empalmarán con la nueva Ruta Provincial 96.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-9.01.34-PM.jpeg"
+  },
+  {
+    "id": "hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido",
+    "categoria": "Policiales",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Hughes: en un megaoperativo secuestraron un camión Ford Cargo que no tenía su número de identificación y aprehendieron al conductor",
+    "bajada": "A la unidad le faltaban la placa identificatoria y los stickers de seguridad con el número VIN, por lo que se investiga una posible adulteración.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-11.22.31-PM.jpeg"
+  },
+  {
+    "id": "megavoltios-cierra-el-ano-en-venado-tuerto-viernes-18-y-noche-blanca-de-firmat",
+    "categoria": "Cultura",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Firmat y Venado Tuerto: la banda de rock Megavoltios cierra el año con un show el viernes en el 1927 y otro gratis en la Noche Blanca",
+    "bajada": "El grupo firmatense toca el viernes 18 en Venado junto a El Gordo Tramposo y el domingo 20 en la Noche Blanca de Firmat, con entrada libre.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-5.18.26-PM4.jpeg"
+  },
+  {
+    "id": "los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril",
+    "categoria": "Región",
+    "fecha": "Martes 15 de diciembre de 2026",
+    "titular": "Los Quirquinchos: la Comuna prepara una «Noche Mágica» navideña con Papá Noel, música y feria el domingo 20 en el predio del ferrocarril",
+    "bajada": "El encuentro arranca a las 20 y habrá un buzón para cartas navideñas; además, la Comuna sortea premios entre los vecinos que decoren sus casas.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.05.25-PM.jpeg"
+  }
+]
