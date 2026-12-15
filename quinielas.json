@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:43:36-03:00",
+ "actualizado": "2026-12-14T21:09:41-03:00",
  "dias": {
   "2026-12-05": {
    "Ciudad (ex Nacional)": {
@@ -184,7 +184,8 @@
    "Ciudad (ex Nacional)": {
     "Matutina": "3089",
     "Previa": "3533",
-    "Primera": "7365"
+    "Primera": "7365",
+    "Vespertina": "8651"
    },
    "Córdoba": {
     "Matutina": "2268",
@@ -201,7 +202,8 @@
    "Santa Fe": {
     "Matutina": "4353",
     "Previa": "3800",
-    "Primera": "4715"
+    "Primera": "4715",
+    "Vespertina": "4172"
    }
   }
  },
