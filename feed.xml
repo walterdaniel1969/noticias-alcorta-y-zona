@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:38:25 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:39:27 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Encontraron un paquete con material pirotécnico para la venta. La responsable del local fue imputada por el Código de Convivencia y el negocio quedó cerrado.</description>
       <category>Región</category>
       <pubDate>Tue, 15 Dec 2026 18:38:25 -0300</pubDate>
-      <enclosure url="https://sur24.cdnartic.ar/media/2026/12/clausura2.webp" type="image/webp" length="0" />
-      <media:content url="https://sur24.cdnartic.ar/media/2026/12/clausura2.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-clausuran-comercio-maxwell-435-venta-pirotecnia-allanamiento-pdi.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-clausuran-comercio-maxwell-435-venta-pirotecnia-allanamiento-pdi.jpg" medium="image" />
     </item>
     <item>
       <title>Firmat: la profesora de baile Romina Galarza volvió a dar clases en Anasor cinco meses después de ser atropellada por una moto</title>
