@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-15T16:17:29-03:00</news:publication_date>
+      <news:title>Pérez: grave choque entre un auto y un camión en la Ruta 33, activaron el Código Rojo y un herido fue trasladado en helicóptero al HECA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/godeken-carnavales-2027-5-y-6-de-febrero-inscripcion-comparsa-sol-naciente</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

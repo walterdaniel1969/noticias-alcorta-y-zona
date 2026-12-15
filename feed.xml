@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:43:46 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:17:29 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Pérez: grave choque entre un auto y un camión en la Ruta 33, activaron el Código Rojo y un herido fue trasladado en helicóptero al HECA</title>
+      <link>https://noticiasalcortayzona.com/notas/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca</guid>
+      <description>Fue esta tarde, metros antes del empalme con la Ruta Provincial 14. Uno de los ocupantes sufrió una fractura expuesta, pero está hemodinámicamente estable.</description>
+      <category>Policiales</category>
+      <pubDate>Tue, 15 Dec 2026 16:17:29 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca.jpg" medium="image" />
+    </item>
     <item>
       <title>Gödeken: los Carnavales 2027 serán el viernes 5 y el sábado 6 de febrero y la comparsa Sol Naciente abre la inscripción hasta el 26</title>
       <link>https://noticiasalcortayzona.com/notas/godeken-carnavales-2027-5-y-6-de-febrero-inscripcion-comparsa-sol-naciente?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 14 Dec 2026 11:32:32 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/china-terremoto-de-magnitud-5-8-en-gansu-deja-mas-de-60-muertos-y-120-heridos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/china-terremoto-de-magnitud-5-8-en-gansu-deja-mas-de-60-muertos-y-120-heridos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: encontraron una comadreja escondida dentro de un placard y Bomberos y Policía la devolvieron a su hábitat</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron</guid>
-      <description>Pasó el domingo cerca del mediodía en una casa de calle Iturraspe al 1700. El animal fue capturado sin problemas y liberado lejos de la zona urbana.</description>
-      <category>Región</category>
-      <pubDate>Mon, 14 Dec 2026 06:33:17 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron.jpg" medium="image" />
     </item>
   </channel>
 </rss>
