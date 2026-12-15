@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/bombal-leonardo-fayos-dejo-de-ser-el-dt-de-bombal-juniors-club</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T21:09:10-03:00</news:publication_date>
+      <news:title>Bombal: Leonardo Fayos dejó de ser el director técnico de Bombal Juniors Club y se cierra su ciclo en el primer equipo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-pfa-desarticulo-red-de-trafico-de-armas-por-encomiendas-cuatro-armerias-allanadas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T21:09:10-03:00</news:publication_date>
+      <news:title>Rosario: la Policía Federal desarticuló una red que enviaba armas y municiones por encomienda a Misiones y allanó cuatro armerías</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/trambus-se-incendio-una-unidad-en-caballito-en-el-primer-dia-de-la-linea-t1</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T21:09:10-03:00</news:publication_date>
+      <news:title>Buenos Aires: se incendió una unidad del TramBus en Caballito en el primer día de funcionamiento de la nueva línea T1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/g20-miami-las-perlitas-mozo-retirado-durante-el-discurso-de-xi-sheinbaum-meloni-y-lavrov</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T21:09:10-03:00</news:publication_date>
+      <news:title>G20 en Miami: el mozo retirado por la seguridad durante el discurso de Xi y otras escenas que se hicieron virales en la cumbre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/bigand-asalto-rural-hallaron-la-hilux-robada-y-creen-que-la-banda-no-es-de-la-region</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -342,62 +374,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-12T22:18:49-03:00</news:publication_date>
       <news:title>¡River campeón! Le ganó a Rosario Central por penales y se quedó con el Torneo Clausura 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/elortondo-firmat-teko-gerez-damian-palacios-campeones-olimpia-venadense-basquet</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
-      <news:title>Elortondo y Firmat: Teko Gerez y Damián Palacios sumaron otro título con Olimpia y ya son campeones con varios clubes de la Venadense</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-venado-integra-casi-1400-preinscriptos-becas-2027-documentacion-16-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
-      <news:title>Venado Tuerto: casi 1.400 estudiantes se preinscribieron en las becas municipales Venado Integra y desde el miércoles 16 se presenta la documentación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/perez-vuelve-a-caer-el-negro-walter-ocho-allanamientos-narcomenudeo-siete-detenidos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
-      <news:title>Pérez: ocho allanamientos por venta de drogas y vuelve a quedar detenido «el Negro Walter», un condenado por narcotráfico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/roldan-provincia-licito-rotonda-ruta-a012-y-ruta-9-vieja-12-ofertas-4063-millones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
-      <news:title>Roldán: la Provincia abrió los sobres para construir la rotonda del cruce de la Ruta A012 y la Ruta 9 vieja, con 12 empresas interesadas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-tres-ambulancias-0-km-departamento-san-martin-san-jorge-el-trebol-canada-rosquin</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
-      <news:title>Santa Fe: el departamento San Martín sumó tres ambulancias 0 km y la Provincia ya incorporó 277 móviles sanitarios en dos años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/deportados-ice-18-argentinos-varados-ecuador-falla-tecnica-llegarian-domingo-13</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
-      <news:title>Deportados por el ICE: el vuelo con 18 argentinos quedó varado en Ecuador por una falla técnica y llegarían recién el domingo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/espana-puigdemont-volvio-barcelona-despues-de-nueve-anos-amnistia-parlamento-cataluna</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:40:27-03:00</news:publication_date>
-      <news:title>España: Carles Puigdemont volvió a Barcelona después de nueve años en Bélgica, tras quedar alcanzado por la ley de amnistía</news:title>
     </news:news>
   </url>
 </urlset>
