@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/murphy-detenido-amenazas-redes-liga-venadense-secuestraron-arma</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
+      <news:title>Murphy: detuvieron a un hombre que amenazó en redes a la Liga Venadense de Fútbol y le secuestraron un arma</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-venado-tuerto-tati-buljubasich-nuevo-director-deportivo-rosario-central</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
+      <news:title>Firmat y Venado Tuerto: el exarquero «Tati» Buljubasich es el nuevo director deportivo de Rosario Central</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
+      <news:title>General López: el quirófano móvil hizo 761 castraciones de perros y gatos en 2026, casi el doble que el año pasado</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-municipalidad-bonos-40-mil-millones-pavimento-definitivo-barrios</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
+      <news:title>Rosario: la Municipalidad sale a la Bolsa a buscar 40 mil millones de pesos para pavimento definitivo en los barrios</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-devolvio-9450-millones-saldos-a-favor-ingresos-brutos-2026-tope-15-millones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
+      <news:title>Santa Fe ya devolvió casi 9.500 millones de pesos en 2026 a contribuyentes con saldo a favor en Ingresos Brutos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -278,62 +318,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-14T18:30:45-03:00</news:publication_date>
       <news:title>Euro: el Banco Central Europeo presentó los nuevos billetes con ríos y aves, que empezarán a circular a partir de 2030</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-chiarella-compactaran-moto-de-joven-que-hizo-willy-y-choco-tolerancia-cero</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
-      <news:title>Venado Tuerto: el motociclista que hizo un «willy» y chocó se quedará sin moto, porque el municipio la mandará a compactar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-municipio-entrego-600-certificados-de-cursos-y-capacitaciones-2026</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
-      <news:title>Firmat: el municipio entregó 600 certificados a vecinos que hicieron cursos de oficios, cultura y formación durante 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/ciclismo-firmatenses-campeones-y-subcampeones-revancha-interprovincial-maximo-paz</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
-      <news:title>Máximo Paz y Firmat: ciclistas firmatenses ganaron tres títulos y dos subcampeonatos en el cierre del Campeonato Revancha Interprovincial</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-tres-obreros-heridos-por-electrocucion-en-rioja-entre-maipu-y-san-martin</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
-      <news:title>Rosario: tres obreros que trabajaban en una conexión de agua sufrieron una descarga eléctrica en pleno microcentro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-locales-vacios-del-centro-9-por-ciento-nivel-mas-alto-en-cinco-anos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
-      <news:title>Rosario: los locales vacíos en el centro llegaron al 9,1%, el nivel más alto de los últimos cinco años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/inflacion-de-noviembre-indec-la-publica-el-martes-y-consultoras-esperan-entre-1-6-y-1-8</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
-      <news:title>Inflación de noviembre: el INDEC da a conocer el dato este martes y las consultoras esperan entre 1,6% y 1,8%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/china-terremoto-de-magnitud-5-8-en-gansu-deja-mas-de-60-muertos-y-120-heridos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
-      <news:title>China: un terremoto de magnitud 5,8 en la provincia de Gansu dejó más de 60 muertos y unos 120 heridos</news:title>
     </news:news>
   </url>
 </urlset>
