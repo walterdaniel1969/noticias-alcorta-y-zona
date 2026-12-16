@@ -1,14 +1,5 @@
 [
   {
-    "id": "casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion",
-    "categoria": "Cultura",
-    "fecha": "Miércoles 2 de diciembre de 2026",
-    "titular": "Casilda: la casa del águila de Juan Pescio, fundador de Nueva Roma, pasará a ser patrimonio de la ciudad tras una donación",
-    "bajada": "El Concejo Municipal aprobó por unanimidad aceptar el inmueble de Sargento Cabral 2061, reconocible por el águila que corona su fachada.",
-    "foto": "https://lanuevasenda.com.ar/wp-content/uploads/2026/12/juanpescio1.webp",
-    "archivo": "redes/casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion.jpg"
-  },
-  {
     "id": "rosario-mi-bici-tu-bici-11-anos-200-mil-usuarios-nuevas-estaciones",
     "categoria": "Región",
     "fecha": "Miércoles 2 de diciembre de 2026",
@@ -1808,5 +1799,14 @@
     "bajada": "La senadora Leticia Di Gregorio presentó el balance: en tres años ya se castraron 1.527 animales y el programa seguirá en 2027 con nuevas recorridas por los pueblos.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-8.25.07-AM1-scaled.jpeg",
     "archivo": "redes/general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio.jpg"
+  },
+  {
+    "id": "peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Peyrano: un empresario agropecuario admitió en un juicio abreviado que facilitaba sus campos para avionetas con cocaína",
+    "bajada": "Eduardo Andrés Delpiano, de 48 años, reconoció ante la Justicia Federal su participación en una red narco con ramificaciones en el sur de Santa Fe y el norte bonaerense. Prestaba campos con pistas de aterrizaje.",
+    "foto": "https://images-tools.cadena3.com/tools/r/9b14500b-6eca-479f-b923-fe5b8d458b60.jpg?width=1200&height=740",
+    "archivo": "redes/peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado.jpg"
   }
 ]
