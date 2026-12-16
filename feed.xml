@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:40:35 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:41:50 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -35,8 +35,8 @@
       <description>Ya se había postergado por la alerta naranja del 12 de diciembre. Ahora se cayó porque varias atracciones no podían estar en la nueva fecha y el pronóstico anticipa tormentas.</description>
       <category>Región</category>
       <pubDate>Wed, 16 Dec 2026 18:35:35 -0300</pubDate>
-      <enclosure url="https://media.lacapital.com.ar/p/7b892d101eb8ba7719642b644be5acfc/adjuntos/203/imagenes/019/080/0019080186/1200x675/smart/hughes-1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://media.lacapital.com.ar/p/7b892d101eb8ba7719642b644be5acfc/adjuntos/203/imagenes/019/080/0019080186/1200x675/smart/hughes-1.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: los municipales cerraron el acuerdo por el nuevo valor de las horas extras, que se aplica desde diciembre</title>
