@@ -1,32 +1,5 @@
 [
   {
-    "id": "rosario-mi-bici-tu-bici-11-anos-200-mil-usuarios-nuevas-estaciones",
-    "categoria": "Región",
-    "fecha": "Miércoles 2 de diciembre de 2026",
-    "titular": "Rosario: Mi bici tu bici cumplió 11 años con casi 200 mil usuarios y más de 9 millones de viajes desde que empezó",
-    "bajada": "El sistema de bicicletas públicas sumó dos estaciones, en 9 de Julio y Corrientes y en Alem y Cerrito, y llega a 100 terminales. El 56% de los usuarios son mujeres.",
-    "foto": "https://media.lacapital.com.ar/p/ac0d1d77ac485473b85827258ba6385f/adjuntos/203/imagenes/102/533/0102533317/1200x675/smart/mi-bici-tu-bici-127-1jpg.jpg",
-    "archivo": "redes/rosario-mi-bici-tu-bici-11-anos-200-mil-usuarios-nuevas-estaciones.jpg"
-  },
-  {
-    "id": "firmat-condenan-dos-hermanas-venta-droga-calle-cuyo",
-    "categoria": "Policiales",
-    "fecha": "Miércoles 2 de diciembre de 2026",
-    "titular": "Firmat: condenan a dos hermanas por vender droga desde una casa de calle Cuyo al 800, una con cinco años de prisión efectiva",
-    "bajada": "Las dos habían sido detenidas en abril en un allanamiento por microtráfico. Una recibió cuatro años con prisión domiciliaria en noviembre y la otra, que ya tenía condenas federales, cinco años efectivos este martes.",
-    "foto": "https://www.ellitoral.com/images/2026/04/18/323rKBPGP_1300x655__1.jpg",
-    "archivo": "redes/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo.jpg"
-  },
-  {
-    "id": "venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre",
-    "categoria": "Región",
-    "fecha": "Miércoles 2 de diciembre de 2026",
-    "titular": "Venado Tuerto: el sábado 12 habrá una nueva recorrida abierta a los vecinos por las obras del antiguo hospital",
-    "bajada": "La diputada Sofía Galnares abrió la inscripción por formulario para conocer cómo avanzan el futuro Centro de Justicia Penal y el Centro Integrado de Seguridad, en Gutiérrez 53.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-9.01.56-AM.jpeg",
-    "archivo": "redes/venado-tuerto-nueva-recorrida-obras-antiguo-hospital-12-diciembre.jpg"
-  },
-  {
     "id": "firmat-cuf-acto-fin-cursada-2026-profesorado-educacion-fisica-2027",
     "categoria": "Región",
     "fecha": "Miércoles 2 de diciembre de 2026",
@@ -1808,5 +1781,32 @@
     "bajada": "Eduardo Andrés Delpiano, de 48 años, reconoció ante la Justicia Federal su participación en una red narco con ramificaciones en el sur de Santa Fe y el norte bonaerense. Prestaba campos con pistas de aterrizaje.",
     "foto": "https://images-tools.cadena3.com/tools/r/9b14500b-6eca-479f-b923-fe5b8d458b60.jpg?width=1200&height=740",
     "archivo": "redes/peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado.jpg"
+  },
+  {
+    "id": "firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes",
+    "categoria": "Región",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Firmat y el sur santafesino: un halo solar sorprendió al mediodía y llega una alerta amarilla por tormentas para el jueves y el viernes",
+    "bajada": "El anillo luminoso alrededor del sol se forma con cristales de hielo en nubes altas y suele anticipar cambios de tiempo. El SMN prevé entre 30 y 60 milímetros en la región.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_2706-scaled-e1797435062430.jpg",
+    "archivo": "redes/firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes.jpg"
+  },
+  {
+    "id": "elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Elortondo: detuvieron a un hombre que amenazó de muerte a su familia y a los policías con una cuchilla en calle Austria",
+    "bajada": "Tenía una restricción perimetral vigente respecto de la casa y de su padre. Le secuestraron dos cuchillas y quedó detenido por disposición de la Fiscalía.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.33.15-AM.jpeg",
+    "archivo": "redes/elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral.jpg"
+  },
+  {
+    "id": "hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero",
+    "categoria": "Región",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Hughes: suspendieron la Fiesta de Fin de Año que se había pasado al sábado 19 en la plaza Rivadavia y la Comuna evalúa un evento en enero",
+    "bajada": "Ya se había postergado por la alerta naranja del 12 de diciembre. Ahora se cayó porque varias atracciones no podían estar en la nueva fecha y el pronóstico anticipa tormentas.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Plaza-Hughes.jpeg",
+    "archivo": "redes/hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero.jpg"
   }
 ]
