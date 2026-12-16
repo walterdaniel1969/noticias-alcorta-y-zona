@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T06:36:52-03:00</news:publication_date>
+      <news:title>Firmat: vandalizaron el Bosque Norte y la Casa Joven, rompieron 35 luminarias y la Municipalidad hizo la denuncia penal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-monito-titi-barrio-las-flores-rescatado-trasladado-mundo-aparte</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T06:36:52-03:00</news:publication_date>
+      <news:title>Rosario: después de más de un día saltando por techos y árboles de Las Flores, rescataron al monito tití y lo llevaron a Mundo Aparte</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/perez-puente-la-virginia-camion-choco-estructura-volco-taxi-pasajera-helicoptero-heca</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T06:36:52-03:00</news:publication_date>
+      <news:title>Pérez: el camión del choque en la Ruta 33 había golpeado el puente La Virginia antes de volcar; la herida grave es la pasajera de un taxi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-epe-conexiones-clandestinas-bar-olive-1100-fraude-98-millones-cuatro-demorados</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T06:36:52-03:00</news:publication_date>
+      <news:title>Rosario: la EPE encontró conexiones clandestinas en un bar de calle Olivé y calcula un perjuicio de 98 millones de pesos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-todo-el-centro-es-navidad-sabado-19-papa-noel-peatonales-galerias-concierto</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T06:36:52-03:00</news:publication_date>
+      <news:title>Rosario: el sábado 19 llega «Todo el Centro es Navidad», con Papá Noel, shows en las peatonales, promociones y un concierto coral</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/ate-posterga-paro-aeropuertos-anac-arranca-jueves-17-hasta-31-diciembre-rosario</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T06:36:52-03:00</news:publication_date>
+      <news:title>ATE postergó 48 horas el paro en los aeropuertos de la ANAC: arranca el jueves 17 y sigue hasta el 31, también en Rosario</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/tucuman-cuatro-muertos-choque-frontal-auto-camioneta-ruta-38-los-guchea</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -286,54 +334,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-14T11:32:32-03:00</news:publication_date>
       <news:title>China: un terremoto de magnitud 5,8 en la provincia de Gansu dejó más de 60 muertos y unos 120 heridos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T06:33:17-03:00</news:publication_date>
-      <news:title>Venado Tuerto: encontraron una comadreja escondida dentro de un placard y Bomberos y Policía la devolvieron a su hábitat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/acebal-entradera-violenta-dos-detenidos-villa-gobernador-galvez-4-5-millones-camaras</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T06:33:17-03:00</news:publication_date>
-      <news:title>Acebal: detuvieron a dos hombres por una violenta entradera y les secuestraron 4,5 millones de pesos gracias a las cámaras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-robaron-una-honda-wave-del-garaje-hipolito-yrigoyen-1800-durante-la-tormenta</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T06:33:17-03:00</news:publication_date>
-      <news:title>Firmat: en plena tormenta le robaron la moto del garaje a una radióloga que la usa para ir a trabajar y pide ayuda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/la-clasica-santa-fe-rosario-julian-barrientos-gano-y-se-quedo-con-la-copa-santa-fe-de-ciclismo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T06:33:17-03:00</news:publication_date>
-      <news:title>Julián Barrientos ganó La Clásica Santa Fe-Rosario de ciclismo y se quedó también con la Copa Santa Fe 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-ley-tributaria-2027-credito-fiscal-50-inversiones-industriales-ingresos-brutos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T06:33:17-03:00</news:publication_date>
-      <news:title>Santa Fe: la Ley Tributaria 2027 propone descontar de Ingresos Brutos el 50% de lo que las industrias inviertan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/milei-en-el-g20-de-miami-expone-sobre-crecimiento-y-desregulacion-y-va-a-la-gala-de-trump</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T06:33:17-03:00</news:publication_date>
-      <news:title>Milei ya está en Miami para el G20: hoy expone sobre crecimiento y desregulación y a la noche va a la gala de Trump</news:title>
     </news:news>
   </url>
 </urlset>
