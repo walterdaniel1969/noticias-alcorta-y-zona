@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
+      <news:title>Firmat y el sur santafesino: un halo solar sorprendió al mediodía y llega una alerta amarilla por tormentas para el jueves y el viernes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
+      <news:title>Elortondo: detuvieron a un hombre que amenazó de muerte a su familia y a los policías con una cuchilla en calle Austria</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
+      <news:title>Hughes: suspendieron la Fiesta de Fin de Año que se había pasado al sábado 19 en la plaza Rivadavia y la Comuna evalúa un evento en enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-municipales-acuerdo-horas-extras-diciembre-convenio-emergencias-encofir</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
+      <news:title>Venado Tuerto: los municipales cerraron el acuerdo por el nuevo valor de las horas extras, que se aplica desde diciembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-juicio-federal-narcotrafico-firmat-canada-de-gomez-fiscalia-pide-ocho-anos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
+      <news:title>Venado Tuerto: llegó a juicio oral una causa federal por venta de cocaína con ramificaciones en Firmat, Cañada de Gómez y Coronda</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-rosario-adhirieron-ley-cuidacoches-trabajo-comunitario-arresto-reincidentes</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
+      <news:title>Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé ya adhirieron a la ley de cuidacoches y la Policía puede intervenir con un llamado al 911</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/reina-maxima-viajo-de-urgencia-a-argentina-madre-fractura-de-cadera</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
+      <news:title>La reina Máxima viajó de urgencia a la Argentina porque su madre se fracturó la cadera al caerse de un colectivo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -278,54 +334,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-14T21:09:10-03:00</news:publication_date>
       <news:title>G20 en Miami: el mozo retirado por la seguridad durante el discurso de Xi y otras escenas que se hicieron virales en la cumbre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/bigand-asalto-rural-hallaron-la-hilux-robada-y-creen-que-la-banda-no-es-de-la-region</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T18:30:45-03:00</news:publication_date>
-      <news:title>Bigand: encontraron abandonada la camioneta del asalto rural y los investigadores creen que la banda no es de la región</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/san-francisco-di-gregorio-canal-21-km-hasta-el-godeken-la-chispa-contra-anegamientos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T18:30:45-03:00</news:publication_date>
-      <news:title>San Francisco: la senadora Di Gregorio gestiona un canal de 21 kilómetros hasta el Gödeken-La Chispa para terminar con los anegamientos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-juan-chiavassa-presenta-three-on-three-su-disco-de-jazz-el-miercoles-en-1927</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T18:30:45-03:00</news:publication_date>
-      <news:title>Venado Tuerto: el baterista Juan Chiavassa presenta este miércoles «Three On Three», el disco que grabó con dos músicos de Nueva York</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-este-martes-no-habra-recoleccion-de-residuos-por-el-dia-del-camionero</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T18:30:45-03:00</news:publication_date>
-      <news:title>Rosario: este martes no habrá recolección de residuos por el Día del Camionero y hoy el servicio nocturno se adelanta a las 18</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/gobierno-sumo-al-cartel-del-golfo-la-mara-salvatrucha-y-otras-organizaciones-al-registro-antiterrorista</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T18:30:45-03:00</news:publication_date>
-      <news:title>El Gobierno sumó al Cártel del Golfo, la Mara Salvatrucha y otras organizaciones al registro argentino de terrorismo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/euro-el-bce-presento-los-nuevos-billetes-con-rios-y-aves-que-circularan-desde-2030</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T18:30:45-03:00</news:publication_date>
-      <news:title>Euro: el Banco Central Europeo presentó los nuevos billetes con ríos y aves, que empezarán a circular a partir de 2030</news:title>
     </news:news>
   </url>
 </urlset>

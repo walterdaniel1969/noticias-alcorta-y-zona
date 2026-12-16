@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes",
+    "categoria": "Región",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Firmat y el sur santafesino: un halo solar sorprendió al mediodía y llega una alerta amarilla por tormentas para el jueves y el viernes",
+    "bajada": "El anillo luminoso alrededor del sol se forma con cristales de hielo en nubes altas y suele anticipar cambios de tiempo. El SMN prevé entre 30 y 60 milímetros en la región.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_2706-scaled-e1797435062430.jpg"
+  },
+  {
+    "id": "elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Elortondo: detuvieron a un hombre que amenazó de muerte a su familia y a los policías con una cuchilla en calle Austria",
+    "bajada": "Tenía una restricción perimetral vigente respecto de la casa y de su padre. Le secuestraron dos cuchillas y quedó detenido por disposición de la Fiscalía.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.33.15-AM.jpeg"
+  },
+  {
+    "id": "hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero",
+    "categoria": "Región",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Hughes: suspendieron la Fiesta de Fin de Año que se había pasado al sábado 19 en la plaza Rivadavia y la Comuna evalúa un evento en enero",
+    "bajada": "Ya se había postergado por la alerta naranja del 12 de diciembre. Ahora se cayó porque varias atracciones no podían estar en la nueva fecha y el pronóstico anticipa tormentas.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Plaza-Hughes.jpeg"
+  },
+  {
+    "id": "venado-tuerto-municipales-acuerdo-horas-extras-diciembre-convenio-emergencias-encofir",
+    "categoria": "Región",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Venado Tuerto: los municipales cerraron el acuerdo por el nuevo valor de las horas extras, que se aplica desde diciembre",
+    "bajada": "El gremio ATM aceptó la propuesta del Ejecutivo y además ultima un convenio con Encofir para que los afiliados tengan emergencias médicas a domicilio y traslados.",
+    "foto": "https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.38.04-AM-scaled.jpeg"
+  }
+]
