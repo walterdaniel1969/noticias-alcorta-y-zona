@@ -1,32 +1,5 @@
 [
   {
-    "id": "avb-final-olimpia-centenario-eliminaron-atletico-elortondo-firmat",
-    "categoria": "Deportes",
-    "fecha": "Miércoles 2 de diciembre de 2026",
-    "titular": "Básquet: Olimpia y Centenario jugarán la final del Clausura de la AVB tras eliminar a Atlético Elortondo y a Firmat FBC",
-    "bajada": "Las dos semifinales se definieron en el tercer partido. Olimpia le ganó 76 a 71 a Elortondo y Centenario superó 77 a 57 a Firmat, así que el título queda en Venado Tuerto.",
-    "foto": "https://n2.cdnartic.ar/S4AcZhLQCNUKzfh93hNDjiNZT7U=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/12/olimpia_bbc.webp",
-    "archivo": "redes/avb-final-olimpia-centenario-eliminaron-atletico-elortondo-firmat.jpg"
-  },
-  {
-    "id": "venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural",
-    "categoria": "Cultura",
-    "fecha": "Miércoles 2 de diciembre de 2026",
-    "titular": "Venado Tuerto: el Premio Nobel de la Paz Adolfo Pérez Esquivel dará una charla gratuita este jueves en el Centro Cultural",
-    "bajada": "El encuentro se llama «Pensar la Argentina que se viene. Política y religión» y será el jueves 3 de diciembre a las 19:30, en Belgrano 843, con entrada libre.",
-    "foto": "https://n2.cdnartic.ar/izGIAhROnf1rkVUUluHbPAiAIrw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2026/12/adolfo_perez_esquivel.webp",
-    "archivo": "redes/venado-tuerto-perez-esquivel-charla-politica-religion-centro-cultural.jpg"
-  },
-  {
-    "id": "venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre",
-    "categoria": "Cultura",
-    "fecha": "Miércoles 2 de diciembre de 2026",
-    "titular": "Venado Tuerto: arrancó la novena de la Inmaculada y la procesión de las Fiestas Patronales será el martes 8 a las 19",
-    "bajada": "Hay misas todas las noches frente a la Catedral, una ordenación diaconal el viernes 4 y la vigilia con la salida de la Virgen a la medianoche del lunes 7.",
-    "foto": "https://n2.cdnartic.ar/w9ALHt36_KHyt8d5mu2ogh7R8RY=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24cdn.eleco.com.ar/media/2024/12/fiestas_patronales.JPG",
-    "archivo": "redes/venado-tuerto-fiestas-patronales-inmaculada-cronograma-procesion-8-diciembre.jpg"
-  },
-  {
     "id": "casilda-casa-juan-pescio-aguila-patrimonio-municipal-donacion",
     "categoria": "Cultura",
     "fecha": "Miércoles 2 de diciembre de 2026",
@@ -1808,5 +1781,32 @@
     "bajada": "Según el municipio, los daños superan los 4 millones de pesos y fueron hechos a propósito. Piden avisar a la Patrulla Urbana (103) o al 911 ante cualquier movimiento sospechoso.",
     "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-09.15.49-edited-1024x742.jpeg",
     "archivo": "redes/firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia.jpg"
+  },
+  {
+    "id": "murphy-detenido-amenazas-redes-liga-venadense-secuestraron-arma",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Murphy: detuvieron a un hombre que amenazó en redes a la Liga Venadense de Fútbol y le secuestraron un arma",
+    "bajada": "Las publicaciones mostraban personas armadas y encapuchadas y apuntaban contra la comisión directiva de la Liga en la previa de la final. Lo imputan por intimidación pública y tenencia ilegal de arma.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-10.20.06-AM.jpeg",
+    "archivo": "redes/murphy-detenido-amenazas-redes-liga-venadense-secuestraron-arma.jpg"
+  },
+  {
+    "id": "firmat-venado-tuerto-tati-buljubasich-nuevo-director-deportivo-rosario-central",
+    "categoria": "Deportes",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "Firmat y Venado Tuerto: el exarquero «Tati» Buljubasich es el nuevo director deportivo de Rosario Central",
+    "bajada": "Nacido en Firmat y criado en Venado Tuerto, vuelve al club después de 16 años como gerente deportivo de Universidad Católica de Chile, donde se ganaron 12 títulos.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/buljabasich-central-1280x855.jpg",
+    "archivo": "redes/firmat-venado-tuerto-tati-buljubasich-nuevo-director-deportivo-rosario-central.jpg"
+  },
+  {
+    "id": "general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio",
+    "categoria": "Región",
+    "fecha": "Miércoles 16 de diciembre de 2026",
+    "titular": "General López: el quirófano móvil hizo 761 castraciones de perros y gatos en 2026, casi el doble que el año pasado",
+    "bajada": "La senadora Leticia Di Gregorio presentó el balance: en tres años ya se castraron 1.527 animales y el programa seguirá en 2027 con nuevas recorridas por los pueblos.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-8.25.07-AM1-scaled.jpeg",
+    "archivo": "redes/general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio.jpg"
   }
 ]
