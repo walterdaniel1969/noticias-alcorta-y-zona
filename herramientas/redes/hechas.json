@@ -1,14 +1,5 @@
 [
   {
-    "id": "chabas-recuperaron-renault-9-robado-aprehendieron-hombre",
-    "categoria": "Policiales",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Chabás: la policía recuperó un Renault 9 minutos después de que lo robaran y aprehendió a un hombre que estaba sentado adentro",
-    "bajada": "El auto estaba estacionado frente a la casa de su dueño. La Fiscalía de Casilda ordenó imputar al sospechoso por hurto calificado y encubrimiento.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Auto-Chabas.jpg",
-    "archivo": "redes/chabas-recuperaron-renault-9-robado-aprehendieron-hombre.jpg"
-  },
-  {
     "id": "rosario-inspectores-ya-pueden-multar-cuidacoches-ordenanza-promulgada",
     "categoria": "Región",
     "fecha": "Jueves 3 de diciembre de 2026",
@@ -1808,5 +1799,14 @@
     "bajada": "Los equipos comunales recorrieron casa por casa para escuchar reclamos y la Comuna anticipó que en 2027 habrá más visitas y servicios en los barrios.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-9.24.24-AM.jpeg",
     "archivo": "redes/santa-isabel-la-comuna-en-tu-barrio-cerro-el-ano-en-barrio-lujan.jpg"
+  },
+  {
+    "id": "casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas",
+    "categoria": "Nación",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Casación le sacó la tobillera electrónica a Cristina Fernández de Kirchner y levantó las restricciones de visitas en su casa de San José 1111",
+    "bajada": "Lo resolvió la Sala IV, integrada por Gustavo Hornos, Mariano Borinsky y Diego Barroetaveña. La expresidenta sigue cumpliendo su condena con prisión domiciliaria.",
+    "foto": "img/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg",
+    "archivo": "redes/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg"
   }
 ]
