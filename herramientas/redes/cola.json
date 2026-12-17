@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "alcorta-134-anos-festejos-domingo-20-lunes-21-cuatro-arboles-navidad-escuelas-de-verano",
+    "categoria": "Alcorta",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Alcorta: el pueblo festeja sus 134 años el domingo 20 y el lunes 21, con cuatro árboles navideños ya encendidos en sus plazas",
+    "bajada": "Habrá dos jornadas de actividades abiertas a toda la región. Además, se abrió la inscripción para las Escuelas de Verano 2027 en el Polideportivo La Pluma.",
+    "foto": "img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg"
+  },
+  {
+    "id": "alcorta-independiente-bigand-campeon-reserva-liga-del-sur-dio-vuelta-final-ante-los-andes",
+    "categoria": "Deportes",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Alcorta: la Reserva de Los Andes se quedó sin el título, porque Independiente de Bigand ganó 2 a 0 la vuelta y dio vuelta la final",
+    "bajada": "Los Andes había ganado 1 a 0 la ida en Alcorta, pero en el estadio Julio Noguera el equipo de Bigand convirtió dos goles en el segundo tiempo y se consagró campeón de la Liga Deportiva del Sur.",
+    "foto": "img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg"
+  },
+  {
+    "id": "venado-tuerto-hughes-firmat-allanamientos-pdi-apuestas-hipicas-ilegales-fiscal-raposo",
+    "categoria": "Policiales",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Venado Tuerto, Hughes y Firmat: la PDI allanó una agencia hípica y otros locales en una causa por apuestas ilegales",
+    "bajada": "La investigación está a cargo del fiscal Iván Raposo y apunta a la captación de apuestas hípicas por fuera de lo permitido, un delito previsto en el artículo 301 bis del Código Penal.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-8.26.24-PM.jpeg"
+  },
+  {
+    "id": "casilda-veterinarias-unr-renunciaron-50-docentes-desde-2024-15-por-ciento-planta-salarios",
+    "categoria": "Región",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Casilda: desde 2024 renunciaron 50 docentes de la Facultad de Veterinarias de la UNR, el 15% de la planta, y el salario pesa en las salidas",
+    "bajada": "Son más del doble que en los tres años anteriores. El decano Mariano Gárate dice que cada caso es personal, pero reconoce que la cuestión económica influye.",
+    "foto": "https://media.lacapital.com.ar/p/572053717938b8efcea251cacd9984af/adjuntos/203/imagenes/101/585/0101585122/1200x675/smart/el-evento-se-desarrollo-el-anfiteatro-la-facultad-veterinarias.jpg"
+  },
+  {
+    "id": "newells-kudelka-explico-por-que-se-va-no-es-economico-armado-plantel-berizzo-vojvoda",
+    "categoria": "Deportes",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Rosario: Kudelka explicó por qué deja Newell's, aseguró que no fue por plata y la dirigencia busca DT entre Berizzo y Vojvoda",
+    "bajada": "El entrenador dijo que no se sintió cómodo con la planificación del plantel para 2027. El club apunta a dos exjugadores de la casa para reemplazarlo.",
+    "foto": "https://images-tools.cadena3.com/tools/r/ea407e31-867c-46ec-bbd7-9f6baeac876e.jpg?width=1200&height=740"
+  }
+]
