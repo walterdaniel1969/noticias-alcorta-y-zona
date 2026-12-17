@@ -1,52 +1,5 @@
 [
   {
-    "id": "rosario-inspectores-ya-pueden-multar-cuidacoches-ordenanza-promulgada",
-    "categoria": "Región",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Rosario: desde este miércoles los inspectores municipales ya pueden labrar actas a los cuidacoches, con multas o tareas comunitarias",
-    "bajada": "La Municipalidad promulgó la adhesión a la ley provincial que prohíbe cuidar autos por dinero. Para que intervenga la policía falta un convenio con Seguridad, que se espera para enero.",
-    "foto": "https://media.lacapital.com.ar/p/cad7ecccd0797a3160bb8afaf4e52d15/adjuntos/203/imagenes/103/525/0103525174/1200x675/smart/cuid.jpg",
-    "archivo": "redes/rosario-inspectores-ya-pueden-multar-cuidacoches-ordenanza-promulgada.jpg"
-  },
-  {
-    "id": "comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video",
-    "categoria": "Nación",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Comodoro Rivadavia: una explosión desató un incendio descontrolado en una planta química, con llamas de más de 30 metros",
-    "bajada": "Mirá el video. No hubo heridos, pero cortaron la Ruta Nacional 3 y pidieron a los vecinos no acercarse. Tras siete horas de trabajo, los bomberos lograron controlar el fuego.",
-    "foto": "https://noticiasalcortayzona.com/img/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video.jpg",
-    "video": "video/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video.mp4",
-    "sin_subtitulos": true,
-    "archivo": "redes/comodoro-rivadavia-explosion-incendio-planta-quimica-pecom-video.mp4"
-  },
-  {
-    "id": "canal-san-urbano-limpieza-alcorta-bombal-firmat-120-mil-hectareas",
-    "categoria": "Región",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Canal San Urbano: la Provincia limpia el canal que lleva el agua de Alcorta, Bombal, Firmat y otras localidades del sur",
-    "bajada": "Tres máquinas trabajan al mismo tiempo en el canal, que atraviesa los departamentos Constitución y General López. Según el ministro Enrico, la obra beneficia a 120 mil hectáreas productivas.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-9.53.39-AM2.jpeg",
-    "archivo": "redes/canal-san-urbano-limpieza-alcorta-bombal-firmat-120-mil-hectareas.jpg"
-  },
-  {
-    "id": "villa-canas-rescataron-mujer-atrapada-debajo-chimango-campo-piacentini",
-    "categoria": "Región",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Villa Cañás: rescataron a una mujer mayor que quedó atrapada debajo de un chimango en un campo de la zona rural",
-    "bajada": "Dos dotaciones de Bomberos Voluntarios, el SIES 107 y la policía trabajaron en Campo Piacentini. La mujer fue inmovilizada, atendida en el lugar y trasladada al hospital local.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Accidente-chimango-2-e1796306079581.jpg",
-    "archivo": "redes/villa-canas-rescataron-mujer-atrapada-debajo-chimango-campo-piacentini.jpg"
-  },
-  {
-    "id": "firmat-sede-mesa-provincial-gas-petroleo-mineria-11-diciembre",
-    "categoria": "Región",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Firmat: la ciudad será sede el 11 de diciembre de la Mesa Provincial de Gas, Petróleo y Minería para pymes de la región",
-    "bajada": "El encuentro será en el Galpón del Pueblo desde las 9.30. Buscan que las pymes locales y regionales se sumen a nuevas cadenas de valor en 2027.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/2026-03-06NID_285361O_1.jpeg",
-    "archivo": "redes/firmat-sede-mesa-provincial-gas-petroleo-mineria-11-diciembre.jpg"
-  },
-  {
     "id": "venado-tuerto-fiscalia-sigue-ruta-del-dinero-balacera-derqui-argonz-detenido-rosario",
     "categoria": "Policiales",
     "fecha": "Jueves 3 de diciembre de 2026",
@@ -1808,5 +1761,50 @@
     "bajada": "Lo resolvió la Sala IV, integrada por Gustavo Hornos, Mariano Borinsky y Diego Barroetaveña. La expresidenta sigue cumpliendo su condena con prisión domiciliaria.",
     "foto": "img/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg",
     "archivo": "redes/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg"
+  },
+  {
+    "id": "venado-tuerto-laguna-el-hinojo-ya-es-paisaje-protegido-ley-484-hectareas",
+    "categoria": "Región",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Venado Tuerto: la Laguna El Hinojo ya es Paisaje Protegido provincial y quedan resguardadas 484 hectáreas",
+    "bajada": "Diputados le dio sanción definitiva en sesión extraordinaria al proyecto de Sofía Galnares. La laguna era reserva municipal desde 2017 y ahora entra al sistema provincial de áreas protegidas.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/el-hinojo1-1024x680-1.jpeg",
+    "archivo": "redes/venado-tuerto-laguna-el-hinojo-ya-es-paisaje-protegido-ley-484-hectareas.jpg"
+  },
+  {
+    "id": "venado-tuerto-legislatura-aprobo-pliegos-dos-nuevos-jueces-penales-vuletic-iturraspe",
+    "categoria": "Región",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Venado Tuerto: la Asamblea Legislativa aprobó por unanimidad los pliegos de dos nuevos jueces penales de primera instancia",
+    "bajada": "Mayra Vuletic, hasta ahora fiscal del MPA en la ciudad, y Francisco Iturraspe Gialdini cubrirán las vacantes que dejaron Benjamín Revori y Mauricio Clavero.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/11/FotoJet-55.jpg",
+    "archivo": "redes/venado-tuerto-legislatura-aprobo-pliegos-dos-nuevos-jueces-penales-vuletic-iturraspe.jpg"
+  },
+  {
+    "id": "rosario-central-almiron-analiza-oferta-de-renovacion-y-pidio-unos-dias-para-decidir",
+    "categoria": "Deportes",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Rosario Central: Jorge Almirón tiene sobre la mesa la oferta para renovar y pidió unos días para decidir si sigue en Arroyito",
+    "bajada": "Belloso y el nuevo director deportivo, «Tati» Buljubasich, quieren que continúe. En un año dirigió 50 partidos, con 28 triunfos, y ganó la Supercopa Internacional.",
+    "foto": "https://media.lacapital.com.ar/p/e6835901d3d6cf81d4b01a7978356248/adjuntos/203/imagenes/103/596/0103596338/almironcml.jpg",
+    "archivo": "redes/rosario-central-almiron-analiza-oferta-de-renovacion-y-pidio-unos-dias-para-decidir.jpg"
+  },
+  {
+    "id": "rosario-red-de-refugios-climaticos-verano-mas-de-90-puntos-agua-y-sombra",
+    "categoria": "Región",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Rosario: ya funciona la red de refugios climáticos para el verano, con más de 90 lugares frescos y agua potable gratis",
+    "bajada": "Hay bibliotecas, centros de distrito, polideportivos y plazas con sombra y bebederos. Funcionan en el horario de cada institución y el año pasado los usaron unas 10 mil personas.",
+    "foto": "https://media.lacapital.com.ar/p/aed9e94be91e14da1ff3571825c379e5/adjuntos/203/imagenes/102/879/0102879384/1200x675/smart/refugios-3.jpg",
+    "archivo": "redes/rosario-red-de-refugios-climaticos-verano-mas-de-90-puntos-agua-y-sombra.jpg"
+  },
+  {
+    "id": "rosario-canta-la-navidad-concierto-gratis-viernes-18-monumento-coro-iema",
+    "categoria": "Cultura",
+    "fecha": "Jueves 17 de diciembre de 2026",
+    "titular": "Rosario: este viernes vuelve «Rosario canta la Navidad», con 100 artistas y entrada libre en el Monumento a la Bandera",
+    "bajada": "El concierto del Coro IEMA es a las 20 en el Patio Cívico, con villancicos de distintos países, Misa Criolla y folclore. Piden llevar una vela LED o el celular.",
+    "foto": "https://media.lacapital.com.ar/p/254d35f2f87afb28eb7e492a179fb406/adjuntos/203/imagenes/103/597/0103597088/1200x675/smart/concierto-navidad.jpg",
+    "archivo": "redes/rosario-canta-la-navidad-concierto-gratis-viernes-18-monumento-coro-iema.jpg"
   }
 ]
