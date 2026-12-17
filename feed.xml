@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:50:17 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:33:14 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Casación le sacó la tobillera electrónica a Cristina Fernández de Kirchner y levantó las restricciones de visitas en su casa de San José 1111</title>
+      <link>https://noticiasalcortayzona.com/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas</guid>
+      <description>Lo resolvió la Sala IV, integrada por Gustavo Hornos, Mariano Borinsky y Diego Barroetaveña. La expresidenta sigue cumpliendo su condena con prisión domiciliaria.</description>
+      <category>Nación</category>
+      <pubDate>Thu, 17 Dec 2026 16:33:13 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg" medium="image" />
+    </item>
     <item>
       <title>Ruta 33: ya hubo 135 siniestros viales en 2026 y el año cierra con el peor registro desde que la ONG Construir Hacer lleva estadísticas</title>
       <link>https://noticiasalcortayzona.com/notas/ruta-33-135-siniestros-2026-record-historico-construir-hacer-casilda?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 16 Dec 2026 06:36:52 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: después de más de un día saltando por techos y árboles de Las Flores, rescataron al monito tití y lo llevaron a Mundo Aparte</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-monito-titi-barrio-las-flores-rescatado-trasladado-mundo-aparte?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-monito-titi-barrio-las-flores-rescatado-trasladado-mundo-aparte</guid>
-      <description>Bomberos, Defensa Civil y la Policía Ecológica lo atraparon el martes por la tarde. Es una especie de Brasil y la ONG advierte que se venden por Marketplace.</description>
-      <category>Región</category>
-      <pubDate>Wed, 16 Dec 2026 06:36:52 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-monito-titi-barrio-las-flores-rescatado-trasladado-mundo-aparte.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-monito-titi-barrio-las-flores-rescatado-trasladado-mundo-aparte.jpg" medium="image" />
     </item>
   </channel>
 </rss>
