@@ -1,32 +1,5 @@
 [
   {
-    "id": "venado-tuerto-fiscalia-sigue-ruta-del-dinero-balacera-derqui-argonz-detenido-rosario",
-    "categoria": "Policiales",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Venado Tuerto: detuvieron en Rosario a un hombre que habría pagado $300.000 por la balacera con nota mafiosa de Derqui y Argonz",
-    "bajada": "La Fiscalía rastreó dos transferencias por billetera virtual hechas antes y después del ataque a un comercio del 28 de octubre. La investigación busca llegar a quienes organizan y financian las balaceras.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-1.34.07-PM.jpeg",
-    "archivo": "redes/venado-tuerto-fiscalia-sigue-ruta-del-dinero-balacera-derqui-argonz-detenido-rosario.jpg"
-  },
-  {
-    "id": "firmat-vino-el-vende-humo-fernando-acosta-finca-cuadro-benegas",
-    "categoria": "Región",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Firmat: un vecino creó «El Vende Humo», un vino de alta gama de Mendoza que lleva el nombre de la ciudad en su etiqueta",
-    "bajada": "Fernando Acosta registró la marca junto a la bodega Finca Cuadro Benegas, de San Rafael. La primera partida es de 10.000 botellas, con uvas del Valle de Uco.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/fernando-acosta-tapa-e1796228566385.jpg",
-    "archivo": "redes/firmat-vino-el-vende-humo-fernando-acosta-finca-cuadro-benegas.jpg"
-  },
-  {
-    "id": "venado-tuerto-muestra-instituciones-discapacidad-hospital-gutierrez-3-diciembre",
-    "categoria": "Región",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Venado Tuerto: instituciones que trabajan con personas con discapacidad mostraron su tarea en el hall del Hospital Gutiérrez",
-    "bajada": "La jornada fue por el Día Internacional de las Personas con Discapacidad. La diputada Rosana Bellatti acompañó y advirtió por las dificultades de financiamiento del sector.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-12.55.25-PM-e1796315441579.jpeg",
-    "archivo": "redes/venado-tuerto-muestra-instituciones-discapacidad-hospital-gutierrez-3-diciembre.jpg"
-  },
-  {
     "id": "rosario-arquitectura-unr-nuevo-plan-estudios-carrera-cinco-anos",
     "categoria": "Región",
     "fecha": "Jueves 3 de diciembre de 2026",
@@ -1806,5 +1779,32 @@
     "bajada": "El concierto del Coro IEMA es a las 20 en el Patio Cívico, con villancicos de distintos países, Misa Criolla y folclore. Piden llevar una vela LED o el celular.",
     "foto": "https://media.lacapital.com.ar/p/254d35f2f87afb28eb7e492a179fb406/adjuntos/203/imagenes/103/597/0103597088/1200x675/smart/concierto-navidad.jpg",
     "archivo": "redes/rosario-canta-la-navidad-concierto-gratis-viernes-18-monumento-coro-iema.jpg"
+  },
+  {
+    "id": "rosario-y-la-region-alerta-amarillo-tormentas-viernes-fin-de-semana-hasta-33-grados",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Rosario y la región: viernes con alerta amarillo por tormentas fuertes y un fin de semana que vuelve al calor, con hasta 33 grados",
+    "bajada": "El Servicio Meteorológico Nacional advierte por lluvias localmente fuertes, granizo y ráfagas de hasta 90 km/h durante la madrugada y la mañana; el sábado y el domingo la máxima trepa a 33 grados.",
+    "foto": "https://media.lacapital.com.ar/p/fa2c3814dd8589a9dda891608f9b1e85/adjuntos/203/imagenes/103/598/0103598743/2026-12-17-clima-cmutti-llovizna.jpg",
+    "archivo": "redes/rosario-y-la-region-alerta-amarillo-tormentas-viernes-fin-de-semana-hasta-33-grados.jpg"
+  },
+  {
+    "id": "firmat-navidad-blanca-cumple-10-anos-domingo-20-entre-rios-y-santa-fe",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Firmat: la Navidad Blanca cumple 10 años y se festeja el domingo 20 en Entre Ríos y Santa Fe, con show infantil y sorteos",
+    "bajada": "El Centro Comercial Abierto organiza la celebración desde las 18, con entrada libre: habrá buzón para las cartas a Papá Noel, talleres, música en vivo y comercios con horario extendido.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.06.25-AM.jpeg",
+    "archivo": "redes/firmat-navidad-blanca-cumple-10-anos-domingo-20-entre-rios-y-santa-fe.jpg"
+  },
+  {
+    "id": "venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21",
+    "categoria": "Deportes",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Venado Tuerto: Centenario recibe esta noche a Ciclista Juninense en el Migliore, después de ganarle 81 a 79 a Pergamino de visitante",
+    "bajada": "El partido por la Liga Argentina de Básquet empieza a las 21 en el estadio Mateo Migliore; en el último triunfo, Gaspar Ruiz fue la figura con 32 puntos.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/centenario_3.webp",
+    "archivo": "redes/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21.jpg"
   }
 ]
