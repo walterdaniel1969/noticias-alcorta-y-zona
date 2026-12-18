@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
+      <news:title>Venado Tuerto: segundo allanamiento en la semana por venta de pirotecnia por redes sociales, ahora en un comercio de calle San Martín</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/villa-canas-circuito-historico-mirtha-legrand-y-sus-hermanos-ocho-sitios</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
+      <news:title>Villa Cañás: presentaron un circuito histórico que recorre los lugares de la infancia de Mirtha Legrand y sus hermanos Goldy y Joselo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-mama-noel-barrio-fredriksson-cuarta-edicion-juntan-regalos-hasta-el-23</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
+      <news:title>Firmat: vuelve «Mamá Noel» a barrio Fredriksson, la iniciativa que repartió más de 600 regalos, y piden ayuda hasta el 23</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-60-anos-partido-boca-juniors-inauguracion-luz-firmat-fbc-protagonistas-volvieron</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
+      <news:title>Firmat: a 60 años de la noche en que Boca Juniors inauguró la luz de Firmat FBC, cuatro protagonistas volvieron a pisar la cancha</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-foton-y-transporte-esteban-rios-primer-camion-pesado-100-electrico-del-pais</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
+      <news:title>Venado Tuerto: dos empresas de la ciudad pusieron a andar el primer camión pesado 100% eléctrico que opera comercialmente en el país</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-concejo-amplia-horario-venta-alcohol-hasta-las-3-jueves-a-sabado</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
+      <news:title>Rosario: después de más de 20 años, el Concejo amplió el horario de venta de alcohol en kioscos y minimercados de jueves a sábado</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rosario-y-la-region-alerta-amarillo-tormentas-viernes-fin-de-semana-hasta-33-grados</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -294,46 +342,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-16T13:33:58-03:00</news:publication_date>
       <news:title>Peyrano: un empresario agropecuario admitió en un juicio abreviado que facilitaba sus campos para avionetas con cocaína</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/murphy-detenido-amenazas-redes-liga-venadense-secuestraron-arma</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
-      <news:title>Murphy: detuvieron a un hombre que amenazó en redes a la Liga Venadense de Fútbol y le secuestraron un arma</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-venado-tuerto-tati-buljubasich-nuevo-director-deportivo-rosario-central</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
-      <news:title>Firmat y Venado Tuerto: el exarquero «Tati» Buljubasich es el nuevo director deportivo de Rosario Central</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
-      <news:title>General López: el quirófano móvil hizo 761 castraciones de perros y gatos en 2026, casi el doble que el año pasado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-municipalidad-bonos-40-mil-millones-pavimento-definitivo-barrios</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
-      <news:title>Rosario: la Municipalidad sale a la Bolsa a buscar 40 mil millones de pesos para pavimento definitivo en los barrios</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-devolvio-9450-millones-saldos-a-favor-ingresos-brutos-2026-tope-15-millones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T11:34:56-03:00</news:publication_date>
-      <news:title>Santa Fe ya devolvió casi 9.500 millones de pesos en 2026 a contribuyentes con saldo a favor en Ingresos Brutos</news:title>
     </news:news>
   </url>
 </urlset>
