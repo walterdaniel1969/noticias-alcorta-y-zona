@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-arquitectura-unr-nuevo-plan-estudios-carrera-cinco-anos",
-    "categoria": "Región",
-    "fecha": "Jueves 3 de diciembre de 2026",
-    "titular": "Rosario: Arquitectura de la UNR tendrá un nuevo plan de estudios y la carrera pasará de seis a cinco años",
-    "bajada": "Es la primera reforma desde 2008. Suma materias sobre cultura digital e inteligencia artificial y sobre salud y seguridad en la construcción.",
-    "foto": "https://www.rosario3.com/__export/1796318345470/sites/rosario3/img/2026/12/03/fapyd_jpg_1.jpeg_928314580.jpeg",
-    "archivo": "redes/rosario-arquitectura-unr-nuevo-plan-estudios-carrera-cinco-anos.jpg"
-  },
-  {
     "id": "firmat-fredriksson-independiente-bigand-semifinal-vuelta-domingo-bombal-los-andes",
     "categoria": "Deportes",
     "fecha": "Viernes 4 de diciembre de 2026",
@@ -1806,5 +1797,15 @@
     "bajada": "El partido por la Liga Argentina de Básquet empieza a las 21 en el estadio Mateo Migliore; en el último triunfo, Gaspar Ruiz fue la figura con 32 puntos.",
     "foto": "https://sur24.cdnartic.ar/media/2026/12/centenario_3.webp",
     "archivo": "redes/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21.jpg"
+  },
+  {
+    "id": "casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros",
+    "categoria": "Cultura",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Casilda: el Cierre Cultural 2026 llega el domingo 20 a la plaza Casado, con circo, Papá Noel, villancicos y una pizza de 100 metros",
+    "bajada": "La Municipalidad organiza la jornada desde las 19 en la Plaza Casado de los Mástiles; la pizza la venden diez instituciones para recaudar fondos y una parte irá a una causa solidaria.",
+    "foto": "https://www.ellitoral.com/images/2022/09/29/dBs5_qsEZ_1300x655__3.jpg",
+    "intentos": 1,
+    "archivo": "redes/casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros.jpg"
   }
 ]
