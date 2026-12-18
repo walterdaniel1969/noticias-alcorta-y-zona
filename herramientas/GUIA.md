@@ -62,6 +62,7 @@ localidad al principio del título) y en las placas de redes.
   que lo sobrenatural es real ni burlarse del testigo. Sumá, si existe, la explicación posible.
 - Nunca inventes testigos, fotos ni datos. Solo historias publicadas por una fuente o contadas por un vecino.
 - No las uses si hay una tragedia reciente con víctimas: no se le atribuye un choque o una muerte a un mito.
+- **Zona ampliada (pedido del dueño, 18/12/2026):** los misterios pueden ser de todo el país, con el título «Misterios argentinos: …» (categoría Nación). Antes de elegir uno, revisá que no esté publicado (títulos de `notas/`) ni programado (`herramientas/programadas/`).
 - **Además de la placa, hacé un Reel** (pedido del dueño, 18/12/2026: los misterios y lo paranormal son lo que mejor anda). Con la foto real de la nota armá un guion en `herramientas/redes/guiones/reel-misterio-<tema>.json` (categoría "Misterios de la zona", 5 escenas de 4,5 s con la misma foto y carteles lugar/dato/capitulo/cita, `subtitulos: false`, `musica: "auto"`; ver `reel-misterio-hamacas-firmat.json`) y agregalo a `cola.json` con id `reel-misterio-<tema>`, `guion` y `sin_subtitulos: true`. Se programa como Reel (IG + FB + TikTok), de noche (21:00), y cuenta en el tope de 4 placas por día.
 
 ## 2. Cómo escribir
