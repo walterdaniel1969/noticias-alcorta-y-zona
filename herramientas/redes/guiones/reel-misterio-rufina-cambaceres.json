@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios argentinos",
+  "titular": "Rufina Cambaceres, la joven enterrada viva",
+  "fecha": "Recoleta, Buenos Aires, 1902",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-argentinos-rufina-cambaceres-la-joven-enterrada-viva-en-la-recoleta.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Cementerio de la Recoleta"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-rufina-cambaceres-la-joven-enterrada-viva-en-la-recoleta.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "19",
+        "etiqueta": "años cumplía el día que la dieron por muerta"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-rufina-cambaceres-la-joven-enterrada-viva-en-la-recoleta.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Esa noche, ruidos en la bóveda",
+        "subtitulo": "El féretro se había movido"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-rufina-cambaceres-la-joven-enterrada-viva-en-la-recoleta.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Arañazos en el ataúd",
+        "subtitulo": "La explicación: catalepsia"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-rufina-cambaceres-la-joven-enterrada-viva-en-la-recoleta.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "Dicen que de noche todavía se la escucha",
+        "autor": "La tumba más visitada"
+      }
+    }
+  ]
+}

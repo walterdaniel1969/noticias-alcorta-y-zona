@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios argentinos",
+  "titular": "Victoria: las luces que salen del Paraná",
+  "fecha": "Victoria, Entre Ríos",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Victoria, Entre Ríos"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "60",
+        "etiqueta": "km de Rosario, cruzando el puente"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Luces que salen del río",
+        "subtitulo": "Eso cuentan los vecinos de las islas"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Tiene su propio Museo Ovni",
+        "subtitulo": "Fotos, videos y piezas de todo el país"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "¿Satélites, reflejos o algo más?",
+        "autor": "La pregunta sigue abierta"
+      }
+    }
+  ]
+}

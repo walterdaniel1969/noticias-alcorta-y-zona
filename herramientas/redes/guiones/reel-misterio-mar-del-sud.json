@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios argentinos",
+  "titular": "El hotel «maldito» de Mar del Sud",
+  "fecha": "Mar del Sud, costa bonaerense",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Mar del Sud, Buenos Aires"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "1890",
+        "etiqueta": "se inauguró frente al mar"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Iba a competir con Mar del Plata",
+        "subtitulo": "Pero el tren nunca llegó"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Un suicidio, un naufragio, una epidemia",
+        "subtitulo": "Y cuerpos en el sótano, según el mito"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "Quizá ha estado maldito desde su origen",
+        "autor": "Eduardo Gamba, su dueño"
+      }
+    }
+  ]
+}

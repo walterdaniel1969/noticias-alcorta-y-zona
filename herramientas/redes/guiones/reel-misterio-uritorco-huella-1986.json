@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios argentinos",
+  "titular": "La huella del Pajarillo, junto al Uritorco",
+  "fecha": "Capilla del Monte, enero de 1986",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-argentinos-uritorco-huella-del-pajarillo-1986-capilla-del-monte.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Cerro Uritorco, Córdoba"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-uritorco-huella-del-pajarillo-1986-capilla-del-monte.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "1986",
+        "etiqueta": "apareció la marca en la sierra"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-uritorco-huella-del-pajarillo-1986-capilla-del-monte.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Un óvalo de 120 metros",
+        "subtitulo": "Pasto quemado, de un día para otro"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-uritorco-huella-del-pajarillo-1986-capilla-del-monte.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Luces intensas la noche anterior",
+        "subtitulo": "Según los vecinos"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-uritorco-huella-del-pajarillo-1986-capilla-del-monte.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "Nunca hubo una explicación oficial",
+        "autor": "Capilla del Monte, capital ovni"
+      }
+    }
+  ]
+}

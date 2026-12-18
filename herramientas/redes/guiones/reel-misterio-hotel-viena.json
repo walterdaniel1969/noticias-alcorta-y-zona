@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios argentinos",
+  "titular": "El Gran Hotel Viena de Mar Chiquita",
+  "fecha": "Miramar de Ansenuza, Córdoba",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-argentinos-gran-hotel-viena-miramar-de-ansenuza-nazis-y-fantasmas.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Miramar de Ansenuza, Córdoba"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-gran-hotel-viena-miramar-de-ansenuza-nazis-y-fantasmas.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "6",
+        "etiqueta": "meses funcionó el hotel de lujo"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-gran-hotel-viena-miramar-de-ansenuza-nazis-y-fantasmas.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Lo construyeron alemanes en los 40",
+        "subtitulo": "Y nacieron mil teorías"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-gran-hotel-viena-miramar-de-ansenuza-nazis-y-fantasmas.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "El agua tapó el pueblo",
+        "subtitulo": "La laguna creció desde 1977"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-gran-hotel-viena-miramar-de-ansenuza-nazis-y-fantasmas.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "Guías y visitantes hablan de presencias",
+        "autor": "Uno de los lugares más «embrujados» del país"
+      }
+    }
+  ]
+}
