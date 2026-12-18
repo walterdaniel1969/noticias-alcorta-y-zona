@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "rosario-y-la-region-alerta-amarillo-tormentas-viernes-fin-de-semana-hasta-33-grados",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Rosario y la región: viernes con alerta amarillo por tormentas fuertes y un fin de semana que vuelve al calor, con hasta 33 grados",
+    "bajada": "El Servicio Meteorológico Nacional advierte por lluvias localmente fuertes, granizo y ráfagas de hasta 90 km/h durante la madrugada y la mañana; el sábado y el domingo la máxima trepa a 33 grados.",
+    "foto": "https://media.lacapital.com.ar/p/fa2c3814dd8589a9dda891608f9b1e85/adjuntos/203/imagenes/103/598/0103598743/2026-12-17-clima-cmutti-llovizna.jpg"
+  },
+  {
+    "id": "firmat-navidad-blanca-cumple-10-anos-domingo-20-entre-rios-y-santa-fe",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Firmat: la Navidad Blanca cumple 10 años y se festeja el domingo 20 en Entre Ríos y Santa Fe, con show infantil y sorteos",
+    "bajada": "El Centro Comercial Abierto organiza la celebración desde las 18, con entrada libre: habrá buzón para las cartas a Papá Noel, talleres, música en vivo y comercios con horario extendido.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.06.25-AM.jpeg"
+  },
+  {
+    "id": "casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros",
+    "categoria": "Cultura",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Casilda: el Cierre Cultural 2026 llega el domingo 20 a la plaza Casado, con circo, Papá Noel, villancicos y una pizza de 100 metros",
+    "bajada": "La Municipalidad organiza la jornada desde las 19 en la Plaza Casado de los Mástiles; la pizza la venden diez instituciones para recaudar fondos y una parte irá a una causa solidaria.",
+    "foto": "https://lavidrieradecasilda.com.ar/wp-content/uploads/2026/12/Cierre-cultural-2026.jpg"
+  },
+  {
+    "id": "venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21",
+    "categoria": "Deportes",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Venado Tuerto: Centenario recibe esta noche a Ciclista Juninense en el Migliore, después de ganarle 81 a 79 a Pergamino de visitante",
+    "bajada": "El partido por la Liga Argentina de Básquet empieza a las 21 en el estadio Mateo Migliore; en el último triunfo, Gaspar Ruiz fue la figura con 32 puntos.",
+    "foto": "https://sur24.cdnartic.ar/media/2026/12/centenario_3.webp"
+  }
+]

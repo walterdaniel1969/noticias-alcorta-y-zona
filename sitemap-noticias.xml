@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-y-la-region-alerta-amarillo-tormentas-viernes-fin-de-semana-hasta-33-grados</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T06:35:14-03:00</news:publication_date>
+      <news:title>Rosario y la región: viernes con alerta amarillo por tormentas fuertes y un fin de semana que vuelve al calor, con hasta 33 grados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-navidad-blanca-cumple-10-anos-domingo-20-entre-rios-y-santa-fe</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T06:35:14-03:00</news:publication_date>
+      <news:title>Firmat: la Navidad Blanca cumple 10 años y se festeja el domingo 20 en Entre Ríos y Santa Fe, con show infantil y sorteos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T06:35:14-03:00</news:publication_date>
+      <news:title>Casilda: el Cierre Cultural 2026 llega el domingo 20 a la plaza Casado, con circo, Papá Noel, villancicos y una pizza de 100 metros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T06:35:14-03:00</news:publication_date>
+      <news:title>Venado Tuerto: Centenario recibe esta noche a Ciclista Juninense en el Migliore, después de ganarle 81 a 79 a Pergamino de visitante</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-pullaro-presento-operativo-verano-500-policias-25-puestos-control-50-fiestas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T06:35:14-03:00</news:publication_date>
+      <news:title>Santa Fe: Pullaro presentó el Operativo Verano, con 500 policías, 50 vehículos y 25 puestos de control en rutas y accesos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-laguna-el-hinojo-ya-es-paisaje-protegido-ley-484-hectareas</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -342,54 +382,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-16T06:36:52-03:00</news:publication_date>
       <news:title>ATE postergó 48 horas el paro en los aeropuertos de la ANAC: arranca el jueves 17 y sigue hasta el 31, también en Rosario</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/tucuman-cuatro-muertos-choque-frontal-auto-camioneta-ruta-38-los-guchea</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T19:38:43-03:00</news:publication_date>
-      <news:title>Tucumán: cuatro personas murieron en un choque frontal entre un auto y una camioneta en la nueva traza de la Ruta 38</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T19:02:39-03:00</news:publication_date>
-      <news:title>Carreras: el recuerdo del «Tati» Angelini, el piloto que fue referente de Dodge en el TC y murió a los 31 años en un accidente aéreo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-clausuran-comercio-maxwell-435-venta-pirotecnia-allanamiento-pdi</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T18:38:25-03:00</news:publication_date>
-      <news:title>Venado Tuerto: clausuraron un comercio de calle Maxwell que vendía pirotecnia por redes sociales tras un allanamiento con la PDI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-romina-galarza-volvio-a-dar-clases-de-baile-en-anasor-tras-meses-de-recuperacion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T18:38:25-03:00</news:publication_date>
-      <news:title>Firmat: la profesora de baile Romina Galarza volvió a dar clases en Anasor cinco meses después de ser atropellada por una moto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-aguinaldo-estatales-se-paga-el-jueves-17-en-una-sola-jornada-sin-descuento-desendeudamiento</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T18:38:25-03:00</news:publication_date>
-      <news:title>Santa Fe: los estatales cobran la segunda cuota del aguinaldo el jueves 17, en una sola jornada y para todos los escalafones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/inflacion-de-noviembre-fue-1-5-por-ciento-la-mas-baja-del-ano-acumula-28-3-en-2026</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T18:38:25-03:00</news:publication_date>
-      <news:title>La inflación de noviembre fue de 1,5%, la más baja del año: acumula 28,3% en 2026 y alimentos subió apenas 0,1%</news:title>
     </news:news>
   </url>
 </urlset>
