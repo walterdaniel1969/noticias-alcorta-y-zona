@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "alcorta-preocupacion-abandono-espacio-conmemorativo-grito-de-alcorta-federacion-agraria",
+    "categoria": "Alcorta",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Alcorta: preocupación de los vecinos por el abandono del Espacio Conmemorativo del Grito de Alcorta",
+    "bajada": "Hay pastos altos y deterioro edilicio en el predio, que pertenece a la Federación Agraria. La comuna pide hacerse cargo y tiene proyectos para recuperarlo.",
+    "foto": "https://media.lacapital.com.ar/p/d5969ef05af063ed1a1781237fcd0078/adjuntos/203/imagenes/100/769/0100769106/1200x675/smart/grito-alcorta-asamblea-1912jpg.jpg"
+  },
+  {
+    "id": "sur-de-santa-fe-temporal-mas-de-100-mm-firmat-sanford-godeken-granizo-venado-casilda",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Sur de Santa Fe: el temporal dejó más de 100 milímetros en Firmat, Sanford y Gödeken, y granizo en Venado Tuerto y Casilda",
+    "bajada": "En Firmat cayeron dos chaparrones de unos 30 milímetros en apenas 20 minutos cada uno. Hubo barrios sin luz por algunas horas, pero la ciudad drenó sin mayores problemas.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Drenaje.jpeg"
+  },
+  {
+    "id": "venado-tuerto-prision-preventiva-90-dias-acusado-lavado-de-activos-narcotrafico-autos-alta-gama",
+    "categoria": "Policiales",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Venado Tuerto: prisión preventiva por 90 días para un hombre acusado de lavar dinero del narcotráfico con autos de alta gama",
+    "bajada": "La Justicia federal le imputó lavado de activos agravado. La investigación incluyó seis allanamientos de Prefectura en Venado Tuerto, Rosario y la ciudad de Buenos Aires.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-17.09.54-1.jpeg"
+  },
+  {
+    "id": "rosario-fotografa-capto-rayo-con-forma-de-la-botita-de-santa-fe-viral-no-es-ia",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Rosario: una fotógrafa captó un rayo con la forma de la «botita» de Santa Fe y la imagen se volvió viral",
+    "bajada": "La foto se tomó durante la tormenta de las últimas horas. Ante quienes dudaron, su autora aclaró que la imagen es real y que no usa inteligencia artificial.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Botita.jpg"
+  },
+  {
+    "id": "villada-quinto-operativo-movil-registro-civil-mas-de-300-tramites-dni-partidas",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Villada: se hizo el quinto operativo de la Unidad Móvil del Registro Civil y ya se superaron los 300 trámites",
+    "bajada": "Los vecinos pudieron tramitar el DNI y pedir partidas sin viajar a otra localidad. La comuna busca acercar el Estado sobre todo a quienes tienen dificultades para trasladarse.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-8.03.19-AM.jpeg"
+  }
+]

@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-preocupacion-abandono-espacio-conmemorativo-grito-de-alcorta-federacion-agraria</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>Alcorta: preocupación de los vecinos por el abandono del Espacio Conmemorativo del Grito de Alcorta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/sur-de-santa-fe-temporal-mas-de-100-mm-firmat-sanford-godeken-granizo-venado-casilda</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>Sur de Santa Fe: el temporal dejó más de 100 milímetros en Firmat, Sanford y Gödeken, y granizo en Venado Tuerto y Casilda</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-prision-preventiva-90-dias-acusado-lavado-de-activos-narcotrafico-autos-alta-gama</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>Venado Tuerto: prisión preventiva por 90 días para un hombre acusado de lavar dinero del narcotráfico con autos de alta gama</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-fotografa-capto-rayo-con-forma-de-la-botita-de-santa-fe-viral-no-es-ia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>Rosario: una fotógrafa captó un rayo con la forma de la «botita» de Santa Fe y la imagen se volvió viral</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/villada-quinto-operativo-movil-registro-civil-mas-de-300-tramites-dni-partidas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>Villada: se hizo el quinto operativo de la Unidad Móvil del Registro Civil y ya se superaron los 300 trámites</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/arroyo-seco-recupero-comedor-escuela-6036-bernardino-rivadavia-400-raciones-diarias</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>Arroyo Seco: recuperaron el histórico comedor de la Escuela 6036 Bernardino Rivadavia, que volverá a preparar 400 raciones diarias</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-museo-marc-termino-obras-ampliacion-2900-millones-fiesta-final-de-obra-reabre-abril</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>Rosario: el Museo Histórico Julio Marc terminó su ampliación y este viernes se podrá recorrer vacío, antes de reabrir en abril</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/senado-aprobo-presupuesto-2027-con-cambios-universidades-vuelve-a-diputados-super-rigi-hojarasca</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
+      <news:title>El Senado aprobó el Presupuesto 2027 con más fondos para las universidades y el proyecto vuelve a Diputados</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -318,62 +382,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-17T06:38:13-03:00</news:publication_date>
       <news:title>San Martín de las Escobas: AFA inauguró con Pullaro un parque solar de 1 MW que abastece parte de su molino harinero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
-      <news:title>Firmat y el sur santafesino: un halo solar sorprendió al mediodía y llega una alerta amarilla por tormentas para el jueves y el viernes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
-      <news:title>Elortondo: detuvieron a un hombre que amenazó de muerte a su familia y a los policías con una cuchilla en calle Austria</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
-      <news:title>Hughes: suspendieron la Fiesta de Fin de Año que se había pasado al sábado 19 en la plaza Rivadavia y la Comuna evalúa un evento en enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-municipales-acuerdo-horas-extras-diciembre-convenio-emergencias-encofir</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
-      <news:title>Venado Tuerto: los municipales cerraron el acuerdo por el nuevo valor de las horas extras, que se aplica desde diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-juicio-federal-narcotrafico-firmat-canada-de-gomez-fiscalia-pide-ocho-anos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
-      <news:title>Venado Tuerto: llegó a juicio oral una causa federal por venta de cocaína con ramificaciones en Firmat, Cañada de Gómez y Coronda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-rosario-adhirieron-ley-cuidacoches-trabajo-comunitario-arresto-reincidentes</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
-      <news:title>Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé ya adhirieron a la ley de cuidacoches y la Policía puede intervenir con un llamado al 911</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/reina-maxima-viajo-de-urgencia-a-argentina-madre-fractura-de-cadera</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
-      <news:title>La reina Máxima viajó de urgencia a la Argentina porque su madre se fracturó la cadera al caerse de un colectivo</news:title>
     </news:news>
   </url>
 </urlset>
