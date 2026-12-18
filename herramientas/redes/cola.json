@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "id": "reel-misterio-hamacas-firmat",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: las hamacas de Firmat que se mueven solas",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-hamacas-firmat.json",
+    "sin_subtitulos": true
+  },
+  {
+    "id": "reel-misterio-malon-pastorino",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: el malón fantasma de la curva de Pastorino",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-malon-pastorino.json",
+    "sin_subtitulos": true
+  },
+  {
+    "id": "reel-misterio-fabrica-wheelwright",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: la «mujer» en la ventana de la fábrica de Wheelwright",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-fabrica-wheelwright.json",
+    "sin_subtitulos": true
+  },
+  {
+    "id": "reel-misterio-ovni-plaza-italia",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: la foto del ovni sobre la plaza Italia de Venado Tuerto",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-ovni-plaza-italia.json",
+    "sin_subtitulos": true
+  },
+  {
+    "id": "reel-misterio-bola-de-luz-pastorino",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: la bola de luz de la curva de Pastorino",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-bola-de-luz-pastorino.json",
+    "sin_subtitulos": true
+  }
+]

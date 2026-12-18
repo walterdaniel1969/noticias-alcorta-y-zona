@@ -1,0 +1,14 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "Las hamacas de Firmat que se mueven solas",
+  "fecha": "Firmat, plaza Belgrano",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {"archivo": "img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "lugar", "texto": "Plaza Belgrano, Firmat"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "dato", "valor": "2007", "etiqueta": "una hamaca empezó a moverse sola"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Las otras, quietas", "subtitulo": "Hasta 3 metros de balanceo, sin nadie"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Una TV de EE.UU. vino a investigar", "subtitulo": "Descartaron hilos y trucos"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "cita", "texto": "¿Viento, la estructura o algo más?", "autor": "Todavía se discute en Firmat"}}
+  ]
+}

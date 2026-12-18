@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "La bola de luz de la curva de Pastorino",
+  "fecha": "Ruta 8, fines de los 70",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Curva de Pastorino, Ruta 8"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "1978",
+        "etiqueta": "una noche, cerca de las 21"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Una enorme bola de luz blanca",
+        "subtitulo": "Subía y bajaba, sin ruido"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Su hermano vio lo mismo",
+        "subtitulo": "Y al otro día, la radio habló de un plato volador"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "Lo calló durante décadas",
+        "autor": "Roberto Pastorino"
+      }
+    }
+  ]
+}

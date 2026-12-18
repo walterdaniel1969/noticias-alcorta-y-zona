@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "La foto del ovni sobre la plaza Italia",
+  "fecha": "Venado Tuerto, 10 de diciembre de 2011",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Plaza Italia, Venado Tuerto"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "15",
+        "etiqueta": "años de la foto más comentada"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Un objeto con forma de «Y»",
+        "subtitulo": "Apareció al revisar las fotos de la luna"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "El fotógrafo la mandó a la NASA",
+        "subtitulo": "Según contó, no tenía trucos"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "¿Qué fue lo que quedó en la foto?",
+        "autor": "Nadie lo sabe todavía"
+      }
+    }
+  ]
+}

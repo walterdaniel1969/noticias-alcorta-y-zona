@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "La «mujer» en la ventana de la fábrica abandonada",
+  "fecha": "Wheelwright, ex Induswheel",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Ex fábrica Induswheel, Wheelwright"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "4:30",
+        "etiqueta": "de la mañana, la foto"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Una silueta en la ventana",
+        "subtitulo": "La foto se viralizó en horas"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "La Policía revisó el edificio",
+        "subtitulo": "No encontró a nadie"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "¿Un reflejo, una broma o algo que nadie explica?",
+        "autor": "Cada vecino tiene su versión"
+      }
+    }
+  ]
+}

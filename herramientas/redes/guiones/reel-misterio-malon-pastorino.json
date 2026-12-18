@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "El malón fantasma de la curva de Pastorino",
+  "fecha": "Ruta 8, cerca de Venado Tuerto",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Ruta 8, km 354"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "La curva de Pastorino",
+        "subtitulo": "A minutos de Venado Tuerto"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "De noche, un malón cruza la ruta",
+        "subtitulo": "Eso cuentan los que se despistaron"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Caballos, vacas y un comisario",
+        "subtitulo": "Las versiones que se repiten"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "¿Leyenda, cansancio o algo más?",
+        "autor": "Todavía se habla en voz baja"
+      }
+    }
+  ]
+}
