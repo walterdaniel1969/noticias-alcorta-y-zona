@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T11:43:06-03:00",
+ "actualizado": "2026-12-18T14:58:36-03:00",
  "dias": {
   "2026-12-11": {
    "Ciudad (ex Nacional)": {
@@ -183,13 +183,20 @@
   },
   "2026-12-18": {
    "Ciudad (ex Nacional)": {
-    "Previa": "6833"
+    "Previa": "6833",
+    "Primera": "6966"
+   },
+   "Córdoba": {
+    "Previa": "9286",
+    "Primera": "1897"
    },
    "Provincia de Bs. As.": {
-    "Previa": "9835"
+    "Previa": "9835",
+    "Primera": "7655"
    },
    "Santa Fe": {
-    "Previa": "3419"
+    "Previa": "3419",
+    "Primera": "1931"
    }
   }
  },
