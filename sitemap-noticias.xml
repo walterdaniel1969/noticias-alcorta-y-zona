@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
+      <news:title>Misterios argentinos: Victoria, la ciudad frente a Rosario donde dicen que salen luces del Paraná y que tiene su propio Museo del Ovni</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-uritorco-huella-del-pajarillo-1986-capilla-del-monte</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
+      <news:title>Misterios argentinos: la huella del Pajarillo, la marca de 120 metros que apareció junto al Uritorco en 1986 y convirtió a Capilla del Monte en la capital ovni</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-rufina-cambaceres-la-joven-enterrada-viva-en-la-recoleta</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
+      <news:title>Misterios argentinos: Rufina Cambaceres, la joven que según la historia fue enterrada viva en la Recoleta el día que cumplía 19 años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-gran-hotel-viena-miramar-de-ansenuza-nazis-y-fantasmas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
+      <news:title>Misterios argentinos: el Gran Hotel Viena de Miramar de Ansenuza, el lujoso hotel de alemanes que funcionó seis meses y quedó envuelto en leyendas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
+      <news:title>Misterios argentinos: el Hotel Boulevard Atlántico de Mar del Sud, el gigante de 1890 frente al mar del que dicen que está maldito</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -334,14 +374,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-16T18:35:35-03:00</news:publication_date>
       <news:title>La reina Máxima viajó de urgencia a la Argentina porque su madre se fracturó la cadera al caerse de un colectivo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T13:33:58-03:00</news:publication_date>
-      <news:title>Peyrano: un empresario agropecuario admitió en un juicio abreviado que facilitaba sus campos para avionetas con cocaína</news:title>
     </news:news>
   </url>
 </urlset>
