@@ -1,50 +1,5 @@
 [
   {
-    "id": "firmat-capilla-lujan-entronizaran-cuadro-virgen-de-guadalupe-donado-dellavedova",
-    "categoria": "Cultura",
-    "fecha": "Viernes 4 de diciembre de 2026",
-    "titular": "Firmat: este sábado a las 19 entronizarán en la Capilla Nuestra Señora de Luján un cuadro de la Virgen de Guadalupe donado por una vecina",
-    "bajada": "La obra fue donada por Viviana Dellavedova de Corcuera y pasará a formar parte del patrimonio del templo de calle Salta 652.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/Capilla-del-Lujan-Firmat.jpeg",
-    "archivo": "redes/firmat-capilla-lujan-entronizaran-cuadro-virgen-de-guadalupe-donado-dellavedova.jpg"
-  },
-  {
-    "id": "roldan-encendido-arbolito-navidad-paseo-de-la-estacion-martes-8-banda-policial",
-    "categoria": "Región",
-    "fecha": "Viernes 4 de diciembre de 2026",
-    "titular": "Roldán: el martes 8 a las 19 se enciende el arbolito de Navidad en el Paseo de la Estación, con la Banda Policial y feria de emprendedores",
-    "bajada": "Un duende de Papá Noel recibirá las cartitas de los chicos y la Banda Policial tocará villancicos y otros géneros.",
-    "foto": "https://media.lacapital.com.ar/p/93a94bf112bf6d6e714eaabed07cd498/adjuntos/203/imagenes/103/570/0103570980/encendido-arbolito-01.jpg",
-    "archivo": "redes/roldan-encendido-arbolito-navidad-paseo-de-la-estacion-martes-8-banda-policial.jpg"
-  },
-  {
-    "id": "venado-tuerto-justicia-federal-prorroga-prision-tres-imputados-red-narco-murphy-santa-isabel",
-    "categoria": "Policiales",
-    "fecha": "Viernes 4 de diciembre de 2026",
-    "titular": "Venado Tuerto: la Justicia Federal extendió 150 días la prisión preventiva de tres acusados de vender droga en la región",
-    "bajada": "Según la Fiscalía, uno de ellos manejaba la venta de cocaína desde la cárcel en Venado Tuerto, Murphy, Santa Isabel y San Eduardo, con cuentas a nombre de familiares.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.53.50.jpeg",
-    "archivo": "redes/venado-tuerto-justicia-federal-prorroga-prision-tres-imputados-red-narco-murphy-santa-isabel.jpg"
-  },
-  {
-    "id": "venado-tuerto-imputaron-mujer-maltrato-animal-galga-desnutrida-anzuelos-pedro-iturbide",
-    "categoria": "Policiales",
-    "fecha": "Viernes 4 de diciembre de 2026",
-    "titular": "Venado Tuerto: imputaron a una mujer por maltrato animal tras el rescate de una galga desnutrida y con dos anzuelos clavados",
-    "bajada": "La perra, de unos seis años, fue rescatada dos veces en noviembre en el barrio Pedro Iturbide. La acusada no podrá tener ni cuidar animales mientras siga la causa.",
-    "foto": "https://www.leguas.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.29.08.jpeg",
-    "archivo": "redes/venado-tuerto-imputaron-mujer-maltrato-animal-galga-desnutrida-anzuelos-pedro-iturbide.jpg"
-  },
-  {
-    "id": "carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo",
-    "categoria": "Región",
-    "fecha": "Viernes 4 de diciembre de 2026",
-    "titular": "Carreras: avanza la construcción de cuatro viviendas de la Provincia y la Comuna, y sigue abierta la inscripción para el sorteo",
-    "bajada": "La obra tiene un 20% de avance. La senadora Leticia Di Gregorio la recorrió junto al presidente comunal Armando De Nenne.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-10.14.31-AM.jpeg",
-    "archivo": "redes/carreras-avanzan-cuatro-viviendas-provincia-comuna-di-gregorio-de-nenne-inscripcion-sorteo.jpg"
-  },
-  {
     "id": "wheelwright-hallaron-vibora-y-huevos-dentro-de-una-casa-barrio-30-de-octubre",
     "categoria": "Región",
     "fecha": "Viernes 4 de diciembre de 2026",
@@ -1807,5 +1762,60 @@
     "bajada": "La prohibición ahora arranca a las 3 de la mañana los jueves, viernes, sábados y vísperas de feriado; de domingo a miércoles sigue la restricción de 23 a 8.",
     "foto": "https://media.lacapital.com.ar/p/2c1e435cb554c52af0198240b8e896da/adjuntos/203/imagenes/103/022/0103022447/cerveza.jpeg",
     "archivo": "redes/rosario-concejo-amplia-horario-venta-alcohol-hasta-las-3-jueves-a-sabado.jpg"
+  },
+  {
+    "id": "reel-misterio-hamacas-firmat",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: las hamacas de Firmat que se mueven solas",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-hamacas-firmat.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-hamacas-firmat.mp4"
+  },
+  {
+    "id": "reel-misterio-malon-pastorino",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: el malón fantasma de la curva de Pastorino",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-malon-pastorino.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-malon-pastorino.mp4"
+  },
+  {
+    "id": "reel-misterio-fabrica-wheelwright",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: la «mujer» en la ventana de la fábrica de Wheelwright",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-fabrica-wheelwright.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-fabrica-wheelwright.mp4"
+  },
+  {
+    "id": "reel-misterio-ovni-plaza-italia",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: la foto del ovni sobre la plaza Italia de Venado Tuerto",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-ovni-plaza-italia.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-ovni-plaza-italia.mp4"
+  },
+  {
+    "id": "reel-misterio-bola-de-luz-pastorino",
+    "categoria": "Región",
+    "fecha": "Viernes 18 de diciembre de 2026",
+    "titular": "Misterios de la zona: la bola de luz de la curva de Pastorino",
+    "bajada": "Serie Misterios de la zona.",
+    "foto": "img/notas/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-bola-de-luz-pastorino.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-bola-de-luz-pastorino.mp4"
   }
 ]
