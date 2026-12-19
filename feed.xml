@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:58:18 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:03:05 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Murió Luis Landriscina, ícono del humor argentino, el mismo día en que cumplía 91 años</title>
+      <link>https://noticiasalcortayzona.com/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos</guid>
+      <description>El narrador chaqueño falleció este sábado en Buenos Aires. Su familia confirmó la noticia en redes y el velorio está previsto para el domingo.</description>
+      <category>Cultura</category>
+      <pubDate>Sat, 19 Dec 2026 17:03:05 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg" medium="image" />
+    </item>
     <item>
       <title>Elortondo: condenaron al dueño del auto interceptado en la Ruta 90 con más de cuatro kilos de cocaína</title>
       <link>https://noticiasalcortayzona.com/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 18 Dec 2026 15:44:25 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: segundo allanamiento en la semana por venta de pirotecnia por redes sociales, ahora en un comercio de calle San Martín</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200</guid>
-      <description>Se secuestró material pirotécnico que no estaba a la vista del público y una mujer fue trasladada a la Comisaría Segunda; la venta se ofrecía por WhatsApp con entrega a domicilio.</description>
-      <category>Policiales</category>
-      <pubDate>Fri, 18 Dec 2026 11:42:16 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T17:03:05-03:00</news:publication_date>
+      <news:title>Murió Luis Landriscina, ícono del humor argentino, el mismo día en que cumplía 91 años</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -382,14 +390,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
       <news:title>Es ley el nuevo régimen de biocombustibles: el biodiésel sube al 10% en el gasoil y el bioetanol al 15% en la nafta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T16:33:13-03:00</news:publication_date>
-      <news:title>Casación le sacó la tobillera electrónica a Cristina Fernández de Kirchner y levantó las restricciones de visitas en su casa de San José 1111</news:title>
     </news:news>
   </url>
 </urlset>
