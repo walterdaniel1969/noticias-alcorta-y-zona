@@ -1,32 +1,5 @@
 [
   {
-    "id": "hughes-se-quemo-cosechadora-vassalli-trigo-en-pie-y-otro-foco-en-rastrojo-ruta-8",
-    "categoria": "Región",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Hughes: se quemó una cosechadora Vassalli 170 junto con trigo en pie y horas después los bomberos apagaron otro foco en un rastrojo",
-    "bajada": "Los dos incendios rurales fueron el viernes, cerca del kilómetro 321 de la Ruta Nacional 8. La máquina quedó prácticamente destruida.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-2.48.48-PM.jpeg",
-    "archivo": "redes/hughes-se-quemo-cosechadora-vassalli-trigo-en-pie-y-otro-foco-en-rastrojo-ruta-8.jpg"
-  },
-  {
-    "id": "casilda-cierra-escuela-rural-luis-crenna-94-anos-desmochado-afuera",
-    "categoria": "Región",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Casilda: después de 94 años, cierra la escuela rural «Luis Crenna» de Colonia Desmochado Afuera y piden que el edificio siga siendo educativo",
-    "bajada": "El secundario rural N° 383 dejará de funcionar en 2027. Los últimos tres alumnos ya tuvieron su acto de cierre y los docentes fueron reubicados.",
-    "foto": "https://lanuevasenda.com.ar/wp-content/uploads/2026/12/crennachau1.webp",
-    "archivo": "redes/casilda-cierra-escuela-rural-luis-crenna-94-anos-desmochado-afuera.jpg"
-  },
-  {
-    "id": "firmat-sergio-passerini-pinto-frente-escuela-tecnica-cuadro-direccion",
-    "categoria": "Cultura",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Firmat: el artista Sergio Passerini pintó el frente de la Escuela Técnica en un gran cuadro que ahora decora la dirección",
-    "bajada": "La obra suma figuras de alumnos que parecen entrar a la escuela, dejadas a propósito como bocetos sin terminar, y fórmulas y dibujos técnicos en los bordes.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_6317-scaled.jpg",
-    "archivo": "redes/firmat-sergio-passerini-pinto-frente-escuela-tecnica-cuadro-direccion.jpg"
-  },
-  {
     "id": "alvarez-capturaron-profugo-buscado-20-meses-recompensa-10-millones-vgg",
     "categoria": "Policiales",
     "fecha": "Sábado 5 de diciembre de 2026",
@@ -1827,5 +1800,32 @@
     "bajada": "Era defensor de un narcotraficante rosarino preso y, según la fiscalía, hacía de nexo con la organización. La droga fue interceptada en 2024 en la ruta 11, en San Justo.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Detenido-Acebal-1.jpg",
     "archivo": "redes/acebal-abogado-condenado-seis-anos-traslado-465-kilos-cocaina-tribunal-federal.jpg"
+  },
+  {
+    "id": "elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados",
+    "categoria": "Policiales",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Elortondo: condenaron al dueño del auto interceptado en la Ruta 90 con más de cuatro kilos de cocaína",
+    "bajada": "El Tribunal Oral Federal de Rosario lo declaró coautor de tráfico de drogas agravado. Con él ya son once los condenados de la causa, que nació con denuncias de los Buzones de la Vida.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2025-11-28-at-11.12.09-AM.jpeg",
+    "archivo": "redes/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados.jpg"
+  },
+  {
+    "id": "firmat-valiente-galgo-rescatado-canal-ovidio-lagos-mueve-la-cola-mejoria",
+    "categoria": "Región",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Firmat: «Valiente», el galgo que fue hallado atado dentro de un canal, ya mueve la cola y muestra señales de mejoría",
+    "bajada": "Dejó de sangrar por la nariz y pide comida, aunque todavía esperan resultados de análisis y siguen de cerca un problema en un riñón.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-7.25.51-PM.jpeg",
+    "archivo": "redes/firmat-valiente-galgo-rescatado-canal-ovidio-lagos-mueve-la-cola-mejoria.jpg"
+  },
+  {
+    "id": "venado-tuerto-detuvieron-autor-asalto-mano-armada-comercio-avellaneda-460",
+    "categoria": "Policiales",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Venado Tuerto: detuvieron a uno de los dos hombres que asaltaron a mano armada un comercio de calle Avellaneda",
+    "bajada": "Entraron como clientes, uno apuntó con un revólver a la cajera y se llevaron la recaudación. El segundo sospechoso sigue prófugo.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-21.36.01.jpeg",
+    "archivo": "redes/venado-tuerto-detuvieron-autor-asalto-mano-armada-comercio-avellaneda-460.jpg"
   }
 ]
