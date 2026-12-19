@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/sur-santafesino-microtrafico-15-allanamientos-10-detenidos-venado-tuerto-rufino-elortondo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:37:44-03:00</news:publication_date>
+      <news:title>Venado Tuerto, Rufino y Elortondo: 15 allanamientos por venta de drogas terminaron con 10 detenidos y una pistola 9 milímetros secuestrada</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-casi-80-familias-firmaron-escrituras-santa-isabel-san-eduardo-murphy</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:37:44-03:00</news:publication_date>
+      <news:title>Venado Tuerto: casi 80 familias de la ciudad, Santa Isabel, San Eduardo y Murphy firmaron las escrituras de sus casas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:37:44-03:00</news:publication_date>
+      <news:title>Firmat: encontraron una víbora de buen tamaño en barrio Fredriksson y recuerdan cómo diferenciarla de una yarará</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/gran-rosario-desocupacion-subio-9-9-tercer-trimestre-indec-71-mil-personas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:37:44-03:00</news:publication_date>
+      <news:title>Gran Rosario: la desocupación subió al 9,9% en el tercer trimestre y ya alcanza a unas 71.000 personas, según el INDEC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-25-anos-asesinato-pocho-lepratti-bajen-las-armas-escuela-756-las-flores</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:37:44-03:00</news:publication_date>
+      <news:title>Rosario: se cumplen 25 años del asesinato de Pocho Lepratti, el cocinero que pidió a la policía que no disparara porque había chicos comiendo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-provincia-decreto-asueto-administracion-publica-24-y-31-de-diciembre</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:37:44-03:00</news:publication_date>
+      <news:title>Santa Fe: la Provincia decretó asueto para la administración pública los jueves 24 y 31 de diciembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -326,70 +374,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-18T06:35:14-03:00</news:publication_date>
       <news:title>Santa Fe: Pullaro presentó el Operativo Verano, con 500 policías, 50 vehículos y 25 puestos de control en rutas y accesos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-laguna-el-hinojo-ya-es-paisaje-protegido-ley-484-hectareas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Venado Tuerto: la Laguna El Hinojo ya es Paisaje Protegido provincial y quedan resguardadas 484 hectáreas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-legislatura-aprobo-pliegos-dos-nuevos-jueces-penales-vuletic-iturraspe</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Venado Tuerto: la Asamblea Legislativa aprobó por unanimidad los pliegos de dos nuevos jueces penales de primera instancia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-central-almiron-analiza-oferta-de-renovacion-y-pidio-unos-dias-para-decidir</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Rosario Central: Jorge Almirón tiene sobre la mesa la oferta para renovar y pidió unos días para decidir si sigue en Arroyito</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-red-de-refugios-climaticos-verano-mas-de-90-puntos-agua-y-sombra</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Rosario: ya funciona la red de refugios climáticos para el verano, con más de 90 lugares frescos y agua potable gratis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-canta-la-navidad-concierto-gratis-viernes-18-monumento-coro-iema</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Rosario: este viernes vuelve «Rosario canta la Navidad», con 100 artistas y entrada libre en el Monumento a la Bandera</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-senado-sanciono-presupuesto-2027-y-ley-tributaria-inmobiliario-patente</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Santa Fe: el Senado sancionó el Presupuesto 2027 y la Ley Tributaria, con un tope de 20% de aumento en la patente</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-decreto-asueto-administrativo-24-y-31-de-diciembre-estatales</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Santa Fe: la Provincia decretó asueto administrativo para los estatales el jueves 24 y el jueves 31 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/ley-de-biocombustibles-congreso-sube-corte-biodiesel-10-bioetanol-15-pullaro-santa-fe</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:36:58-03:00</news:publication_date>
-      <news:title>Es ley el nuevo régimen de biocombustibles: el biodiésel sube al 10% en el gasoil y el bioetanol al 15% en la nafta</news:title>
     </news:news>
   </url>
 </urlset>
