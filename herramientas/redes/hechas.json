@@ -1,14 +1,5 @@
 [
   {
-    "id": "alvarez-capturaron-profugo-buscado-20-meses-recompensa-10-millones-vgg",
-    "categoria": "Policiales",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Álvarez: capturaron a un prófugo buscado desde abril de 2025 por una tentativa de homicidio, por el que se ofrecían 10 millones de pesos",
-    "bajada": "Estaba escondido en una casa de alquiler temporario. Los investigadores analizan si tiene relación con dos crímenes recientes en Fray Luis Beltrán y la zona sur de Rosario.",
-    "foto": "https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png",
-    "archivo": "redes/alvarez-capturaron-profugo-buscado-20-meses-recompensa-10-millones-vgg.jpg"
-  },
-  {
     "id": "chovet-volco-camion-ruta-33-km-671-tres-heridos-villa-eloisa",
     "categoria": "Región",
     "fecha": "Domingo 6 de diciembre de 2026",
@@ -1827,5 +1818,14 @@
     "bajada": "Entraron como clientes, uno apuntó con un revólver a la cajera y se llevaron la recaudación. El segundo sospechoso sigue prófugo.",
     "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-21.36.01.jpeg",
     "archivo": "redes/venado-tuerto-detuvieron-autor-asalto-mano-armada-comercio-avellaneda-460.jpg"
+  },
+  {
+    "id": "murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos",
+    "categoria": "Cultura",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Murió Luis Landriscina, ícono del humor argentino, el mismo día en que cumplía 91 años",
+    "bajada": "El narrador chaqueño falleció este sábado en Buenos Aires. El velorio será el domingo.",
+    "foto": "img/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg",
+    "archivo": "redes/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg"
   }
 ]
