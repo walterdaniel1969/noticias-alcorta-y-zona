@@ -1,50 +1,5 @@
 [
   {
-    "id": "hughes-cinco-policias-heridos-vuelco-patrullero-ruta-8-acceso-sur",
-    "categoria": "Policiales",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Hughes: cinco policías resultaron heridos al volcar un patrullero en la Ruta Nacional 8, en el acceso sur a la localidad",
-    "bajada": "El vuelco fue el viernes cerca de las 23 en el kilómetro 305. Dos efectivos sufrieron fracturas en los brazos y todos fueron derivados al hospital de Venado Tuerto.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-9.43.28-AM.jpeg",
-    "archivo": "redes/hughes-cinco-policias-heridos-vuelco-patrullero-ruta-8-acceso-sur.jpg"
-  },
-  {
-    "id": "venado-tuerto-camion-perdio-rueda-volco-banquina-ruta-8-km-375",
-    "categoria": "Región",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Venado Tuerto: un camión perdió una rueda trasera en la Ruta 8, recorrió 50 metros y terminó volcado en la banquina contraria",
-    "bajada": "Fue el jueves a la noche, cerca del kilómetro 375. Los dos ocupantes, de 57 y 49 años, salieron por sus propios medios y no necesitaron traslado.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/03122026-2250-2.jpeg",
-    "archivo": "redes/venado-tuerto-camion-perdio-rueda-volco-banquina-ruta-8-km-375.jpg"
-  },
-  {
-    "id": "firmat-villada-canada-elortondo-alcorta-bailarines-documental-la-sole-30-pueblos",
-    "categoria": "Cultura",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Firmat, Villada, Cañada del Ucle, Elortondo y Alcorta: La Sole sumó a su documental el homenaje de más de 120 bailarines de la región",
-    "bajada": "El tributo aparece en «Santa Fe de mi querer», capítulo de «30 Pueblos», el proyecto con el que Soledad Pastorutti celebra tres décadas de carrera. Ya se puede ver en su canal de YouTube.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-4.31.35-PM.jpeg",
-    "archivo": "redes/firmat-villada-canada-elortondo-alcorta-bailarines-documental-la-sole-30-pueblos.jpg"
-  },
-  {
-    "id": "alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin",
-    "categoria": "Alcorta",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Alcorta: el martes 8 a las 21 se enciende el tradicional arbolito de Navidad en la plazoleta Albert Sabin",
-    "bajada": "El Municipio invita a los vecinos a compartir en familia el encendido, que da comienzo a las fiestas de fin de año en el pueblo.",
-    "foto": "img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg",
-    "archivo": "redes/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg"
-  },
-  {
-    "id": "alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores",
-    "categoria": "Alcorta",
-    "fecha": "Sábado 5 de diciembre de 2026",
-    "titular": "Alcorta: cómo funcionan la recolección de residuos, el reciclado y los regadores durante el fin de semana largo",
-    "bajada": "La basura se levanta normal y los regadores trabajan como siempre, pero no habrá recolección de reciclables.",
-    "foto": "img/notas/alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores.jpg",
-    "archivo": "redes/alcorta-municipio-servicios-fin-de-semana-largo-recoleccion-reciclables-regadores.jpg"
-  },
-  {
     "id": "hughes-se-quemo-cosechadora-vassalli-trigo-en-pie-y-otro-foco-en-rastrojo-ruta-8",
     "categoria": "Región",
     "fecha": "Sábado 5 de diciembre de 2026",
@@ -1827,5 +1782,50 @@
     "bajada": "Los vecinos pudieron tramitar el DNI y pedir partidas sin viajar a otra localidad. La comuna busca acercar el Estado sobre todo a quienes tienen dificultades para trasladarse.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-8.03.19-AM.jpeg",
     "archivo": "redes/villada-quinto-operativo-movil-registro-civil-mas-de-300-tramites-dni-partidas.jpg"
+  },
+  {
+    "id": "alcorta-los-andes-visita-independiente-bigand-final-vuelta-liga-del-sur-domingo-20",
+    "categoria": "Deportes",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Alcorta: Los Andes visita el domingo a Independiente en Bigand con la obligación de ganar para pelear el título de la Liga del Sur",
+    "bajada": "El equipo alcortense perdió 2 a 1 en la ida jugada en su cancha y necesita una victoria como visitante. La vuelta de la final del Clausura se juega el domingo 20 a las 19.15.",
+    "foto": "https://noticiasalcortayzona.com/img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg",
+    "archivo": "redes/alcorta-los-andes-visita-independiente-bigand-final-vuelta-liga-del-sur-domingo-20.jpg"
+  },
+  {
+    "id": "venado-tuerto-ultima-apertura-2026-buzones-de-la-vida-91-posibles-denuncias",
+    "categoria": "Región",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Venado Tuerto: en la última apertura del año, los Buzones de la Vida juntaron 91 posibles denuncias anónimas sobre drogas y trata",
+    "bajada": "Las ocho urnas repartidas por la ciudad se abrieron en el Palacio Municipal y el material quedó en manos de la fiscal Mayra Vuletic. La próxima apertura será en febrero.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-13.20.30.jpeg",
+    "archivo": "redes/venado-tuerto-ultima-apertura-2026-buzones-de-la-vida-91-posibles-denuncias.jpg"
+  },
+  {
+    "id": "san-gregorio-segunda-fiesta-andypora-sabado-19-nati-pastorutti",
+    "categoria": "Cultura",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "San Gregorio: este sábado es la segunda Fiesta Andyporá, con Nati Pastorutti por primera vez en el sur santafesino",
+    "bajada": "La jornada arranca a las 10 con un concurso de empanadas, sigue con un desfile tradicionalista a las 17 y desde las 18 hay música en vivo hasta el fogón final.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-08.33.08.jpeg",
+    "archivo": "redes/san-gregorio-segunda-fiesta-andypora-sabado-19-nati-pastorutti.jpg"
+  },
+  {
+    "id": "firmat-persecucion-desde-bombal-operativo-cerrojo-dos-jovenes-aprehendidos-moto",
+    "categoria": "Policiales",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Firmat: dos jóvenes en moto evadieron un control en Bombal, los persiguieron hasta la ciudad y quedaron aprehendidos en un operativo cerrojo",
+    "bajada": "La persecución terminó cerca de la medianoche en bulevar Colón y 1º de Mayo. La moto no tenía patente visible y, en principio, la causa es por desobediencia y resistencia a la autoridad.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-12.30.37-AM.jpeg",
+    "archivo": "redes/firmat-persecucion-desde-bombal-operativo-cerrojo-dos-jovenes-aprehendidos-moto.jpg"
+  },
+  {
+    "id": "acebal-abogado-condenado-seis-anos-traslado-465-kilos-cocaina-tribunal-federal",
+    "categoria": "Policiales",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Acebal: condenaron a seis años de prisión a un abogado por coordinar el traslado de casi 465 kilos de cocaína",
+    "bajada": "Era defensor de un narcotraficante rosarino preso y, según la fiscalía, hacía de nexo con la organización. La droga fue interceptada en 2024 en la ruta 11, en San Justo.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Detenido-Acebal-1.jpg",
+    "archivo": "redes/acebal-abogado-condenado-seis-anos-traslado-465-kilos-cocaina-tribunal-federal.jpg"
   }
 ]
