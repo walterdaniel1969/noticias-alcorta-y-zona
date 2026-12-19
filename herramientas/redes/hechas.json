@@ -1,32 +1,5 @@
 [
   {
-    "id": "chovet-volco-camion-ruta-33-km-671-tres-heridos-villa-eloisa",
-    "categoria": "Región",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Chovet: volcó un camión cargado en la Ruta 33 y sus tres ocupantes, vecinos de Villa Eloísa, fueron llevados al hospital de Firmat",
-    "bajada": "Entre los heridos hay un menor. Los tres tuvieron lesiones leves y fueron atendidos en el Hospital General San Martín de Firmat.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-9.22.34-PM2.jpeg",
-    "archivo": "redes/chovet-volco-camion-ruta-33-km-671-tres-heridos-villa-eloisa.jpg"
-  },
-  {
-    "id": "firmat-municipio-denunciara-maltrato-animal-galgo-canal-ovidio-lagos-pitbulls",
-    "categoria": "Región",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Firmat: el Municipio denunciará ante la Fiscalía el caso del galgo tirado atado a un canal y el de dos pitbulls abandonados",
-    "bajada": "El galgo fue rescatado con el hocico y las patas atadas en el canal de Ovidio Lagos y Cuyo. Los dos perros estaban solos hacía días, con cadenas cortas y lastimados.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-11.17.03-PM.jpeg",
-    "archivo": "redes/firmat-municipio-denunciara-maltrato-animal-galgo-canal-ovidio-lagos-pitbulls.jpg"
-  },
-  {
-    "id": "elortondo-atletico-gano-promocion-penales-independiente-amenabar-sigue-primera-a",
-    "categoria": "Deportes",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Elortondo: Atlético le ganó por penales la Promoción a Independiente de Amenábar y seguirá jugando en la Primera A de la Liga Venadense",
-    "bajada": "Tras el 0 a 0 en el estadio Pancho Fiori, ganó 4 a 2 desde los once metros. El arquero Juan Pablo Romero atajó tres penales en el partido.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/cae.webp",
-    "archivo": "redes/elortondo-atletico-gano-promocion-penales-independiente-amenabar-sigue-primera-a.jpg"
-  },
-  {
     "id": "villa-constitucion-pre-cosquin-final-domingo-predio-dos-rutas-la-callejera",
     "categoria": "Cultura",
     "fecha": "Domingo 6 de diciembre de 2026",
@@ -1827,5 +1800,32 @@
     "bajada": "El narrador chaqueño falleció este sábado en Buenos Aires. El velorio será el domingo.",
     "foto": "img/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg",
     "archivo": "redes/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg"
+  },
+  {
+    "id": "sur-santafesino-microtrafico-15-allanamientos-10-detenidos-venado-tuerto-rufino-elortondo",
+    "categoria": "Policiales",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Venado Tuerto, Rufino y Elortondo: 15 allanamientos por venta de drogas terminaron con 10 detenidos y una pistola 9 milímetros secuestrada",
+    "bajada": "Los operativos se hicieron el viernes de madrugada por orden de la Fiscalía de Microtráfico. Varias causas nacieron de denuncias anónimas en los Buzones de la Vida.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-11.33.22-AM.jpeg",
+    "archivo": "redes/sur-santafesino-microtrafico-15-allanamientos-10-detenidos-venado-tuerto-rufino-elortondo.jpg"
+  },
+  {
+    "id": "venado-tuerto-casi-80-familias-firmaron-escrituras-santa-isabel-san-eduardo-murphy",
+    "categoria": "Región",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Venado Tuerto: casi 80 familias de la ciudad, Santa Isabel, San Eduardo y Murphy firmaron las escrituras de sus casas",
+    "bajada": "La diputada provincial Rosana Bellatti acompañó el acto y recordó la meta provincial de proyectar 10.000 viviendas nuevas.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/bellatti-escrituras.jpg",
+    "archivo": "redes/venado-tuerto-casi-80-familias-firmaron-escrituras-santa-isabel-san-eduardo-murphy.jpg"
+  },
+  {
+    "id": "firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara",
+    "categoria": "Región",
+    "fecha": "Sábado 19 de diciembre de 2026",
+    "titular": "Firmat: encontraron una víbora de buen tamaño en barrio Fredriksson y recuerdan cómo diferenciarla de una yarará",
+    "bajada": "Sería una culebra de pastizal, de veneno leve. Piden no tocarla, alejar a chicos y mascotas y avisar si entra a una casa.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-11.51.39-AM.jpeg",
+    "archivo": "redes/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara.jpg"
   }
 ]
