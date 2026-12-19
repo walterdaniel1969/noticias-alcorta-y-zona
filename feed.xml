@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:52:27 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:35:46 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Casilda: un joven de 27 años murió embestido por una SUV en la Ruta 33</title>
+      <link>https://noticiasalcortayzona.com/notas/muerte-ruta33-casilda-1912?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/muerte-ruta33-casilda-1912</guid>
+      <description>El hecho ocurrió alrededor de las 5:00 de este sábado, entre calles España y Mitre. La víctima caminaba con otro joven cerca de la banquina y murió en el lugar. Una mano de la ruta quedó interrumpida por el operativo.</description>
+      <category>Policiales</category>
+      <pubDate>Sat, 19 Dec 2026 09:35:17 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/muerte-ruta33-casilda-1912.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/muerte-ruta33-casilda-1912.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: Los Andes visita el domingo a Independiente en Bigand con la obligación de ganar para pelear el título de la Liga del Sur</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-los-andes-visita-independiente-bigand-final-vuelta-liga-del-sur-domingo-20?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 18 Dec 2026 06:35:14 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: Centenario recibe esta noche a Ciclista Juninense en el Migliore, después de ganarle 81 a 79 a Pergamino de visitante</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21</guid>
-      <description>El partido por la Liga Argentina de Básquet empieza a las 21 en el estadio Mateo Migliore; en el último triunfo, Gaspar Ruiz fue la figura con 32 puntos.</description>
-      <category>Deportes</category>
-      <pubDate>Fri, 18 Dec 2026 06:35:14 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21.jpg" medium="image" />
     </item>
   </channel>
 </rss>
