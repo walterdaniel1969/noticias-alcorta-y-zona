@@ -1,23 +1,5 @@
 [
   {
-    "id": "rosario-central-le-gano-2-0-a-boca-y-jugara-la-final-del-clausura-con-river",
-    "categoria": "Deportes",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Rosario: Central le ganó 2 a 0 a Boca en el Gigante con goles de Di María y Pizarro y jugará la final del Clausura ante River",
-    "bajada": "El Canalla resolvió la semifinal en 50 minutos. La final será el sábado 12 de diciembre en el estadio Único de La Plata.",
-    "foto": "https://media.c5n.com/p/3b7ef7927f6fa5e390b7e70343355b3f/adjuntos/326/imagenes/000/411/0000411980/1200x675/smart/rosario-central-vs-boca.jpg",
-    "archivo": "redes/rosario-central-le-gano-2-0-a-boca-y-jugara-la-final-del-clausura-con-river.jpg"
-  },
-  {
-    "id": "alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand",
-    "categoria": "Deportes",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Alcorta: Los Andes le ganó 1 a 0 a Sportivo Bombal y jugará la final del Clausura de la Liga del Sur ante Independiente de Bigand",
-    "bajada": "Los Andes cerró la serie 5 a 2 en el global. La ida de la final será en Alcorta y la vuelta en Bigand, ante el último campeón de la liga.",
-    "foto": "img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg",
-    "archivo": "redes/alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand.jpg"
-  },
-  {
     "id": "doman-jovenes-libertarios-reeleccion-milei",
     "categoria": "Nación",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1827,5 +1809,23 @@
     "bajada": "En enero de 1998, vecinos de Santa Lucía denunciaron ruidos en los techos, sombras, olor a azufre y un hombre alto de pelo largo que aparecía y desaparecía. Llegaron 15 policías armados, pastores, una vidente y un mago. Nunca hubo explicación.",
     "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg",
     "archivo": "redes/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg"
+  },
+  {
+    "id": "elortondo-ruta-90-condenaron-dueno-del-auto-con-mas-de-4-kilos-de-cocaina",
+    "categoria": "Policiales",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Elortondo: condenaron al dueño del auto en el que llevaban más de cuatro kilos de cocaína por la Ruta 90",
+    "bajada": "El Tribunal Oral Federal de Rosario lo declaró culpable por unanimidad como coautor de tráfico de drogas agravado. La pena se conocerá el lunes 21 en la audiencia de cesura.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2025-11-28-at-11.12.09-AM.jpeg",
+    "archivo": "redes/elortondo-ruta-90-condenaron-dueno-del-auto-con-mas-de-4-kilos-de-cocaina.jpg"
+  },
+  {
+    "id": "venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400",
+    "categoria": "Policiales",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Venado Tuerto: detuvieron a uno de los dos hombres que asaltaron a punta de revólver un comercio de calle Avellaneda",
+    "bajada": "Los identificaron por las cámaras del local y por el trabajo de la Comisaría Segunda. El segundo involucrado sigue prófugo.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-21.36.01.jpeg",
+    "archivo": "redes/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400.jpg"
   }
 ]
