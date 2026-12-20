@@ -1,30 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-choque-curva-la-blanqueada-ruta-33-camion-volco-cuatro-heridos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:31:53-03:00</news:publication_date>
-      <news:title>Firmat: un camión con acoplado y una camioneta chocaron en la Curva de La Blanqueada y cuatro personas fueron al hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-murio-peaton-atropellado-ruta-33-y-calle-espana-madrugada</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:31:53-03:00</news:publication_date>
-      <news:title>Casilda: murió un peatón de unos 27 años al ser atropellado por un auto en la Ruta 33, entre calle España y Mitre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/melincue-gabriela-bordon-cerro-el-ano-patagonia-run-y-el-cruce-trail-running</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:31:53-03:00</news:publication_date>
-      <news:title>Melincué: Gabriela Bordón cerró el año completando dos de las carreras de montaña más exigentes del país, el Patagonia Run y El Cruce</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://noticiasalcortayzona.com/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -478,54 +454,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
       <news:title>Misterios argentinos: el Hotel Boulevard Atlántico de Mar del Sud, el gigante de 1890 frente al mar del que dicen que está maldito</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
-      <news:title>Venado Tuerto: segundo allanamiento en la semana por venta de pirotecnia por redes sociales, ahora en un comercio de calle San Martín</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villa-canas-circuito-historico-mirtha-legrand-y-sus-hermanos-ocho-sitios</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
-      <news:title>Villa Cañás: presentaron un circuito histórico que recorre los lugares de la infancia de Mirtha Legrand y sus hermanos Goldy y Joselo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-mama-noel-barrio-fredriksson-cuarta-edicion-juntan-regalos-hasta-el-23</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
-      <news:title>Firmat: vuelve «Mamá Noel» a barrio Fredriksson, la iniciativa que repartió más de 600 regalos, y piden ayuda hasta el 23</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-60-anos-partido-boca-juniors-inauguracion-luz-firmat-fbc-protagonistas-volvieron</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
-      <news:title>Firmat: a 60 años de la noche en que Boca Juniors inauguró la luz de Firmat FBC, cuatro protagonistas volvieron a pisar la cancha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-foton-y-transporte-esteban-rios-primer-camion-pesado-100-electrico-del-pais</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
-      <news:title>Venado Tuerto: dos empresas de la ciudad pusieron a andar el primer camión pesado 100% eléctrico que opera comercialmente en el país</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-concejo-amplia-horario-venta-alcohol-hasta-las-3-jueves-a-sabado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T11:42:16-03:00</news:publication_date>
-      <news:title>Rosario: después de más de 20 años, el Concejo amplió el horario de venta de alcohol en kioscos y minimercados de jueves a sábado</news:title>
     </news:news>
   </url>
 </urlset>
