@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:17:02-03:00",
+ "actualizado": "2026-12-19T22:13:09-03:00",
  "dias": {
   "2026-12-12": {
    "Ciudad (ex Nacional)": {
@@ -196,6 +196,7 @@
    },
    "Provincia de Bs. As.": {
     "Matutina": "5921",
+    "Nocturna": "6697",
     "Previa": "3069",
     "Primera": "5546",
     "Vespertina": "1994"
