@@ -5,19 +5,9 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:44:08 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:50:41 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
-    <item>
-      <title>Elortondo: condenaron al dueño del auto en el que llevaban más de cuatro kilos de cocaína por la Ruta 90</title>
-      <link>https://noticiasalcortayzona.com/notas/elortondo-ruta-90-condenaron-dueno-del-auto-con-mas-de-4-kilos-de-cocaina?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/elortondo-ruta-90-condenaron-dueno-del-auto-con-mas-de-4-kilos-de-cocaina</guid>
-      <description>El Tribunal Oral Federal de Rosario lo declaró culpable por unanimidad como coautor de tráfico de drogas agravado. La pena se conocerá el lunes 21 en la audiencia de cesura.</description>
-      <category>Policiales</category>
-      <pubDate>Sun, 20 Dec 2026 18:42:53 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-condenaron-dueno-del-auto-con-mas-de-4-kilos-de-cocaina.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-condenaron-dueno-del-auto-con-mas-de-4-kilos-de-cocaina.jpg" medium="image" />
-    </item>
     <item>
       <title>Venado Tuerto: detuvieron a uno de los dos hombres que asaltaron a punta de revólver un comercio de calle Avellaneda</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400?utm_source=rss&amp;utm_medium=feed</link>
@@ -307,6 +297,16 @@
       <pubDate>Sat, 19 Dec 2026 18:37:44 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-casi-80-familias-firmaron-escrituras-santa-isabel-san-eduardo-murphy.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-casi-80-familias-firmaron-escrituras-santa-isabel-san-eduardo-murphy.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Firmat: encontraron una víbora de buen tamaño en barrio Fredriksson y recuerdan cómo diferenciarla de una yarará</title>
+      <link>https://noticiasalcortayzona.com/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara</guid>
+      <description>Sería una culebra de pastizal, de veneno leve. Piden no tocarla, alejar a chicos y mascotas y avisar si entra a una casa.</description>
+      <category>Región</category>
+      <pubDate>Sat, 19 Dec 2026 18:37:44 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara.jpg" medium="image" />
     </item>
   </channel>
 </rss>
