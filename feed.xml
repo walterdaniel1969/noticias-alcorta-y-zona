@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:47:36 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:31:36 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterios de la zona: ¿quién mandó a matar a Francisco Netri, el abogado del Grito de Alcorta?</title>
+      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta</guid>
+      <description>En 1916, un joven lo mató a balazos en pleno centro de Rosario y dijo que fue por una deuda. Al otro día apareció el recibo que probaba que esa deuda estaba pagada. Más de cien años después, nadie sabe quién estuvo detrás.</description>
+      <category>Alcorta</category>
+      <pubDate>Sun, 20 Dec 2026 10:31:35 -0300</pubDate>
+      <enclosure url="https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto y General López: los bancos atenderán con restricciones el lunes 21 por el paro de La Bancaria</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-paro-bancario-lunes-21-horarios-cajeros-general-lopez?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 19 Dec 2026 06:38:42 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/acebal-abogado-condenado-seis-anos-traslado-465-kilos-cocaina-tribunal-federal.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/acebal-abogado-condenado-seis-anos-traslado-465-kilos-cocaina-tribunal-federal.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Paro en los aeropuertos: la Provincia asegura que el de Rosario seguirá funcionando y Nación convocó a ATE y la ANAC para el lunes</title>
-      <link>https://noticiasalcortayzona.com/notas/aeropuerto-rosario-provincia-garantiza-vuelos-paro-ate-anac-audiencia-lunes-21?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/aeropuerto-rosario-provincia-garantiza-vuelos-paro-ate-anac-audiencia-lunes-21</guid>
-      <description>El gremio mantiene las medidas del 22 al 31 de diciembre, que según ATE podrían afectar unos 100 vuelos en nueve aeropuertos, entre ellos Rosario y Sauce Viejo.</description>
-      <category>Provincia</category>
-      <pubDate>Sat, 19 Dec 2026 06:38:42 -0300</pubDate>
-      <enclosure url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-18NID_288255O_1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-18NID_288255O_1.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
