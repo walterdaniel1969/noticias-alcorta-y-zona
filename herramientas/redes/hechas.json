@@ -1,14 +1,5 @@
 [
   {
-    "id": "alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand",
-    "categoria": "Deportes",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Alcorta: Los Andes le ganó 1 a 0 a Sportivo Bombal y jugará la final del Clausura de la Liga del Sur ante Independiente de Bigand",
-    "bajada": "El equipo albiceleste cerró la serie 5 a 2 en el global. La ida de la final será en Alcorta y la vuelta en Bigand, ante el último campeón de la liga.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-1.34.09-AM.jpeg",
-    "archivo": "redes/alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand.jpg"
-  },
-  {
     "id": "rosario-lebon-y-aznar-tocan-seru-giran-esta-noche-en-el-anfiteatro-municipal",
     "categoria": "Cultura",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1827,5 +1818,14 @@
     "bajada": "Durante varias noches, vecinos de este pueblo santafesino de 5.000 habitantes escucharon llantos y alaridos sin saber de dónde venían. Algunos aseguran haber visto a una mujer delgada con un velo blanco.",
     "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/misterios-de-la-zona-maria-juana-la-llorona-gritos-en-la-noche.jpg",
     "archivo": "redes/misterios-de-la-zona-maria-juana-la-llorona-gritos-en-la-noche.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones",
+    "categoria": "Región",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Misterios de la zona: «Soy Yolanda», el fantasma que dicen que recorre la Municipalidad de Rosario",
+    "bajada": "Un agente de tránsito aseguró que una mujer sin rostro le habló en el primer piso del Palacio de los Leones. Hasta el intendente de entonces reconoció que la leyenda existe.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg",
+    "archivo": "redes/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg"
   }
 ]
