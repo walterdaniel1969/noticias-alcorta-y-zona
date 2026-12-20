@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:39:29 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:40:24 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterios argentinos: el fantasma de villa Don Arturo, las tres noches que tuvieron en vilo a un barrio de San Juan</title>
+      <link>https://noticiasalcortayzona.com/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998</guid>
+      <description>En enero de 1998, vecinos de Santa Lucía denunciaron ruidos en los techos, sombras, olor a azufre y un hombre alto de pelo largo que aparecía y desaparecía. Llegaron 15 policías armados, pastores, una vidente y un mago. Nunca hubo explicación.</description>
+      <category>Nación</category>
+      <pubDate>Sun, 20 Dec 2026 12:40:24 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg" medium="image" />
+    </item>
     <item>
       <title>Misterios de la zona: «Soy Yolanda», el fantasma que dicen que recorre la Municipalidad de Rosario</title>
       <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 19 Dec 2026 17:03:05 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Elortondo: condenaron al dueño del auto interceptado en la Ruta 90 con más de cuatro kilos de cocaína</title>
-      <link>https://noticiasalcortayzona.com/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados</guid>
-      <description>El Tribunal Oral Federal de Rosario lo declaró coautor de tráfico de drogas agravado. Con él ya son once los condenados de la causa, que nació con denuncias de los Buzones de la Vida.</description>
-      <category>Policiales</category>
-      <pubDate>Sat, 19 Dec 2026 11:39:07 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados.jpg" medium="image" />
     </item>
   </channel>
 </rss>
