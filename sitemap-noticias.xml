@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-batalla-de-pavon-la-inexplicable-retirada-de-urquiza</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T11:01:32-03:00</news:publication_date>
+      <news:title>Misterios de la zona: la Batalla de Pavón y la retirada de Urquiza que nadie pudo explicar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T11:01:31-03:00</news:publication_date>
+      <news:title>Misterios de la zona: el «fantasma desnudo» que revolucionó a la ciudad de Santa Fe en 1930</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T11:01:27-03:00</news:publication_date>
+      <news:title>Misterios de la zona: las siete cruces de hierro de Totoras y el crimen de 1886 que nunca se aclaró</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
