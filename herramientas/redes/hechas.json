@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-olimpia-gano-82-81-centenario-primera-final-clausura-basquet",
-    "categoria": "Deportes",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Venado Tuerto: Olimpia le dio vuelta el partido a Centenario en el último cuarto y ganó 82 a 81 la primera final del Clausura de básquet",
-    "bajada": "Perdía por seis al empezar el último cuarto y lo ganó 23 a 16. El segundo partido de la serie al mejor de cinco es el lunes 7 a las 21.30.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/olimpia_bbc_1.webp",
-    "archivo": "redes/venado-tuerto-olimpia-gano-82-81-centenario-primera-final-clausura-basquet.jpg"
-  },
-  {
     "id": "rosario-central-boca-semifinal-clausura-gigante-22-horas-tello-di-maria",
     "categoria": "Deportes",
     "fecha": "Domingo 6 de diciembre de 2026",
@@ -1827,5 +1818,14 @@
     "bajada": "El choque fue este sábado por la tarde a la altura del kilómetro 361. La ruta quedó cortada mientras trabajaban bomberos y policía.",
     "foto": "https://noticiasalcortayzona.com/img/notas/pehuajo-choque-cinco-camiones-ruta-5-un-muerto-dos-heridos-graves.jpg",
     "archivo": "redes/pehuajo-choque-cinco-camiones-ruta-5-un-muerto-dos-heridos-graves.jpg"
+  },
+  {
+    "id": "venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21",
+    "categoria": "Región",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Venado Tuerto: desde el lunes 21 se podrán pedir turnos online en todos los centros de salud municipales",
+    "bajada": "El sistema, que se probó durante diciembre en el CIC, se extiende a toda la red. Se saca desde el celular en la web del Municipio y se mantiene la atención presencial.",
+    "foto": "https://venadotuerto.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-20.15.41.jpeg",
+    "archivo": "redes/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21.jpg"
   }
 ]
