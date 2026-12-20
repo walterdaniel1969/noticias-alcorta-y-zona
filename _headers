@@ -13,3 +13,7 @@
 
 /fuentes/*
   Cache-Control: public, max-age=2592000
+
+# Banners de publicidad (se muestran dentro del portal): fuera de Google.
+/vitrina/*
+  X-Robots-Tag: noindex
