@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:35:54 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:38:30 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterios de la zona: «Soy Yolanda», el fantasma que dicen que recorre la Municipalidad de Rosario</title>
+      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones</guid>
+      <description>Un agente de tránsito aseguró que una mujer sin rostro le habló en el primer piso del Palacio de los Leones. Hasta el intendente de entonces reconoció que la leyenda existe.</description>
+      <category>Región</category>
+      <pubDate>Sun, 20 Dec 2026 12:38:30 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg" medium="image" />
+    </item>
     <item>
       <title>Rosario: el shopping Portal Rosario prepara para 2027 un gimnasio, una pista de karting y un café con balcón frente al río</title>
       <link>https://noticiasalcortayzona.com/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 19 Dec 2026 11:39:07 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-condenaron-dueno-auto-cocaina-tribunal-federal-once-condenados.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: «Valiente», el galgo que fue hallado atado dentro de un canal, ya mueve la cola y muestra señales de mejoría</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-valiente-galgo-rescatado-canal-ovidio-lagos-mueve-la-cola-mejoria?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-valiente-galgo-rescatado-canal-ovidio-lagos-mueve-la-cola-mejoria</guid>
-      <description>Dejó de sangrar por la nariz y pide comida, aunque todavía esperan resultados de análisis y siguen de cerca un problema en un riñón.</description>
-      <category>Región</category>
-      <pubDate>Sat, 19 Dec 2026 11:39:07 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-valiente-galgo-rescatado-canal-ovidio-lagos-mueve-la-cola-mejoria.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-valiente-galgo-rescatado-canal-ovidio-lagos-mueve-la-cola-mejoria.jpg" medium="image" />
     </item>
   </channel>
 </rss>
