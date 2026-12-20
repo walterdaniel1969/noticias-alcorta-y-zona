@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:01:32 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:02:36 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -25,8 +25,8 @@
       <description>Un hombre alto, desnudo, de ojos de fuego y bigote larguísimo. Un joven que se desmayó, una persecución con policías, bomberos, soldados y 200 vecinos, y un albañil detenido. El caso nunca se resolvió.</description>
       <category>Provincia</category>
       <pubDate>Sun, 20 Dec 2026 11:01:31 -0300</pubDate>
-      <enclosure url="https://www.ellitoral.com/images/2022/03/15/5lvrybhgS_870x580__1.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.ellitoral.com/images/2022/03/15/5lvrybhgS_870x580__1.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas.jpg" medium="image" />
     </item>
     <item>
       <title>Misterios de la zona: las siete cruces de hierro de Totoras y el crimen de 1886 que nunca se aclaró</title>
@@ -35,8 +35,8 @@
       <description>Una familia de agricultores y un peón fueron asesinados en la colonia que hoy es Totoras. Hubo presos durante más de treinta años, una confesión en el lecho de muerte y versiones que todavía no coinciden.</description>
       <category>Región</category>
       <pubDate>Sun, 20 Dec 2026 11:01:27 -0300</pubDate>
-      <enclosure url="https://www.conclusion.com.ar/wp-content/uploads/2026/02/CRUZtotoDEF.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.conclusion.com.ar/wp-content/uploads/2026/02/CRUZtotoDEF.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886.jpg" medium="image" />
     </item>
     <item>
       <title>Misterios de la zona: ¿quién mandó a matar a Francisco Netri, el abogado del Grito de Alcorta?</title>
