@@ -1,32 +1,5 @@
 [
   {
-    "id": "firmat-campana-solidaria-belen-hijo-incendio-barrio-centenario-donaciones",
-    "categoria": "Región",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Firmat: piden ropa y artículos de uso diario para Belén y su hijo, que perdieron todo en el incendio del barrio Centenario",
-    "bajada": "Las donaciones se reciben en Corrientes 1498. Hacen falta zapatillas número 37 para los dos, y remeras y pantalones talle 18 para el chico.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/28289a78ca9c458d8286d73a1b91d5ed.jpg",
-    "archivo": "redes/firmat-campana-solidaria-belen-hijo-incendio-barrio-centenario-donaciones.jpg"
-  },
-  {
-    "id": "cafferata-stramesi-utn-venado-tuerto-inteligencia-artificial-reclamos-corte-de-pasto",
-    "categoria": "Región",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Cafferata: el presidente comunal mostró en la UTN de Venado Tuerto las herramientas con inteligencia artificial para reclamos y corte de pasto",
-    "bajada": "Joan Stramesi presentó un sistema que sigue cada reclamo de los vecinos hasta resolverlo, con avisos por WhatsApp, y un mapa que muestra cuántos días pasaron desde el último corte de pasto en cada cuadra.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Stramesi-1.jpg",
-    "archivo": "redes/cafferata-stramesi-utn-venado-tuerto-inteligencia-artificial-reclamos-corte-de-pasto.jpg"
-  },
-  {
-    "id": "venado-tuerto-asumieron-autoridades-27-vecinales-2026-2028-21-presidentes-nuevos",
-    "categoria": "Región",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Venado Tuerto: asumieron las nuevas comisiones de las 27 vecinales de la ciudad y 21 de los presidentes estrenan el cargo",
-    "bajada": "El acto se hizo el viernes en el Parque de la Niñez, con el intendente Leonel Chiarella. Los nuevos mandatos, surgidos de las elecciones del 25 de octubre, duran hasta fines de 2028.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/vecinales_1.webp",
-    "archivo": "redes/venado-tuerto-asumieron-autoridades-27-vecinales-2026-2028-21-presidentes-nuevos.jpg"
-  },
-  {
     "id": "alcorta-los-andes-final-clausura-liga-del-sur-independiente-bigand",
     "categoria": "Deportes",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1827,5 +1800,32 @@
     "bajada": "Lo grabaron el 10 de diciembre a las 7.24, cerca del Puente Colgante. Un especialista del CODE repasó las posibles explicaciones, pero dijo que no hay una conclusión exacta.",
     "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Puente_colgante_lateral.jpg",
     "archivo": "redes/misterios-de-la-zona-santa-fe-objeto-estela-negra-cielo-10-de-diciembre.jpg"
+  },
+  {
+    "id": "firmat-choque-curva-la-blanqueada-ruta-33-camion-volco-cuatro-heridos",
+    "categoria": "Policiales",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Firmat: un camión con acoplado y una camioneta chocaron en la Curva de La Blanqueada y cuatro personas fueron al hospital",
+    "bajada": "El choque fue pasada la 1 de la madrugada en el kilómetro 679 de la Ruta 33: el camión volcó en la banquina y la Ranger terminó en la cuneta del otro lado.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-9.30.33-AM.jpeg",
+    "archivo": "redes/firmat-choque-curva-la-blanqueada-ruta-33-camion-volco-cuatro-heridos.jpg"
+  },
+  {
+    "id": "casilda-murio-peaton-atropellado-ruta-33-y-calle-espana-madrugada",
+    "categoria": "Policiales",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Casilda: murió un peatón de unos 27 años al ser atropellado por un auto en la Ruta 33, entre calle España y Mitre",
+    "bajada": "Fue en la madrugada del sábado, sobre el tramo urbano de la ruta. Según los primeros datos, el conductor perdió el control del vehículo; la Fiscalía investiga las causas.",
+    "foto": "https://lanuevasenda.com.ar/wp-content/uploads/2026/12/espanaruta.webp",
+    "archivo": "redes/casilda-murio-peaton-atropellado-ruta-33-y-calle-espana-madrugada.jpg"
+  },
+  {
+    "id": "melincue-gabriela-bordon-cerro-el-ano-patagonia-run-y-el-cruce-trail-running",
+    "categoria": "Deportes",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Melincué: Gabriela Bordón cerró el año completando dos de las carreras de montaña más exigentes del país, el Patagonia Run y El Cruce",
+    "bajada": "La estilista de 44 años corrió 70 kilómetros en San Martín de los Andes y 100 kilómetros por etapas en Bariloche, entrenando en plena llanura santafesina.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-9.53.03-AM.jpeg",
+    "archivo": "redes/melincue-gabriela-bordon-cerro-el-ano-patagonia-run-y-el-cruce-trail-running.jpg"
   }
 ]
