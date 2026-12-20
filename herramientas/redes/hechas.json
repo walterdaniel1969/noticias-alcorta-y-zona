@@ -1,50 +1,5 @@
 [
   {
-    "id": "rosario-central-boca-semifinal-clausura-gigante-22-horas-tello-di-maria",
-    "categoria": "Deportes",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Rosario Central recibe esta noche a Boca en el Gigante por la semifinal del Clausura, con Ovando y Ávila en duda",
-    "bajada": "El partido empieza a las 22, con arbitraje de Facundo Tello y televisión de ESPN Premium y TNT Sports. El ganador jugará la final ante River o Independiente.",
-    "foto": "https://media.lacapital.com.ar/p/f87b20e3128c525ecc85d4274dcc6ad6/adjuntos/203/imagenes/103/574/0103574154/concentradoscml.jpeg",
-    "archivo": "redes/rosario-central-boca-semifinal-clausura-gigante-22-horas-tello-di-maria.jpg"
-  },
-  {
-    "id": "villa-constitucion-pre-cosquin-final-domingo-predio-dos-rutas-la-callejera",
-    "categoria": "Cultura",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Villa Constitución: el Pre Cosquín define hoy a sus ganadores en el Predio Dos Rutas, con entrada libre y La Callejera como número especial",
-    "bajada": "La final arranca a las 19. Compiten bailarines y músicos de cinco provincias que buscan llegar al escenario Atahualpa Yupanqui de Cosquín.",
-    "foto": "https://villaconstitucion.gob.ar/wp-content/uploads/2024/12/Pre-Cosquin-dia-3-101.jpg",
-    "archivo": "redes/villa-constitucion-pre-cosquin-final-domingo-predio-dos-rutas-la-callejera.jpg"
-  },
-  {
-    "id": "alcorta-los-andes-define-hoy-bombal-final-reserva-finalista",
-    "categoria": "Deportes",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Alcorta: Los Andes visita hoy a las 19 a Sportivo Bombal con dos goles de ventaja y la Reserva ya está en la final",
-    "bajada": "El Lanudo ganó 4 a 2 la ida en su cancha y le alcanza con un empate para jugar la final del Clausura. La Reserva dio vuelta la serie ante Rivadavia de Peyrano y espera a Independiente de Bigand.",
-    "foto": "img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg",
-    "archivo": "redes/alcorta-los-andes-define-hoy-bombal-final-reserva-finalista.jpg"
-  },
-  {
-    "id": "alcorta-enrique-luciani-nuevo-presidente-samco-asamblea",
-    "categoria": "Alcorta",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Alcorta: Enrique Luciani es el nuevo presidente de la comisión directiva del SAMCo, elegido en la asamblea del viernes",
-    "bajada": "La asamblea renovó las autoridades del hospital Dr. Julio Maiztegui: Lucy Miochevich sigue como secretaria y Viviana Canzani asume como tesorera.",
-    "foto": "img/inauguracion-samco-2711.jpg",
-    "archivo": "redes/alcorta-enrique-luciani-nuevo-presidente-samco-asamblea.jpg"
-  },
-  {
-    "id": "firmat-campana-solidaria-belen-hijo-incendio-barrio-centenario-donaciones",
-    "categoria": "Región",
-    "fecha": "Domingo 6 de diciembre de 2026",
-    "titular": "Firmat: piden ropa y artículos de uso diario para Belén y su hijo, que perdieron todo en el incendio del barrio Centenario",
-    "bajada": "Las donaciones se reciben en Corrientes 1498. Hacen falta zapatillas número 37 para los dos, y remeras y pantalones talle 18 para el chico.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/28289a78ca9c458d8286d73a1b91d5ed.jpg",
-    "archivo": "redes/firmat-campana-solidaria-belen-hijo-incendio-barrio-centenario-donaciones.jpg"
-  },
-  {
     "id": "firmat-campana-solidaria-belen-hijo-incendio-barrio-centenario-donaciones",
     "categoria": "Región",
     "fecha": "Domingo 6 de diciembre de 2026",
@@ -1827,5 +1782,50 @@
     "bajada": "El sistema, que se probó durante diciembre en el CIC, se extiende a toda la red. Se saca desde el celular en la web del Municipio y se mantiene la atención presencial.",
     "foto": "https://venadotuerto.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-20.15.41.jpeg",
     "archivo": "redes/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-villa-hortensia-rosario-mansion-luces-fantasma",
+    "categoria": "Región",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Misterios de la zona: Villa Hortensia, la mansión de Rosario donde las luces se prendían solas cuando no tenía electricidad",
+    "bajada": "Durante sus años de abandono, los vecinos de barrio Alberdi juraban ver luces encendiéndose de noche en la casona. Muchos creían que era la antigua dueña avisando que la querían demoler.",
+    "foto": "https://viapais.com.ar/images/2026/12/15/JqCYsPRsue_1200x675.jpg",
+    "archivo": "redes/misterios-de-la-zona-villa-hortensia-rosario-mansion-luces-fantasma.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-totoras-camioneros-mujer-fantasma-colgada-del-camion",
+    "categoria": "Región",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Misterios de la zona: los camioneros que aseguran haber visto a una mujer colgada de un camión en la ruta de Totoras",
+    "bajada": "Viajaban del puerto de Santa Fe a Córdoba. Uno vio a una mujer al costado de la ruta y, cuando miró de nuevo, ya no estaba. El que venía detrás la encontró aferrada a la parte trasera del camión.",
+    "foto": "https://www.ellitoral.com/images/2022/06/15/dl6A0c4bG_1300x655__1.jpg",
+    "archivo": "redes/misterios-de-la-zona-totoras-camioneros-mujer-fantasma-colgada-del-camion.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-maria-juana-la-llorona-gritos-en-la-noche",
+    "categoria": "Provincia",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Misterios de la zona: los gritos de «la Llorona» que tuvieron en vilo a todo María Juana",
+    "bajada": "Durante varias noches, vecinos de este pueblo santafesino de 5.000 habitantes escucharon llantos y alaridos sin saber de dónde venían. Algunos aseguran haber visto a una mujer delgada con un velo blanco.",
+    "foto": "https://media.airedesantafe.com.ar/p/d544ad14ce2029570cc2f30bdb889bb3/adjuntos/268/imagenes/001/217/0001217967/1200x675/smart/1-12jpg.jpg",
+    "archivo": "redes/misterios-de-la-zona-maria-juana-la-llorona-gritos-en-la-noche.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-santa-fe-objeto-estela-negra-cielo-10-de-diciembre",
+    "categoria": "Provincia",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Misterios de la zona: el objeto con estela negra que cruzó el cielo de Santa Fe y que nadie pudo explicar",
+    "bajada": "Las cámaras de Aire de Santa Fe lo grabaron el 10 de diciembre a las 7.24, cerca del Puente Colgante. Un especialista del CODE repasó las posibles explicaciones, pero dijo que no hay una conclusión exacta.",
+    "foto": "https://media.airedesantafe.com.ar/p/cb026ad80a7aa89708d7a064fdcf1ffc/adjuntos/268/imagenes/003/980/0003980454/1200x675/smart/objeto-volador-santa-fe.png",
+    "archivo": "redes/misterios-de-la-zona-santa-fe-objeto-estela-negra-cielo-10-de-diciembre.jpg"
+  },
+  {
+    "id": "misterios-argentinos-casa-embrujada-de-madariaga-1993-poltergeist",
+    "categoria": "Nación",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Misterios argentinos: la casa embrujada de Madariaga, donde volaban los cubiertos y una panera golpeó a un policía",
+    "bajada": "En febrero de 1993, una abuela llegó desmayada a la comisaría diciendo que su nieto «tiene poderes». Lo que pasó después paralizó al país y nunca tuvo una explicación oficial.",
+    "foto": "https://viapais.com.ar/resizer/v2/57Y4V7HBOFBP5POV54L3TB7X5I.jpg",
+    "archivo": "redes/misterios-argentinos-casa-embrujada-de-madariaga-1993-poltergeist.jpg"
   }
 ]
