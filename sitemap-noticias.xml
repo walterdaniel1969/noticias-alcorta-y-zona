@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/pehuajo-choque-cinco-camiones-ruta-5-un-muerto-dos-heridos-graves</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T22:12:15-03:00</news:publication_date>
+      <news:title>Tragedia en la Ruta 5: cinco camiones chocaron en cadena en Pehuajó, murió un chofer y hay dos heridos graves</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/sur-santafesino-microtrafico-15-allanamientos-10-detenidos-venado-tuerto-rufino-elortondo</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

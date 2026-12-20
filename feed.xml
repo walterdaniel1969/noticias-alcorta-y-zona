@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:39:08 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:12:15 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Tragedia en la Ruta 5: cinco camiones chocaron en cadena en Pehuajó, murió un chofer y hay dos heridos graves</title>
+      <link>https://noticiasalcortayzona.com/notas/pehuajo-choque-cinco-camiones-ruta-5-un-muerto-dos-heridos-graves?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/pehuajo-choque-cinco-camiones-ruta-5-un-muerto-dos-heridos-graves</guid>
+      <description>El choque fue este sábado por la tarde a la altura del kilómetro 361. La ruta quedó cortada mientras trabajaban bomberos y policía.</description>
+      <category>Nación</category>
+      <pubDate>Sat, 19 Dec 2026 22:12:15 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/pehuajo-choque-cinco-camiones-ruta-5-un-muerto-dos-heridos-graves.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/pehuajo-choque-cinco-camiones-ruta-5-un-muerto-dos-heridos-graves.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto, Rufino y Elortondo: 15 allanamientos por venta de drogas terminaron con 10 detenidos y una pistola 9 milímetros secuestrada</title>
       <link>https://noticiasalcortayzona.com/notas/sur-santafesino-microtrafico-15-allanamientos-10-detenidos-venado-tuerto-rufino-elortondo?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 18 Dec 2026 18:42:17 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/arroyo-seco-recupero-comedor-escuela-6036-bernardino-rivadavia-400-raciones-diarias.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/arroyo-seco-recupero-comedor-escuela-6036-bernardino-rivadavia-400-raciones-diarias.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: el Museo Histórico Julio Marc terminó su ampliación y este viernes se podrá recorrer vacío, antes de reabrir en abril</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-museo-marc-termino-obras-ampliacion-2900-millones-fiesta-final-de-obra-reabre-abril?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-museo-marc-termino-obras-ampliacion-2900-millones-fiesta-final-de-obra-reabre-abril</guid>
-      <description>La provincia invirtió más de 2.900 millones de pesos en dos años de obras. La fiesta «Final de obra» arranca a las 20.30 en la explanada.</description>
-      <category>Cultura</category>
-      <pubDate>Fri, 18 Dec 2026 18:42:17 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-museo-marc-termino-obras-ampliacion-2900-millones-fiesta-final-de-obra-reabre-abril.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-museo-marc-termino-obras-ampliacion-2900-millones-fiesta-final-de-obra-reabre-abril.jpg" medium="image" />
     </item>
   </channel>
 </rss>
