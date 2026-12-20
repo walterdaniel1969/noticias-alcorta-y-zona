@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/elortondo-ruta-90-condenaron-dueno-del-auto-con-mas-de-4-kilos-de-cocaina</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
+      <news:title>Elortondo: condenaron al dueño del auto en el que llevaban más de cuatro kilos de cocaína por la Ruta 90</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
+      <news:title>Venado Tuerto: detuvieron a uno de los dos hombres que asaltaron a punta de revólver un comercio de calle Avellaneda</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-mpa-166-homicidios-en-2026-la-cifra-mas-baja-desde-2014-y-autores-identificados-en-7-de-cada-10</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
+      <news:title>Santa Fe registró 166 homicidios en 2026, la cifra más baja desde 2014, y la Fiscalía identificó a los autores en 7 de cada 10 casos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rio-parana-llego-al-nivel-de-alerta-en-el-puerto-de-santa-fe-5-30-metros-a-40-cm-de-evacuacion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
+      <news:title>Por la crecida del fenómeno El Niño, el río Paraná llegó al nivel de alerta en el puerto de Santa Fe con 5,30 metros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/detuvieron-en-buenos-aires-a-matias-gazzani-lider-de-los-menores-profugo-desde-2024</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
+      <news:title>Rosario: detuvieron en Buenos Aires a Matías Gazzani, el jefe de la banda narco Los Menores que estaba prófugo desde 2024</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -366,110 +406,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-19T06:38:42-03:00</news:publication_date>
       <news:title>Santa Fe: Pullaro repartió colchones, sillas, ventiladores y desfibriladores de los Juegos Suramericanos entre 104 instituciones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-preocupacion-abandono-espacio-conmemorativo-grito-de-alcorta-federacion-agraria</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>Alcorta: preocupación de los vecinos por el abandono del Espacio Conmemorativo del Grito de Alcorta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/sur-de-santa-fe-temporal-mas-de-100-mm-firmat-sanford-godeken-granizo-venado-casilda</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>Sur de Santa Fe: el temporal dejó más de 100 milímetros en Firmat, Sanford y Gödeken, y granizo en Venado Tuerto y Casilda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-prision-preventiva-90-dias-acusado-lavado-de-activos-narcotrafico-autos-alta-gama</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>Venado Tuerto: prisión preventiva por 90 días para un hombre acusado de lavar dinero del narcotráfico con autos de alta gama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-fotografa-capto-rayo-con-forma-de-la-botita-de-santa-fe-viral-no-es-ia</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>Rosario: una fotógrafa captó un rayo con la forma de la «botita» de Santa Fe y la imagen se volvió viral</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villada-quinto-operativo-movil-registro-civil-mas-de-300-tramites-dni-partidas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>Villada: se hizo el quinto operativo de la Unidad Móvil del Registro Civil y ya se superaron los 300 trámites</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/arroyo-seco-recupero-comedor-escuela-6036-bernardino-rivadavia-400-raciones-diarias</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>Arroyo Seco: recuperaron el histórico comedor de la Escuela 6036 Bernardino Rivadavia, que volverá a preparar 400 raciones diarias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-museo-marc-termino-obras-ampliacion-2900-millones-fiesta-final-de-obra-reabre-abril</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>Rosario: el Museo Histórico Julio Marc terminó su ampliación y este viernes se podrá recorrer vacío, antes de reabrir en abril</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/senado-aprobo-presupuesto-2027-con-cambios-universidades-vuelve-a-diputados-super-rigi-hojarasca</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:42:17-03:00</news:publication_date>
-      <news:title>El Senado aprobó el Presupuesto 2027 con más fondos para las universidades y el proyecto vuelve a Diputados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-victoria-entre-rios-luces-del-parana-museo-ovni</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
-      <news:title>Misterios argentinos: Victoria, la ciudad frente a Rosario donde dicen que salen luces del Paraná y que tiene su propio Museo del Ovni</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-uritorco-huella-del-pajarillo-1986-capilla-del-monte</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
-      <news:title>Misterios argentinos: la huella del Pajarillo, la marca de 120 metros que apareció junto al Uritorco en 1986 y convirtió a Capilla del Monte en la capital ovni</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-rufina-cambaceres-la-joven-enterrada-viva-en-la-recoleta</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
-      <news:title>Misterios argentinos: Rufina Cambaceres, la joven que según la historia fue enterrada viva en la Recoleta el día que cumplía 19 años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-gran-hotel-viena-miramar-de-ansenuza-nazis-y-fantasmas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
-      <news:title>Misterios argentinos: el Gran Hotel Viena de Miramar de Ansenuza, el lujoso hotel de alemanes que funcionó seis meses y quedó envuelto en leyendas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-hotel-boulevard-atlantico-mar-del-sud-el-hotel-maldito</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:44:25-03:00</news:publication_date>
-      <news:title>Misterios argentinos: el Hotel Boulevard Atlántico de Mar del Sud, el gigante de 1890 frente al mar del que dicen que está maldito</news:title>
     </news:news>
   </url>
 </urlset>
