@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-lebon-y-aznar-tocan-seru-giran-esta-noche-en-el-anfiteatro-municipal",
-    "categoria": "Cultura",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Rosario: David Lebón y Pedro Aznar tocan esta noche las canciones de Serú Girán en el Anfiteatro Municipal, con las últimas entradas a la venta",
-    "bajada": "Es la segunda fecha en la ciudad de la gira «Serú Girán por Lebón y Aznar», después de agotar el primer show. Son más de dos horas de clásicos del rock nacional.",
-    "foto": "https://www.rosario3.com/__export/1796383077998/sites/rosario3/img/2026/12/04/image_-_2026-12-04t081749_008.jpg_928314580.jpg",
-    "archivo": "redes/rosario-lebon-y-aznar-tocan-seru-giran-esta-noche-en-el-anfiteatro-municipal.jpg"
-  },
-  {
     "id": "rosario-central-le-gano-2-0-a-boca-y-jugara-la-final-del-clausura-con-river",
     "categoria": "Deportes",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1827,5 +1818,14 @@
     "bajada": "Un agente de tránsito aseguró que una mujer sin rostro le habló en el primer piso del Palacio de los Leones. Hasta el intendente de entonces reconoció que la leyenda existe.",
     "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg",
     "archivo": "redes/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg"
+  },
+  {
+    "id": "misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998",
+    "categoria": "Nación",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Misterios argentinos: el fantasma de villa Don Arturo, las tres noches que tuvieron en vilo a un barrio de San Juan",
+    "bajada": "En enero de 1998, vecinos de Santa Lucía denunciaron ruidos en los techos, sombras, olor a azufre y un hombre alto de pelo largo que aparecía y desaparecía. Llegaron 15 policías armados, pastores, una vidente y un mago. Nunca hubo explicación.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg",
+    "archivo": "redes/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg"
   }
 ]
