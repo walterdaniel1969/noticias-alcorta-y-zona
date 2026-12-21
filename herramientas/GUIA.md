@@ -229,8 +229,27 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    portal (Metricool muestra su nombre: `Noticias Alcorta y Zona`, o el usuario `noticias.alcorta`): si falta,
    no programes en TikTok (sí en las otras); si es otra cuenta (por ejemplo `datoypico`), **no publiques en
    TikTok** y avisale al dueño que la marca quedó conectada a la cuenta equivocada.
-6. **Sin tope de volumen (pedido del dueño, 20/12/2026).** No hay máximo de placas por día en Instagram,
-   Facebook ni TikTok: todas las placas y Reels que correspondan salen al instante en las tres redes.
+6. **Sin tope propio en Instagram y Facebook (pedido del dueño, 20/12/2026).** Todas las placas y Reels que
+   correspondan salen al instante en IG + FB. **TikTok sí tiene un límite que pone TikTok, no nosotros** (ver 7.7).
+7. **Blindaje contra bloqueos (pedido del dueño, 20/12/2026: «tu obligación es evitarlo»).** Cada bloqueo hace
+   que Metricool le mande mails al dueño («Es hora de publicar…», «Error al publicar…») para que publique a mano.
+   Eso no puede pasar. Antes de programar en cada tanda o guardia:
+   - **TikTok: máximo 12 publicaciones en cualquier ventana de 24 horas.** Comprobado el 20/12/2026: TikTok
+     bloqueó la publicación número 17 de 24 h («too many posts via OpenAPI in the last 24 hours», límite
+     orientativo de ~15 por creador según la API de TikTok) y Metricool le pidió al dueño subirla a mano.
+     Contá las de TikTok (PUBLISHED o PENDING) entre 24 h antes y la hora a programar con `getScheduledPosts`
+     (pedí tramos de 6–8 horas: con más, la respuesta es demasiado grande) y contá los providers `tiktok`.
+     Si ya hay 12, esa placa va **solo a IG + FB**, sin TikTok (nunca la pases para más tarde). Con lugar
+     limitado, TikTok es primero para Alcorta, la zona y los misterios; Nación y Provincia solo si sobra.
+     Nunca más de 4 a TikTok en la misma hora (las ráfagas de 8 en 35 minutos, como el 20/12, gastan el cupo).
+   - **Instagram: máximo 40 por API en 24 horas** (el límite de Meta es más alto; es margen de seguridad).
+   - **Revisá los avisos de Metricool en Gmail** (`from:metricool newer_than:3h`). Si hay «too many posts»
+     de TikTok: no mandes nada a TikTok hasta que pasen 24 h de ese error. Si hay «cuenta desconectada» o
+     falta facebookData / instagramData en `getBrandSettings`: no programes en esa red (programarías posts que
+     rebotan y le llegan como mails) y avisale al dueño **una sola vez** (mirá el registro: si ya se avisó
+     de esa desconexión, no repitas). Si hay «no hemos podido procesar el pago»: avisale una vez.
+   - Siempre `autoPublish: true` (con false, Metricool le manda al dueño el mail para publicar a mano).
+   - Anotá en el registro cuántas TikTok había en las 24 h (ej.: «TikTok 9/12 en 24 h»).
    El portal vive de Facebook (84 % de las visitas llegan desde redes): cada nota de la zona tiene que estar
    en Facebook con su link apenas se publica en el portal.
 
@@ -418,8 +437,8 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
 - **Si no hay nada nuevo y caliente ni contenido valioso, no publiques nada** y terminá sin mensajes. No completes con notas flojas.
 - **Si hay:** nota con `destacada: true` si es de Alcorta o muy fuerte, foto según la sección 3 (sin logos;
   si no hay foto real usable, foto de archivo del lugar ya usada en el portal y aclarado en el pie), y
-  **placa en IG + FB + TikTok al instante (2–3 minutos, lo mínimo que acepta Metricool), como todas: sin tope y sin
-  separación**. Si la placa no se puede generar, la nota igual se publica.
+  **placa en IG + FB + TikTok al instante (2–3 minutos, lo mínimo que acepta Metricool), como todas: sin tope propio y sin
+  separación**, respetando el blindaje contra bloqueos de la sección 7.7 (TikTok máximo 12 en 24 h). Si la placa no se puede generar, la nota igual se publica.
 - Mismo cuidado que siempre: sin nombres de víctimas no confirmados por la Policía, sin menores
   identificables, nombrando la fuente en el primer párrafo.
 - **Choques con la tanda:** si el push es rechazado, `git pull --rebase` y volver a empujar (como en la sección 4).
