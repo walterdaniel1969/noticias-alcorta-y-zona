@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/tormenta-granizo-gran-tamano-rojas-ameghino-sur-cordoba-entre-rios-santa-fe</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T19:05:52-03:00</news:publication_date>
+      <news:title>Fuerte tormenta con granizo de gran tamaño en Rojas y Ameghino: también afecta al sur de Córdoba, Entre Ríos y Santa Fe</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-megaestafa-inmobiliaria-marcelo-sava-se-entrego-carcel-melincue</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

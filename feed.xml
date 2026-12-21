@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:49:49 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:05:55 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Fuerte tormenta con granizo de gran tamaño en Rojas y Ameghino: también afecta al sur de Córdoba, Entre Ríos y Santa Fe</title>
+      <link>https://noticiasalcortayzona.com/notas/tormenta-granizo-gran-tamano-rojas-ameghino-sur-cordoba-entre-rios-santa-fe?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/tormenta-granizo-gran-tamano-rojas-ameghino-sur-cordoba-entre-rios-santa-fe</guid>
+      <description>Está previsto que siga avanzando sobre territorio entrerriano.</description>
+      <category>Región</category>
+      <pubDate>Mon, 21 Dec 2026 19:05:52 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/tormenta-granizo-gran-tamano-rojas-ameghino-sur-cordoba-entre-rios-santa-fe.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/tormenta-granizo-gran-tamano-rojas-ameghino-sur-cordoba-entre-rios-santa-fe.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: Marcelo Sava, condenado por la megaestafa inmobiliaria, se entregó en la Comisaría Segunda y lo llevan a la cárcel de Melincué</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-megaestafa-inmobiliaria-marcelo-sava-se-entrego-carcel-melincue?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 21:48:17 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: detuvieron a uno de los dos hombres que asaltaron a punta de revólver un comercio de calle Avellaneda</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400</guid>
-      <description>Los identificaron por las cámaras del local y por el trabajo de la Comisaría Segunda. El segundo involucrado sigue prófugo.</description>
-      <category>Policiales</category>
-      <pubDate>Sun, 20 Dec 2026 18:42:53 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400.jpg" medium="image" />
     </item>
   </channel>
 </rss>
