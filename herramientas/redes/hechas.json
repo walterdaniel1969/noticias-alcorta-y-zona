@@ -1,14 +1,5 @@
 [
   {
-    "id": "bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71",
-    "categoria": "Policiales",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Bombal: murió un joven de 20 años al chocar con su moto contra una camioneta en la Ruta 14, en el límite con Bigand",
-    "bajada": "El choque fue el domingo cerca de las 21.30 en el kilómetro 71. El SIES lo trasladó hacia el hospital de Firmat, pero murió en el camino.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-3.39.33-PM.jpeg",
-    "archivo": "redes/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71.jpg"
-  },
-  {
     "id": "ruta-33-firmat-villada-volco-camion-cereal-segundo-choque-dos-heridos",
     "categoria": "Región",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1829,5 +1820,14 @@
       "bordeadora-inalambrica-wadfow-taladro"
     ],
     "archivo": "redes/recomendados-2026-12-21.jpg"
+  },
+  {
+    "id": "alcorta-los-andes-empato-1-1-en-bigand-independiente-pentacampeon-liga-del-sur",
+    "categoria": "Deportes",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Alcorta: Los Andes empató 1 a 1 en Bigand, pero no le alcanzó e Independiente se quedó con el título de la Liga del Sur",
+    "bajada": "El equipo bigandense había ganado 2 a 1 la ida en Alcorta y con el global de 3 a 2 se consagró pentacampeón de la Liga Deportiva del Sur.",
+    "foto": "https://noticiasalcortayzona.com/img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg",
+    "archivo": "redes/alcorta-los-andes-empato-1-1-en-bigand-independiente-pentacampeon-liga-del-sur.jpg"
   }
 ]
