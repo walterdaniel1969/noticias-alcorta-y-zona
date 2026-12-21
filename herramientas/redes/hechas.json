@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-hoy-se-enciende-arbolito-navidad-oronio-pellegrini-homenaje-cumbia-santafesina",
-    "categoria": "Región",
-    "fecha": "Martes 8 de diciembre de 2026",
-    "titular": "Rosario: esta noche se enciende el arbolito de Navidad de Oroño y Pellegrini con un homenaje a la cumbia santafesina",
-    "bajada": "La fiesta arranca a las 19, el árbol se ilumina a las 20.30 y habrá música hasta las 23. La entrada es libre y gratuita.",
-    "foto": "https://www.rosario3.com/__export/1796153355248/sites/rosario3/img/2026/12/01/20260107-dsc08804.jpg_157528491.jpg",
-    "archivo": "redes/rosario-hoy-se-enciende-arbolito-navidad-oronio-pellegrini-homenaje-cumbia-santafesina.jpg"
-  },
-  {
     "id": "firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh",
     "categoria": "Región",
     "fecha": "Martes 8 de diciembre de 2026",
@@ -1833,5 +1824,14 @@
     "bajada": "El Tribunal Oral Federal de Rosario fijó la pena, lo declaró reincidente y ordenó el decomiso del Chevrolet Onix. Es uno de los doce condenados de la banda que vendía droga en Venado Tuerto y Firmat.",
     "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2025-11-17-at-11.21.27-1-1280x960-1280x960.jpeg",
     "archivo": "redes/elortondo-ruta-90-ocho-anos-prision-dueno-auto-cuatro-kilos-cocaina-reincidente.jpg"
+  },
+  {
+    "id": "paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo",
+    "categoria": "Nación",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Paro aeronáutico: conciliación obligatoria, ATE suspende las medidas y los vuelos de las Fiestas siguen",
+    "bajada": "Afectaba 101 vuelos entre el 22 y el 31 de diciembre, incluidos Rosario y Sauce Viejo.",
+    "foto": "https://www.infobae.com/resizer/v2/IXHE5H75KRA5DPNN4ZQSASNIL4.jpg?auth=679736d25a07402d757b352755e68ef64e8b240a288bd7a73a65488440c10621&smart=true&width=1200&height=630&quality=85",
+    "archivo": "redes/paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo.jpg"
   }
 ]
