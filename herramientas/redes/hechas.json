@@ -1,41 +1,5 @@
 [
   {
-    "id": "general-lagos-chocaron-dos-camiones-banquina",
-    "categoria": "Región",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "DOS CAMIONES CHOCARON Y UNO TERMINÓ SOBRE LA BANQUINA EN GENERAL LAGOS",
-    "bajada": "El siniestro vial ocurrió este domingo por la noche, en el kilómetro 274, cerca del peaje de General Lagos.",
-    "foto": "img/notas/general-lagos-chocaron-dos-camiones-banquina.jpg",
-    "archivo": "redes/general-lagos-chocaron-dos-camiones-banquina.jpg"
-  },
-  {
-    "id": "peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar",
-    "categoria": "Economía",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "ALARMA EN LOS MERCADOS: EL PESO SUFRIÓ SU MAYOR CAÍDA EN MÁS DE UN AÑO FRENTE AL DÓLAR",
-    "bajada": "Durante noviembre, el peso registró su peor retroceso mensual frente al dólar financiero en 14 meses.",
-    "foto": "img/notas/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar.jpg",
-    "archivo": "redes/peso-mayor-caida-en-mas-de-un-ano-frente-al-dolar.jpg"
-  },
-  {
-    "id": "venado-tuerto-choque-camion-camioneta-ruta-33-km-625-vecino-godeken-hospital",
-    "categoria": "Policiales",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Venado Tuerto: un camión cargado con trigo y una camioneta chocaron en la Ruta 33 y un vecino de Gödeken fue llevado al hospital",
-    "bajada": "Fue el domingo cerca de las 23 en el kilómetro 625. El conductor de la camioneta, de 35 años, ya estaba fuera del vehículo cuando llegaron los rescatistas.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-23.46.04.jpeg",
-    "archivo": "redes/venado-tuerto-choque-camion-camioneta-ruta-33-km-625-vecino-godeken-hospital.jpg"
-  },
-  {
-    "id": "canada-del-ucle-cajero-banco-santa-fe-se-inaugura-miercoles-16-diciembre",
-    "categoria": "Región",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Cañada del Ucle: el cajero automático del Banco Santa Fe se inaugura el miércoles 16 de diciembre a las 19.30 en la Comuna",
-    "bajada": "Funcionará en la vieja oficina de la presidencia comunal, que se reacondicionó para cumplir las normas de seguridad. Los vecinos ya no tendrán que viajar a otros pueblos para operar.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/3c6287d239ab4b22bdb33631f4d3752e-e1796644006274.jpg",
-    "archivo": "redes/canada-del-ucle-cajero-banco-santa-fe-se-inaugura-miercoles-16-diciembre.jpg"
-  },
-  {
     "id": "bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71",
     "categoria": "Policiales",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1825,5 +1789,45 @@
     "bajada": "Lo peor llegaría el lunes por la tarde y la noche; el martes sigue la alerta amarilla.",
     "foto": "https://noticiasalcortayzona.com/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg",
     "archivo": "redes/sur-de-santa-fe-alerta-naranja-tormentas-lunes-21-granizo-rafagas-90-kmh-hasta-100-mm.jpg"
+  },
+  {
+    "id": "rosario-paro-cgt-hoy-10-a-14-ate-24-horas-colectivos-recoleccion-bancos-servicios",
+    "categoria": "Región",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Rosario: paro de la CGT hoy de 10 a 14 y huelga de 24 horas de ATE; los colectivos funcionan, pero la recolección y los bancos se resienten",
+    "bajada": "La UTA no adhiere, así que los colectivos circulan normal. La recolección de residuos no pasa a la mañana y se retoma de a poco por la tarde; en los bancos puede cortarse la atención en las últimas horas.",
+    "foto": "https://media.lacapital.com.ar/p/8650181536d46fd97a0e8fc2424840dd/adjuntos/203/imagenes/103/603/0103603286/1200x675/smart/image-70.jpg",
+    "archivo": "redes/rosario-paro-cgt-hoy-10-a-14-ate-24-horas-colectivos-recoleccion-bancos-servicios.jpg"
+  },
+  {
+    "id": "chovet-mateo-bozikovich-campeon-copa-aclav-upcn-san-juan-final-cinco-sets",
+    "categoria": "Deportes",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Chovet: el armador Mateo Bozikovich volvió a ser campeón, ahora de la Copa ACLAV con UPCN tras una final de más de cuatro horas",
+    "bajada": "UPCN San Juan le ganó 3 a 2 a Ciudad Vóley con un cuarto set de 37 a 39. El chovetense salió por deshidratación, recibió suero y ya está bien.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-11.17.23-AM.jpeg",
+    "archivo": "redes/chovet-mateo-bozikovich-campeon-copa-aclav-upcn-san-juan-final-cinco-sets.jpg"
+  },
+  {
+    "id": "los-quirquinchos-gaspar-gentile-campeon-alianza-lima-final-universitario-penales",
+    "categoria": "Deportes",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Los Quirquinchos: Gaspar Gentile volvió a ser campeón con Alianza Lima, que le ganó por penales la final a Universitario",
+    "bajada": "La serie terminó 1 a 1 en el global y Alianza se impuso 6 a 5 en los penales: según la nota, es la primera vez en 71 años que le gana una final a su clásico rival.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-11.17.25-AM.jpeg",
+    "archivo": "redes/los-quirquinchos-gaspar-gentile-campeon-alianza-lima-final-universitario-penales.jpg"
+  },
+  {
+    "id": "recomendados-2026-12-21",
+    "tipo": "recomendados",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Recomendados de la semana",
+    "productos": [
+      "pileta-inflable-bestway-200",
+      "manguera-led-navidad-10m",
+      "guirnalda-lluvia-meteoros-3m",
+      "bordeadora-inalambrica-wadfow-taladro"
+    ],
+    "archivo": "redes/recomendados-2026-12-21.jpg"
   }
 ]
