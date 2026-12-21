@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/verano-2027-empieza-hoy-17-50-solsticio-dia-mas-largo-alerta-naranja-tormentas-sur-santa-fe</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T07:52:45-03:00</news:publication_date>
+      <news:title>El verano empieza hoy a las 17:50 con el solsticio, el día más largo del año, y llega con alerta naranja por tormentas en el sur santafesino</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rosario-paro-cgt-hoy-10-a-14-ate-24-horas-colectivos-recoleccion-bancos-servicios</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

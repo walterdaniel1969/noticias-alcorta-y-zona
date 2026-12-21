@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:43:08 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:52:45 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>El verano empieza hoy a las 17:50 con el solsticio, el día más largo del año, y llega con alerta naranja por tormentas en el sur santafesino</title>
+      <link>https://noticiasalcortayzona.com/notas/verano-2027-empieza-hoy-17-50-solsticio-dia-mas-largo-alerta-naranja-tormentas-sur-santa-fe?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/verano-2027-empieza-hoy-17-50-solsticio-dia-mas-largo-alerta-naranja-tormentas-sur-santa-fe</guid>
+      <description>El cambio de estación se da esta tarde, en una jornada con hasta 34 grados en Rosario y tormentas fuertes, con probabilidad de lluvia de hasta el 100 % por la tarde.</description>
+      <category>Provincia</category>
+      <pubDate>Mon, 21 Dec 2026 07:52:45 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-lunes-35-grados-tormentas-martes-baja-temperatura.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-lunes-35-grados-tormentas-martes-baja-temperatura.jpg" medium="image" />
+    </item>
     <item>
       <title>Rosario: paro de la CGT hoy de 10 a 14 y huelga de 24 horas de ATE; los colectivos funcionan, pero la recolección y los bancos se resienten</title>
       <link>https://noticiasalcortayzona.com/notas/rosario-paro-cgt-hoy-10-a-14-ate-24-horas-colectivos-recoleccion-bancos-servicios?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 06:38:27 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Hughes: un juez le ordenó a un banco justificar la deuda que le cargó a un jubilado víctima de una estafa virtual</title>
-      <link>https://noticiasalcortayzona.com/notas/hughes-juez-ordena-banco-justificar-deuda-jubilado-estafado?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/hughes-juez-ordena-banco-justificar-deuda-jubilado-estafado</guid>
-      <description>El hombre figura como deudor por casi 2,5 millones de pesos en préstamos que asegura no haber pedido. El banco tiene cinco días para presentar los contratos y los datos de las operaciones.</description>
-      <category>Región</category>
-      <pubDate>Sun, 20 Dec 2026 06:38:27 -0300</pubDate>
-      <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/HUGHES-1-scaled.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/HUGHES-1-scaled.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
