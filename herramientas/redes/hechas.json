@@ -1,16 +1,5 @@
 [
   {
-    "id": "doman-jovenes-libertarios-reeleccion-milei",
-    "categoria": "Nación",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Los jóvenes libertarios en contra de la reelección de Milei",
-    "bajada": "La opinión de Fabián Doman sobre los videos de esta semana.",
-    "foto": "img/notas/doman-jovenes-libertarios-reeleccion-milei.jpg",
-    "video": "video/doman-jovenes-libertarios-reeleccion-milei.mp4",
-    "sin_subtitulos": true,
-    "archivo": "redes/doman-jovenes-libertarios-reeleccion-milei.mp4"
-  },
-  {
     "id": "general-lagos-chocaron-dos-camiones-banquina",
     "categoria": "Región",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1827,5 +1816,14 @@
     "bajada": "Los identificaron por las cámaras del local y por el trabajo de la Comisaría Segunda. El segundo involucrado sigue prófugo.",
     "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-21.36.01.jpeg",
     "archivo": "redes/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400.jpg"
+  },
+  {
+    "id": "despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3",
+    "categoria": "Deportes",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Despedida de Tevez: Messi hizo dos goles, el Apache marcó un doblete con la camiseta de Maradona y la Bombonera fue una fiesta",
+    "bajada": "Al descanso, los Amigos del Apache le ganaban 4 a 3 a los históricos de Boca.",
+    "foto": "https://img.lagaceta.com.ar/fotos/notas/2026/12/20/doblete-tevez-camiseta-maradona-festeja-primer-tiempo-despedida-bombonera-1167828-211059.jpg",
+    "archivo": "redes/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3.jpg"
   }
 ]
