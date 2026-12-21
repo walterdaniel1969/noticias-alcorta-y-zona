@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:52:29 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:53:37 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>La tormenta pasó por Isla Verde, Monte Maíz y Corral de Bustos con ráfagas de 100 a 120 km/h y avanzó hacia Marcos Juárez y territorio santafesino. Sigue el alerta naranja.</description>
       <category>Región</category>
       <pubDate>Mon, 21 Dec 2026 20:52:29 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/San-Genaro-piedra.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/San-Genaro-piedra.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120.jpg" medium="image" />
     </item>
     <item>
       <title>Paro aeronáutico: el Gobierno dictó la conciliación obligatoria y ATE tendrá que suspender las medidas que afectaban vuelos de Rosario y Sauce Viejo en las Fiestas</title>
