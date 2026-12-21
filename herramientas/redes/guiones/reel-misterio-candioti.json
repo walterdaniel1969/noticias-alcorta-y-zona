@@ -1,0 +1,14 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "La luz violeta de Candioti",
+  "fecha": "Candioti, departamento La Capital",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {"archivo": "img/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg", "duracion": 4.5, "texto": {"estilo": "lugar", "texto": "Candioti, Santa Fe"}},
+    {"archivo": "img/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg", "duracion": 4.5, "texto": {"estilo": "dato", "valor": "Agosto 2025", "etiqueta": "una esfera blanca con destellos violetas sobre el campo"}},
+    {"archivo": "img/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Las vacas giraban en círculo", "subtitulo": "Y los caballos chocaban contra los alambrados"}},
+    {"archivo": "img/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Expediente «reservado»", "subtitulo": "La Provincia no liberó el informe"}},
+    {"archivo": "img/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg", "duracion": 4.5, "texto": {"estilo": "cita", "texto": "¿Un dron, un globo o algo más?", "autor": "Todavía sin explicación oficial"}}
+  ]
+}
