@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:54:02 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:52:29 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Tormenta severa: en San Genaro cayó granizo del tamaño de una pelota de tenis y una supercelda dejó daños en el sudeste de Córdoba</title>
+      <link>https://noticiasalcortayzona.com/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120</guid>
+      <description>La tormenta pasó por Isla Verde, Monte Maíz y Corral de Bustos con ráfagas de 100 a 120 km/h y avanzó hacia Marcos Juárez y territorio santafesino. Sigue el alerta naranja.</description>
+      <category>Región</category>
+      <pubDate>Mon, 21 Dec 2026 20:52:29 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/San-Genaro-piedra.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/San-Genaro-piedra.jpg" medium="image" />
+    </item>
     <item>
       <title>Paro aeronáutico: el Gobierno dictó la conciliación obligatoria y ATE tendrá que suspender las medidas que afectaban vuelos de Rosario y Sauce Viejo en las Fiestas</title>
       <link>https://noticiasalcortayzona.com/notas/paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 06:38:29 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/nacion-decreto-1512-asueto-24-y-31-diciembre-administracion-publica-bancos-excluidos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/nacion-decreto-1512-asueto-24-y-31-diciembre-administracion-publica-bancos-excluidos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Alerta naranja por tormentas fuertes para el lunes en el sur de Santa Fe: granizo, ráfagas de más de 90 km/h y hasta 100 mm</title>
-      <link>https://noticiasalcortayzona.com/notas/sur-de-santa-fe-alerta-naranja-tormentas-lunes-21-granizo-rafagas-90-kmh-hasta-100-mm?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/sur-de-santa-fe-alerta-naranja-tormentas-lunes-21-granizo-rafagas-90-kmh-hasta-100-mm</guid>
-      <description>El Servicio Meteorológico Nacional puso a toda la provincia en naranja para el lunes 21; en el sur, lo peor llegaría por la tarde y la noche, y el martes sigue la alerta amarilla.</description>
-      <category>Región</category>
-      <pubDate>Sun, 20 Dec 2026 22:47:52 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg" medium="image" />
     </item>
   </channel>
 </rss>
