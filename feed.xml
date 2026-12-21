@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:49:07 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:48:52 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: un auto y un camión térmico chocaron en San Lorenzo y Sarmiento y hubo derrame de gasoil</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos</guid>
+      <description>Los conductores circulaban solos y no presentaban lesiones de consideración. Bomberos Voluntarios trabajó para controlar el derrame sobre la cinta asfáltica.</description>
+      <category>Alcorta</category>
+      <pubDate>Mon, 21 Dec 2026 16:48:52 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: un apostador acertó cinco números en el Quini 6 y ganó unos 105 millones de pesos, pero todavía no apareció</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-apostador-gano-105-millones-quini-6-siempre-sale-agencia-tito?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 11:31:53 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Santa Fe: con más controles a chatarrerías, la regularización del rubro creció 342% y clausuraron 64 de los 82 comercios inspeccionados</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-controles-chatarrerias-342-por-ciento-regularizacion-64-clausuras?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-controles-chatarrerias-342-por-ciento-regularizacion-64-clausuras</guid>
-      <description>Los operativos se hicieron en 21 localidades de nueve departamentos. Se secuestraron unas 3.000 toneladas de metal y hasta 700 placas de cementerio.</description>
-      <category>Provincia</category>
-      <pubDate>Sun, 20 Dec 2026 11:31:53 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-controles-chatarrerias-342-por-ciento-regularizacion-64-clausuras.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-controles-chatarrerias-342-por-ciento-regularizacion-64-clausuras.jpg" medium="image" />
     </item>
   </channel>
 </rss>
