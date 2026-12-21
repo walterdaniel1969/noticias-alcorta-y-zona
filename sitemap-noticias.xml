@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-20T21:48:17-03:00</news:publication_date>
+      <news:title>Despedida de Tevez: Messi hizo dos goles, el Apache marcó un doblete con la camiseta de Maradona y la Bombonera fue una fiesta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:52:01 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:48:18 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Despedida de Tevez: Messi hizo dos goles, el Apache marcó un doblete con la camiseta de Maradona y la Bombonera fue una fiesta</title>
+      <link>https://noticiasalcortayzona.com/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3</guid>
+      <description>En el primer tiempo del partido homenaje, los Amigos del Apache se fueron al descanso ganándole 4 a 3 a los históricos de Boca, con goles de Messi, Giggs, Kily González, Tevez y Palermo.</description>
+      <category>Deportes</category>
+      <pubDate>Sun, 20 Dec 2026 21:48:17 -0300</pubDate>
+      <enclosure url="https://img.lagaceta.com.ar/fotos/notas/2026/12/20/doblete-tevez-camiseta-maradona-festeja-primer-tiempo-despedida-bombonera-1167828-211059.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://img.lagaceta.com.ar/fotos/notas/2026/12/20/doblete-tevez-camiseta-maradona-festeja-primer-tiempo-despedida-bombonera-1167828-211059.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: detuvieron a uno de los dos hombres que asaltaron a punta de revólver un comercio de calle Avellaneda</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 19 Dec 2026 18:37:44 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-casi-80-familias-firmaron-escrituras-santa-isabel-san-eduardo-murphy.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-casi-80-familias-firmaron-escrituras-santa-isabel-san-eduardo-murphy.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: encontraron una víbora de buen tamaño en barrio Fredriksson y recuerdan cómo diferenciarla de una yarará</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara</guid>
-      <description>Sería una culebra de pastizal, de veneno leve. Piden no tocarla, alejar a chicos y mascotas y avisar si entra a una casa.</description>
-      <category>Región</category>
-      <pubDate>Sat, 19 Dec 2026 18:37:44 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-hallaron-culebra-barrio-fredriksson-como-distinguirla-de-una-yarara.jpg" medium="image" />
     </item>
   </channel>
 </rss>
