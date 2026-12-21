@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:05:55 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:52:36 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Paro aeronáutico: el Gobierno dictó la conciliación obligatoria y ATE tendrá que suspender las medidas que afectaban vuelos de Rosario y Sauce Viejo en las Fiestas</title>
+      <link>https://noticiasalcortayzona.com/notas/paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo</guid>
+      <description>La conciliación dura 15 días. El gremio había publicado una lista de 101 vuelos que podían verse afectados entre el 22 y el 31 de diciembre en nueve aeropuertos del país.</description>
+      <category>Nación</category>
+      <pubDate>Mon, 21 Dec 2026 19:52:36 -0300</pubDate>
+      <enclosure url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-18NID_288255O_1.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-18NID_288255O_1.jpeg" medium="image" />
+    </item>
     <item>
       <title>Fuerte tormenta con granizo de gran tamaño en Rojas y Ameghino: también afecta al sur de Córdoba, Entre Ríos y Santa Fe</title>
       <link>https://noticiasalcortayzona.com/notas/tormenta-granizo-gran-tamano-rojas-ameghino-sur-cordoba-entre-rios-santa-fe?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 22:47:52 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Despedida de Tevez: Messi hizo dos goles, el Apache marcó un doblete con la camiseta de Maradona y la Bombonera fue una fiesta</title>
-      <link>https://noticiasalcortayzona.com/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3</guid>
-      <description>En el primer tiempo del partido homenaje, los Amigos del Apache se fueron al descanso ganándole 4 a 3 a los históricos de Boca, con goles de Messi, Giggs, Kily González, Tevez y Palermo.</description>
-      <category>Deportes</category>
-      <pubDate>Sun, 20 Dec 2026 21:48:17 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3.jpg" medium="image" />
     </item>
   </channel>
 </rss>
