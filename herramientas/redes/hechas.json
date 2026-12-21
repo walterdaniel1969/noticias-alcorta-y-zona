@@ -3,15 +3,6 @@
     "id": "general-lagos-chocaron-dos-camiones-banquina",
     "categoria": "Región",
     "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "🚛 DOS CAMIONES CHOCARON Y UNO TERMINÓ SOBRE LA BANQUINA EN GENERAL LAGOS",
-    "bajada": "El siniestro vial ocurrió este domingo por la noche, en el kilómetro 274, cerca del peaje de General Lagos.",
-    "foto": "img/notas/general-lagos-chocaron-dos-camiones-banquina.jpg",
-    "archivo": "redes/general-lagos-chocaron-dos-camiones-banquina.jpg"
-  },
-  {
-    "id": "general-lagos-chocaron-dos-camiones-banquina",
-    "categoria": "Región",
-    "fecha": "Lunes 7 de diciembre de 2026",
     "titular": "DOS CAMIONES CHOCARON Y UNO TERMINÓ SOBRE LA BANQUINA EN GENERAL LAGOS",
     "bajada": "El siniestro vial ocurrió este domingo por la noche, en el kilómetro 274, cerca del peaje de General Lagos.",
     "foto": "img/notas/general-lagos-chocaron-dos-camiones-banquina.jpg",
@@ -1825,5 +1816,14 @@
     "bajada": "Al descanso, los Amigos del Apache le ganaban 4 a 3 a los históricos de Boca.",
     "foto": "https://img.lagaceta.com.ar/fotos/notas/2026/12/20/doblete-tevez-camiseta-maradona-festeja-primer-tiempo-despedida-bombonera-1167828-211059.jpg",
     "archivo": "redes/despedida-tevez-bombonera-messi-doblete-camiseta-maradona-primer-tiempo-4-3.jpg"
+  },
+  {
+    "id": "sur-de-santa-fe-alerta-naranja-tormentas-lunes-21-granizo-rafagas-90-kmh-hasta-100-mm",
+    "categoria": "Región",
+    "fecha": "Domingo 20 de diciembre de 2026",
+    "titular": "Alerta naranja por tormentas fuertes para el lunes en el sur de Santa Fe: granizo, ráfagas de más de 90 km/h y hasta 100 mm",
+    "bajada": "Lo peor llegaría el lunes por la tarde y la noche; el martes sigue la alerta amarilla.",
+    "foto": "https://noticiasalcortayzona.com/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg",
+    "archivo": "redes/sur-de-santa-fe-alerta-naranja-tormentas-lunes-21-granizo-rafagas-90-kmh-hasta-100-mm.jpg"
   }
 ]
