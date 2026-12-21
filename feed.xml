@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:14:07 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:48:01 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Aviso a corto plazo: tormentas fuertes con posible granizo hasta las 19:30 en Constitución, General López, Caseros y Rosario</title>
+      <link>https://noticiasalcortayzona.com/notas/sur-santa-fe-aviso-corto-plazo-tormentas-fuertes-constitucion-general-lopez-caseros-hasta-1930?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/sur-santa-fe-aviso-corto-plazo-tormentas-fuertes-constitucion-general-lopez-caseros-hasta-1930</guid>
+      <description>El centro de monitoreo provincial amplió el aviso a siete departamentos del sur santafesino, incluido el de Alcorta, con lluvias intensas, ráfagas y caída ocasional de granizo.</description>
+      <category>Región</category>
+      <pubDate>Mon, 21 Dec 2026 17:48:00 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh.jpg" medium="image" />
+    </item>
     <item>
       <title>Tormentas en la región: impactante pedrada en Florentino Ameghino</title>
       <link>https://noticiasalcortayzona.com/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 12:40:24 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Misterios de la zona: «Soy Yolanda», el fantasma que dicen que recorre la Municipalidad de Rosario</title>
-      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones</guid>
-      <description>Un agente de tránsito aseguró que una mujer sin rostro le habló en el primer piso del Palacio de los Leones. Hasta el intendente de entonces reconoció que la leyenda existe.</description>
-      <category>Región</category>
-      <pubDate>Sun, 20 Dec 2026 12:38:30 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg" medium="image" />
     </item>
   </channel>
 </rss>
