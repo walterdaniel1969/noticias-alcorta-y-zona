@@ -367,3 +367,33 @@ Si no publicaste nada, igual dejá la línea explicando por qué.
 - El botón del canal de WhatsApp aparece cuando se pega el link del canal en `CANAL_WHATSAPP` (arriba de `portal.js`).
 - `/para-el-canal` (privada: no está en el menú ni en Google) muestra las notas de las últimas 48 h listas para
   copiar y pegar en el canal de WhatsApp (las de Alcorta primero). La arma `secciones.py`; el contenido lo pone `portal.js`.
+
+## 13. Guardia de primicias (pedido del dueño, 20/12/2026)
+
+El dueño no tiene tiempo de buscar primicias y no quiere que el portal publique horas después que los demás.
+Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7:40 a 23:40**, y publica
+**al instante** lo que sea nuevo y caliente. Reglas:
+
+- **Ventana:** solo hechos de las **últimas 3 horas** que el portal todavía no tenga (revisá los `<title>` de
+  `notas/*.html` y las notas de `index.html`; buscá por lugar y personas, no solo por título).
+- **Qué es primicia** (en este orden): todo lo nuevo de **Alcorta**; en la zona (lista de la sección 1),
+  accidentes y choques en rutas (33, 90, 8, 14, 18, 92, 93, 94), incendios, policiales y operativos,
+  fallecimientos de vecinos conocidos, cortes de ruta, de luz o de agua, alertas del SMN para el sur de
+  Santa Fe, suspensiones de eventos, resultados de los clubes de la Liga del Sur y la Liga Venadense;
+  en provincia y país, solo lo **muy grande** (gran noticia nacional que todos van a buscar en el día).
+  Lo que no es urgente (agenda, obras, actos, anuncios) **no** es para la guardia: queda para la tanda.
+- **Fuentes a revisar en cada vuelta**, rápido: La Cima / Radio Imagen (Alcorta), Región 360, Venado 24,
+  El Correo de Firmat, Sur24, Info Más Noticias, Radio Líder Bigand 90, La Capital (Región y Policiales),
+  Rosario3 (último momento), SMN alertas (https://www.smn.gob.ar/alertas), y WebSearch con «Alcorta» y con
+  las localidades de la zona + «hoy».
+- **Si no hay nada nuevo y caliente, no publiques nada** y terminá sin mensajes. No completes con notas flojas.
+- **Si hay:** nota con `destacada: true` si es de Alcorta o muy fuerte, foto según la sección 3 (sin logos;
+  si no hay foto real usable, foto de archivo del lugar ya usada en el portal y aclarado en el pie), y
+  **placa en IG + FB + TikTok a 2–3 minutos de tenerla lista, como las notas del dueño: sin tope diario y sin
+  separación de 1 hora**. Si la placa no se puede generar, la nota igual se publica.
+- Mismo cuidado que siempre: sin nombres de víctimas no confirmados por la Policía, sin menores
+  identificables, nombrando la fuente en el primer párrafo.
+- **Choques con la tanda:** si el push es rechazado, `git pull --rebase` y volver a empujar (como en la sección 4).
+  Si una tanda ya publicó el hecho, no lo repitas.
+- **Registro:** una línea corta en `herramientas/registro.txt` solo cuando publiques algo:
+  `AAAA-MM-DD HH:MM | guardia de primicias: <id> | redes: <hora> IG+FB+TikTok | fuente: ...`.
