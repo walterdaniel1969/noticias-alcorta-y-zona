@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:49:01 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:50:24 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Vecinos, el presidente comunal y un policía intervinieron una noche de agosto de 2025. Cuando una investigadora pidió el informe, la Provincia lo clasificó por razones de seguridad.</description>
       <category>Provincia</category>
       <pubDate>Mon, 21 Dec 2026 13:49:01 -0300</pubDate>
-      <enclosure url="https://media.diariouno.com.ar/p/78e881a44c9b9fc77154d36d8542e789/adjuntos/298/imagenes/009/765/0009765867/1200x0/smart/candioti.JPG" type="image/jpeg" length="0" />
-      <media:content url="https://media.diariouno.com.ar/p/78e881a44c9b9fc77154d36d8542e789/adjuntos/298/imagenes/009/765/0009765867/1200x0/smart/candioti.JPG" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg" medium="image" />
     </item>
     <item>
       <title>Paro de la CGT: el Gobierno dijo que no hubo acatamiento, hubo tensión en Avellaneda y Morón y la central anunció un plan de acción continuo</title>
@@ -25,8 +25,8 @@
       <description>La medida de cuatro horas tuvo adhesión dispar en el transporte. La CGT habló de 360 mil empleos registrados perdidos y espera una reunión con Pettovello el 29 de diciembre.</description>
       <category>Nación</category>
       <pubDate>Mon, 21 Dec 2026 13:49:01 -0300</pubDate>
-      <enclosure url="https://www.infobae.com/resizer/v2/3MB5QAHNPZFS7PQ4IWESYVLXNM.png?auth=dea20fcccb6148c414de96eef32ff2e8b6ec68c69634382bf4490b01723c2fc8&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
-      <media:content url="https://www.infobae.com/resizer/v2/3MB5QAHNPZFS7PQ4IWESYVLXNM.png?auth=dea20fcccb6148c414de96eef32ff2e8b6ec68c69634382bf4490b01723c2fc8&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/paro-cgt-balance-gobierno-minimizo-incidentes-avellaneda-moron-plan-de-accion-reunion-pettovello-29.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/paro-cgt-balance-gobierno-minimizo-incidentes-avellaneda-moron-plan-de-accion-reunion-pettovello-29.jpg" medium="image" />
     </item>
     <item>
       <title>Alcorta: repavimentaron dos tramos del Bulevar 25 de Mayo y avanza el reasfaltado de cinco sectores con más de 500 millones de pesos</title>
