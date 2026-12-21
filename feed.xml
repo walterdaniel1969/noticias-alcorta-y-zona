@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:50:31 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:07:49 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Sur de Santa Fe: alerta naranja por tormentas severas y no descartan fenómenos tornádicos desde este mediodía</title>
+      <link>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video</guid>
+      <description>El Sistema de Alerta Temprana advirtió que desde el mediodía de este lunes podría haber granizo, ráfagas muy fuertes y lluvias intensas en cortos períodos, con la chance de tornados aislados.</description>
+      <category>Región</category>
+      <pubDate>Mon, 21 Dec 2026 10:07:48 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: Los Andes empató 1 a 1 en Bigand, pero no le alcanzó e Independiente se quedó con el título de la Liga del Sur</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-los-andes-empato-1-1-en-bigand-independiente-pentacampeon-liga-del-sur?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 11:01:27 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Misterios de la zona: ¿quién mandó a matar a Francisco Netri, el abogado del Grito de Alcorta?</title>
-      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta</guid>
-      <description>En 1916, un joven lo mató a balazos en pleno centro de Rosario y dijo que fue por una deuda. Al otro día apareció el recibo que probaba que esa deuda estaba pagada. Más de cien años después, nadie sabe quién estuvo detrás.</description>
-      <category>Alcorta</category>
-      <pubDate>Sun, 20 Dec 2026 10:31:35 -0300</pubDate>
-      <enclosure url="https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg" medium="image" />
     </item>
   </channel>
 </rss>
