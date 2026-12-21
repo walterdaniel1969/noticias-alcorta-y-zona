@@ -35,17 +35,18 @@ jobs:
           git config user.name "primicias-bot"
           git config user.email "primicias-bot@users.noreply.github.com"
           { echo '/*'; echo '!/audio/'; echo '!/video/'; echo '!/redes/'; echo '!/img/'
-            for j in ../buzon/notas/*.json; do [ -e "$j" ] && echo "/img/notas/$(basename "$j" .json).jpg"; done; } > /tmp/patrones
+            for j in ../buzon/notas/*.json; do [ -e "$j" ] && echo "/img/notas/$(basename "$j" .json).jpg"; echo "/video/$(basename "$j" .json).mp4"; done; } > /tmp/patrones
           git sparse-checkout set --no-cone --stdin < /tmp/patrones
           git checkout -q main
           for i in 1 2 3 4 5; do
-            mkdir -p img/notas herramientas/manuales
+            mkdir -p img/notas video herramientas/manuales
             for j in ../buzon/notas/*.json; do
               [ -e "$j" ] || continue
               id=$(basename "$j" .json)
               [ -e "notas/$id.html" ] && continue
               cp "$j" herramientas/manuales/
               cp "../buzon/notas/$id.jpg" img/notas/
+              if [ -e "../buzon/notas/$id.mp4" ]; then cp "../buzon/notas/$id.mp4" video/; fi
             done
             python3 herramientas/publicar_manual.py
             git add -A
