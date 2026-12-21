@@ -129,8 +129,13 @@ no clones el portal (pesa casi 1 GB y tarda más de un minuto). Usá la rama `bu
 `git clone -q --depth 1 --single-branch -b buzon https://github.com/walterdaniel1969/noticias-alcorta-y-zona buzon`,
 armá `nota.json` con el texto del dueño tal cual (solo le agregás titular y bajada) y corré
 `python3 buzon/subir.py nota.json foto`. El proceso "Primicias al instante" la publica solo.
-`"redes": false` si el dueño ya la subió a sus redes; si no, `true` y después la placa como en la sección 7.
-Primero el portal; las redes, la revisión y todo lo demás van después.
+El archivo puede ser una **foto o un video** (mp4): si es video, `subir.py` saca solo la foto (segundo `"segundo"`
+de la nota, 0.5 si no se pone) y el video entra en la nota en el mismo paso. **No agregues el video después a mano**: choca
+con «Fotos en el portal» (pasó el 21/12). Alcanza con `titular`, `parrafos` y `redes`; lo demás lo completa solo.
+**Redes en paralelo, sin esperar la placa ni el portal:** `subir.py` imprime el link `MEDIA` del video o la foto, que sirve
+al instante: programalo en Metricool para el minuto siguiente en IG + FB (y TikTok si hay cupo). En ese caso `"redes": false`,
+así no se genera además una placa repetida. No le preguntes al dueño si va a redes: va siempre, salvo que diga que ya la subió.
+**Orden obligatorio: publicar → avisarle con el link → redes.** Nada de mirar el video, leer más guía ni revisar antes de publicar.
 
 **Notas que manda el dueño (texto/capturas por WhatsApp) — SALEN AL INSTANTE (pedido del dueño, 15/12/2026):**
 cuando el dueño manda una nota para el portal (y siempre que diga «primicia»), es para publicarla YA, para no
@@ -400,6 +405,11 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   estuvo en La Cima desde el 18/12 y salió recién el 21/12 porque «no tenía foto propia». Una nota de Alcorta sin
   foto del hecho sale igual, al instante, con una **foto de archivo del lugar** ya usada en el portal (calle,
   edificio de la Comuna, club, plaza) y el pie «Foto de archivo».
+- **Temporales (21/12/2026):** el granizo en Rojas y Florentino Ameghino lo encontró el dueño, no la guardia, porque la lista
+  de lugares terminaba en el sur de Santa Fe. Con alerta o tormenta en curso, buscá en cada vuelta «granizo», «tornado» y
+  «temporal» + hoy también en el **noroeste bonaerense** (Rojas, Colón, Pergamino, Junín, Ameghino, General Villegas), el
+  **sudeste de Córdoba** y **Entre Ríos**: esas tormentas son primicia y llevan placa en redes.
+- **Refuerzo a los 10 de cada hora (21/12/2026):** otra tarea corta mira solo lo urgente entre vuelta y vuelta.
 - **Ventana:** solo hechos de las **últimas 3 horas** que el portal todavía no tenga (revisá los `<title>` de
   `notas/*.html` y las notas de `index.html`; buscá por lugar y personas, no solo por título).
 - **Qué es primicia** (en este orden): todo lo nuevo de **Alcorta**; en la zona (lista de la sección 1),

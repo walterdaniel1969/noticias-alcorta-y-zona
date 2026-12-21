@@ -16,6 +16,7 @@ Uso: python3 herramientas/publicar_manual.py
 """
 import datetime as dt
 import glob
+import html
 import json
 import os
 import re
@@ -67,6 +68,26 @@ def armar(m, hoy):
     }
 
 
+def poner_video(n):
+    """Si la nota trae video propio (video/<id>.mp4), lo pone en la página en lugar de la foto."""
+    ruta = os.path.join(RAIZ, "notas", n["id"] + ".html")
+    if not os.path.exists(os.path.join(RAIZ, "video", n["id"] + ".mp4")) or not os.path.exists(ruta):
+        return False
+    with open(ruta, encoding="utf-8") as f:
+        s = f.read()
+    i = s.find('<div class="texto-nota">')
+    a = s.rfind("<figure", 0, i) if i > 0 else -1
+    b = s.find("</figure>", a) if a >= 0 else -1
+    if a < 0 or not a < b < i:
+        return False
+    pie = html.escape(n["pieVideo"].replace("Foto: captura de video. ", ""))
+    s = (s[:a] + f'<figure><video controls playsinline preload="metadata" poster="/{n["foto"]}" '
+         f'src="/video/{n["id"]}.mp4"></video><figcaption>{pie}</figcaption></figure>' + s[b + 9:])
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write(s)
+    return True
+
+
 def main():
     pendientes = sorted(glob.glob(os.path.join(CARPETA, "*.json")))
     if not pendientes:
@@ -95,11 +116,14 @@ def main():
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(notas, f, ensure_ascii=False, indent=1)
     subprocess.run([sys.executable, os.path.join(AQUI, "publicar.py"), tmp], check=True)
+    con_video = {n["id"] for n in notas if poner_video(n)}
     if a_redes:
         cola = json.load(open(COLA, encoding="utf-8")) if os.path.exists(COLA) else []
         for n in a_redes:
             if not any(c.get("id") == n["id"] for c in cola):
                 cola.append({k: n[k] for k in ("id", "categoria", "fecha", "titular", "bajada", "foto")})
+                if n["id"] in con_video:
+                    cola[-1]["video"] = f"video/{n['id']}.mp4"
         with open(COLA, "w", encoding="utf-8") as f:
             json.dump(cola, f, ensure_ascii=False, indent=2)
     with open(os.path.join(AQUI, "registro.txt"), "a", encoding="utf-8") as f:
