@@ -380,7 +380,14 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   accidentes y choques en rutas (33, 90, 8, 14, 18, 92, 93, 94), incendios, policiales y operativos,
   fallecimientos de vecinos conocidos, cortes de ruta, de luz o de agua, alertas del SMN para el sur de
   Santa Fe, suspensiones de eventos, resultados de los clubes de la Liga del Sur y la Liga Venadense;
-  en provincia y país, solo lo **muy grande** (gran noticia nacional que todos van a buscar en el día).
+  **Provincia y país (pedido del dueño, 20/12/2026: «las nacionales también, vamos muy por detrás»):** en cada
+  vuelta, las **2 o 3 noticias más importantes de la última hora** a nivel provincial y nacional que el portal
+  no tenga: anuncios del gobierno (medidas, decretos, DNU, cambios en el dólar, tarifas, jubilaciones, AUH,
+  feriados, paros), datos económicos (inflación, dólar, Banco Central), hechos policiales o tragedias de
+  alcance nacional, catástrofes y alertas, fallos judiciales fuertes, muertes de famosos, y el fútbol grande
+  (Selección, Central y Newell's). Hay que estar **a la par de los grandes medios**, no horas después.
+  Placa en redes solo para las de mucho impacto en la gente (dólar, tarifas, jubilaciones, paro, feriado,
+  tragedia, Selección, Central/Newell's); el resto va solo al portal.
   Lo que no es urgente (agenda, obras, actos, anuncios) **no** es para la guardia: queda para la tanda.
 - **Fuentes a revisar en cada vuelta**, rápido y en este orden:
   1. Alcorta: La Cima / Radio Imagen (https://lacimaimagen.com.ar/, el `id` más alto es lo más nuevo) y
@@ -394,9 +401,13 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
      La Región (https://www.lacapital.com.ar/secciones/laregion.html) y Policiales.
   4. Agregadores regionales: Vía País Rosario (https://viapais.com.ar/rosario/), Aire de Santa Fe
      (etiquetas por localidad), El Litoral Regionales, Rosario3 último momento, Conclusión, El Ciudadano.
-  5. SMN alertas (https://www.smn.gob.ar/alertas) y WebSearch con «Alcorta» y con las localidades de la
+  5. Nacionales, a la par de los grandes: Infobae (https://www.infobae.com/ultimas-noticias/), Clarín
+     (https://www.clarin.com/ultimo-momento/), La Nación, TN, Ámbito (economía y dólar), Página/12, Perfil,
+     Cadena 3, Boletín Oficial (https://www.boletinoficial.gob.ar/, primera sección del día) y WebSearch
+     «último momento» / «hoy» Argentina. Para el dólar, una fuente de cotización del día.
+  6. SMN alertas (https://www.smn.gob.ar/alertas) y WebSearch con «Alcorta» y con las localidades de la
      zona + «hoy» / «último momento».
-  6. **Comunicados por mail:** buscá con Gmail (`newer_than:2h -category:promotions -category:social`)
+  7. **Comunicados por mail:** buscá con Gmail (`newer_than:2h -category:promotions -category:social`)
      mails de comunas, municipios, bomberos, policía, clubes o radios de la zona dirigidos al portal
      (gacetillas). Son fuentes directas: publicalos con la misma rapidez, nombrando a quien lo comunicó.
   Facebook e Instagram (páginas de comunas, radios como Radio Líder Bigand 90, bomberos) **no se pueden leer
