@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "rosario-paro-cgt-hoy-10-a-14-ate-24-horas-colectivos-recoleccion-bancos-servicios",
+    "categoria": "Región",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Rosario: paro de la CGT hoy de 10 a 14 y huelga de 24 horas de ATE; los colectivos funcionan, pero la recolección y los bancos se resienten",
+    "bajada": "La UTA no adhiere, así que los colectivos circulan normal. La recolección de residuos no pasa a la mañana y se retoma de a poco por la tarde; en los bancos puede cortarse la atención en las últimas horas.",
+    "foto": "https://media.lacapital.com.ar/p/8650181536d46fd97a0e8fc2424840dd/adjuntos/203/imagenes/103/603/0103603286/1200x675/smart/image-70.jpg"
+  },
+  {
+    "id": "chovet-mateo-bozikovich-campeon-copa-aclav-upcn-san-juan-final-cinco-sets",
+    "categoria": "Deportes",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Chovet: el armador Mateo Bozikovich volvió a ser campeón, ahora de la Copa ACLAV con UPCN tras una final de más de cuatro horas",
+    "bajada": "UPCN San Juan le ganó 3 a 2 a Ciudad Vóley con un cuarto set de 37 a 39. El chovetense salió por deshidratación, recibió suero y ya está bien.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-11.17.23-AM.jpeg"
+  },
+  {
+    "id": "los-quirquinchos-gaspar-gentile-campeon-alianza-lima-final-universitario-penales",
+    "categoria": "Deportes",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Los Quirquinchos: Gaspar Gentile volvió a ser campeón con Alianza Lima, que le ganó por penales la final a Universitario",
+    "bajada": "La serie terminó 1 a 1 en el global y Alianza se impuso 6 a 5 en los penales: según la nota, es la primera vez en 71 años que le gana una final a su clásico rival.",
+    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-11.17.25-AM.jpeg"
+  },
+  {
+    "id": "recomendados-2026-12-21",
+    "tipo": "recomendados",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Recomendados de la semana",
+    "productos": [
+      "pileta-inflable-bestway-200",
+      "manguera-led-navidad-10m",
+      "guirnalda-lluvia-meteoros-3m",
+      "bordeadora-inalambrica-wadfow-taladro"
+    ]
+  }
+]
