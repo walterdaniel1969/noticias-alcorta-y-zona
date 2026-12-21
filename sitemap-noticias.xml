@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-repavimentacion-bulevar-25-de-mayo-reasfaltado-cinco-sectores-500-millones</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
+      <news:title>Alcorta: repavimentaron dos tramos del Bulevar 25 de Mayo y avanza el reasfaltado de cinco sectores con más de 500 millones de pesos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-pullaro-inauguro-avenida-circunvalacion-rutas-8-y-33</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
+      <news:title>Venado Tuerto: Pullaro inauguró la avenida Circunvalación, que une las rutas 8 y 33 por fuera de la ciudad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/melincue-gabriela-bordon-trail-running-patagonia-run-el-cruce-100-km</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
+      <news:title>Melincué: Gabriela Bordón cerró el año con los 70 kilómetros de Patagonia Run y los 100 de El Cruce en la montaña</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
+      <news:title>Rosario: condenaron a prisión perpetua al jefe de Los Salteños por ordenar desde la cárcel un crimen en Empalme Graneros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
+      <news:title>Las farmacias advierten que las obras sociales les pagan con hasta 90 días de atraso y que hay locales en riesgo de cierre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
+      <news:title>El rosarino Eduardo «Chacho» Coudet vuelve a España: será el nuevo DT del Elche hasta 2028 y se aleja la chance de Central</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/milei-entrevista-laje-santilli-gobernador-bullrich-vice-paro-cgt-desesperados</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
