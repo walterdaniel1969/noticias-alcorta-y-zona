@@ -1,0 +1,66 @@
+name: Primicias al instante
+
+# Vía rápida para las primicias que manda el dueño. Esta rama (buzon) pesa muy poco: Claude deja acá
+# notas/<id>.json y notas/<id>.jpg con subir.py, y este proceso las publica en main bajando solo lo
+# necesario (sin audios, videos, placas ni fotos viejas).
+# En la rama buzon-prueba hace todo igual, pero NO publica.
+on:
+  push:
+    branches: [buzon, buzon-prueba]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: primicias-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RAMA: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          URL="https://github.com/$GITHUB_REPOSITORY"
+          git clone -q --depth 1 --single-branch -b "$RAMA" "$URL" buzon
+          git clone -q --depth 1 --single-branch -b main --filter=blob:none --no-checkout "$URL" portal
+          cd portal
+          git config user.name "primicias-bot"
+          git config user.email "primicias-bot@users.noreply.github.com"
+          { echo '/*'; echo '!/audio/'; echo '!/video/'; echo '!/redes/'; echo '!/img/'
+            for j in ../buzon/notas/*.json; do [ -e "$j" ] && echo "/img/notas/$(basename "$j" .json).jpg"; done; } > /tmp/patrones
+          git sparse-checkout set --no-cone --stdin < /tmp/patrones
+          git checkout -q main
+          for i in 1 2 3 4 5; do
+            mkdir -p img/notas herramientas/manuales
+            for j in ../buzon/notas/*.json; do
+              [ -e "$j" ] || continue
+              id=$(basename "$j" .json)
+              [ -e "notas/$id.html" ] && continue
+              cp "$j" herramientas/manuales/
+              cp "../buzon/notas/$id.jpg" img/notas/
+            done
+            python3 herramientas/publicar_manual.py
+            git add -A
+            if git diff --cached --quiet; then echo "Nada para publicar"; exit 0; fi
+            git commit -q -m "Primicia publicada"
+            git show --stat --format=%s HEAD | tail -40
+            if [ "$RAMA" != buzon ]; then echo "PRUEBA: no se publica"; exit 0; fi
+            if git push -q origin HEAD:main; then echo "PUBLICADA=1" >> "$GITHUB_ENV"; break; fi
+            sleep $((i * 2))
+            git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD
+          done
+          [ -n "$(grep PUBLICADA "$GITHUB_ENV" || true)" ] || { echo "No se pudo publicar"; exit 1; }
+      - name: Audios, fotos, avisos y placas
+        if: env.PUBLICADA == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for w in audios.yml fotos.yml avisos.yml placas.yml; do gh workflow run "$w" -R "$GITHUB_REPOSITORY" --ref main || true; done
