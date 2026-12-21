@@ -404,7 +404,18 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   Facebook e Instagram (páginas de comunas, radios como Radio Líder Bigand 90, bomberos) **no se pueden leer
   desde acá**: no lo intentes ni uses la sesión del dueño. Lo que publiquen ahí entra solo si otro medio lo
   levanta o si llega por mail.
-- **Si no hay nada nuevo y caliente, no publiques nada** y terminá sin mensajes. No completes con notas flojas.
+- **Contenido valioso, con la misma prioridad que las primicias (pedido del dueño, 20/12/2026).** En cada
+  vuelta buscá también contenido que la gente quiera leer y compartir, aunque no sea de última hora:
+  - **Misterios y paranormales** de la zona y del país (sección 1 ter: leyendas, apariciones, luces en el
+    cielo, casas embrujadas, relatos de vecinos y de canales de YouTube o páginas de misterio, contados como
+    relato, sin verificar si lo sobrenatural es cierto). Son lo que más lee el portal.
+  - **Historias de vecinos y curiosidades** de Alcorta y la zona: personajes, emprendedores, récords,
+    hallazgos, animales insólitos, fotos y videos virales grabados en la región.
+  - **Información útil para el bolsillo y el día a día**: aumentos y cronogramas (ANSES, jubilaciones, AUH,
+    aguinaldo), tarifas, dólar, beneficios y descuentos, trámites, feriados, cortes programados.
+  Elegí lo mejor que encuentres (calidad antes que cantidad, pero sin quedarte quieto si hay algo bueno),
+  publicalo al instante con su placa (y Reel en los misterios, sección 1 ter) y no repitas temas ya publicados.
+- **Si no hay nada nuevo y caliente ni contenido valioso, no publiques nada** y terminá sin mensajes. No completes con notas flojas.
 - **Si hay:** nota con `destacada: true` si es de Alcorta o muy fuerte, foto según la sección 3 (sin logos;
   si no hay foto real usable, foto de archivo del lugar ya usada en el portal y aclarado en el pie), y
   **placa en IG + FB + TikTok al instante (2–3 minutos, lo mínimo que acepta Metricool), como todas: sin tope y sin
