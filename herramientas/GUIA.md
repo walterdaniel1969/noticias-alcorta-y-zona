@@ -124,6 +124,14 @@ da conflicto (por ejemplo en `index.html`, porque el dueño cargó una nota a ma
 `git rebase --abort`, `git fetch origin main`, `git reset --hard origin/main` y volvé a correr `publicar.py`
 con tu mismo JSON (tus fotos y tu JSON están fuera del repo, así que no se pierde nada); después commit y push.
 
+**Vía rápida para lo que manda el dueño en el chat (21/12/2026) — PRIMERO ESTO, antes de leer el resto de la guía:**
+no clones el portal (pesa casi 1 GB y tarda más de un minuto). Usá la rama `buzon`, que baja en segundos:
+`git clone -q --depth 1 --single-branch -b buzon https://github.com/walterdaniel1969/noticias-alcorta-y-zona buzon`,
+armá `nota.json` con el texto del dueño tal cual (solo le agregás titular y bajada) y corré
+`python3 buzon/subir.py nota.json foto`. El proceso "Primicias al instante" la publica solo.
+`"redes": false` si el dueño ya la subió a sus redes; si no, `true` y después la placa como en la sección 7.
+Primero el portal; las redes, la revisión y todo lo demás van después.
+
 **Notas que manda el dueño (texto/capturas por WhatsApp) — SALEN AL INSTANTE (pedido del dueño, 15/12/2026):**
 cuando el dueño manda una nota para el portal (y siempre que diga «primicia»), es para publicarla YA, para no
 perder la primicia. No esperes a confirmarla con otros medios antes de publicar (se puede buscar después).
