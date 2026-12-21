@@ -1,41 +1,5 @@
 [
   {
-    "id": "venado-tuerto-policias-comando-salvaron-beba-39-dias-se-ahogaba-patrullero",
-    "categoria": "Región",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Venado Tuerto: dos policías del Comando le salvaron la vida a una beba de 39 días que se ahogaba, camino al hospital",
-    "bajada": "Uno de los suboficiales le hizo maniobras de desobstrucción en el patrullero y la beba volvió a llorar antes de llegar al Hospital Gutiérrez. Está fuera de peligro.",
-    "foto": "https://rufinoweb.com.ar/wp-content/uploads/2026/12/IMG-20261207-WA0014-1000x600.jpg",
-    "archivo": "redes/venado-tuerto-policias-comando-salvaron-beba-39-dias-se-ahogaba-patrullero.jpg"
-  },
-  {
-    "id": "elortondo-pelicula-encantador-proyeccion-jueves-10-galpon-ferrocarril-director-cicala",
-    "categoria": "Cultura",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Elortondo: la película «Encantador» se proyecta el jueves 10 en el Galpón del Ferrocarril, con su director y una de sus protagonistas",
-    "bajada": "Es un policial de suspenso y terror psicológico dirigido por José María Cicala. La entrada es libre y gratuita, solo para mayores de 18 años.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-11.12.35-AM.jpeg",
-    "archivo": "redes/elortondo-pelicula-encantador-proyeccion-jueves-10-galpon-ferrocarril-director-cicala.jpg"
-  },
-  {
-    "id": "bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71",
-    "categoria": "Policiales",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Bombal: murió un joven de 20 años al chocar con su moto contra una camioneta en la Ruta 14, en el límite con Bigand",
-    "bajada": "El choque fue el domingo cerca de las 21.30 en el kilómetro 71. El SIES lo trasladó hacia el hospital de Firmat, pero murió en el camino.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-3.39.33-PM.jpeg",
-    "archivo": "redes/bombal-murio-joven-20-anos-choque-moto-camioneta-ruta-14-km-71.jpg"
-  },
-  {
-    "id": "venado-tuerto-policias-comando-salvaron-beba-39-dias-se-ahogaba-patrullero",
-    "categoria": "Región",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Venado Tuerto: dos policías del Comando le salvaron la vida a una beba de 39 días que se ahogaba, camino al hospital",
-    "bajada": "Uno de los suboficiales le hizo maniobras de desobstrucción en el patrullero y la beba volvió a llorar antes de llegar al Hospital Gutiérrez. Está fuera de peligro.",
-    "foto": "https://rufinoweb.com.ar/wp-content/uploads/2026/12/IMG-20261207-WA0014-1000x600.jpg",
-    "archivo": "redes/venado-tuerto-policias-comando-salvaron-beba-39-dias-se-ahogaba-patrullero.jpg"
-  },
-  {
     "id": "venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio",
     "categoria": "Región",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1831,5 +1795,41 @@
     "video": "video/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video.mp4",
     "sin_subtitulos": true,
     "archivo": "redes/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video.mp4"
+  },
+  {
+    "id": "alcorta-repavimentacion-bulevar-25-de-mayo-reasfaltado-cinco-sectores-500-millones",
+    "categoria": "Alcorta",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Alcorta: repavimentaron dos tramos del Bulevar 25 de Mayo y avanza el reasfaltado de cinco sectores con más de 500 millones de pesos",
+    "bajada": "Las cuadras del bulevar entre Moreno y Sáenz Peña y entre Rivadavia y Avellaneda ya tienen carpeta nueva. El plan de reasfaltado total suma calles España, Constitución, Pavón, Balcarce y Arenales.",
+    "foto": "https://noticiasalcortayzona.com/img/zapiola-mantenimiento-calle.jpg",
+    "archivo": "redes/alcorta-repavimentacion-bulevar-25-de-mayo-reasfaltado-cinco-sectores-500-millones.jpg"
+  },
+  {
+    "id": "venado-tuerto-pullaro-inauguro-avenida-circunvalacion-rutas-8-y-33",
+    "categoria": "Región",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Venado Tuerto: Pullaro inauguró la avenida Circunvalación, que une las rutas 8 y 33 por fuera de la ciudad",
+    "bajada": "La obra suma cuatro rotondas, ciclovía, un cruce ferroviario e iluminación LED. «Estamos cumpliendo un sueño», dijo el intendente Leonel Chiarella.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-8.52.12-PM.jpeg",
+    "archivo": "redes/venado-tuerto-pullaro-inauguro-avenida-circunvalacion-rutas-8-y-33.jpg"
+  },
+  {
+    "id": "melincue-gabriela-bordon-trail-running-patagonia-run-el-cruce-100-km",
+    "categoria": "Deportes",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Melincué: Gabriela Bordón cerró el año con los 70 kilómetros de Patagonia Run y los 100 de El Cruce en la montaña",
+    "bajada": "La estilista de 44 años entrena en la llanura del sur santafesino cinco días por semana y terminó bien ubicada en su categoría en la carrera por etapas de Bariloche.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-9.53.03-AM.jpeg",
+    "archivo": "redes/melincue-gabriela-bordon-trail-running-patagonia-run-el-cruce-100-km.jpg"
+  },
+  {
+    "id": "rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros",
+    "categoria": "Policiales",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Rosario: condenaron a prisión perpetua al jefe de Los Salteños por ordenar desde la cárcel un crimen en Empalme Graneros",
+    "bajada": "Carlos «Salteño» Villazón fue señalado como instigador del asesinato de Alejandro Orona, baleado dentro de un taxi en enero de 2023. Uno de los tiradores también recibió perpetua.",
+    "foto": "https://media.lacapital.com.ar/p/b3f799e10cfb9d74757cf6456724d4f8/adjuntos/203/imagenes/100/297/0100297546/1200x675/smart/image-1jpg.jpg",
+    "archivo": "redes/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros.jpg"
   }
 ]
