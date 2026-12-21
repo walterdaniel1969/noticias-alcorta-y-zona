@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio",
-    "categoria": "Región",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Venado Tuerto: murió a los 97 años el padre Santiago Kenny, con más de siete décadas de sacerdocio en la región",
-    "bajada": "Nacido en Sancti Spiritu, fue párroco de Nuestra Señora de la Misericordia durante 22 años y capellán del Hospital Gutiérrez. Lo despidieron este lunes con una misa.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/kenny.webp",
-    "archivo": "redes/venado-tuerto-murio-padre-santiago-kenny-97-anos-70-de-sacerdocio.jpg"
-  },
-  {
     "id": "venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital",
     "categoria": "Policiales",
     "fecha": "Lunes 7 de diciembre de 2026",
@@ -1831,5 +1822,14 @@
     "bajada": "Carlos «Salteño» Villazón fue señalado como instigador del asesinato de Alejandro Orona, baleado dentro de un taxi en enero de 2023. Uno de los tiradores también recibió perpetua.",
     "foto": "https://media.lacapital.com.ar/p/b3f799e10cfb9d74757cf6456724d4f8/adjuntos/203/imagenes/100/297/0100297546/1200x675/smart/image-1jpg.jpg",
     "archivo": "redes/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado",
+    "categoria": "Misterios de la zona",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Misterios de la zona: la luz violeta de Candioti que hizo girar a las vacas en círculos",
+    "bajada": "Vecinos, el presidente comunal y un policía intervinieron una noche de agosto de 2025. El expediente quedó «reservado».",
+    "foto": "https://media.diariouno.com.ar/p/78e881a44c9b9fc77154d36d8542e789/adjuntos/298/imagenes/009/765/0009765867/1200x0/smart/candioti.JPG",
+    "archivo": "redes/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg"
   }
 ]
