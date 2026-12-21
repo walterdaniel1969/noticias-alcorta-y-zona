@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/milei-entrevista-laje-santilli-gobernador-bullrich-vice-paro-cgt-desesperados</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T10:47:42-03:00</news:publication_date>
+      <news:title>Milei lanzó a Santilli para gobernador bonaerense, dijo que Bullrich como vice «no le parece mal» y apuntó contra el paro de la CGT</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

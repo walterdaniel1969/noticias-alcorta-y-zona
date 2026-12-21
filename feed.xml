@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:09:04 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:47:42 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Milei lanzó a Santilli para gobernador bonaerense, dijo que Bullrich como vice «no le parece mal» y apuntó contra el paro de la CGT</title>
+      <link>https://noticiasalcortayzona.com/notas/milei-entrevista-laje-santilli-gobernador-bullrich-vice-paro-cgt-desesperados?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-entrevista-laje-santilli-gobernador-bullrich-vice-paro-cgt-desesperados</guid>
+      <description>En su entrevista de esta mañana con Antonio Laje, el Presidente admitió que el país «todavía» está deprimido y anticipó más desregulación para 2027.</description>
+      <category>Nación</category>
+      <pubDate>Mon, 21 Dec 2026 10:47:42 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/santilli-senado-milei.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/santilli-senado-milei.jpg" medium="image" />
+    </item>
     <item>
       <title>Sur de Santa Fe: alerta naranja por tormentas severas y no descartan fenómenos tornádicos desde este mediodía</title>
       <link>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 11:01:31 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Misterios de la zona: las siete cruces de hierro de Totoras y el crimen de 1886 que nunca se aclaró</title>
-      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886</guid>
-      <description>Una familia de agricultores y un peón fueron asesinados en la colonia que hoy es Totoras. Hubo presos durante más de treinta años, una confesión en el lecho de muerte y versiones que todavía no coinciden.</description>
-      <category>Región</category>
-      <pubDate>Sun, 20 Dec 2026 11:01:27 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886.jpg" medium="image" />
     </item>
   </channel>
 </rss>
