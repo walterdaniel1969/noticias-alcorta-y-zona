@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-los-andes-empato-1-1-en-bigand-independiente-pentacampeon-liga-del-sur</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T09:48:10-03:00</news:publication_date>
+      <news:title>Alcorta: Los Andes empató 1 a 1 en Bigand, pero no le alcanzó e Independiente se quedó con el título de la Liga del Sur</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/caputo-confirmo-llegaron-1800-millones-swap-china-deuda-9-enero-recompra-bonos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -414,14 +422,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-19T11:39:07-03:00</news:publication_date>
       <news:title>Belgrano y River juegan este sábado a las 19.30 en el Kempes la final del Trofeo de Campeones, el último título del año</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/muerte-ruta33-casilda-1912</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-19T09:35:17-03:00</news:publication_date>
-      <news:title>Casilda: un joven de 27 años murió embestido por una SUV en la Ruta 33</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:49:15 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:48:10 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: Los Andes empató 1 a 1 en Bigand, pero no le alcanzó e Independiente se quedó con el título de la Liga del Sur</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-los-andes-empato-1-1-en-bigand-independiente-pentacampeon-liga-del-sur?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-los-andes-empato-1-1-en-bigand-independiente-pentacampeon-liga-del-sur</guid>
+      <description>El equipo bigandense había ganado 2 a 1 la ida en Alcorta y con el global de 3 a 2 se consagró pentacampeón de la Liga Deportiva del Sur.</description>
+      <category>Deportes</category>
+      <pubDate>Mon, 21 Dec 2026 09:48:10 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg" medium="image" />
+    </item>
     <item>
       <title>Caputo confirmó que llegaron 1.800 millones de dólares del swap con China para pagar la deuda del 9 de enero</title>
       <link>https://noticiasalcortayzona.com/notas/caputo-confirmo-llegaron-1800-millones-swap-china-deuda-9-enero-recompra-bonos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 10:31:35 -0300</pubDate>
       <enclosure url="https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg" type="image/jpeg" length="0" />
       <media:content url="https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto y General López: los bancos atenderán con restricciones el lunes 21 por el paro de La Bancaria</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-paro-bancario-lunes-21-horarios-cajeros-general-lopez?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-paro-bancario-lunes-21-horarios-cajeros-general-lopez</guid>
-      <description>En Venado Tuerto la medida arranca a las 11:30 y en el resto del departamento a las 10:30. Cajeros y home banking funcionan con normalidad.</description>
-      <category>Región</category>
-      <pubDate>Sun, 20 Dec 2026 06:38:27 -0300</pubDate>
-      <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Banco-Tapa.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Banco-Tapa.jpg" medium="image" />
     </item>
   </channel>
 </rss>
