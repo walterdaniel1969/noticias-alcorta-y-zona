@@ -63,7 +63,7 @@ localidad al principio del título) y en las placas de redes.
 - Nunca inventes testigos, fotos ni datos. Solo historias publicadas por una fuente o contadas por un vecino.
 - No las uses si hay una tragedia reciente con víctimas: no se le atribuye un choque o una muerte a un mito.
 - **Zona ampliada (pedido del dueño, 18/12/2026):** los misterios pueden ser de todo el país, con el título «Misterios argentinos: …» (categoría Nación). Antes de elegir uno, revisá que no esté publicado (títulos de `notas/`) ni programado (`herramientas/programadas/`).
-- **Además de la placa, hacé un Reel** (pedido del dueño, 18/12/2026: los misterios y lo paranormal son lo que mejor anda). Con la foto real de la nota armá un guion en `herramientas/redes/guiones/reel-misterio-<tema>.json` (categoría "Misterios de la zona", 5 escenas de 4,5 s con la misma foto y carteles lugar/dato/capitulo/cita, `subtitulos: false`, `musica: "auto"`; ver `reel-misterio-hamacas-firmat.json`) y agregalo a `cola.json` con id `reel-misterio-<tema>`, `guion` y `sin_subtitulos: true`. Se programa como Reel (IG + FB + TikTok), de noche (21:00), y cuenta en el tope de 8 placas por día.
+- **Además de la placa, hacé un Reel** (pedido del dueño, 18/12/2026: los misterios y lo paranormal son lo que mejor anda). Con la foto real de la nota armá un guion en `herramientas/redes/guiones/reel-misterio-<tema>.json` (categoría "Misterios de la zona", 5 escenas de 4,5 s con la misma foto y carteles lugar/dato/capitulo/cita, `subtitulos: false`, `musica: "auto"`; ver `reel-misterio-hamacas-firmat.json`) y agregalo a `cola.json` con id `reel-misterio-<tema>`, `guion` y `sin_subtitulos: true`. Se publica como Reel (IG + FB + TikTok) al instante, apenas está listo, igual que las placas (sección 7, punto 4).
 
 ## 2. Cómo escribir
 
@@ -191,13 +191,11 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
 4. Programá cada una en Metricool con `createScheduledPost` (blogId "7966830", autoPublish true).
    Son **dos publicaciones a la misma hora**: una con provider instagram y otra con provider facebook,
    porque llevan textos distintos (Facebook lleva el link directo a la nota; Instagram no admite links):
-   - Horario: entre las 08:00 y las 23:30, a partir de 20 minutos después de ahora (si es de madrugada,
-     desde las 08:00 de ese día). Antes, mirá `getScheduledPosts` de ese día (un solo día por consulta).
-     - Si ese día tiene **horas en punto libres** (el dueño a veces programa reels solo en algunas horas,
-       ej. 9, 11, 13…), usá primero esas horas en punto libres, así quedan alternados reel y placa.
-     - Si todas las horas en punto están ocupadas por reels, usá los **y media** libres.
-     - Nunca a las 07:00 ni 07:30 (saludo y farmacia del dueño), nunca un horario ocupado, y dejá al
-       menos 1 hora entre una placa y otra.
+   - **Horario: AL INSTANTE (pedido del dueño, 20/12/2026: «sin demoras, sin programaciones, una noticia
+     sobre la otra»).** Cada placa o Reel se publica apenas está lista, a la hora más cercana que acepte
+     Metricool (2–3 minutos desde ahora), a cualquier hora del día, aunque haya otras publicaciones cerca.
+     Sin repartir en horas pico, sin esperar horas en punto ni y media, sin separación entre placas y sin
+     pasar nada para otro día. Si ese minuto exacto ya está ocupado, usá el minuto siguiente libre.
    - Foto: `instagramData {"type":"POST"}` / `facebookData {"type":"POST"}`.
      Video: `instagramData {"type":"REEL","showReelOnFeed":true}` / `facebookData {"type":"REEL"}`.
    - `media` (igual en las dos): ["https://noticiasalcortayzona.com/redes/<id>.jpg"] (o .mp4).
@@ -231,17 +229,10 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    portal (Metricool muestra su nombre: `Noticias Alcorta y Zona`, o el usuario `noticias.alcorta`): si falta,
    no programes en TikTok (sí en las otras); si es otra cuenta (por ejemplo `datoypico`), **no publiques en
    TikTok** y avisale al dueño que la marca quedó conectada a la cuenta equivocada.
-6. **Límite de volumen (pedido del dueño, 20/12/2026: subió de 4 a 8):** como máximo **8 placas por día** en total, contando
-   las que ya estén programadas ese día (son las publicaciones con "noticiasalcortayzona.com" en el texto;
-   cada placa cuenta una vez aunque tenga su publicación de Instagram y la de Facebook). El portal vive de
-   Facebook (84 % de las visitas llegan desde redes), así que **cada placa de la tanda tiene que salir el mismo
-   día** si hay lugar: priorizá Alcorta, después la zona y después lo que vence (eventos, alertas, partidos).
-   Si el día ya tiene 8, programá en el día siguiente (hasta 8 también) solo las que siguen vigentes; una nota
-   que ya pasó (un evento de hoy, una alerta vencida) no se programa otro día. Si los próximos 2 días están
-   completos, no programes y dejalo anotado en el registro. Mantené al menos 1 hora entre placa y placa.
-   **Este límite es solo para Instagram y Facebook.** Si una placa no entra ahí, programala igual **solo
-   en TikTok** (un horario libre de hoy o mañana, entre las 08:00 y las 23:30), con un máximo de **4
-   publicaciones por día en TikTok**, contando las que ya haya. Así TikTok tiene contenido todos los días.
+6. **Sin tope de volumen (pedido del dueño, 20/12/2026).** No hay máximo de placas por día en Instagram,
+   Facebook ni TikTok: todas las placas y Reels que correspondan salen al instante en las tres redes.
+   El portal vive de Facebook (84 % de las visitas llegan desde redes): cada nota de la zona tiene que estar
+   en Facebook con su link apenas se publica en el portal.
 
 ### 7 ter. Recomendados (links de afiliado de Mercado Libre)
 
@@ -263,7 +254,7 @@ inventes productos ni links**: usá solo los de esa lista que estén activos (si
    - Agregá a `cola.json`: `{"id": "recomendados-AAAA-MM-DD", "tipo": "recomendados", "fecha": "Lunes D de mes de AAAA",
      "titular": "Recomendados de la semana", "productos": ["id1", "id2", "id3", "id4"]}` (ids de `recomendados.json`).
      GitHub Actions arma `redes/recomendados-AAAA-MM-DD.jpg`; revisala como cualquier placa.
-   - Programala como una placa más (cuenta para el tope de 8 por día), de noche (19:00–22:30), en el primer
+   - Programala como una placa más, de noche (19:00–22:30), en el primer
      día con lugar de los próximos 3. Textos:
      - Instagram: `🛒 Recomendados de la semana` / una línea por producto con nombre corto y precio /
        `Todos los links en noticiasalcortayzona.com/recomendados (link en bio)` / `Enlaces de afiliado: si comprás
@@ -416,8 +407,8 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
 - **Si no hay nada nuevo y caliente, no publiques nada** y terminá sin mensajes. No completes con notas flojas.
 - **Si hay:** nota con `destacada: true` si es de Alcorta o muy fuerte, foto según la sección 3 (sin logos;
   si no hay foto real usable, foto de archivo del lugar ya usada en el portal y aclarado en el pie), y
-  **placa en IG + FB + TikTok a 2–3 minutos de tenerla lista, como las notas del dueño: sin tope diario y sin
-  separación de 1 hora**. Si la placa no se puede generar, la nota igual se publica.
+  **placa en IG + FB + TikTok al instante (2–3 minutos, lo mínimo que acepta Metricool), como todas: sin tope y sin
+  separación**. Si la placa no se puede generar, la nota igual se publica.
 - Mismo cuidado que siempre: sin nombres de víctimas no confirmados por la Policía, sin menores
   identificables, nombrando la fuente en el primer párrafo.
 - **Choques con la tanda:** si el push es rechazado, `git pull --rebase` y volver a empujar (como en la sección 4).
