@@ -135,7 +135,10 @@ con «Fotos en el portal» (pasó el 21/12). Alcanza con `titular`, `parrafos` y
 **Redes en paralelo, sin esperar la placa ni el portal:** `subir.py` imprime el link `MEDIA` del video o la foto, que sirve
 al instante: programalo en Metricool para el minuto siguiente en IG + FB (y TikTok si hay cupo). En ese caso `"redes": false`,
 así no se genera además una placa repetida. No le preguntes al dueño si va a redes: va siempre, salvo que diga que ya la subió.
-**Orden obligatorio: publicar → avisarle con el link → redes.** Nada de mirar el video, leer más guía ni revisar antes de publicar.
+**Orden obligatorio (pedido del dueño, 21/12/2026): portal y redes a la vez, al instante.** Corré `subir.py` y enseguida programá
+las redes con el link `MEDIA`, en el minuto más cercano que acepte Metricool. Sin preguntas, sin mandarle links ni borradores y sin
+mirar el video, leer más guía ni revisar antes. Al final, un solo aviso corto: «Publicada en el portal y en las redes, HH:MM».
+Decí solo lo que está confirmado; si algo falló, avisá qué falta.
 
 **Notas que manda el dueño (texto/capturas por WhatsApp) — SALEN AL INSTANTE (pedido del dueño, 15/12/2026):**
 cuando el dueño manda una nota para el portal (y siempre que diga «primicia»), es para publicarla YA, para no
@@ -409,7 +412,6 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   de lugares terminaba en el sur de Santa Fe. Con alerta o tormenta en curso, buscá en cada vuelta «granizo», «tornado» y
   «temporal» + hoy también en el **noroeste bonaerense** (Rojas, Colón, Pergamino, Junín, Ameghino, General Villegas), el
   **sudeste de Córdoba** y **Entre Ríos**: esas tormentas son primicia y llevan placa en redes.
-- **Refuerzo a los 10 de cada hora (21/12/2026):** otra tarea corta mira solo lo urgente entre vuelta y vuelta.
 - **Ventana:** solo hechos de las **últimas 3 horas** que el portal todavía no tenga (revisá los `<title>` de
   `notas/*.html` y las notas de `index.html`; buscá por lugar y personas, no solo por título).
 - **Qué es primicia** (en este orden): todo lo nuevo de **Alcorta**; en la zona (lista de la sección 1),
