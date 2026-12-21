@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital",
-    "categoria": "Policiales",
-    "fecha": "Lunes 7 de diciembre de 2026",
-    "titular": "Venado Tuerto: chocaron dos motos en Comandante Espora y Corrientes y sus conductores terminaron en el hospital",
-    "bajada": "El choque fue a las 13.35 de este lunes. Bomberos y el SIES inmovilizaron a los dos motociclistas, de 35 y 30 años, que fueron trasladados en ambulancia.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/motos_choque.webp",
-    "archivo": "redes/venado-tuerto-choque-dos-motos-espora-y-corrientes-dos-heridos-hospital.jpg"
-  },
-  {
     "id": "canada-del-ucle-feria-navidena-suelta-de-globos-encendido-arbolito-plaza",
     "categoria": "Región",
     "fecha": "Martes 8 de diciembre de 2026",
@@ -1831,5 +1822,16 @@
     "bajada": "Vecinos, el presidente comunal y un policía intervinieron una noche de agosto de 2025. El expediente quedó «reservado».",
     "foto": "https://media.diariouno.com.ar/p/78e881a44c9b9fc77154d36d8542e789/adjuntos/298/imagenes/009/765/0009765867/1200x0/smart/candioti.JPG",
     "archivo": "redes/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado.jpg"
+  },
+  {
+    "id": "reel-misterio-candioti",
+    "categoria": "Misterios de la zona",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "La luz violeta de Candioti que hizo girar a las vacas en círculos",
+    "bajada": "El expediente quedó «reservado».",
+    "foto": "https://media.diariouno.com.ar/p/78e881a44c9b9fc77154d36d8542e789/adjuntos/298/imagenes/009/765/0009765867/1200x0/smart/candioti.JPG",
+    "guion": "herramientas/redes/guiones/reel-misterio-candioti.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-candioti.mp4"
   }
 ]
