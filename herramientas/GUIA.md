@@ -63,7 +63,7 @@ localidad al principio del título) y en las placas de redes.
 - Nunca inventes testigos, fotos ni datos. Solo historias publicadas por una fuente o contadas por un vecino.
 - No las uses si hay una tragedia reciente con víctimas: no se le atribuye un choque o una muerte a un mito.
 - **Zona ampliada (pedido del dueño, 18/12/2026):** los misterios pueden ser de todo el país, con el título «Misterios argentinos: …» (categoría Nación). Antes de elegir uno, revisá que no esté publicado (títulos de `notas/`) ni programado (`herramientas/programadas/`).
-- **Además de la placa, hacé un Reel** (pedido del dueño, 18/12/2026: los misterios y lo paranormal son lo que mejor anda). Con la foto real de la nota armá un guion en `herramientas/redes/guiones/reel-misterio-<tema>.json` (categoría "Misterios de la zona", 5 escenas de 4,5 s con la misma foto y carteles lugar/dato/capitulo/cita, `subtitulos: false`, `musica: "auto"`; ver `reel-misterio-hamacas-firmat.json`) y agregalo a `cola.json` con id `reel-misterio-<tema>`, `guion` y `sin_subtitulos: true`. Se programa como Reel (IG + FB + TikTok), de noche (21:00), y cuenta en el tope de 4 placas por día.
+- **Además de la placa, hacé un Reel** (pedido del dueño, 18/12/2026: los misterios y lo paranormal son lo que mejor anda). Con la foto real de la nota armá un guion en `herramientas/redes/guiones/reel-misterio-<tema>.json` (categoría "Misterios de la zona", 5 escenas de 4,5 s con la misma foto y carteles lugar/dato/capitulo/cita, `subtitulos: false`, `musica: "auto"`; ver `reel-misterio-hamacas-firmat.json`) y agregalo a `cola.json` con id `reel-misterio-<tema>`, `guion` y `sin_subtitulos: true`. Se programa como Reel (IG + FB + TikTok), de noche (21:00), y cuenta en el tope de 8 placas por día.
 
 ## 2. Cómo escribir
 
@@ -231,10 +231,14 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    portal (Metricool muestra su nombre: `Noticias Alcorta y Zona`, o el usuario `noticias.alcorta`): si falta,
    no programes en TikTok (sí en las otras); si es otra cuenta (por ejemplo `datoypico`), **no publiques en
    TikTok** y avisale al dueño que la marca quedó conectada a la cuenta equivocada.
-6. **Límite de volumen (cuenta recién recuperada):** como máximo **4 placas por día** en total, contando
+6. **Límite de volumen (pedido del dueño, 20/12/2026: subió de 4 a 8):** como máximo **8 placas por día** en total, contando
    las que ya estén programadas ese día (son las publicaciones con "noticiasalcortayzona.com" en el texto;
-   cada placa cuenta una vez aunque tenga su publicación de Instagram y la de Facebook). Si el día ya tiene 4, programá en el día siguiente (hasta 4 también); si los próximos
-   2 días están completos, no programes y dejalo anotado en el registro.
+   cada placa cuenta una vez aunque tenga su publicación de Instagram y la de Facebook). El portal vive de
+   Facebook (84 % de las visitas llegan desde redes), así que **cada placa de la tanda tiene que salir el mismo
+   día** si hay lugar: priorizá Alcorta, después la zona y después lo que vence (eventos, alertas, partidos).
+   Si el día ya tiene 8, programá en el día siguiente (hasta 8 también) solo las que siguen vigentes; una nota
+   que ya pasó (un evento de hoy, una alerta vencida) no se programa otro día. Si los próximos 2 días están
+   completos, no programes y dejalo anotado en el registro. Mantené al menos 1 hora entre placa y placa.
    **Este límite es solo para Instagram y Facebook.** Si una placa no entra ahí, programala igual **solo
    en TikTok** (un horario libre de hoy o mañana, entre las 08:00 y las 23:30), con un máximo de **4
    publicaciones por día en TikTok**, contando las que ya haya. Así TikTok tiene contenido todos los días.
@@ -259,7 +263,7 @@ inventes productos ni links**: usá solo los de esa lista que estén activos (si
    - Agregá a `cola.json`: `{"id": "recomendados-AAAA-MM-DD", "tipo": "recomendados", "fecha": "Lunes D de mes de AAAA",
      "titular": "Recomendados de la semana", "productos": ["id1", "id2", "id3", "id4"]}` (ids de `recomendados.json`).
      GitHub Actions arma `redes/recomendados-AAAA-MM-DD.jpg`; revisala como cualquier placa.
-   - Programala como una placa más (cuenta para el tope de 4 por día), de noche (19:00–22:30), en el primer
+   - Programala como una placa más (cuenta para el tope de 8 por día), de noche (19:00–22:30), en el primer
      día con lugar de los próximos 3. Textos:
      - Instagram: `🛒 Recomendados de la semana` / una línea por producto con nombre corto y precio /
        `Todos los links en noticiasalcortayzona.com/recomendados (link en bio)` / `Enlaces de afiliado: si comprás
