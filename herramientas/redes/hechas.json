@@ -1,23 +1,5 @@
 [
   {
-    "id": "venado-tuerto-incendio-camion-marcos-ciani-alcanzo-clio-y-utilitario-bomberos",
-    "categoria": "Región",
-    "fecha": "Martes 8 de diciembre de 2026",
-    "titular": "Venado Tuerto: se incendió la cabina de un camión en calle Marcos Ciani y el fuego alcanzó a un Clio y a un utilitario estacionados",
-    "bajada": "El alerta llegó a las 5.05 de la madrugada. Los Bomberos Voluntarios controlaron las llamas antes de que llegaran a dos galpones cercanos y no hubo heridos.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-05.02.44.jpeg",
-    "archivo": "redes/venado-tuerto-incendio-camion-marcos-ciani-alcanzo-clio-y-utilitario-bomberos.jpg"
-  },
-  {
-    "id": "venado-tuerto-cooperativa-electrica-inaugura-parque-solar-1150-paneles-jueves-10-ruta-8",
-    "categoria": "Región",
-    "fecha": "Martes 8 de diciembre de 2026",
-    "titular": "Venado Tuerto: la Cooperativa Eléctrica inaugura el jueves su parque solar de 1.150 paneles sobre la Ruta 8, equivalente al consumo de 450 hogares",
-    "bajada": "El acto será el jueves 10 de diciembre a las 19 en el predio del kilómetro 376. La obra costó unos 500 mil dólares y la entidad ya proyecta otro parque en Maggiolo.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/09/parque_solar_2.webp",
-    "archivo": "redes/venado-tuerto-cooperativa-electrica-inaugura-parque-solar-1150-paneles-jueves-10-ruta-8.jpg"
-  },
-  {
     "id": "rosario-hoy-se-enciende-arbolito-navidad-oronio-pellegrini-homenaje-cumbia-santafesina",
     "categoria": "Región",
     "fecha": "Martes 8 de diciembre de 2026",
@@ -1833,5 +1815,23 @@
     "bajada": "El centro de monitoreo provincial amplió el aviso a siete departamentos del sur santafesino, incluido el de Alcorta.",
     "foto": "https://noticiasalcortayzona.com/img/notas/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh.jpg",
     "archivo": "redes/sur-santa-fe-aviso-corto-plazo-tormentas-fuertes-constitucion-general-lopez-caseros-hasta-1930.jpg"
+  },
+  {
+    "id": "venado-tuerto-megaestafa-inmobiliaria-marcelo-sava-se-entrego-carcel-melincue",
+    "categoria": "Policiales",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Venado Tuerto: Marcelo Sava, condenado por la megaestafa inmobiliaria, se entregó en la Comisaría Segunda y lo llevan a la cárcel de Melincué",
+    "bajada": "Estaba declarado en rebeldía y con pedido de captura desde julio. Tiene que cumplir un año y seis meses de prisión efectiva.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/di-benedetto-antonio-1280x841-1.jpg",
+    "archivo": "redes/venado-tuerto-megaestafa-inmobiliaria-marcelo-sava-se-entrego-carcel-melincue.jpg"
+  },
+  {
+    "id": "elortondo-ruta-90-ocho-anos-prision-dueno-auto-cuatro-kilos-cocaina-reincidente",
+    "categoria": "Policiales",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Elortondo: le dieron ocho años de prisión al dueño del auto que llevaba más de cuatro kilos de cocaína por la Ruta 90 hacia Venado Tuerto",
+    "bajada": "El Tribunal Oral Federal de Rosario fijó la pena, lo declaró reincidente y ordenó el decomiso del Chevrolet Onix. Es uno de los doce condenados de la banda que vendía droga en Venado Tuerto y Firmat.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2025-11-17-at-11.21.27-1-1280x960-1280x960.jpeg",
+    "archivo": "redes/elortondo-ruta-90-ocho-anos-prision-dueno-auto-cuatro-kilos-cocaina-reincidente.jpg"
   }
 ]
