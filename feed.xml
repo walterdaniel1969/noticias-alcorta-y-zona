@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:53:46 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:48:05 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Caputo confirmó que llegaron 1.800 millones de dólares del swap con China para pagar la deuda del 9 de enero</title>
+      <link>https://noticiasalcortayzona.com/notas/caputo-confirmo-llegaron-1800-millones-swap-china-deuda-9-enero-recompra-bonos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/caputo-confirmo-llegaron-1800-millones-swap-china-deuda-9-enero-recompra-bonos</guid>
+      <description>Es el primer tramo de los 5.000 millones pedidos a China. El ministro dijo que el financiamiento de 2027 está «totalmente garantizado» y anticipó que podría recomprar bonos.</description>
+      <category>Economía</category>
+      <pubDate>Mon, 21 Dec 2026 08:48:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/caputo-recesion.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/caputo-recesion.jpg" medium="image" />
+    </item>
     <item>
       <title>El verano empieza hoy a las 17:50 con el solsticio, el día más largo del año, y llega con alerta naranja por tormentas en el sur santafesino</title>
       <link>https://noticiasalcortayzona.com/notas/verano-2027-empieza-hoy-17-50-solsticio-dia-mas-largo-alerta-naranja-tormentas-sur-santa-fe?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 06:38:27 -0300</pubDate>
       <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Banco-Tapa.jpg" type="image/jpeg" length="0" />
       <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/Banco-Tapa.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: desde el lunes 21 se podrán pedir turnos online en todos los centros de salud municipales</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21</guid>
-      <description>El sistema, que se probó durante diciembre en el CIC, se extiende a toda la red. Se saca desde el celular en la web del Municipio y se mantiene la atención presencial.</description>
-      <category>Región</category>
-      <pubDate>Sun, 20 Dec 2026 06:38:27 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/caputo-confirmo-llegaron-1800-millones-swap-china-deuda-9-enero-recompra-bonos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T08:48:04-03:00</news:publication_date>
+      <news:title>Caputo confirmó que llegaron 1.800 millones de dólares del swap con China para pagar la deuda del 9 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/verano-2027-empieza-hoy-17-50-solsticio-dia-mas-largo-alerta-naranja-tormentas-sur-santa-fe</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
