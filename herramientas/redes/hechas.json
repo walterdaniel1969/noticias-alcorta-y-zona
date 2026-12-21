@@ -1,14 +1,5 @@
 [
   {
-    "id": "alcorta-camion-bobinas-alambre-despisto-guardarrail-rotonda-ruta-178-y-90",
-    "categoria": "Alcorta",
-    "fecha": "Martes 8 de diciembre de 2026",
-    "titular": "Alcorta: un camión cargado con bobinas de alambre se despistó y chocó contra el guardarrail de la rotonda de las rutas 178 y 90",
-    "bajada": "Pasó cerca de las 3.13 de la madrugada, con la calzada mojada por la lluvia. El chofer, único ocupante, salió ileso y lo asistieron los Bomberos Voluntarios de Alcorta.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Camion-Bobina-1.jpg",
-    "archivo": "redes/alcorta-camion-bobinas-alambre-despisto-guardarrail-rotonda-ruta-178-y-90.jpg"
-  },
-  {
     "id": "venado-tuerto-incendio-camion-marcos-ciani-alcanzo-clio-y-utilitario-bomberos",
     "categoria": "Región",
     "fecha": "Martes 8 de diciembre de 2026",
@@ -1833,5 +1824,14 @@
     "bajada": "Según testimonios de vecinos, algunas piedras superaron el tamaño de un huevo de gallina. Hubo daños en vehículos, arbolado urbano y estructuras expuestas.",
     "foto": "img/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre.jpg",
     "archivo": "redes/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre.jpg"
+  },
+  {
+    "id": "sur-santa-fe-aviso-corto-plazo-tormentas-fuertes-constitucion-general-lopez-caseros-hasta-1930",
+    "categoria": "Región",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Aviso a corto plazo: tormentas fuertes con posible granizo hasta las 19:30 en Constitución, General López, Caseros y Rosario",
+    "bajada": "El centro de monitoreo provincial amplió el aviso a siete departamentos del sur santafesino, incluido el de Alcorta.",
+    "foto": "https://noticiasalcortayzona.com/img/notas/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh.jpg",
+    "archivo": "redes/sur-santa-fe-aviso-corto-plazo-tormentas-fuertes-constitucion-general-lopez-caseros-hasta-1930.jpg"
   }
 ]
