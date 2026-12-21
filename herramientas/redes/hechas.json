@@ -1,14 +1,5 @@
 [
   {
-    "id": "canada-del-ucle-feria-navidena-suelta-de-globos-encendido-arbolito-plaza",
-    "categoria": "Región",
-    "fecha": "Martes 8 de diciembre de 2026",
-    "titular": "Cañada del Ucle: la Feria Navideña llenó la plaza con ballets, suelta de globos y el encendido del arbolito",
-    "bajada": "La fiesta, organizada por la comuna, siguió hasta cerca de la 1 de la madrugada con la banda Siempre Verde y sorteó una estadía en Melincué.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-8.03.27-PM1.jpeg",
-    "archivo": "redes/canada-del-ucle-feria-navidena-suelta-de-globos-encendido-arbolito-plaza.jpg"
-  },
-  {
     "id": "bigand-encuentro-culturas-colectividades-plaza-san-martin-declaracion-legislatura",
     "categoria": "Cultura",
     "fecha": "Martes 8 de diciembre de 2026",
@@ -1833,5 +1824,14 @@
     "guion": "herramientas/redes/guiones/reel-misterio-candioti.json",
     "sin_subtitulos": true,
     "archivo": "redes/reel-misterio-candioti.mp4"
+  },
+  {
+    "id": "venado-tuerto-apostador-gano-105-millones-quini-6-siempre-sale-agencia-tito",
+    "categoria": "Región",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Venado Tuerto: un apostador acertó cinco números en el Quini 6 y ganó unos 105 millones de pesos",
+    "bajada": "La boleta se vendió en la Agencia Tito, en Rivadavia y 3 de Febrero. Tiene 15 días para cobrar.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/agencia-tito.jpg",
+    "archivo": "redes/venado-tuerto-apostador-gano-105-millones-quini-6-siempre-sale-agencia-tito.jpg"
   }
 ]
