@@ -382,10 +382,26 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   Santa Fe, suspensiones de eventos, resultados de los clubes de la Liga del Sur y la Liga Venadense;
   en provincia y país, solo lo **muy grande** (gran noticia nacional que todos van a buscar en el día).
   Lo que no es urgente (agenda, obras, actos, anuncios) **no** es para la guardia: queda para la tanda.
-- **Fuentes a revisar en cada vuelta**, rápido: La Cima / Radio Imagen (Alcorta), Región 360, Venado 24,
-  El Correo de Firmat, Sur24, Info Más Noticias, Radio Líder Bigand 90, La Capital (Región y Policiales),
-  Rosario3 (último momento), SMN alertas (https://www.smn.gob.ar/alertas), y WebSearch con «Alcorta» y con
-  las localidades de la zona + «hoy».
+- **Fuentes a revisar en cada vuelta**, rápido y en este orden:
+  1. Alcorta: La Cima / Radio Imagen (https://lacimaimagen.com.ar/, el `id` más alto es lo más nuevo) y
+     La Capital etiqueta Alcorta (https://www.lacapital.com.ar/alcorta-a1004991.html).
+  2. Medios de la zona: Región 360, Venado 24, El Correo de Firmat, Sur24, Info Más Noticias, Pueblo Regional,
+     Casilda Plus (https://casildaplus.com), La Voz de Casilda.
+  3. Etiquetas por localidad de La Capital (más rápidas que la portada), por ejemplo
+     https://www.lacapital.com.ar/maximo-paz-a54870.html, …/elortondo-a24215.html, …/chabas-a30212.html,
+     …/casilda-a43519.html, …/villa-constitucion-a22780.html, …/arroyo-seco-a24122.html; para otras
+     localidades, buscá «lacapital.com.ar <localidad>» y usá su página de etiqueta. Además La Capital
+     La Región (https://www.lacapital.com.ar/secciones/laregion.html) y Policiales.
+  4. Agregadores regionales: Vía País Rosario (https://viapais.com.ar/rosario/), Aire de Santa Fe
+     (etiquetas por localidad), El Litoral Regionales, Rosario3 último momento, Conclusión, El Ciudadano.
+  5. SMN alertas (https://www.smn.gob.ar/alertas) y WebSearch con «Alcorta» y con las localidades de la
+     zona + «hoy» / «último momento».
+  6. **Comunicados por mail:** buscá con Gmail (`newer_than:2h -category:promotions -category:social`)
+     mails de comunas, municipios, bomberos, policía, clubes o radios de la zona dirigidos al portal
+     (gacetillas). Son fuentes directas: publicalos con la misma rapidez, nombrando a quien lo comunicó.
+  Facebook e Instagram (páginas de comunas, radios como Radio Líder Bigand 90, bomberos) **no se pueden leer
+  desde acá**: no lo intentes ni uses la sesión del dueño. Lo que publiquen ahí entra solo si otro medio lo
+  levanta o si llega por mail.
 - **Si no hay nada nuevo y caliente, no publiques nada** y terminá sin mensajes. No completes con notas flojas.
 - **Si hay:** nota con `destacada: true` si es de Alcorta o muy fuerte, foto según la sección 3 (sin logos;
   si no hay foto real usable, foto de archivo del lugar ya usada en el portal y aclarado en el pie), y
