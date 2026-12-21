@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh",
-    "categoria": "Región",
-    "fecha": "Martes 8 de diciembre de 2026",
-    "titular": "Firmat y la región: después de las lluvias del feriado, rige una nueva alerta amarilla por tormentas fuertes para el miércoles",
-    "bajada": "El Servicio Meteorológico Nacional prevé lluvias intensas en poco tiempo, granizo, ráfagas de hasta 90 km/h y acumulados de 30 a 70 milímetros en General López y Caseros.",
-    "foto": "https://www.rosario3.com/__export/1790508751751/sites/rosario3/img/2026/09/27/clima_tiempo_lluvia-15.jpg_1825222445.jpg",
-    "archivo": "redes/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh.jpg"
-  },
-  {
     "id": "san-eduardo-pedro-peger-queda-al-frente-uatre-nacional-tras-intervencion-judicial-voytenco",
     "categoria": "Región",
     "fecha": "Miércoles 9 de diciembre de 2026",
@@ -1833,5 +1824,14 @@
     "bajada": "Afectaba 101 vuelos entre el 22 y el 31 de diciembre, incluidos Rosario y Sauce Viejo.",
     "foto": "https://www.infobae.com/resizer/v2/IXHE5H75KRA5DPNN4ZQSASNIL4.jpg?auth=679736d25a07402d757b352755e68ef64e8b240a288bd7a73a65488440c10621&smart=true&width=1200&height=630&quality=85",
     "archivo": "redes/paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo.jpg"
+  },
+  {
+    "id": "san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120",
+    "categoria": "Región",
+    "fecha": "Lunes 21 de diciembre de 2026",
+    "titular": "Tormenta severa: en San Genaro cayó granizo del tamaño de una pelota de tenis",
+    "bajada": "Una supercelda dejó daños en el sudeste de Córdoba con ráfagas de hasta 120 km/h y avanzó hacia Santa Fe. Sigue el alerta naranja.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/San-Genaro-piedra.jpg",
+    "archivo": "redes/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120.jpg"
   }
 ]
