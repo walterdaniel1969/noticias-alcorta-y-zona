@@ -384,6 +384,14 @@ El dueño no tiene tiempo de buscar primicias y no quiere que el portal publique
 Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7:40 a 23:40**, y publica
 **al instante** lo que sea nuevo y caliente. Reglas:
 
+- **Noche (auditoría 21/12/2026):** la final Los Andes–Independiente del domingo a la noche salió recién el lunes
+  a las 09:53. Por eso: la vuelta de las **00:40** revisa todo lo que se jugó o pasó a la noche, y la de las **07:40**
+  mira **toda la noche (desde las 23:00)**, no solo las últimas 3 horas. Resultados de clubes de la zona: buscalos
+  apenas termina el partido (Región 360, El Correo de Firmat, páginas de las ligas, búsqueda «<club> resultado hoy»).
+- **Alcorta nunca se deja por falta de foto (auditoría 21/12/2026):** la repavimentación de Bulevar 25 de Mayo
+  estuvo en La Cima desde el 18/12 y salió recién el 21/12 porque «no tenía foto propia». Una nota de Alcorta sin
+  foto del hecho sale igual, al instante, con una **foto de archivo del lugar** ya usada en el portal (calle,
+  edificio de la Comuna, club, plaza) y el pie «Foto de archivo».
 - **Ventana:** solo hechos de las **últimas 3 horas** que el portal todavía no tenga (revisá los `<title>` de
   `notas/*.html` y las notas de `index.html`; buscá por lugar y personas, no solo por título).
 - **Qué es primicia** (en este orden): todo lo nuevo de **Alcorta**; en la zona (lista de la sección 1),
