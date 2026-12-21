@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:49:57 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:12:56 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Tormentas en la región: impactante pedrada en Florentino Ameghino</title>
+      <link>https://noticiasalcortayzona.com/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre</guid>
+      <description>Según testimonios de vecinos, algunas piedras superaron el tamaño de un huevo de gallina. Hubo daños en vehículos, arbolado urbano y estructuras expuestas.</description>
+      <category>Región</category>
+      <pubDate>Mon, 21 Dec 2026 17:12:56 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: un auto y un camión térmico chocaron en San Lorenzo y Sarmiento y hubo derrame de gasoil</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 20 Dec 2026 12:38:30 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: el shopping Portal Rosario prepara para 2027 un gimnasio, una pista de karting y un café con balcón frente al río</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027</guid>
-      <description>Tras la renovación de casi 7.900 metros cuadrados, el centro comercial de Cencosud sumará un Smart Fit de más de mil metros, una pista de unos 500 metros y un Rincón Jumbo con vista al Paraná.</description>
-      <category>Economía</category>
-      <pubDate>Sun, 20 Dec 2026 11:31:53 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-portal-rosario-gimnasio-pista-de-karting-cafe-vista-al-rio-2027.jpg" medium="image" />
     </item>
   </channel>
 </rss>

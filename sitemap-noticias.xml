@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T17:12:56-03:00</news:publication_date>
+      <news:title>Tormentas en la región: impactante pedrada en Florentino Ameghino</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -446,14 +454,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-19T18:37:44-03:00</news:publication_date>
       <news:title>Santa Fe: la Provincia decretó asueto para la administración pública los jueves 24 y 31 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/murio-luis-landriscina-icono-del-humor-argentino-el-dia-que-cumplia-91-anos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-19T17:03:05-03:00</news:publication_date>
-      <news:title>Murió Luis Landriscina, ícono del humor argentino, el mismo día en que cumplía 91 años</news:title>
     </news:news>
   </url>
 </urlset>
