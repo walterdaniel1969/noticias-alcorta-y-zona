@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:54:40 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:30:08 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Fuerte choque entre una van y un camión en la Ruta 40</title>
+      <link>https://noticiasalcortayzona.com/notas/fuerte-choque-van-camion-ruta-40-lavalle-mendoza?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/fuerte-choque-van-camion-ruta-40-lavalle-mendoza</guid>
+      <description>Fue en Lavalle, a la altura del barrio Andacollo, entre Jocolí y Tres de Mayo.</description>
+      <category>Nación</category>
+      <pubDate>Tue, 22 Dec 2026 17:30:06 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/fuerte-choque-van-camion-ruta-40-lavalle-mendoza.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/fuerte-choque-van-camion-ruta-40-lavalle-mendoza.jpg" medium="image" />
+    </item>
     <item>
       <title>Ya son ley: Diputados sancionó el Presupuesto 2027 y el Súper RIGI después de aceptar los cambios que hizo el Senado</title>
       <link>https://noticiasalcortayzona.com/notas/diputados-sanciono-presupuesto-2027-y-super-rigi-ya-son-ley?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 20:52:29 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Paro aeronáutico: el Gobierno dictó la conciliación obligatoria y ATE tendrá que suspender las medidas que afectaban vuelos de Rosario y Sauce Viejo en las Fiestas</title>
-      <link>https://noticiasalcortayzona.com/notas/paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/paro-aeronautico-conciliacion-obligatoria-ate-anac-vuelos-fiestas-rosario-sauce-viejo</guid>
-      <description>La conciliación dura 15 días. El gremio había publicado una lista de 101 vuelos que podían verse afectados entre el 22 y el 31 de diciembre en nueve aeropuertos del país.</description>
-      <category>Nación</category>
-      <pubDate>Mon, 21 Dec 2026 19:52:36 -0300</pubDate>
-      <enclosure url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-18NID_288255O_1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/12/2026-12-18NID_288255O_1.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
