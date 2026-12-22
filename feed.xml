@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:51:26 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:54:28 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Aviso necrológico: falleció Sergio Aníbal Sgreccia</title>
+      <link>https://noticiasalcortayzona.com/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre</guid>
+      <description>Tenía 66 años. Sus restos son velados en la Sala Velatoria de Bv. 25 de Mayo 380 y serán inhumados hoy, en horario a confirmar.</description>
+      <category>Alcorta</category>
+      <pubDate>Tue, 22 Dec 2026 07:54:27 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre.jpg" medium="image" />
+    </item>
     <item>
       <title>Misterios de la zona: Hersilia, el pueblo santafesino donde los vecinos filmaron una hamaca y una calesita que se mueven solas</title>
       <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 11:37:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario.jpg" medium="image" />
-    </item>
-    <item>
-      <title>El rosarino Eduardo «Chacho» Coudet vuelve a España: será el nuevo DT del Elche hasta 2028 y se aleja la chance de Central</title>
-      <link>https://noticiasalcortayzona.com/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central</guid>
-      <description>Reemplaza a Martín Anselmi, tres meses después de su salida de River. Belloso contó que lo invitó varias veces a volver a Arroyito.</description>
-      <category>Deportes</category>
-      <pubDate>Mon, 21 Dec 2026 11:37:37 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central.jpg" medium="image" />
     </item>
   </channel>
 </rss>
