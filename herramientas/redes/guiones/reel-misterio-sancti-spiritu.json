@@ -1,0 +1,14 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "Sancti Spiritu: el «plato volador» de la tormenta",
+  "fecha": "Sancti Spiritu, departamento General López",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {"archivo": "img/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg", "duracion": 4.5, "texto": {"estilo": "lugar", "texto": "Sancti Spiritu, Santa Fe"}},
+    {"archivo": "img/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg", "duracion": 4.5, "texto": {"estilo": "dato", "valor": "5 amigos", "etiqueta": "salieron a fotografiar un rayo con el celular"}},
+    {"archivo": "img/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Un disco sobre los silos", "subtitulo": "Apareció en dos fotos de la tormenta"}},
+    {"archivo": "img/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Nadie lo vio a simple vista", "subtitulo": "Solo quedó en las imágenes"}},
+    {"archivo": "img/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg", "duracion": 4.5, "texto": {"estilo": "cita", "texto": "¿Reflejo de la cámara o algo más?", "autor": "Todavía se discute en la zona"}}
+  ]
+}
