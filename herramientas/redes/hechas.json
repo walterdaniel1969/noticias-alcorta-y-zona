@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-taller-de-nazareth-premio-legislatura-30-anos-concejales-por-un-dia",
-    "categoria": "Cultura",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Venado Tuerto: Diputados distinguió al Taller de Nazareth por los 30 años de «Concejales por un día», el programa que lleva alumnos al Concejo",
-    "bajada": "La escuela recibió el reconocimiento «Valores Democráticos Raúl Ricardo Alfonsín» a propuesta de la diputada Sofía Galnares. Algunas ideas de los estudiantes terminaron convertidas en ordenanzas.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-10.32.33-AM-e1796912210288.jpeg",
-    "archivo": "redes/venado-tuerto-taller-de-nazareth-premio-legislatura-30-anos-concejales-por-un-dia.jpg"
-  },
-  {
     "id": "firmat-helicoptero-sanitario-2700-firmas-concejo-banca-ciudadana-alfano",
     "categoria": "Región",
     "fecha": "Jueves 10 de diciembre de 2026",
@@ -1836,5 +1827,14 @@
     "bajada": "El Tribunal Oral N° 7 de San Isidro falló por unanimidad. Los tres principales fueron hallados culpables de homicidio con dolo eventual, pero nadie irá preso hasta que la sentencia quede firme.",
     "foto": "https://images-tools.cadena3.com/tools/r/338c377e-306b-4767-928c-27ba126996b5.jpg?width=1200&height=675",
     "archivo": "redes/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario",
+    "categoria": "Provincia",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Misterios de la zona: el «Loco de los Techos», la sombra que saltaba de casa en casa en los barrios de Santa Fe después de la inundación",
+    "bajada": "Vecinos de barrio Centenario aseguraron ver a un hombre de negro, altísimo, que daba saltos imposibles por los techos. Nunca lo atraparon.",
+    "foto": "https://www.ellitoral.com/images/2023/04/27/hkcR-pYsr_1565x0__1.jpg",
+    "archivo": "redes/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg"
   }
 ]
