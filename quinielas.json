@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T12:48:02-03:00",
+ "actualizado": "2026-12-22T15:55:37-03:00",
  "dias": {
   "2026-12-15": {
    "Ciudad (ex Nacional)": {
@@ -183,10 +183,12 @@
   },
   "2026-12-22": {
    "Ciudad (ex Nacional)": {
+    "Matutina": "8072",
     "Previa": "2724",
     "Primera": "4470"
    },
    "Córdoba": {
+    "Matutina": "8582",
     "Previa": "2258",
     "Primera": "5052"
    },
