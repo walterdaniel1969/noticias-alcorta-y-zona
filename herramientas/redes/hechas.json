@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-gisela-pouillastrou-presidenta-concejo-primera-mujer-15-anos",
-    "categoria": "Región",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Venado Tuerto: Gisela Pouillastrou presidirá el Concejo en 2027 y es la primera mujer en el cargo en 15 años",
-    "bajada": "La edil radical fue elegida por unanimidad. Bruno Taddia, de Ciudad Futura, será vicepresidente primero y la libertaria Marisel Fabiani sigue como vicepresidenta segunda.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/pouillastrou-gisela-2.jpg",
-    "archivo": "redes/venado-tuerto-gisela-pouillastrou-presidenta-concejo-primera-mujer-15-anos.jpg"
-  },
-  {
     "id": "firmat-carolina-valoppi-primera-mujer-presidenta-centro-economico",
     "categoria": "Región",
     "fecha": "Jueves 10 de diciembre de 2026",
@@ -1834,5 +1825,14 @@
     "bajada": "En la ciudad de Santa Fe llovieron hasta 54 milímetros y en un momento la intensidad llegó a 159 mm por hora. Sigue la alerta amarilla por tormentas para el sur provincial hasta el miércoles.",
     "foto": "https://noticiasalcortayzona.com/img/notas/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro.jpg",
     "archivo": "redes/santa-fe-temporal-volaron-techos-arboles-caidos-cortes-de-luz-tornado-el-trebol-granizo-centeno-las-rosas.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa",
+    "categoria": "Misterios de la zona",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Misterios de la zona: el «plato volador» que apareció en las fotos de una tormenta en Sancti Spiritu",
+    "bajada": "Cinco amigos querían retratar un rayo y encontraron un disco suspendido sobre los silos. Nadie lo vio a simple vista.",
+    "foto": "https://www.ellitoral.com/images/2022/03/16/XTJYlbg3q_1300x655__1.jpg",
+    "archivo": "redes/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg"
   }
 ]
