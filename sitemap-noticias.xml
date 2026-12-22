@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T12:46:54-03:00</news:publication_date>
+      <news:title>Muerte de Maradona: condenaron a los seis acusados; diez años de prisión para Luque, nueve para Cosachov y ocho para Forlini</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -454,22 +462,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
       <news:title>Rosario: detuvieron en Buenos Aires a Matías Gazzani, el jefe de la banda narco Los Menores que estaba prófugo desde 2024</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-el-fantasma-de-villa-don-arturo-santa-lucia-san-juan-1998</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T12:40:24-03:00</news:publication_date>
-      <news:title>Misterios argentinos: el fantasma de villa Don Arturo, las tres noches que tuvieron en vilo a un barrio de San Juan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-yolanda-fantasma-municipalidad-de-rosario-palacio-de-los-leones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T12:38:30-03:00</news:publication_date>
-      <news:title>Misterios de la zona: «Soy Yolanda», el fantasma que dicen que recorre la Municipalidad de Rosario</news:title>
     </news:news>
   </url>
 </urlset>

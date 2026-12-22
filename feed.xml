@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:56:31 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:46:54 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Muerte de Maradona: condenaron a los seis acusados; diez años de prisión para Luque, nueve para Cosachov y ocho para Forlini</title>
+      <link>https://noticiasalcortayzona.com/notas/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8</guid>
+      <description>El Tribunal Oral N° 7 de San Isidro falló por unanimidad. Los tres principales fueron hallados culpables de homicidio con dolo eventual, pero nadie irá preso hasta que la sentencia quede firme.</description>
+      <category>Nación</category>
+      <pubDate>Tue, 22 Dec 2026 12:46:54 -0300</pubDate>
+      <enclosure url="https://images-tools.cadena3.com/tools/r/338c377e-306b-4767-928c-27ba126996b5.jpg?width=1200&amp;height=675" type="image/webp" length="0" />
+      <media:content url="https://images-tools.cadena3.com/tools/r/338c377e-306b-4767-928c-27ba126996b5.jpg?width=1200&amp;height=675" medium="image" />
+    </item>
     <item>
       <title>Rosario Central confirmó a Jorge Almirón como DT para 2027, rechazó a Tigres y ahora define qué contratos renueva</title>
       <link>https://noticiasalcortayzona.com/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 17:48:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-region-nueva-alerta-amarilla-tormentas-miercoles-9-diciembre-granizo-90-kmh.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Tormentas en la región: impactante pedrada en Florentino Ameghino</title>
-      <link>https://noticiasalcortayzona.com/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre</guid>
-      <description>Según testimonios de vecinos, algunas piedras superaron el tamaño de un huevo de gallina. Hubo daños en vehículos, arbolado urbano y estructuras expuestas.</description>
-      <category>Región</category>
-      <pubDate>Mon, 21 Dec 2026 17:12:56 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre.jpg" medium="image" />
     </item>
   </channel>
 </rss>
