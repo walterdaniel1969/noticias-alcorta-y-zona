@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T18:59:13-03:00</news:publication_date>
+      <news:title>Messi vuelve al país con Inter Miami: jugará contra River en el Monumental el 19 de enero y ya arrancó la preventa de entradas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-papa-noel-autobomba-bomberos-24-diciembre-cierre-anfitriones-turisticos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -558,38 +566,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-20T21:48:17-03:00</news:publication_date>
       <news:title>Despedida de Tevez: Messi hizo dos goles, el Apache marcó un doblete con la camiseta de Maradona y la Bombonera fue una fiesta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-detuvieron-a-uno-de-los-autores-del-asalto-armado-a-un-comercio-de-avellaneda-al-400</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
-      <news:title>Venado Tuerto: detuvieron a uno de los dos hombres que asaltaron a punta de revólver un comercio de calle Avellaneda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-mpa-166-homicidios-en-2026-la-cifra-mas-baja-desde-2014-y-autores-identificados-en-7-de-cada-10</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
-      <news:title>Santa Fe registró 166 homicidios en 2026, la cifra más baja desde 2014, y la Fiscalía identificó a los autores en 7 de cada 10 casos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rio-parana-llego-al-nivel-de-alerta-en-el-puerto-de-santa-fe-5-30-metros-a-40-cm-de-evacuacion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
-      <news:title>Por la crecida del fenómeno El Niño, el río Paraná llegó al nivel de alerta en el puerto de Santa Fe con 5,30 metros</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/detuvieron-en-buenos-aires-a-matias-gazzani-lider-de-los-menores-profugo-desde-2024</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T18:42:53-03:00</news:publication_date>
-      <news:title>Rosario: detuvieron en Buenos Aires a Matías Gazzani, el jefe de la banda narco Los Menores que estaba prófugo desde 2024</news:title>
     </news:news>
   </url>
 </urlset>
