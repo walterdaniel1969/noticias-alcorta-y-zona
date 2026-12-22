@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:54:46 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:53:37 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Vivís lejos de tu mamá o tu papá: lanzan un servicio por WhatsApp para acompañarlos a la distancia</title>
+      <link>https://noticiasalcortayzona.com/notas/puente-acompanamiento-whatsapp-2212?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/puente-acompanamiento-whatsapp-2212</guid>
+      <description>Puente hace check-in diario, ordena turnos y recetas, ayuda a detectar estafas y manda un informe semanal a los hijos. Abren 10 cupos fundadores con cobertura digital en todo el país.</description>
+      <category>Sociedad</category>
+      <pubDate>Tue, 22 Dec 2026 14:53:02 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/puente-acompanamiento-whatsapp-2212.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/puente-acompanamiento-whatsapp-2212.jpg" medium="image" />
+    </item>
     <item>
       <title>Se cayó la sesión del Senado: el oficialismo no consiguió quórum y el acuerdo comercial con Estados Unidos pasa para 2027</title>
       <link>https://noticiasalcortayzona.com/notas/senado-sin-quorum-se-cayo-sesion-acuerdo-comercial-estados-unidos-arti-2027?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 18:42:36 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/dolar-blue-supero-1700-riesgo-pais-bajo-de-800-puntos-cierre-lunes-21.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/dolar-blue-supero-1700-riesgo-pais-bajo-de-800-puntos-cierre-lunes-21.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pullaro puso fecha: el nuevo puente carretero entre Santa Fe y Santo Tomé se inaugurará el 20 de marzo de 2027</title>
-      <link>https://noticiasalcortayzona.com/notas/puente-santa-fe-santo-tome-se-inaugura-20-de-marzo-2027-pullaro?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/puente-santa-fe-santo-tome-se-inaugura-20-de-marzo-2027-pullaro</guid>
-      <description>El gobernador recordó que la obra fue prometida por cinco presidentes y que, aunque era responsabilidad de la Nación, la termina la provincia.</description>
-      <category>Provincia</category>
-      <pubDate>Mon, 21 Dec 2026 18:42:36 -0300</pubDate>
-      <enclosure url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/09/2026-09-28NID_287432O_1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.santafe.gob.ar/noticias/recursos/fotos/2026/09/2026-09-28NID_287432O_1.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
