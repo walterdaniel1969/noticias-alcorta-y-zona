@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:46:06 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:50:14 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterios de la zona: Hersilia, el pueblo santafesino donde los vecinos filmaron una hamaca y una calesita que se mueven solas</title>
+      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas</guid>
+      <description>En dos plazas distintas, vecinos grabaron juegos que se movían sin nadie encima y sin viento. Uno de los videos muestra una hamaca que no frenó durante más de dos minutos.</description>
+      <category>Provincia</category>
+      <pubDate>Tue, 22 Dec 2026 07:50:13 -0300</pubDate>
+      <enclosure url="https://media.lacapital.com.ar/p/cd61af4f2ef17b5bbbf275d00bed09f3/adjuntos/204/imagenes/100/489/0100489779/hersilia-actividad-paranormal-calesita-1jpg.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://media.lacapital.com.ar/p/cd61af4f2ef17b5bbbf275d00bed09f3/adjuntos/204/imagenes/100/489/0100489779/hersilia-actividad-paranormal-calesita-1jpg.jpg" medium="image" />
+    </item>
     <item>
       <title>Firmat: la Navidad Blanca festejó sus 10 años con récord de público y más de 10 mil vecinos en el centro</title>
       <link>https://noticiasalcortayzona.com/notas/firmat-navidad-blanca-10-anos-record-mas-de-10-mil-vecinos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 11:37:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Milei lanzó a Santilli para gobernador bonaerense, dijo que Bullrich como vice «no le parece mal» y apuntó contra el paro de la CGT</title>
-      <link>https://noticiasalcortayzona.com/notas/milei-entrevista-laje-santilli-gobernador-bullrich-vice-paro-cgt-desesperados?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-entrevista-laje-santilli-gobernador-bullrich-vice-paro-cgt-desesperados</guid>
-      <description>En su entrevista de esta mañana con Antonio Laje, el Presidente admitió que el país «todavía» está deprimido y anticipó más desregulación para 2027.</description>
-      <category>Nación</category>
-      <pubDate>Mon, 21 Dec 2026 10:47:42 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/santilli-senado-milei.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/santilli-senado-milei.jpg" medium="image" />
     </item>
   </channel>
 </rss>
