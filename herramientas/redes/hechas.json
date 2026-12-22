@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance",
-    "categoria": "Región",
-    "fecha": "Miércoles 9 de diciembre de 2026",
-    "titular": "De patrimonio ferroviario a polo educativo: la nueva Escuela de Enfermería de Rosario alcanzó el 45 % de avance",
-    "bajada": "El Gobierno de Santa Fe aceleró la ejecución de las obras para levantar la nueva Escuela de Enfermería y el Centro de Simulación Clínica en el histórico predio ferroviario Scalabrini Ortiz de Rosario.",
-    "foto": "img/notas/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance.jpg",
-    "archivo": "redes/rosario-escuela-enfermeria-predio-ferroviario-scalabrini-ortiz-45-por-ciento-avance.jpg"
-  },
-  {
     "id": "general-lagos-gendarmeria-secuestro-225-kilos-marihuana-peaje-camioneta-mercado-central",
     "categoria": "Policiales",
     "fecha": "Miércoles 9 de diciembre de 2026",
@@ -1831,6 +1822,15 @@
     "titular": "Rufino: en un control del Operativo Verano, la Guardia Provincial encontró una pistola 9 mm cargada debajo del asiento de una pick-up",
     "bajada": "El conductor venía desde San Juan y tenía la credencial de legítimo usuario vencida. Quedó detenido en la Comisaría 3ª de Rufino.",
     "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-2.10.11-PM.jpeg",
+    "archivo": "redes/rufino-guardia-provincial-pistola-9-mm-cargada-bajo-asiento-pick-up-operativo-verano.jpg"
+  },
+  {
+    "id": "rufino-guardia-provincial-pistola-9-mm-cargada-bajo-asiento-pick-up-operativo-verano",
+    "categoria": "Policiales",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Rufino: en un control del Operativo Verano, la Guardia Provincial encontró una pistola 9 mm cargada debajo del asiento de una pick-up",
+    "bajada": "El conductor venía desde San Juan y tenía la credencial de legítimo usuario vencida. Quedó detenido en la Comisaría 3ª de Rufino.",
+    "foto": "https://noticiasalcortayzona.com/img/notas/santa-fe-pullaro-presento-operativo-verano-500-policias-25-puestos-control-50-fiestas.jpg",
     "archivo": "redes/rufino-guardia-provincial-pistola-9-mm-cargada-bajo-asiento-pick-up-operativo-verano.jpg"
   }
 ]
