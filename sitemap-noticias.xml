@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:55:10-03:00</news:publication_date>
+      <news:title>Rosario Central confirmó a Jorge Almirón como DT para 2027, rechazó a Tigres y ahora define qué contratos renueva</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-pullaro-designo-roque-de-lima-secretario-seguridad-publica-reemplazo-omar-pereira</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:55:10-03:00</news:publication_date>
+      <news:title>Cambios en Seguridad: Pullaro designó a Roque de Lima en lugar de Omar Pereira al frente de la Secretaría de Seguridad Pública de Santa Fe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:55:10-03:00</news:publication_date>
+      <news:title>Milei habla hoy a las 20:30 por cadena nacional para hacer el balance de 2026 y explicar por qué la economía creció menos de lo esperado</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/roldan-operativo-verano-controles-alcoholemia-ruta-9-cinco-positivos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
