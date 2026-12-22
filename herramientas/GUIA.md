@@ -132,6 +132,9 @@ armá `nota.json` con el texto del dueño tal cual (solo le agregás titular y b
 El archivo puede ser una **foto o un video** (mp4): si es video, `subir.py` saca solo la foto (segundo `"segundo"`
 de la nota, 0.5 si no se pone) y el video entra en la nota en el mismo paso. **No agregues el video después a mano**: choca
 con «Fotos en el portal» (pasó el 21/12). Alcanza con `titular`, `parrafos` y `redes`; lo demás lo completa solo.
+**Carril directo (22/12/2026):** apenas `subir.py` termina, `portal.js` muestra la primicia en la portada (franja «Recién publicada»)
+y abre el link de la nota completa, leyéndola de la rama `buzon`, sin esperar a Cloudflare (cada publicación tarda ~75 s y van en fila).
+No esperes el deploy para avisarle al dueño: con `EN CAMINO` ya se ve.
 **Redes en paralelo, sin esperar la placa ni el portal:** `subir.py` imprime el link `MEDIA` del video o la foto, que sirve
 al instante: programalo en Metricool para el minuto siguiente en IG + FB (y TikTok si hay cupo). En ese caso `"redes": false`,
 así no se genera además una placa repetida. No le preguntes al dueño si va a redes: va siempre, salvo que diga que ya la subió.

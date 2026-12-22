@@ -527,7 +527,65 @@
     if (art && window.MutationObserver) new MutationObserver(ponerBotonesLetra).observe(art, { childList: true });
   }
 
+  /* ---------------- Carril directo de primicias ----------------
+     Lo que se sube con subir.py (rama "buzon") se ve al instante, sin esperar a que Cloudflare
+     termine de publicar el sitio: en la portada como franja "Recién publicada" y, si el link de la
+     nota todavía no existe, la página de error muestra la nota completa. Cuando el sitio termina de
+     actualizarse, queda la nota normal y esto no aparece más. Si GitHub no responde, no pasa nada. */
+  var REPO = "walterdaniel1969/noticias-alcorta-y-zona";
+  function ultimaPrimicia() {
+    var g = null;
+    try { g = JSON.parse(sessionStorage.getItem("portal-primicia") || "null"); } catch (e) {}
+    if (g && Date.now() - g.t < 45000) return Promise.resolve(g.d);
+    return traer("https://api.github.com/repos/" + REPO + "/commits/buzon").then(function (c) {
+      var arch = (c.files || []).filter(function (f) { return f.status !== "removed"; }).map(function (f) { return f.filename; });
+      var j = arch.filter(function (f) { return /^notas\/[a-z0-9-]+\.json$/.test(f); })[0];
+      if (!j || !/^[0-9a-f]{40}$/.test(c.sha)) return null;
+      var base = "https://raw.githubusercontent.com/" + REPO + "/" + c.sha + "/" + j.replace(/\.json$/, "");
+      return traer(base + ".json").then(function (n) {
+        return { n: n, fecha: c.commit.committer.date, foto: base + ".jpg", video: arch.indexOf(j.replace(/json$/, "mp4")) !== -1 ? base + ".mp4" : "" };
+      });
+    }).then(function (d) {
+      try { sessionStorage.setItem("portal-primicia", JSON.stringify({ t: Date.now(), d: d })); } catch (e) {}
+      return d;
+    });
+  }
+  function iniciarPrimicia() {
+    var h1 = $("article.articulo h1");
+    var falta = !!idNota && !!h1 && /^No encontramos/.test(h1.textContent);
+    if (!esPortada && !falta) return;
+    ultimaPrimicia().then(function (p) {
+      if (!p || !p.n || !p.n.id || !p.n.titular) return;
+      var n = p.n, foto = '<img src="' + esc(p.foto) + '" alt="' + esc(n.alt || n.titular) + '" ';
+      if (falta) {
+        if (n.id !== idNota) return;
+        document.title = n.titular + " — Noticias Alcorta y Zona";
+        var art = $("article.articulo");
+        art.className = "articulo";
+        art.innerHTML = '<a class="volver" href="/">← Volver a la portada</a>' +
+          '<div class="meta"><span class="chip">' + esc(n.categoria) + "</span><span>" + esc(hace(p.fecha) || "") + "</span></div>" +
+          "<h1>" + esc(n.titular) + '</h1><p class="bajada">' + esc(n.bajada) + "</p><figure>" +
+          (p.video ? '<video controls playsinline preload="metadata" style="width:100%" poster="' + esc(p.foto) + '" src="' + esc(p.video) + '"></video>' : foto + 'style="width:100%;height:auto" />') +
+          "<figcaption>" + esc((n.pie ? n.pie + " " : "") + "Fuente: " + (n.fuente || "Noticias Alcorta y Zona") + ".") + "</figcaption></figure>" +
+          '<div class="texto-nota">' + (n.parrafos || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
+          '<a class="volver" href="/" style="margin-top:2rem">← Volver a la portada</a>';
+        return;
+      }
+      if (Date.now() - Date.parse(p.fecha) > 20 * 60000) return;
+      if (document.documentElement.innerHTML.indexOf(n.id) !== -1) return; // ya está en la portada
+      var tapa = document.getElementById("hero-slot"), a = document.createElement("a");
+      a.href = "/notas/" + n.id;
+      a.className = "primicia-directa";
+      a.setAttribute("style", "display:flex;gap:1rem;align-items:center;margin:1rem 0 1.2rem;padding:.8rem;border-radius:10px;background:#c8102e;color:#fff;text-decoration:none");
+      a.innerHTML = foto + 'style="width:96px;height:96px;object-fit:cover;border-radius:6px;flex:none" />' +
+        '<span><span style="font:800 .7rem \'Plus Jakarta Sans\',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase">Recién publicada</span>' +
+        '<span style="display:block;margin-top:.25rem;font:800 1.2rem/1.25 \'Playfair Display\',Georgia,serif">' + esc(n.titular) + "</span></span>";
+      tapa.parentNode.insertBefore(a, tapa);
+    }).catch(function () {});
+  }
+
   function iniciar() {
+    try { iniciarPrimicia(); } catch (e) {}
     try { iniciarBarra(); } catch (e) {}
     try { iniciarLetra(); } catch (e) {}
     iniciarParaCanal();
