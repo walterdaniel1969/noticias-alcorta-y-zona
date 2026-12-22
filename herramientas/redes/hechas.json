@@ -1,14 +1,5 @@
 [
   {
-    "id": "misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma",
-    "categoria": "Región",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Misterios de la zona: la curva de Pastorino, cerca de Venado Tuerto, donde dicen que un malón fantasma cruza la Ruta 8",
-    "bajada": "Conductores aseguran haber visto indios arreando ganado justo antes de perder el control. A pocos metros quedó en pie un motel de 1977 que nunca abrió sus puertas.",
-    "foto": "https://media.lacapital.com.ar/p/c0eef5560b1fb75f0053ee8fd86b10ee/adjuntos/203/imagenes/100/315/0100315987/1200x675/smart/imagepng.png",
-    "archivo": "redes/misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma.jpg"
-  },
-  {
     "id": "misterios-de-la-zona-ovni-foto-plaza-italia-venado-tuerto-15-anos-gaston-garnier",
     "categoria": "Región",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1838,5 +1829,14 @@
     "bajada": "La firma se hizo en el complejo Los Tiburones, con el intendente Daniel Tonelli. Además, 80 vecinos recibieron su diploma de promotores gerontológicos.",
     "foto": "https://media.lacapital.com.ar/p/0f4344199104f9c4ed4ef2e66710c881/adjuntos/203/imagenes/103/605/0103605104/1200x675/smart/arroyo-seco-escrituras-3.jpeg",
     "archivo": "redes/arroyo-seco-escrituras-12-viviendas-barrio-asuncion-80-promotores-gerontologicos.jpg"
+  },
+  {
+    "id": "messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios",
+    "categoria": "Deportes",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Messi vuelve al país con Inter Miami: jugará contra River en el Monumental el 19 de enero y ya arrancó la preventa de entradas",
+    "bajada": "Por ahora solo pueden comprar los socios de River, con precios de $70.000 a $190.000. Podría ser el último partido del rosarino en una cancha argentina como profesional.",
+    "foto": "https://www.rosario3.com/__export/1797966648165/sites/rosario3/img/2026/12/22/messi1.jpeg_338774103.jpeg",
+    "archivo": "redes/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg"
   }
 ]
