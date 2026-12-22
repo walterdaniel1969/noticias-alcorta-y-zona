@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:49:04 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:47:53 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Newell&#x27;s presentó a Eduardo Berizzo como nuevo DT: «Quería volver al club que me formó» y la pretemporada arranca el 26</title>
+      <link>https://noticiasalcortayzona.com/notas/newells-berizzo-presentado-dt-2027-queria-volver-al-club-que-me-formo-pretemporada-26-diciembre?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/newells-berizzo-presentado-dt-2027-queria-volver-al-club-que-me-formo-pretemporada-26-diciembre</guid>
+      <description>El Toto firmó por una temporada, hasta diciembre de 2027, llega con Morelli, Marcucci y Rambert y prometió un equipo protagonista, que ataque y domine los partidos.</description>
+      <category>Deportes</category>
+      <pubDate>Mon, 21 Dec 2026 22:47:53 -0300</pubDate>
+      <enclosure url="https://www.rosario3.com/__export/1797894886678/sites/rosario3/img/2026/12/21/berizzo.jpg_982625323.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.rosario3.com/__export/1797894886678/sites/rosario3/img/2026/12/21/berizzo.jpg_982625323.jpg" medium="image" />
+    </item>
     <item>
       <title>Rosario: evacuaron un edificio de Italia y 9 de Julio por un incendio que llegó a la cochera y una fuga de gas</title>
       <link>https://noticiasalcortayzona.com/notas/rosario-incendio-fuga-de-gas-edificio-italia-y-9-de-julio-evacuados?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 06:38:29 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/jubilados-anses-enero-2027-aumento-1-52-minima-460694-con-bono-530694-calendario.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/jubilados-anses-enero-2027-aumento-1-52-minima-460694-con-bono-530694-calendario.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya es ley la prevención de la ludopatía: prohíbe la publicidad de apuestas online, el patrocinio de clubes y apostar con tarjeta de crédito</title>
-      <link>https://noticiasalcortayzona.com/notas/ley-ludopatia-27834-boletin-oficial-prohibe-publicidad-apuestas-online-clubes-influencers?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/ley-ludopatia-27834-boletin-oficial-prohibe-publicidad-apuestas-online-clubes-influencers</guid>
-      <description>La Ley 27.834 salió hoy en el Boletín Oficial. Exige reconocimiento facial con el Renaper para registrarse y cobrar, crea un registro de autoexclusión y fija penas de 3 a 8 años para quien opere sin permiso.</description>
-      <category>Nación</category>
-      <pubDate>Mon, 21 Dec 2026 06:38:29 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/ley-ludopatia-27834-boletin-oficial-prohibe-publicidad-apuestas-online-clubes-influencers.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/ley-ludopatia-27834-boletin-oficial-prohibe-publicidad-apuestas-online-clubes-influencers.jpg" medium="image" />
     </item>
   </channel>
 </rss>
