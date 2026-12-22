@@ -1,14 +1,5 @@
 [
   {
-    "id": "bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion",
-    "categoria": "Región",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Bombal: este viernes 11 vence el plazo para presentar la documentación del loteo comunal de Alem y Vera Mujica",
-    "bajada": "La Comuna recordó que la preinscripción no garantiza un lote: después del cierre, los equipos revisarán cada carpeta para confirmar que se cumplan los requisitos.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2025/06/Loteo-Bombal-2.jpg",
-    "archivo": "redes/bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion.jpg"
-  },
-  {
     "id": "venado-tuerto-taller-de-nazareth-premio-legislatura-30-anos-concejales-por-un-dia",
     "categoria": "Cultura",
     "fecha": "Jueves 10 de diciembre de 2026",
@@ -1836,5 +1827,14 @@
     "bajada": "El Canalla extendió el vínculo del entrenador por una temporada más; seis jugadores terminan contrato el 31 de diciembre.",
     "foto": "https://www.rosario3.com/__export/1797900144324/sites/rosario3/img/2026/12/21/almiron.jpg_1261663754.jpg",
     "archivo": "redes/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen.jpg"
+  },
+  {
+    "id": "maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8",
+    "categoria": "Nación",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Muerte de Maradona: condenaron a los seis acusados; diez años de prisión para Luque, nueve para Cosachov y ocho para Forlini",
+    "bajada": "El Tribunal Oral N° 7 de San Isidro falló por unanimidad. Los tres principales fueron hallados culpables de homicidio con dolo eventual, pero nadie irá preso hasta que la sentencia quede firme.",
+    "foto": "https://images-tools.cadena3.com/tools/r/338c377e-306b-4767-928c-27ba126996b5.jpg?width=1200&height=675",
+    "archivo": "redes/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8.jpg"
   }
 ]
