@@ -1,14 +1,5 @@
 [
   {
-    "id": "wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras",
-    "categoria": "Región",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Wheelwright: avanza la reconstrucción de la Guardería Comunal con fondos de la Provincia y la Comuna explicó por qué la obra se demoró años",
-    "bajada": "Refuerzan la estructura con nuevas bases y columnas, limpian cañerías y compran aberturas. La gestión local atribuye el atraso a irregularidades de la administración anterior, que terminaron en una condena.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Guarderia-Wheel-1.jpg",
-    "archivo": "redes/wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras.jpg"
-  },
-  {
     "id": "bombal-loteo-comunal-viernes-11-diciembre-vence-plazo-documentacion",
     "categoria": "Región",
     "fecha": "Jueves 10 de diciembre de 2026",
@@ -1836,5 +1827,14 @@
     "bajada": "El acto fue en el Parque Central y abre una transición progresiva que habilitó la reforma de la Constitución santafesina.",
     "foto": "https://media.lacapital.com.ar/p/257c561ee3e383481aec92a503eb44ea/adjuntos/203/imagenes/103/604/0103604588/1200x675/smart/grallagos-lafosciudad-2.jpeg",
     "archivo": "redes/general-lagos-lagos-ciudad-nueva-identidad-camino-a-municipio.jpg"
+  },
+  {
+    "id": "rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen",
+    "categoria": "Deportes",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Rosario Central confirmó a Jorge Almirón como DT para 2027, rechazó a Tigres y ahora define qué contratos renueva",
+    "bajada": "El Canalla extendió el vínculo del entrenador por una temporada más; seis jugadores terminan contrato el 31 de diciembre.",
+    "foto": "https://www.rosario3.com/__export/1797900144324/sites/rosario3/img/2026/12/21/almiron.jpg_1261663754.jpg",
+    "archivo": "redes/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen.jpg"
   }
 ]
