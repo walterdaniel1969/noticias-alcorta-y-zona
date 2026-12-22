@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:52:36 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:49:58 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterios de la zona: el «plato volador» que apareció en las fotos de una tormenta sobre los silos de Sancti Spiritu</title>
+      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa</guid>
+      <description>Cinco amigos querían retratar un rayo con el celular y, al mirar las imágenes, encontraron un objeto con forma de disco suspendido sobre la planta de silos de la cooperativa. Ninguno lo vio a simple vista.</description>
+      <category>Región</category>
+      <pubDate>Tue, 22 Dec 2026 09:49:57 -0300</pubDate>
+      <enclosure url="https://www.ellitoral.com/images/2022/03/16/XTJYlbg3q_1300x655__1.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.ellitoral.com/images/2022/03/16/XTJYlbg3q_1300x655__1.jpg" medium="image" />
+    </item>
     <item>
       <title>Temporal en Santa Fe: volaron techos y cayeron árboles en la capital, hubo un tornado en El Trébol y granizo en Centeno y Las Rosas</title>
       <link>https://noticiasalcortayzona.com/notas/santa-fe-temporal-volaron-techos-arboles-caidos-cortes-de-luz-tornado-el-trebol-granizo-centeno-las-rosas?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 11:37:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/melincue-gabriela-bordon-trail-running-patagonia-run-el-cruce-100-km.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/melincue-gabriela-bordon-trail-running-patagonia-run-el-cruce-100-km.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: condenaron a prisión perpetua al jefe de Los Salteños por ordenar desde la cárcel un crimen en Empalme Graneros</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros</guid>
-      <description>Carlos «Salteño» Villazón fue señalado como instigador del asesinato de Alejandro Orona, baleado dentro de un taxi en enero de 2023. Uno de los tiradores también recibió perpetua.</description>
-      <category>Policiales</category>
-      <pubDate>Mon, 21 Dec 2026 11:37:37 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros.jpg" medium="image" />
     </item>
   </channel>
 </rss>
