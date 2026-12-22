@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:55:50 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:54:04 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Misterios de la zona: el «Loco de los Techos», la sombra que saltaba de casa en casa en los barrios de Santa Fe después de la inundación</title>
+      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario</guid>
+      <description>Vecinos de barrio Centenario aseguraron ver a un hombre de negro, altísimo, que daba saltos imposibles por los techos. Hubo persecuciones, disparos y patrullajes, pero nunca lo atraparon.</description>
+      <category>Provincia</category>
+      <pubDate>Tue, 22 Dec 2026 15:54:04 -0300</pubDate>
+      <enclosure url="https://www.ellitoral.com/images/2023/04/27/hkcR-pYsr_1565x0__1.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.ellitoral.com/images/2023/04/27/hkcR-pYsr_1565x0__1.jpg" medium="image" />
+    </item>
     <item>
       <title>Vivís lejos de tu mamá o tu papá: lanzan un servicio por WhatsApp para acompañarlos a la distancia</title>
       <link>https://noticiasalcortayzona.com/notas/puente-acompanamiento-whatsapp-2212?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 18:42:36 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-ocho-anos-prision-dueno-auto-cuatro-kilos-cocaina-reincidente.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/elortondo-ruta-90-ocho-anos-prision-dueno-auto-cuatro-kilos-cocaina-reincidente.jpg" medium="image" />
-    </item>
-    <item>
-      <title>El dólar blue superó los 1.700 pesos y cerró en $1.705, mientras el riesgo país bajó de los 800 puntos</title>
-      <link>https://noticiasalcortayzona.com/notas/dolar-blue-supero-1700-riesgo-pais-bajo-de-800-puntos-cierre-lunes-21?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/dolar-blue-supero-1700-riesgo-pais-bajo-de-800-puntos-cierre-lunes-21</guid>
-      <description>El oficial del Banco Nación subió cinco pesos y terminó en $1.655. El riesgo país cayó 14 puntos y quedó en 791, con buen clima para los bonos en Wall Street.</description>
-      <category>Economía</category>
-      <pubDate>Mon, 21 Dec 2026 18:42:36 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/dolar-blue-supero-1700-riesgo-pais-bajo-de-800-puntos-cierre-lunes-21.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/dolar-blue-supero-1700-riesgo-pais-bajo-de-800-puntos-cierre-lunes-21.jpg" medium="image" />
     </item>
   </channel>
 </rss>
