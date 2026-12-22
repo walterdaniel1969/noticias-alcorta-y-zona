@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/senado-sin-quorum-se-cayo-sesion-acuerdo-comercial-estados-unidos-arti-2027</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T13:53:35-03:00</news:publication_date>
+      <news:title>Se cayó la sesión del Senado: el oficialismo no consiguió quórum y el acuerdo comercial con Estados Unidos pasa para 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
