@@ -35,8 +35,20 @@ jobs:
         run: |
           git config user.name "fotos-bot"
           git config user.email "fotos-bot@users.noreply.github.com"
-          git add img herramientas/fotos_fallidas.json index.html notas feed.xml sitemap-noticias.xml seccion archivo.html quienes-somos.html 404.html
-          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
-          git commit -m "Fotos guardadas en el portal"
-          ok=0; for i in 1 2 3; do git pull --rebase --autostash -q && git push && ok=1 && break; sleep 5; done
-          [ "$ok" = 1 ] || { echo "No se pudieron subir las fotos"; exit 1; }
+          # Si otro proceso guardó cambios al mismo tiempo (choque en feed.xml, por ejemplo), se descarta
+          # este resultado, se toma la última versión del portal y se vuelve a generar todo sobre ella.
+          for i in 1 2 3 4; do
+            if [ "$i" -gt 1 ]; then
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+              git fetch -q origin main || continue
+              git reset -q --hard origin/main
+              python3 herramientas/fotos_locales.py
+            fi
+            git add img herramientas/fotos_fallidas.json index.html notas feed.xml sitemap-noticias.xml seccion archivo.html quienes-somos.html 404.html
+            if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+            git commit -q -m "Fotos guardadas en el portal"
+            if git pull --rebase --autostash -q && git push; then exit 0; fi
+            echo "Choque con otro proceso (intento $i): se rehace sobre la última versión"
+          done
+          echo "No se pudieron subir las fotos"; exit 1
