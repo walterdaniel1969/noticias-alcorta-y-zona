@@ -1,14 +1,5 @@
 [
   {
-    "id": "general-lagos-gendarmeria-secuestro-225-kilos-marihuana-peaje-camioneta-mercado-central",
-    "categoria": "Policiales",
-    "fecha": "Miércoles 9 de diciembre de 2026",
-    "titular": "General Lagos: Gendarmería encontró 225 kilos de marihuana en una camioneta que iba al Mercado Central de Buenos Aires",
-    "bajada": "La droga estaba repartida en 307 paquetes envueltos en bolsas de residuos dentro de la caja de una Ford F100. El conductor, de 29 años, quedó detenido.",
-    "foto": "https://media.lacapital.com.ar/p/bfd7368b4e6581eb59888b52d7b5be00/adjuntos/203/imagenes/103/580/0103580766/1200x675/smart/marihuana-general-lagos.png",
-    "archivo": "redes/general-lagos-gendarmeria-secuestro-225-kilos-marihuana-peaje-camioneta-mercado-central.jpg"
-  },
-  {
     "id": "rosario-central-river-final-clausura-yael-falcon-perez-arbitro-sabado-la-plata",
     "categoria": "Deportes",
     "fecha": "Miércoles 9 de diciembre de 2026",
@@ -1832,5 +1823,14 @@
     "bajada": "El conductor venía desde San Juan y tenía la credencial de legítimo usuario vencida. Quedó detenido en la Comisaría 3ª de Rufino.",
     "foto": "https://noticiasalcortayzona.com/img/notas/santa-fe-pullaro-presento-operativo-verano-500-policias-25-puestos-control-50-fiestas.jpg",
     "archivo": "redes/rufino-guardia-provincial-pistola-9-mm-cargada-bajo-asiento-pick-up-operativo-verano.jpg"
+  },
+  {
+    "id": "misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas",
+    "categoria": "Misterios de la zona",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Misterios de la zona: Hersilia, el pueblo donde una hamaca y una calesita se mueven solas",
+    "bajada": "Vecinos filmaron los juegos de dos plazas en movimiento, sin nadie encima y sin viento.",
+    "foto": "https://media.lacapital.com.ar/p/cd61af4f2ef17b5bbbf275d00bed09f3/adjuntos/204/imagenes/100/489/0100489779/hersilia-actividad-paranormal-calesita-1jpg.jpg",
+    "archivo": "redes/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg"
   }
 ]
