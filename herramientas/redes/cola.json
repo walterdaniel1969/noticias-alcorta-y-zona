@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "reel-misterio-hersilia",
+    "categoria": "Misterios de la zona",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Hersilia: la hamaca y la calesita que se mueven solas",
+    "bajada": "Vecinos filmaron los juegos en movimiento, sin nadie y sin viento.",
+    "foto": "img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-hersilia.json",
+    "sin_subtitulos": true
+  }
+]

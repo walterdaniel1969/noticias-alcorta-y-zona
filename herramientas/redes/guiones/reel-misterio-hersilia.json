@@ -1,0 +1,14 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "Hersilia: la hamaca y la calesita que se mueven solas",
+  "fecha": "Hersilia, departamento San Cristóbal",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {"archivo": "img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "lugar", "texto": "Hersilia, Santa Fe"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "dato", "valor": "+2 min", "etiqueta": "una hamaca se balanceó sola, sin viento"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "La calesita giró de madrugada", "subtitulo": "Una familia la filmó desde su camioneta"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Dos plazas, varios videos", "subtitulo": "Ninguna explicación oficial"}},
+    {"archivo": "img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg", "duracion": 4.5, "texto": {"estilo": "cita", "texto": "¿Viento, la estructura o algo más?", "autor": "Todavía se discute en Hersilia"}}
+  ]
+}
