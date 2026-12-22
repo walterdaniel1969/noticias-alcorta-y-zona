@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-helicoptero-sanitario-2700-firmas-concejo-banca-ciudadana-alfano",
-    "categoria": "Región",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Firmat: un vecino juntó más de 2.700 firmas en dos semanas para pedir un helicóptero sanitario y el viernes lo lleva al Concejo",
-    "bajada": "Sebastián Alfano impulsó la campaña después de que su hermano sufriera un paro cardiorrespiratorio en una ambulancia camino a Rosario. Presentará el reclamo en la Banca Ciudadana el viernes 12.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/alfano-helicoptero-3-e1796909722250.jpg",
-    "archivo": "redes/firmat-helicoptero-sanitario-2700-firmas-concejo-banca-ciudadana-alfano.jpg"
-  },
-  {
     "id": "venado-tuerto-doce-ofertas-instalacion-electrica-area-recreativa-norte",
     "categoria": "Región",
     "fecha": "Jueves 10 de diciembre de 2026",
@@ -1836,5 +1827,16 @@
     "bajada": "Vecinos de barrio Centenario aseguraron ver a un hombre de negro, altísimo, que daba saltos imposibles por los techos. Nunca lo atraparon.",
     "foto": "https://www.ellitoral.com/images/2023/04/27/hkcR-pYsr_1565x0__1.jpg",
     "archivo": "redes/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg"
+  },
+  {
+    "id": "reel-misterio-loco-de-los-techos",
+    "categoria": "Misterios de la zona",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "El «Loco de los Techos» de Santa Fe",
+    "bajada": "Vecinos aseguraron ver a un hombre de negro que saltaba de techo en techo. Nunca lo atraparon.",
+    "foto": "img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-loco-de-los-techos.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-loco-de-los-techos.mp4"
   }
 ]
