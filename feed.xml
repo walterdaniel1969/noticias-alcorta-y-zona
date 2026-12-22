@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:55:39 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:47:25 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Temporal en Santa Fe: volaron techos y cayeron árboles en la capital, hubo un tornado en El Trébol y granizo en Centeno y Las Rosas</title>
+      <link>https://noticiasalcortayzona.com/notas/santa-fe-temporal-volaron-techos-arboles-caidos-cortes-de-luz-tornado-el-trebol-granizo-centeno-las-rosas?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-temporal-volaron-techos-arboles-caidos-cortes-de-luz-tornado-el-trebol-granizo-centeno-las-rosas</guid>
+      <description>En la ciudad de Santa Fe llovieron hasta 54 milímetros y en un momento la intensidad llegó a 159 mm por hora. Sigue la alerta amarilla por tormentas para el sur provincial hasta el miércoles.</description>
+      <category>Provincia</category>
+      <pubDate>Tue, 22 Dec 2026 08:47:24 -0300</pubDate>
+      <enclosure url="https://media.lacapital.com.ar/p/dc3ba4cbba048651813e666e71068398/adjuntos/204/imagenes/103/606/0103606215/voladura-techo-rivadavia-eva-peron-tormenta.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://media.lacapital.com.ar/p/dc3ba4cbba048651813e666e71068398/adjuntos/204/imagenes/103/606/0103606215/voladura-techo-rivadavia-eva-peron-tormenta.jpg" medium="image" />
+    </item>
     <item>
       <title>Aviso necrológico: falleció Sergio Aníbal Sgreccia</title>
       <link>https://noticiasalcortayzona.com/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 11:37:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Las farmacias advierten que las obras sociales les pagan con hasta 90 días de atraso y que hay locales en riesgo de cierre</title>
-      <link>https://noticiasalcortayzona.com/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario</guid>
-      <description>La Confederación Farmacéutica Argentina y el Colegio de Farmacéuticos de Rosario reclamaron a obras sociales, prepagas y droguerías. En la provincia hay unas 1.100 farmacias.</description>
-      <category>Provincia</category>
-      <pubDate>Mon, 21 Dec 2026 11:37:37 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario.jpg" medium="image" />
     </item>
   </channel>
 </rss>
