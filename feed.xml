@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:53:37 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:47:54 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Rosario: evacuaron un edificio de Italia y 9 de Julio por un incendio que llegó a la cochera y una fuga de gas</title>
+      <link>https://noticiasalcortayzona.com/notas/rosario-incendio-fuga-de-gas-edificio-italia-y-9-de-julio-evacuados?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-incendio-fuga-de-gas-edificio-italia-y-9-de-julio-evacuados</guid>
+      <description>El fuego tomó la fachada y el primer piso, que ya fueron controlados, y los bomberos siguen trabajando en el subsuelo. Litoral Gas debe cortar el suministro y hay un perímetro de cuadra y media.</description>
+      <category>Provincia</category>
+      <pubDate>Mon, 21 Dec 2026 21:47:54 -0300</pubDate>
+      <enclosure url="https://images-tools.cadena3.com/tools/r/03b8d6f0-03eb-4730-9e1b-ced88257d904.jpg?width=1200&amp;height=740" type="image/webp" length="0" />
+      <media:content url="https://images-tools.cadena3.com/tools/r/03b8d6f0-03eb-4730-9e1b-ced88257d904.jpg?width=1200&amp;height=740" medium="image" />
+    </item>
     <item>
       <title>Tormenta severa: en San Genaro cayó granizo del tamaño de una pelota de tenis y una supercelda dejó daños en el sudeste de Córdoba</title>
       <link>https://noticiasalcortayzona.com/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 21 Dec 2026 06:38:29 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/ley-ludopatia-27834-boletin-oficial-prohibe-publicidad-apuestas-online-clubes-influencers.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/ley-ludopatia-27834-boletin-oficial-prohibe-publicidad-apuestas-online-clubes-influencers.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Nación también dio asueto a sus empleados el 24 y el 31 de diciembre, pero los bancos quedan afuera y abrirán normalmente</title>
-      <link>https://noticiasalcortayzona.com/notas/nacion-decreto-1512-asueto-24-y-31-diciembre-administracion-publica-bancos-excluidos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/nacion-decreto-1512-asueto-24-y-31-diciembre-administracion-publica-bancos-excluidos</guid>
-      <description>El Decreto 1512/2026 salió hoy en el Boletín Oficial. No es obligatorio para el sector privado y cada organismo debe garantizar los servicios esenciales.</description>
-      <category>Nación</category>
-      <pubDate>Mon, 21 Dec 2026 06:38:29 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/nacion-decreto-1512-asueto-24-y-31-diciembre-administracion-publica-bancos-excluidos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/nacion-decreto-1512-asueto-24-y-31-diciembre-administracion-publica-bancos-excluidos.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-incendio-fuga-de-gas-edificio-italia-y-9-de-julio-evacuados</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-21T21:47:54-03:00</news:publication_date>
+      <news:title>Rosario: evacuaron un edificio de Italia y 9 de Julio por un incendio que llegó a la cochera y una fuga de gas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
