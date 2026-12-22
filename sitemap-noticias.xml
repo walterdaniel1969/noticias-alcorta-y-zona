@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/roldan-operativo-verano-controles-alcoholemia-ruta-9-cinco-positivos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
+      <news:title>Roldán: en el primer fin de semana del Operativo Verano controlaron 148 vehículos en la Ruta 9 y hubo cinco conductores alcoholizados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/general-lagos-lagos-ciudad-nueva-identidad-camino-a-municipio</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
+      <news:title>General Lagos presentó «Lagos Ciudad», su nueva identidad institucional, y empezó el camino para dejar de ser comuna y convertirse en municipio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/senado-sesion-acuerdo-comercial-argentina-estados-unidos-arti</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
+      <news:title>El Senado sesiona hoy para tratar el acuerdo de comercio e inversiones con Estados Unidos, en la que puede ser la última sesión del año</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/ruta-provincial-4-pullaro-inauguro-ensanche-tres-puentes-elisa-san-cristobal</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
+      <news:title>Ruta Provincial 4: Pullaro inauguró el ensanche de tres puentes entre Elisa y San Cristóbal, una obra de más de 16.900 millones de pesos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -446,78 +478,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-20T11:31:53-03:00</news:publication_date>
       <news:title>Deportivo Madryn le ganó 3 a 2 a Colón en la final del Reducido, ascendió por primera vez a Primera y el Sabalero sigue en la Primera Nacional</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-villa-hortensia-rosario-mansion-luces-fantasma</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:06:05-03:00</news:publication_date>
-      <news:title>Misterios de la zona: Villa Hortensia, la mansión de Rosario donde las luces se prendían solas cuando no tenía electricidad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-totoras-camioneros-mujer-fantasma-colgada-del-camion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:06:05-03:00</news:publication_date>
-      <news:title>Misterios de la zona: los camioneros que aseguran haber visto a una mujer colgada de un camión en la ruta de Totoras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-maria-juana-la-llorona-gritos-en-la-noche</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:06:05-03:00</news:publication_date>
-      <news:title>Misterios de la zona: los gritos de «la Llorona» que tuvieron en vilo a todo María Juana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-santa-fe-objeto-estela-negra-cielo-10-de-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:06:05-03:00</news:publication_date>
-      <news:title>Misterios de la zona: el objeto con estela negra que cruzó el cielo de Santa Fe y que nadie pudo explicar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-casa-embrujada-de-madariaga-1993-poltergeist</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:06:05-03:00</news:publication_date>
-      <news:title>Misterios argentinos: la casa embrujada de Madariaga, donde volaban los cubiertos y una panera golpeó a un policía</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-batalla-de-pavon-la-inexplicable-retirada-de-urquiza</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:01:32-03:00</news:publication_date>
-      <news:title>Misterios de la zona: la Batalla de Pavón y la retirada de Urquiza que nadie pudo explicar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:01:31-03:00</news:publication_date>
-      <news:title>Misterios de la zona: el «fantasma desnudo» que revolucionó a la ciudad de Santa Fe en 1930</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:01:27-03:00</news:publication_date>
-      <news:title>Misterios de la zona: las siete cruces de hierro de Totoras y el crimen de 1886 que nunca se aclaró</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T10:31:35-03:00</news:publication_date>
-      <news:title>Misterios de la zona: ¿quién mandó a matar a Francisco Netri, el abogado del Grito de Alcorta?</news:title>
     </news:news>
   </url>
 </urlset>
