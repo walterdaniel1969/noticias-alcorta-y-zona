@@ -1,23 +1,5 @@
 [
   {
-    "id": "santa-isabel-obra-agua-potable-75-por-ciento-cuatro-perforaciones",
-    "categoria": "Región",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Santa Isabel: la obra que mejora el abastecimiento de agua potable ya está al 75 % y suma cuatro perforaciones nuevas",
-    "bajada": "La Provincia invierte más de 125 millones de pesos y ya giró 110 millones. El proyecto incluye 1.160 metros de cañerías nuevas y una cisterna conectada al tanque elevado.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/santa-isabel-agua.jpg",
-    "archivo": "redes/santa-isabel-obra-agua-potable-75-por-ciento-cuatro-perforaciones.jpg"
-  },
-  {
-    "id": "venado-tuerto-postergan-inauguracion-parque-solar-cooperativa-electrica-lluvias",
-    "categoria": "Región",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Venado Tuerto: por las lluvias, la Cooperativa Eléctrica postergó la inauguración de su parque solar prevista para este jueves",
-    "bajada": "El acto estaba programado para las 19 en el predio de la Ruta 8, pero el terreno quedó en malas condiciones tras el temporal del miércoles. La nueva fecha se anunciará más adelante.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/09/parque_solar_2.webp",
-    "archivo": "redes/venado-tuerto-postergan-inauguracion-parque-solar-cooperativa-electrica-lluvias.jpg"
-  },
-  {
     "id": "wheelwright-avanza-reconstruccion-guarderia-comunal-fondos-provincia-demoras",
     "categoria": "Región",
     "fecha": "Jueves 10 de diciembre de 2026",
@@ -1836,5 +1818,23 @@
     "guion": "herramientas/redes/guiones/reel-misterio-sancti-spiritu.json",
     "sin_subtitulos": true,
     "archivo": "redes/reel-misterio-sancti-spiritu.mp4"
+  },
+  {
+    "id": "roldan-operativo-verano-controles-alcoholemia-ruta-9-cinco-positivos",
+    "categoria": "Región",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Roldán: en el primer fin de semana del Operativo Verano controlaron 148 vehículos en la Ruta 9 y hubo cinco conductores alcoholizados",
+    "bajada": "La Guardia Urbana, la Guardia Provincial y las agencias de seguridad vial retuvieron cuatro vehículos y los controles seguirán todo el verano en distintos barrios.",
+    "foto": "https://media.lacapital.com.ar/p/2b3577e763ca60de544105b804726372/adjuntos/203/imagenes/103/604/0103604980/1200x675/smart/whatsapp-image-2026-12-21-at-115018.jpeg",
+    "archivo": "redes/roldan-operativo-verano-controles-alcoholemia-ruta-9-cinco-positivos.jpg"
+  },
+  {
+    "id": "general-lagos-lagos-ciudad-nueva-identidad-camino-a-municipio",
+    "categoria": "Región",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "General Lagos presentó «Lagos Ciudad», su nueva identidad institucional, y empezó el camino para dejar de ser comuna y convertirse en municipio",
+    "bajada": "El acto fue en el Parque Central y abre una transición progresiva que habilitó la reforma de la Constitución santafesina.",
+    "foto": "https://media.lacapital.com.ar/p/257c561ee3e383481aec92a503eb44ea/adjuntos/203/imagenes/103/604/0103604588/1200x675/smart/grallagos-lafosciudad-2.jpeg",
+    "archivo": "redes/general-lagos-lagos-ciudad-nueva-identidad-camino-a-municipio.jpg"
   }
 ]
