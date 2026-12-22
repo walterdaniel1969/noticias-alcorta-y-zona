@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-navidad-blanca-10-anos-record-mas-de-10-mil-vecinos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>Firmat: la Navidad Blanca festejó sus 10 años con récord de público y más de 10 mil vecinos en el centro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/casilda-escuela-1403-heroes-ara-san-juan-nueva-aula-ciclo-2027</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>Casilda: la Escuela Primaria 1403 «Héroes del ARA San Juan» inauguró una nueva aula y gana lugar para el ciclo lectivo 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/epe-nuevos-vehiculos-firmat-venado-tuerto-melincue-teodelina-siete-localidades-general-lopez</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>La EPE entregó vehículos nuevos en Firmat para siete localidades del departamento General López, entre ellas Venado Tuerto, Melincué y Teodelina</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rufino-guardia-provincial-pistola-9-mm-cargada-bajo-asiento-pick-up-operativo-verano</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>Rufino: en un control del Operativo Verano, la Guardia Provincial encontró una pistola 9 mm cargada debajo del asiento de una pick-up</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-amarilla-tormentas-martes-22-general-lopez-caseros-constitucion-rosario</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>Sur de Santa Fe: después de la noche en alerta naranja, rige alerta amarilla por tormentas todo el martes en General López, Caseros, Constitución y Rosario</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-delito-rural-balance-mesa-seguridad-rural-siete-fiscales-mesa-interprovincial-cordoba-buenos-aires</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>Delito rural: Santa Fe cerró el año con siete fiscales dedicados al campo, 911 Rural en el norte y gestiones para una mesa con Córdoba y Buenos Aires</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/indec-emae-octubre-actividad-economica-cayo-1-8-interanual-comercio-industria</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>La actividad económica cayó 1,8% interanual en octubre, la cuarta baja seguida, con el comercio y la industria como los más golpeados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/chaco-inundaciones-mas-de-2000-evacuados-crecida-parana-paraguay-diez-localidades-alerta-roja</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
+      <news:title>Inundaciones en el Chaco: ya son más de 2.000 los evacuados por la crecida del Paraná y el Paraguay y hay diez localidades en alerta roja</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/newells-berizzo-presentado-dt-2027-queria-volver-al-club-que-me-formo-pretemporada-26-diciembre</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -422,62 +486,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-20T10:31:35-03:00</news:publication_date>
       <news:title>Misterios de la zona: ¿quién mandó a matar a Francisco Netri, el abogado del Grito de Alcorta?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-paro-bancario-lunes-21-horarios-cajeros-general-lopez</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T06:38:27-03:00</news:publication_date>
-      <news:title>Venado Tuerto y General López: los bancos atenderán con restricciones el lunes 21 por el paro de La Bancaria</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-turnos-online-todos-los-centros-de-salud-desde-lunes-21</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T06:38:27-03:00</news:publication_date>
-      <news:title>Venado Tuerto: desde el lunes 21 se podrán pedir turnos online en todos los centros de salud municipales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/hughes-juez-ordena-banco-justificar-deuda-jubilado-estafado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T06:38:27-03:00</news:publication_date>
-      <news:title>Hughes: un juez le ordenó a un banco justificar la deuda que le cargó a un jubilado víctima de una estafa virtual</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-centenario-cerro-el-ano-con-derrota-ante-ciclista-juninense</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T06:38:27-03:00</news:publication_date>
-      <news:title>Venado Tuerto: Centenario cerró el año con una derrota 73 a 69 ante Ciclista Juninense en el Migliore por la Liga Argentina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/river-goleo-4-0-belgrano-campeon-trofeo-de-campeones-2026</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T06:38:27-03:00</news:publication_date>
-      <news:title>River goleó 4 a 0 a Belgrano en el Kempes, ganó el Trofeo de Campeones y jugará dos finales con Boca en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/maradona-juicio-veredicto-martes-22-seis-acusados-san-isidro</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T06:38:27-03:00</news:publication_date>
-      <news:title>Muerte de Maradona: el martes se conoce el veredicto contra los seis profesionales de la salud acusados en San Isidro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/spacex-starship-vuelo-16-hoy-18-horas-intentara-atrapar-las-dos-etapas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T06:38:27-03:00</news:publication_date>
-      <news:title>SpaceX lanza hoy a las 18 el vuelo 16 de Starship e intentará por primera vez atrapar con la torre las dos etapas del cohete</news:title>
     </news:news>
   </url>
 </urlset>
