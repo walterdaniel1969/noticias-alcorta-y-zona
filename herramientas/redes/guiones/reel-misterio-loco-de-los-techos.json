@@ -1,0 +1,14 @@
+{
+  "categoria": "Misterios de la zona",
+  "titular": "El «Loco de los Techos» de Santa Fe",
+  "fecha": "Santa Fe, barrio Centenario",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {"archivo": "img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg", "duracion": 4.5, "texto": {"estilo": "lugar", "texto": "Barrio Centenario, Santa Fe"}},
+    {"archivo": "img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg", "duracion": 4.5, "texto": {"estilo": "dato", "valor": "5 metros", "etiqueta": "los saltos que dicen que daba de techo en techo"}},
+    {"archivo": "img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Un hombre de negro, de casi dos metros", "subtitulo": "Los vecinos hablaban de ojos rojos"}},
+    {"archivo": "img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg", "duracion": 4.5, "texto": {"estilo": "capitulo", "titulo": "Persecuciones, disparos y patrullajes", "subtitulo": "Nunca lo atraparon"}},
+    {"archivo": "img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg", "duracion": 4.5, "texto": {"estilo": "cita", "texto": "Eran noches y noches sin poder dormir", "autor": "Un vecino de aquella época"}}
+  ]
+}

@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "reel-misterio-loco-de-los-techos",
+    "categoria": "Misterios de la zona",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "El «Loco de los Techos» de Santa Fe",
+    "bajada": "Vecinos aseguraron ver a un hombre de negro que saltaba de techo en techo. Nunca lo atraparon.",
+    "foto": "img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-loco-de-los-techos.json",
+    "sin_subtitulos": true
+  }
+]
