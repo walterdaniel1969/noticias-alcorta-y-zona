@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-carolina-valoppi-primera-mujer-presidenta-centro-economico",
-    "categoria": "Región",
-    "fecha": "Jueves 10 de diciembre de 2026",
-    "titular": "Firmat: Carolina Valoppi asumió como la primera mujer presidenta del Centro Económico en toda su historia",
-    "bajada": "Reemplaza a Miguel Garrofé, que cumplió dos mandatos y seguirá como secretario. La nueva comisión directiva conducirá la entidad hasta 2028.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/garrofe-valoppi-e1796835012319.jpg",
-    "archivo": "redes/firmat-carolina-valoppi-primera-mujer-presidenta-centro-economico.jpg"
-  },
-  {
     "id": "santa-isabel-obra-agua-potable-75-por-ciento-cuatro-perforaciones",
     "categoria": "Región",
     "fecha": "Jueves 10 de diciembre de 2026",
@@ -1834,5 +1825,16 @@
     "bajada": "Cinco amigos querían retratar un rayo y encontraron un disco suspendido sobre los silos. Nadie lo vio a simple vista.",
     "foto": "https://www.ellitoral.com/images/2022/03/16/XTJYlbg3q_1300x655__1.jpg",
     "archivo": "redes/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg"
+  },
+  {
+    "id": "reel-misterio-sancti-spiritu",
+    "categoria": "Misterios de la zona",
+    "fecha": "Martes 22 de diciembre de 2026",
+    "titular": "Sancti Spiritu: el «plato volador» de la tormenta",
+    "bajada": "Cinco amigos fotografiaron un rayo y encontraron un disco sobre los silos.",
+    "foto": "img/notas/misterios-de-la-zona-sancti-spiritu-ovni-fotos-tormenta-silos-cooperativa.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-sancti-spiritu.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-sancti-spiritu.mp4"
   }
 ]
