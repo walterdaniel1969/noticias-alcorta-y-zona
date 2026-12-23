@@ -1,9 +1,25 @@
 {
   "_nota": "Misterios que ya pegaron (Analytics 25/11-22/12/2026), solo actuales o leyendas vivas de la zona sur (regla del dueño 23/12/2026). Uno por día se vuelve a publicar en redes (GUIA 7 quater). 'ultima' = fecha de la última republicación (AAAA-MM-DD) o null. 24, 25 y 26/12 ya están programados a las 21:00 en Metricool.",
   "lista": [
-    {"id": "misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma", "vistas_mes": 2000, "ultima": "2026-12-24"},
-    {"id": "misterios-de-la-zona-santa-fe-objeto-estela-negra-cielo-10-de-diciembre", "vistas_mes": 1200, "ultima": "2026-12-25"},
-    {"id": "misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas", "vistas_mes": 0, "ultima": "2026-12-26"},
-    {"id": "alcorta-misterio-ruta-90-figura-blanca-carreras", "vistas_mes": 291, "ultima": null}
+    {
+      "id": "misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma",
+      "vistas_mes": 2000,
+      "ultima": "2026-12-24"
+    },
+    {
+      "id": "misterios-de-la-zona-santa-fe-objeto-estela-negra-cielo-10-de-diciembre",
+      "vistas_mes": 1200,
+      "ultima": "2026-12-25"
+    },
+    {
+      "id": "misterios-de-la-zona-hamacas-firmat-plaza-belgrano-se-mueven-solas",
+      "vistas_mes": 0,
+      "ultima": "2026-12-26"
+    },
+    {
+      "id": "alcorta-misterio-ruta-90-figura-blanca-carreras",
+      "vistas_mes": 291,
+      "ultima": "2026-12-23"
+    }
   ]
 }

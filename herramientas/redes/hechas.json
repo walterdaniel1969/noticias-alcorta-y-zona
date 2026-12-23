@@ -1,14 +1,5 @@
 [
   {
-    "id": "boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy",
-    "categoria": "Deportes",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Boxeo: Fury y Joshua, el duelo británico que tardó una década, se pelea esta noche y lo transmite Netflix",
-    "bajada": "Los dos excampeones de los pesados se enfrentan por primera vez en el Principality Stadium de Cardiff, en una pelea que llega tarde para lo deportivo pero que es un negocio millonario.",
-    "foto": "img/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg",
-    "archivo": "redes/boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy.jpg"
-  },
-  {
     "id": "firmat-assa-tercera-laguna-planta-cloacal-1890-millones-nadal-la-hermosa-fredriksson",
     "categoria": "Región",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1841,5 +1832,14 @@
     "bajada": "Pasó este miércoles a la tarde en la zona de San Martín y Chacabuco. En la localidad rige una norma que prohíbe el uso de pirotecnia.",
     "foto": "img/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial.jpg",
     "archivo": "redes/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial.jpg"
+  },
+  {
+    "id": "alcorta-misterio-ruta-90-figura-blanca-carreras",
+    "categoria": "Alcorta",
+    "fecha": "Miércoles 9 de diciembre de 2026",
+    "titular": "Misterio en la Ruta Provincial 90: un vecino de Alcorta aseguró haber visto a la «figura blanca» rumbo a Carreras",
+    "bajada": "El conductor contó que la vio a la vera de la ruta durante la madrugada del domingo y que, cuando frenó para mirar, ya había desaparecido.",
+    "foto": "img/notas/alcorta-misterio-ruta-90-figura-blanca-carreras.jpg",
+    "archivo": "redes/alcorta-misterio-ruta-90-figura-blanca-carreras.jpg"
   }
 ]
