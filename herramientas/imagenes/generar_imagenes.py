@@ -8,6 +8,8 @@ Cada imagen queda en herramientas/imagenes/salida/<id>.jpg. Las que ya existen n
 """
 import json, os, sys, time, urllib.parse, urllib.request
 
+from PIL import Image
+
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SALIDA = os.path.join(AQUI, "salida")
 PEDIDOS = os.path.join(AQUI, "pedidos.json")
@@ -22,6 +24,18 @@ def bajar(url, destino):
         raise RuntimeError(f"respuesta no es imagen ({tipo}, {len(datos)} bytes)")
     with open(destino, "wb") as f:
         f.write(datos)
+    limpiar(destino)
+
+
+def limpiar(destino):
+    """Saca la marca de la esquina de abajo: recorta el borde inferior y vuelve al tamaño original."""
+    im = Image.open(destino).convert("RGB")
+    w, h = im.size
+    corte = int(h * 0.05)
+    nh = h - corte
+    nw = int(w * nh / h)
+    x = (w - nw) // 2
+    im.crop((x, 0, x + nw, nh)).resize((w, h), Image.LANCZOS).save(destino, quality=92)
 
 
 def main():
