@@ -282,7 +282,7 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
 
 ### 7 quater. Volver a publicar los misterios que ya pegaron (pedido del dueño, 23/12/2026)
 
-Los misterios no vencen y son lo que más trae lectores. **Una vez por día, en la tanda de las 18:21**, elegí de
+Los misterios no vencen y son lo que más trae lectores. **Una vez por día, en la guardia de las 20:40** (desde el 23/12 ya no hay tanda de las 18:21), elegí de
 `herramientas/redes/republicar.json` el de más `vistas_mes` cuya `ultima` sea `null` o de hace **10 días o más**
 (y cuya nota tenga al menos 7 días). Publicalo al instante en Facebook e Instagram (y TikTok si hay cupo según 7.7)
 con la misma placa o Reel (`redes/<id>.jpg` o `.mp4`), pero con **texto nuevo**: otro gancho, arrancando por un
