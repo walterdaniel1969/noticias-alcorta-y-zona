@@ -5,11 +5,13 @@ Lo corre .github/workflows/imagenes.yml cuando cambia herramientas/imagenes/pedi
 Formato: [{"id": "ruta15-2B", "prompt": "...", "formato": "9:16", "calidad": "2K"}]
 Salida: herramientas/imagenes/salida/<id>.jpg (las que ya existen no se repiten: cada una cuesta ~US$0,15).
 """
-import json, os, sys, time, urllib.request
+import json, os, sys, time, urllib.error, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SALIDA = os.path.join(AQUI, "salida")
-CLAVE = os.environ.get("FAL_KEY", "").strip()
+CLAVE = os.environ.get("FAL_KEY", "").strip().strip('"').strip("'")
+if CLAVE.upper().startswith("FAL_KEY="):
+    CLAVE = CLAVE.split("=", 1)[1].strip().strip('"').strip("'")
 
 
 def pedir(url, datos=None):
@@ -39,6 +41,7 @@ def generar(p, destino):
 
 
 def main():
+    print("clave:", len(CLAVE), "caracteres, formato", "ok" if ":" in CLAVE else "raro")
     if not CLAVE:
         sys.exit("Falta el secreto FAL_KEY en GitHub.")
     os.makedirs(SALIDA, exist_ok=True)
@@ -50,6 +53,11 @@ def main():
         try:
             generar(p, destino)
             print("OK", p["id"])
+        except urllib.error.HTTPError as e:
+            errores += 1
+            print("ERROR", p["id"], e.code, e.read().decode("utf-8", "replace")[:300], file=sys.stderr)
+            if e.code in (401, 403):
+                break  # clave o saldo: no tiene sentido seguir
         except Exception as e:  # sin reintentos automáticos: cada intento cobra
             errores += 1
             print("ERROR", p["id"], str(e)[:200], file=sys.stderr)
