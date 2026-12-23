@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:19:09 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:58:02 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Accidente de tránsito en Alcorta: un motociclista fue trasladado al SAMCo</title>
+      <link>https://noticiasalcortayzona.com/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre</guid>
+      <description>Ocurrió este miércoles en la intersección de Alvear y Salvatori. El hecho involucró a una motocicleta y un canino.</description>
+      <category>Alcorta</category>
+      <pubDate>Wed, 23 Dec 2026 19:58:02 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre.jpg" medium="image" />
+    </item>
     <item>
       <title>Elortondo: mostraron en redes una gran compra de pirotecnia, los vecinos denunciaron y terminó en un operativo policial</title>
       <link>https://noticiasalcortayzona.com/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 16:53:06 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/corte-suprema-insfran-no-podra-ser-candidato-noveno-mandato-formosa.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/corte-suprema-insfran-no-podra-ser-candidato-noveno-mandato-formosa.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Copa Argentina 2027: Rosario Central debutará ante Douglas Haig de Pergamino y Newell&#x27;s jugará contra Cañuelas</title>
-      <link>https://noticiasalcortayzona.com/notas/copa-argentina-2027-sorteo-central-douglas-haig-newells-canuelas?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/copa-argentina-2027-sorteo-central-douglas-haig-newells-canuelas</guid>
-      <description>El sorteo se hizo en el predio de Ezeiza; los 32avos se juegan en cancha neutral, con público de los dos equipos y definición por penales si hay empate.</description>
-      <category>Deportes</category>
-      <pubDate>Tue, 22 Dec 2026 16:53:06 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/copa-argentina-2027-sorteo-central-douglas-haig-newells-canuelas.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/copa-argentina-2027-sorteo-central-douglas-haig-newells-canuelas.jpg" medium="image" />
     </item>
   </channel>
 </rss>
