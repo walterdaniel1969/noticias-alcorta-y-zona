@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T12:47:38-03:00</news:publication_date>
+      <news:title>Venado Tuerto: sin recolección de residuos del 24 al 26 y colectivos solo hasta las 14 en Nochebuena</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/milei-entrevista-pedro-rosemblat-gelatina-casa-rosada-hoy-16-horas-como-verla</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

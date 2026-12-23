@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:49:01 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:47:38 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: sin recolección de residuos del 24 al 26 y colectivos solo hasta las 14 en Nochebuena</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio</guid>
+      <description>La Municipalidad informó cómo funcionarán la salud, el transporte urbano, el estacionamiento medido, la terminal y el cementerio durante las fiestas.</description>
+      <category>Región</category>
+      <pubDate>Wed, 23 Dec 2026 12:47:38 -0300</pubDate>
+      <enclosure url="https://sur24.cdnartic.ar/media/2025/05/palacio_municipal.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://sur24.cdnartic.ar/media/2025/05/palacio_municipal.jpg" medium="image" />
+    </item>
     <item>
       <title>Milei frente a Pedro Rosemblat: el mano a mano en Casa Rosada es hoy a las 16 y se verá por Gelatina</title>
       <link>https://noticiasalcortayzona.com/notas/milei-entrevista-pedro-rosemblat-gelatina-casa-rosada-hoy-16-horas-como-verla?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 12:46:54 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario Central confirmó a Jorge Almirón como DT para 2027, rechazó a Tigres y ahora define qué contratos renueva</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen</guid>
-      <description>El Canalla extendió el vínculo del entrenador por una temporada más; seis jugadores, entre ellos Pol Fernández, Komar y Mallo, terminan contrato el 31 de diciembre.</description>
-      <category>Deportes</category>
-      <pubDate>Tue, 22 Dec 2026 11:55:10 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen.jpg" medium="image" />
     </item>
   </channel>
 </rss>
