@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ruta15-2B",
+    "prompt": "Close-up realistic photograph of a metal tray resting on the grass next to an Argentine farm wooden gate, with two smaller trays inside holding pieces of raw beef and several small white papers stuck face down, unreadable. Unlit candles around, overcast day, eerie atmosphere, no people, no gore.",
+    "ancho": 1080,
+    "alto": 1920
+  },
+  {
+    "id": "ruta15-3B",
+    "prompt": "Realistic photograph of a line of people waiting inside a crowded Argentine church, a young woman in 1990s clothes seen from behind with hands clasped, her husband beside her. Soft warm light, hopeful atmosphere, no recognizable faces.",
+    "ancho": 1080,
+    "alto": 1920
+  },
+  {
+    "id": "ruta15-3C",
+    "prompt": "Realistic photograph of a 1990s Argentine doctor's office, an ultrasound monitor turned on showing a blurry image, medical study envelopes on the desk, cold fluorescent light, no people.",
+    "ancho": 1080,
+    "alto": 1920
+  },
+  {
+    "id": "ruta15-3D",
+    "prompt": "Warm realistic photograph of a mother's hands holding the tiny hands of a newborn baby in a countryside house, window light, emotional tone, no faces.",
+    "ancho": 1080,
+    "alto": 1920
+  },
+  {
+    "id": "ruta15-4B",
+    "prompt": "Realistic night photograph of a gas station on an Argentine highway, a white van parked under the lights, a woman seen from behind sitting on a step holding a water bottle, another woman resting a hand on her shoulder. Sad atmosphere, no recognizable faces.",
+    "ancho": 1080,
+    "alto": 1920
+  },
+  {
+    "id": "ruta15-4C",
+    "prompt": "Realistic photograph inside a dim church, a line of faithful, a woman set apart sitting on a pew while a helper speaks to her quietly. Candle light, no recognizable faces.",
+    "ancho": 1080,
+    "alto": 1920
+  },
+  {
+    "id": "ruta15-4D",
+    "prompt": "Realistic photograph of an empty Argentine farm wooden gate at sunset, tall grass, low sun behind it. Serene but mysterious atmosphere, no people, no objects.",
+    "ancho": 1080,
+    "alto": 1920
+  }
+]
