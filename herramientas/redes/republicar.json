@@ -1,0 +1,10 @@
+{
+  "_nota": "Misterios que ya pegaron (Analytics 25/11-22/12/2026). Uno por día se vuelve a publicar en redes (GUIA 7 quater). 'ultima' = fecha de la última republicación (AAAA-MM-DD) o null.",
+  "lista": [
+    {"id": "misterios-de-la-zona-curva-de-pastorino-ruta-8-venado-tuerto-malon-fantasma", "vistas_mes": 2000, "ultima": null},
+    {"id": "misterios-de-la-zona-santa-fe-objeto-estela-negra-cielo-10-de-diciembre", "vistas_mes": 1200, "ultima": null},
+    {"id": "misterios-de-la-zona-maria-juana-la-llorona-gritos-en-la-noche", "vistas_mes": 552, "ultima": null},
+    {"id": "alcorta-misterio-ruta-90-figura-blanca-carreras", "vistas_mes": 291, "ultima": null},
+    {"id": "misterios-de-la-zona-wheelwright-fantasma-fabrica-induswheel-foto-viral", "vistas_mes": 151, "ultima": null}
+  ]
+}

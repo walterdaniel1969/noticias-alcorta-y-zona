@@ -218,6 +218,13 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    - Foto: `instagramData {"type":"POST"}` / `facebookData {"type":"POST"}`.
      Video: `instagramData {"type":"REEL","showReelOnFeed":true}` / `facebookData {"type":"REEL"}`.
    - `media` (igual en las dos): ["https://noticiasalcortayzona.com/redes/<id>.jpg"] (o .mp4).
+   - **Gancho para que entren a la nota (pedido del dueño, 23/12/2026).** Analytics muestra que casi nadie entra
+     desde las placas de noticias comunes y sí desde los misterios: la gente entra cuando le queda una pregunta.
+     En la placa y en las 2–3 líneas del texto contá **el hecho principal**, pero dejá para la nota el dato que
+     la gente quiere saber: qué dijo la Comuna o la Policía, los detalles, cuándo y dónde, el video, la lista,
+     cómo cobrar, qué pasó después. Ej.: «Choque en la Ruta 90 cerca de Alcorta: lo que se sabe del conductor 👉»,
+     «Aumento de ANSES en enero: cuánto cobra cada uno 👉». **Nunca** inventes ni exageres (nada de «no vas a
+     creer», ni prometer algo que la nota no tiene): el gancho tiene que cumplirse al abrir la nota.
    - Texto de **Instagram**:
      ```
      <emoji> <titular corto>
@@ -271,6 +278,17 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
    - Anotá en el registro cuántas TikTok había en las 24 h (ej.: «TikTok 9/12 en 24 h»).
    El portal vive de Facebook (84 % de las visitas llegan desde redes): cada nota de la zona tiene que estar
    en Facebook con su link apenas se publica en el portal.
+
+### 7 quater. Volver a publicar los misterios que ya pegaron (pedido del dueño, 23/12/2026)
+
+Los misterios no vencen y son lo que más trae lectores. **Una vez por día, en la tanda de las 18:21**, elegí de
+`herramientas/redes/republicar.json` el de más `vistas_mes` cuya `ultima` sea `null` o de hace **10 días o más**
+(y cuya nota tenga al menos 7 días). Publicalo al instante en Facebook e Instagram (y TikTok si hay cupo según 7.7)
+con la misma placa o Reel (`redes/<id>.jpg` o `.mp4`), pero con **texto nuevo**: otro gancho, arrancando por un
+detalle distinto de la historia, por ejemplo «¿Lo viste? En la Ruta 8 dicen que…», y el link a la nota con
+`utm_campaign=<id>-re`. Después actualizá `ultima` con la fecha de hoy (commit). Si una tanda o guardia publica un
+misterio nuevo que en Analytics supera las 300 vistas en un día (el dueño lo pasa o se ve en la captura), agregalo
+a la lista.
 
 ### 7 ter. Recomendados (links de afiliado de Mercado Libre)
 
