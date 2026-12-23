@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/murio-clint-eastwood-96-anos-leyenda-hollywood</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T23:05:05-03:00</news:publication_date>
+      <news:title>Murió Clint Eastwood, leyenda de Hollywood, a los 96 años</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-balance-2026-muro-120-mil-millones-dolar-2027-crecimiento</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -558,14 +566,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-21T06:38:29-03:00</news:publication_date>
       <news:title>Nación también dio asueto a sus empleados el 24 y el 31 de diciembre, pero los bancos quedan afuera y abrirán normalmente</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/sur-de-santa-fe-alerta-naranja-tormentas-lunes-21-granizo-rafagas-90-kmh-hasta-100-mm</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T22:47:52-03:00</news:publication_date>
-      <news:title>Alerta naranja por tormentas fuertes para el lunes en el sur de Santa Fe: granizo, ráfagas de más de 90 km/h y hasta 100 mm</news:title>
     </news:news>
   </url>
 </urlset>

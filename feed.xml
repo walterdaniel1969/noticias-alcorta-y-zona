@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:49:10 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:05:08 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Murió Clint Eastwood, leyenda de Hollywood, a los 96 años</title>
+      <link>https://noticiasalcortayzona.com/notas/murio-clint-eastwood-96-anos-leyenda-hollywood?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/murio-clint-eastwood-96-anos-leyenda-hollywood</guid>
+      <description>La familia confirmó la noticia a través de su vocera. El actor y director, ganador del Oscar por «Los imperdonables» y «Million Dollar Baby», falleció este martes en su casa de Carmel, California.</description>
+      <category>Internacional</category>
+      <pubDate>Tue, 22 Dec 2026 23:05:05 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/murio-clint-eastwood-96-anos-leyenda-hollywood.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/murio-clint-eastwood-96-anos-leyenda-hollywood.jpg" medium="image" />
+    </item>
     <item>
       <title>Milei habló por cadena nacional: sin anuncios, defendió el ajuste, presentó un «muro» de 120 mil millones de dólares y prometió crecimiento en 2027</title>
       <link>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-balance-2026-muro-120-mil-millones-dolar-2027-crecimiento?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 07:54:27 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Misterios de la zona: Hersilia, el pueblo santafesino donde los vecinos filmaron una hamaca y una calesita que se mueven solas</title>
-      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas</guid>
-      <description>En dos plazas distintas, vecinos grabaron juegos que se movían sin nadie encima y sin viento. Uno de los videos muestra una hamaca que no frenó durante más de dos minutos.</description>
-      <category>Provincia</category>
-      <pubDate>Tue, 22 Dec 2026 07:50:13 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-hersilia-hamaca-y-calesita-que-se-mueven-solas.jpg" medium="image" />
     </item>
   </channel>
 </rss>
