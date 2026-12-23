@@ -434,6 +434,20 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   de lugares terminaba en el sur de Santa Fe. Con alerta o tormenta en curso, buscá en cada vuelta «granizo», «tornado» y
   «temporal» + hoy también en el **noroeste bonaerense** (Rojas, Colón, Pergamino, Junín, Ameghino, General Villegas), el
   **sudeste de Córdoba** y **Entre Ríos**: esas tormentas son primicia y llevan placa en redes.
+- **PRIMERO EL VIGÍA (23/12/2026), para gastar menos y llegar antes.** GitHub revisa los medios de la zona **cada 5
+  minutos** sin usar Claude (rama `vigia`) y anota lo nuevo de Alcorta y la zona (y los misterios) en
+  `pendientes.json`. Al empezar cada vuelta: `git clone -q --depth 1 -b vigia https://github.com/walterdaniel1969/noticias-alcorta-y-zona vigia`
+  (pesa casi nada) y leé `vigia/pendientes.json`: cada entrada trae fuente, título, link y si es de Alcorta,
+  urgente o misterio. Mirá `vigia/estado.json`: si `ultima_revision` tiene más de 30 minutos, el vigía está
+  caído y buscás a mano como antes.
+  - **Si hay pendientes nuevos** (que el portal no tenga): esos van primero, Alcorta y urgentes adelante.
+  - **Si no hay nada de la zona:** no recorras todas las fuentes de la zona a mano (ya las miró el vigía). Mirá
+    solo nacionales (una pasada por Infobae últimas noticias) y misterios si en el día van menos de 3.
+    Si tampoco hay nada, terminá **enseguida** («sin novedades»): así cada vuelta vacía gasta casi nada.
+  - Recién si hay algo para publicar clonás el portal completo.
+- **Horario (23/12/2026):** dos guardias por hora (a los :10 y a los :40, de 7 a 23, más la de las 00:40) y una
+  sola tanda grande a las 6:21. La guardia de los :10 y la de los :40 trabajan igual; si una ya publicó un
+  hecho, la otra no lo repite.
 - **Ventana:** solo hechos de las **últimas 3 horas** que el portal todavía no tenga (revisá los `<title>` de
   `notas/*.html` y las notas de `index.html`; buscá por lugar y personas, no solo por título).
 - **Qué es primicia** (en este orden): todo lo nuevo de **Alcorta**; en la zona (lista de la sección 1),
