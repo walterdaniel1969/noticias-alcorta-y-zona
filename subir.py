@@ -46,6 +46,7 @@ for i in range(3):
     hechas = sorted(glob.glob("notas/*.json"), key=lambda r: json.load(open(r, encoding="utf-8")).get("orden", 0))
     for r in hechas[:-4]:
         for x in (".json", ".jpg", ".mp4"): os.path.exists(r[:-5] + x) and os.remove(r[:-5] + x)
+    hechas = hechas[-4:]
     nota["orden"] = 1 + max([json.load(open(r, encoding="utf-8")).get("orden", 0) for r in hechas] or [0])
     ImageOps.exif_transpose(Image.open(FOTO)).convert("RGB").save(f"notas/{ID}.jpg", "JPEG", quality=90)
     if VIDEO: open(f"notas/{ID}.mp4", "wb").write(open(VIDEO, "rb").read())
