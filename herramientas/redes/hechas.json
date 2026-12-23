@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-municipio-denuncia-penal-maltrato-animal-galgo-herido-dos-pitbulls-abandonados",
-    "categoria": "Región",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Firmat: la Municipalidad hizo la denuncia penal por un galgo herido y abandonado y por dos pitbulls que quedaron solos varios días",
-    "bajada": "El Gobierno local llevó los dos casos a la Fiscalía para que la Justicia busque a los responsables y recordó que el abandono y el maltrato animal son delitos.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-9.24.28-PM-scaled.jpeg",
-    "archivo": "redes/firmat-municipio-denuncia-penal-maltrato-animal-galgo-herido-dos-pitbulls-abandonados.jpg"
-  },
-  {
     "id": "venado-tuerto-controles-sanitarios-pileta-parque-municipal-cloro-ph-temporada",
     "categoria": "Región",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1838,5 +1829,15 @@
     "bajada": "Más de 900 personas fueron al «Gran Desfile de Moda» a beneficio de la Escuela Especial José Pedroni. Mirtha cumplirá 100 años el 23 de febrero.",
     "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-6.11.43-PM.jpeg",
     "archivo": "redes/firmat-mirtha-legrand-despedida-tv-recuerdo-desfile-solidario-1989-club-argentino.jpg"
+  },
+  {
+    "id": "combustibles-gobierno-posterga-hasta-febrero-aumento-impuestos-nafta-gasoil-decreto-1525",
+    "categoria": "Economía",
+    "fecha": "Miércoles 23 de diciembre de 2026",
+    "titular": "Nafta y gasoil: el Gobierno vuelve a postergar los aumentos de impuestos a los combustibles hasta el 1° de febrero",
+    "bajada": "El Decreto 1525/2026 corre un mes la suba pendiente de los impuestos a los Combustibles Líquidos y al Dióxido de Carbono, que vencía el 31 de diciembre. No fija precios en surtidor.",
+    "foto": "https://www.infobae.com/resizer/v2/KELLRCY4WRCD5BC5OR47MWK5OI.jpg?auth=c8196a26f304707822f953bec06ddfa5d4e72251a8651edacb9388dc632260a6&smart=true&width=1200&height=630&quality=85",
+    "intentos": 1,
+    "archivo": "redes/combustibles-gobierno-posterga-hasta-febrero-aumento-impuestos-nafta-gasoil-decreto-1525.jpg"
   }
 ]
