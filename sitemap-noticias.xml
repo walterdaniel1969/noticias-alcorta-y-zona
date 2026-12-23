@@ -496,12 +496,4 @@
       <news:title>Alcorta: un auto y un camión térmico chocaron en San Lorenzo y Sarmiento y hubo derrame de gasoil</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-apostador-gano-105-millones-quini-6-siempre-sale-agencia-tito</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T14:47:53-03:00</news:publication_date>
-      <news:title>Venado Tuerto: un apostador acertó cinco números en el Quini 6 y ganó unos 105 millones de pesos, pero todavía no apareció</news:title>
-    </news:news>
-  </url>
 </urlset>

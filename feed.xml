@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:47:08 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:48:29 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>La PDI allanó dos casas de calle Las Heras y detuvo a dos hombres y una mujer. En paralelo, la Fiscalía pidió inactivar un búnker denunciado por los vecinos durante años.</description>
       <category>Policiales</category>
       <pubDate>Wed, 23 Dec 2026 14:47:07 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/Maximino-y-Clavero.webp" type="image/webp" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/Maximino-y-Clavero.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: sin recolección de residuos del 24 al 26 y colectivos solo hasta las 14 en Nochebuena</title>
