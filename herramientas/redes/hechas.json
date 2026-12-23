@@ -1,14 +1,5 @@
 [
   {
-    "id": "malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion",
-    "categoria": "Nación",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Malvinas: el Reino Unido prepara embargar activos argentinos si avanzan las sanciones por el petróleo de Sea Lion",
-    "bajada": "Según el diario británico The Telegraph, Londres redacta una ley para responder a las penalidades que el gobierno de Milei anunció contra empresas vinculadas a la explotación del yacimiento, al norte de las islas.",
-    "foto": "img/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg",
-    "archivo": "redes/malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion.jpg"
-  },
-  {
     "id": "boxeo-tyson-fury-anthony-joshua-pelea-cardiff-netflix-hoy",
     "categoria": "Deportes",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1841,5 +1832,14 @@
     "foto": "img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg",
     "intentos": 2,
     "archivo": "redes/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg"
+  },
+  {
+    "id": "elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 23 de diciembre de 2026",
+    "titular": "Elortondo: mostraron en redes una gran compra de pirotecnia, los vecinos denunciaron y terminó en un operativo policial",
+    "bajada": "Pasó este miércoles a la tarde en la zona de San Martín y Chacabuco. En la localidad rige una norma que prohíbe el uso de pirotecnia.",
+    "foto": "img/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial.jpg",
+    "archivo": "redes/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial.jpg"
   }
 ]
