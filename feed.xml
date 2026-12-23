@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:06:20 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:49:15 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Cadena nacional: Milei agradeció «18 meses difíciles», dijo que 2027 debería ser un año de crecimiento y habló de un blindaje de 120 mil millones de dólares</title>
+      <link>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-que-dijo-balance-2026-crecimiento-2027-blindaje-120-mil-millones?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-cadena-nacional-que-dijo-balance-2026-crecimiento-2027-blindaje-120-mil-millones</guid>
+      <description>En un mensaje grabado de 16 minutos, rodeado por casi todo el Gabinete, el Presidente hizo el balance del año, aseguró que el financiamiento de 2027 ya está cerrado y repasó las reformas aprobadas. No hubo anuncios de medidas nuevas.</description>
+      <category>Nación</category>
+      <pubDate>Tue, 22 Dec 2026 23:49:15 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
+    </item>
     <item>
       <title>Murió Clint Eastwood, leyenda de Hollywood, a los 96 años</title>
       <link>https://noticiasalcortayzona.com/notas/murio-clint-eastwood-96-anos-leyenda-hollywood?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 08:47:24 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-temporal-volaron-techos-arboles-caidos-cortes-de-luz-tornado-el-trebol-granizo-centeno-las-rosas.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-temporal-volaron-techos-arboles-caidos-cortes-de-luz-tornado-el-trebol-granizo-centeno-las-rosas.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Aviso necrológico: falleció Sergio Aníbal Sgreccia</title>
-      <link>https://noticiasalcortayzona.com/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre</guid>
-      <description>Tenía 66 años. Sus restos son velados en la Sala Velatoria de Bv. 25 de Mayo 380 y serán inhumados hoy, en horario a confirmar.</description>
-      <category>Alcorta</category>
-      <pubDate>Tue, 22 Dec 2026 07:54:27 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/aviso-necrologico-sergio-anibal-sgreccia-22-diciembre.jpg" medium="image" />
     </item>
   </channel>
 </rss>
