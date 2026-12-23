@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-controles-sanitarios-pileta-parque-municipal-cloro-ph-temporada",
-    "categoria": "Región",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Venado Tuerto: controlaron el agua de la pileta del Parque Municipal y repartieron kits de análisis a clubes y gremios para la temporada",
-    "bajada": "Seguridad Alimentaria midió cloro y pH en la pileta que abrió la temporada 2026-2027. Camioneros, Soiva y el Jorge Newbery recibieron kits y pronto se suma la colonia de Club Ciudad.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/pileta_control_1.webp",
-    "archivo": "redes/venado-tuerto-controles-sanitarios-pileta-parque-municipal-cloro-ph-temporada.jpg"
-  },
-  {
     "id": "villa-canas-studebaker-union-y-cultura-definen-domingo-final-liga-venadense",
     "categoria": "Deportes",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1839,5 +1830,15 @@
     "foto": "https://www.infobae.com/resizer/v2/KELLRCY4WRCD5BC5OR47MWK5OI.jpg?auth=c8196a26f304707822f953bec06ddfa5d4e72251a8651edacb9388dc632260a6&smart=true&width=1200&height=630&quality=85",
     "intentos": 1,
     "archivo": "redes/combustibles-gobierno-posterga-hasta-febrero-aumento-impuestos-nafta-gasoil-decreto-1525.jpg"
+  },
+  {
+    "id": "venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio",
+    "categoria": "Región",
+    "fecha": "Miércoles 23 de diciembre de 2026",
+    "titular": "Venado Tuerto: sin recolección de residuos del 24 al 26 y colectivos solo hasta las 14 en Nochebuena",
+    "bajada": "La Municipalidad informó cómo funcionarán la salud, el transporte urbano, el estacionamiento medido, la terminal y el cementerio durante las fiestas.",
+    "foto": "https://sur24.cdnartic.ar/media/2025/05/palacio_municipal.jpg",
+    "intentos": 1,
+    "archivo": "redes/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio.jpg"
   }
 ]
