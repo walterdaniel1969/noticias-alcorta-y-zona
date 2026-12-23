@@ -506,6 +506,22 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
      solo si no hay nada de eso, el país. Al menos 2 de los 3 del día tienen que ser de esta zona, cada uno con placa y Reel al
   instante, con títulos que empiecen con «Misterios de la zona:» o «Misterios argentinos:» y un gancho concreto
   (lugar + lo que vieron). Si al mediodía todavía no salió ninguno, la próxima guardia lo busca primero.
+- **Notas que generan debate (pedido del dueño, 23/12/2026).** Las notas polémicas o revulsivas hacen que la
+  gente comente y comparta, y eso es lo que más empuja el alcance en Facebook e Instagram. En cada vuelta buscá
+  también temas de la zona que dividan opiniones y publicalos al instante, como cualquier primicia: aumentos de
+  tasas, tarifas, colectivos o combustible; decisiones de comunas y municipios (obras, multas, ordenanzas,
+  horarios, permisos); inseguridad, picadas, motos con escape libre, animales sueltos, basurales, calles rotas,
+  obras demoradas; cortes de luz y agua; reclamos de vecinos; medidas del gobierno provincial o nacional que
+  pegan en el bolsillo de la zona; fallos o castigos que la gente discute. Cómo hacerlo:
+  - El título y el gancho van directo al conflicto (qué se decidió, a quién le pega, cuánto cuesta) y la placa o el
+    posteo terminan con una pregunta a los lectores («¿Estás de acuerdo?», «¿Qué harías vos?», «¿En tu pueblo
+    pasa lo mismo?»).
+  - La polémica sale de los hechos, nunca inventada ni exagerada: todo lo que dice la nota tiene que estar en la
+    fuente. Si hay dos partes, que aparezcan las dos (el reclamo y la respuesta de la comuna, del gobierno o del
+    acusado); en temas políticos, tratá igual a todos los partidos y no opines.
+  - Nunca: acusar a una persona con nombre sin una fuente que lo diga, burlarse de vecinos comunes, insultos, ni
+    temas que ataquen a alguien por su origen, religión o condición. Se discute la medida o el hecho, no a una
+    persona común.
 - **Contenido valioso, con la misma prioridad que las primicias (pedido del dueño, 20/12/2026).** En cada
   vuelta buscá también contenido que la gente quiera leer y compartir, aunque no sea de última hora:
   - **Misterios y paranormales** de la zona y del país (sección 1 ter: casos actuales, apariciones, luces en el
