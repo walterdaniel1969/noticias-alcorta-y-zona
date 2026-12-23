@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/combustibles-gobierno-posterga-hasta-febrero-aumento-impuestos-nafta-gasoil-decreto-1525</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T07:17:37-03:00</news:publication_date>
+      <news:title>Nafta y gasoil: el Gobierno vuelve a postergar los aumentos de impuestos a los combustibles hasta el 1° de febrero</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
