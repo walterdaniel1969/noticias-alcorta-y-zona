@@ -52,10 +52,6 @@ Reglas para Alcorta:
 
 ### 1 ter. Historias con gancho (misterios, curiosidades, vecinos)
 
-- **Imágenes ilustrativas propias, gratis (23/12/2026):** si una historia necesita imágenes generadas (escenas de un
-  misterio, una serie), agregá `{"id": "...", "prompt": "<en inglés, realista>", "ancho": 1080, "alto": 1920}` a
-  `herramientas/imagenes/pedidos.json` y pusheá: GitHub las genera solo en 2–10 minutos en
-  `herramientas/imagenes/salida/<id>.jpg`, sin plan ni límite diario y sin marca de agua. Pie de foto: «Imagen ilustrativa».
 
 La nota «Misterio en la Ruta Provincial 90» (dama de blanco, dic 2026) fue la más leída del portal por
 lejos: más de 240 lectores en un día, casi todos desde Facebook. En cada tanda buscá también (WebSearch)
