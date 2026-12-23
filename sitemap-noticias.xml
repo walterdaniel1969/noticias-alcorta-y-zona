@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T14:47:07-03:00</news:publication_date>
+      <news:title>Firmat: tres detenidos en nuevos allanamientos por narcomenudeo y se acerca el primer derrumbe de un búnker en la ciudad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -494,22 +502,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-21T14:47:53-03:00</news:publication_date>
       <news:title>Venado Tuerto: un apostador acertó cinco números en el Quini 6 y ganó unos 105 millones de pesos, pero todavía no apareció</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-candioti-luz-violeta-vacas-girando-en-circulos-expediente-reservado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T13:49:01-03:00</news:publication_date>
-      <news:title>Misterios de la zona: la luz violeta de Candioti que hizo girar a las vacas en círculos y cuyo expediente quedó «reservado»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/paro-cgt-balance-gobierno-minimizo-incidentes-avellaneda-moron-plan-de-accion-reunion-pettovello-29</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T13:49:01-03:00</news:publication_date>
-      <news:title>Paro de la CGT: el Gobierno dijo que no hubo acatamiento, hubo tensión en Avellaneda y Morón y la central anunció un plan de acción continuo</news:title>
     </news:news>
   </url>
 </urlset>
