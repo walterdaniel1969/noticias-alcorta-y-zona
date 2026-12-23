@@ -1,0 +1,38 @@
+name: Vigía de fuentes
+
+# Cada 5 minutos revisa los medios de la zona (rama `vigia`, vigia.py) y anota lo nuevo en pendientes.json,
+# para que la guardia de primicias no tenga que salir a buscar. No usa Claude ni dispara Cloudflare.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: vigia
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Revisar fuentes
+        run: python3 vigia.py
+      - name: Guardar
+        run: |
+          git config user.name "vigia-bot"
+          git config user.email "vigia-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -q -m "[CF-Pages-Skip] Vigía $(TZ=America/Argentina/Buenos_Aires date +%d/%m\ %H:%M)"
+          for i in 1 2 3; do git pull --rebase -q origin vigia && git push -q origin HEAD:vigia && break; sleep 5; done
