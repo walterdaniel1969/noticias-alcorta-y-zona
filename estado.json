@@ -1,10 +1,5 @@
 {
- "ultima_revision": "2026-12-23T07:02-03:00",
+ "ultima_revision": "2026-12-23T07:04-03:00",
  "fuentes": 15,
- "errores": [
-  "Sur24: HTTPError",
-  "El Correo de Firmat: URLError",
-  "El Litoral - Regionales: HTTPError",
-  "El Ciudadano: HTTPError"
- ]
+ "errores": []
 }
