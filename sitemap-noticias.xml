@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T19:17:26-03:00</news:publication_date>
+      <news:title>Elortondo: mostraron en redes una gran compra de pirotecnia, los vecinos denunciaron y terminó en un operativo policial</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -446,46 +454,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-21T19:52:36-03:00</news:publication_date>
       <news:title>Paro aeronáutico: el Gobierno dictó la conciliación obligatoria y ATE tendrá que suspender las medidas que afectaban vuelos de Rosario y Sauce Viejo en las Fiestas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/tormenta-granizo-gran-tamano-rojas-ameghino-sur-cordoba-entre-rios-santa-fe</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T19:05:52-03:00</news:publication_date>
-      <news:title>Fuerte tormenta con granizo de gran tamaño en Rojas y Ameghino: también afecta al sur de Córdoba, Entre Ríos y Santa Fe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-megaestafa-inmobiliaria-marcelo-sava-se-entrego-carcel-melincue</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T18:42:36-03:00</news:publication_date>
-      <news:title>Venado Tuerto: Marcelo Sava, condenado por la megaestafa inmobiliaria, se entregó en la Comisaría Segunda y lo llevan a la cárcel de Melincué</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/elortondo-ruta-90-ocho-anos-prision-dueno-auto-cuatro-kilos-cocaina-reincidente</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T18:42:36-03:00</news:publication_date>
-      <news:title>Elortondo: le dieron ocho años de prisión al dueño del auto que llevaba más de cuatro kilos de cocaína por la Ruta 90 hacia Venado Tuerto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/dolar-blue-supero-1700-riesgo-pais-bajo-de-800-puntos-cierre-lunes-21</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T18:42:36-03:00</news:publication_date>
-      <news:title>El dólar blue superó los 1.700 pesos y cerró en $1.705, mientras el riesgo país bajó de los 800 puntos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/puente-santa-fe-santo-tome-se-inaugura-20-de-marzo-2027-pullaro</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T18:42:36-03:00</news:publication_date>
-      <news:title>Pullaro puso fecha: el nuevo puente carretero entre Santa Fe y Santo Tomé se inaugurará el 20 de marzo de 2027</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:19:02 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:17:27 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Elortondo: mostraron en redes una gran compra de pirotecnia, los vecinos denunciaron y terminó en un operativo policial</title>
+      <link>https://noticiasalcortayzona.com/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial</guid>
+      <description>Pasó este miércoles a la tarde en la zona de San Martín y Chacabuco, donde funciona una fábrica de hielo. En la localidad rige una norma que prohíbe el uso de pirotecnia.</description>
+      <category>Policiales</category>
+      <pubDate>Wed, 23 Dec 2026 19:17:26 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/Yy6GYCj6KktCDdcG4mPKMuRa5C4=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/operativo_elortondo.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/Yy6GYCj6KktCDdcG4mPKMuRa5C4=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/operativo_elortondo.webp" medium="image" />
+    </item>
     <item>
       <title>Santa Fe: el río Paraná llegó a 5,49 metros y el INA prevé que pase los 6 metros en los primeros días de enero</title>
       <link>https://noticiasalcortayzona.com/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 16:53:06 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/copa-argentina-2027-sorteo-central-douglas-haig-newells-canuelas.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/copa-argentina-2027-sorteo-central-douglas-haig-newells-canuelas.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Misterios de la zona: el «Loco de los Techos», la sombra que saltaba de casa en casa en los barrios de Santa Fe después de la inundación</title>
-      <link>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario</guid>
-      <description>Vecinos de barrio Centenario aseguraron ver a un hombre de negro, altísimo, que daba saltos imposibles por los techos. Hubo persecuciones, disparos y patrullajes, pero nunca lo atraparon.</description>
-      <category>Provincia</category>
-      <pubDate>Tue, 22 Dec 2026 15:54:04 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg" medium="image" />
     </item>
   </channel>
 </rss>
