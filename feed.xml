@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:17:27 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:19:09 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Pasó este miércoles a la tarde en la zona de San Martín y Chacabuco, donde funciona una fábrica de hielo. En la localidad rige una norma que prohíbe el uso de pirotecnia.</description>
       <category>Policiales</category>
       <pubDate>Wed, 23 Dec 2026 19:17:26 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/Yy6GYCj6KktCDdcG4mPKMuRa5C4=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/operativo_elortondo.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/Yy6GYCj6KktCDdcG4mPKMuRa5C4=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/operativo_elortondo.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial.jpg" medium="image" />
     </item>
     <item>
       <title>Santa Fe: el río Paraná llegó a 5,49 metros y el INA prevé que pase los 6 metros en los primeros días de enero</title>
