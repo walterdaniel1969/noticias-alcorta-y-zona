@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:48:29 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:47:15 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Milei frente a Rosemblat en Casa Rosada: «A los jubilados no se les pega» y defendió el orden en las marchas del Congreso</title>
+      <link>https://noticiasalcortayzona.com/notas/milei-rosemblat-entrevista-casa-rosada-jubilados-no-se-les-pega?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-rosemblat-entrevista-casa-rosada-jubilados-no-se-les-pega</guid>
+      <description>El mano a mano por el streaming Gelatina arrancó pasadas las 16.15. La primera pregunta fue por los jubilados y la represión en las protestas de los miércoles; el Presidente dijo que el problema previsional «no es de ahora».</description>
+      <category>Nación</category>
+      <pubDate>Wed, 23 Dec 2026 16:47:15 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
+    </item>
     <item>
       <title>Firmat: tres detenidos en nuevos allanamientos por narcomenudeo y se acerca el primer derrumbe de un búnker en la ciudad</title>
       <link>https://noticiasalcortayzona.com/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 14:53:02 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/puente-acompanamiento-whatsapp-2212.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/puente-acompanamiento-whatsapp-2212.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Se cayó la sesión del Senado: el oficialismo no consiguió quórum y el acuerdo comercial con Estados Unidos pasa para 2027</title>
-      <link>https://noticiasalcortayzona.com/notas/senado-sin-quorum-se-cayo-sesion-acuerdo-comercial-estados-unidos-arti-2027?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/senado-sin-quorum-se-cayo-sesion-acuerdo-comercial-estados-unidos-arti-2027</guid>
-      <description>La Libertad Avanza no llegó a los 37 senadores necesarios tras las ausencias de radicales, legisladores de gobernadores y de Convicción Federal. Era la última sesión del año.</description>
-      <category>Nación</category>
-      <pubDate>Tue, 22 Dec 2026 13:53:35 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/senado-sin-quorum-se-cayo-sesion-acuerdo-comercial-estados-unidos-arti-2027.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/senado-sin-quorum-se-cayo-sesion-acuerdo-comercial-estados-unidos-arti-2027.jpg" medium="image" />
     </item>
   </channel>
 </rss>
