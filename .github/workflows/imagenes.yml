@@ -1,0 +1,36 @@
+name: Imágenes Nano Banana Pro
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "herramientas/imagenes/pedidos.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imagenes
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Generar imágenes
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+        run: python3 herramientas/imagenes/generar_fal.py
+      - name: Guardar
+        run: |
+          git config user.name "imagenes-bot"
+          git config user.email "imagenes-bot@users.noreply.github.com"
+          git add herramientas/imagenes/salida
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "[CF-Pages-Skip] Imágenes generadas"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
