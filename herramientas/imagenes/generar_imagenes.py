@@ -35,7 +35,8 @@ def limpiar(destino):
     nh = h - corte
     nw = int(w * nh / h)
     x = (w - nw) // 2
-    im.crop((x, 0, x + nw, nh)).resize((w, h), Image.LANCZOS).save(destino, quality=92)
+    escala = max(1.0, 1080 / w)  # el servicio gratis a veces entrega más chico: llevar a 1080 de ancho
+    im.crop((x, 0, x + nw, nh)).resize((round(w * escala), round(h * escala)), Image.LANCZOS).save(destino, quality=92)
 
 
 def main():
