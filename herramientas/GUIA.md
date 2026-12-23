@@ -62,7 +62,8 @@ localidad al principio del título) y en las placas de redes.
   que lo sobrenatural es real ni burlarse del testigo. Sumá, si existe, la explicación posible.
 - Nunca inventes testigos, fotos ni datos. Solo historias publicadas por una fuente o contadas por un vecino.
 - No las uses si hay una tragedia reciente con víctimas: no se le atribuye un choque o una muerte a un mito.
-- **Zona ampliada (pedido del dueño, 18/12/2026):** los misterios pueden ser de todo el país, con el título «Misterios argentinos: …» (categoría Nación). Antes de elegir uno, revisá que no esté publicado (títulos de `notas/`) ni programado (`herramientas/programadas/`).
+- **Solo casos actuales y primero la zona sur cercana (pedido del dueño, 23/12/2026):** ver las dos reglas de la sección 13 («Misterios: el motor del portal»). Nada de casos de 1960 o más viejos, ni leyendas o crímenes históricos.
+- **Zona ampliada (pedido del dueño, 18/12/2026; ahora solo si no hay casos actuales de la zona sur):** los misterios pueden ser de todo el país, con el título «Misterios argentinos: …» (categoría Nación). Antes de elegir uno, revisá que no esté publicado (títulos de `notas/`) ni programado (`herramientas/programadas/`).
 - **Además de la placa, hacé un Reel** (pedido del dueño, 18/12/2026: los misterios y lo paranormal son lo que mejor anda). Con la foto real de la nota armá un guion en `herramientas/redes/guiones/reel-misterio-<tema>.json` (categoría "Misterios de la zona", 5 escenas de 4,5 s con la misma foto y carteles lugar/dato/capitulo/cita, `subtitulos: false`, `musica: "auto"`; ver `reel-misterio-hamacas-firmat.json`) y agregalo a `cola.json` con id `reel-misterio-<tema>`, `guion` y `sin_subtitulos: true`. Se publica como Reel (IG + FB + TikTok) al instante, apenas está listo, igual que las placas (sección 7, punto 4).
 
 ## 2. Cómo escribir
@@ -475,12 +476,22 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
 - **Misterios: el motor del portal (Analytics 25/11–22/12/2026).** De las 7 páginas más vistas, 5 son misterios:
   la curva de Pastorino (2.000 vistas), el objeto con estela (1.200), los gritos de «la Llorona» (552), la Ruta 90
   (291) y la «mujer» que dice… (151); el 90 % de los lectores llega por Facebook. Por eso: **al menos 3 misterios
-  nuevos por día** entre guardias y tandas (de la zona primero, después del país), cada uno con placa y Reel al
+  nuevos por día** entre guardias y tandas, con estas dos reglas del dueño (23/12/2026):
+  1. **Solo casos actuales.** El avistamiento, la aparición, el video o el testimonio tienen que ser de ahora:
+     de los **últimos meses** (como máximo 1–2 años). «Los misterios del año 1960 o más viejos no le importan a
+     nadie». Nada de leyendas antiguas, crímenes históricos, batallas ni casos de los 70, 80 o 90 (Pavón, Totoras
+     1886, fantasma de 1930, Uritorco 1986, Madariaga 1993, etc.). Un lugar con fama vieja sirve solo si hay un
+     hecho **nuevo y fechado** (alguien lo vio o lo filmó este año), y la nota se cuenta desde ese hecho nuevo.
+  2. **Primero la zona sur cercana**, para no perder a los lectores locales (Analytics 23/12: Alcorta −85 % y
+     Venado Tuerto −96 % mientras Santa Fe capital subía): Alcorta, Bigand, Máximo Paz, Peyrano, Santa Teresa,
+     Carreras, Pavón Arriba, Juncal, Arteaga, Chabás, Firmat, Villa Constitución, Godeken, Cañada de Gómez,
+     Casilda, Venado Tuerto, Elortondo, Melincué, Wheelwright, Hughes, Acebal. Después el resto de la provincia, y
+     solo si no hay nada de eso, el país. Al menos 2 de los 3 del día tienen que ser de esta zona, cada uno con placa y Reel al
   instante, con títulos que empiecen con «Misterios de la zona:» o «Misterios argentinos:» y un gancho concreto
   (lugar + lo que vieron). Si al mediodía todavía no salió ninguno, la próxima guardia lo busca primero.
 - **Contenido valioso, con la misma prioridad que las primicias (pedido del dueño, 20/12/2026).** En cada
   vuelta buscá también contenido que la gente quiera leer y compartir, aunque no sea de última hora:
-  - **Misterios y paranormales** de la zona y del país (sección 1 ter: leyendas, apariciones, luces en el
+  - **Misterios y paranormales** de la zona y del país (sección 1 ter: casos actuales, apariciones, luces en el
     cielo, casas embrujadas, relatos de vecinos y de canales de YouTube o páginas de misterio, contados como
     relato, sin verificar si lo sobrenatural es cierto). Son lo que más lee el portal.
   - **Historias de vecinos y curiosidades** de Alcorta y la zona: personajes, emprendedores, récords,
