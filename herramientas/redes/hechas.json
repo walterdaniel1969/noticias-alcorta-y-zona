@@ -1,14 +1,5 @@
 [
   {
-    "id": "villa-canas-studebaker-union-y-cultura-definen-domingo-final-liga-venadense",
-    "categoria": "Deportes",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Villa Cañás: Studebaker y Unión y Cultura de Murphy definen el domingo la final de la Liga Venadense después del 0 a 0 de la ida",
-    "bajada": "El partido es a las 18 en el estadio «Pilín» Montoto. A la misma hora, Ciudad Nueva y Centenario juegan la final de Reserva B.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/studebaker_1.webp",
-    "archivo": "redes/villa-canas-studebaker-union-y-cultura-definen-domingo-final-liga-venadense.jpg"
-  },
-  {
     "id": "malvinas-reino-unido-evalua-embargar-activos-argentinos-sanciones-sea-lion",
     "categoria": "Nación",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1840,5 +1831,15 @@
     "foto": "https://sur24.cdnartic.ar/media/2025/05/palacio_municipal.jpg",
     "intentos": 1,
     "archivo": "redes/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio.jpg"
+  },
+  {
+    "id": "firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 23 de diciembre de 2026",
+    "titular": "Firmat: tres detenidos en nuevos allanamientos por narcomenudeo y se acerca el primer derrumbe de un búnker en la ciudad",
+    "bajada": "La PDI allanó dos casas de calle Las Heras y detuvo a dos hombres y una mujer. En paralelo, la Fiscalía pidió inactivar un búnker denunciado por los vecinos durante años.",
+    "foto": "img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg",
+    "intentos": 2,
+    "archivo": "redes/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg"
   }
 ]
