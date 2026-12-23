@@ -434,6 +434,16 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   de lugares terminaba en el sur de Santa Fe. Con alerta o tormenta en curso, buscá en cada vuelta «granizo», «tornado» y
   «temporal» + hoy también en el **noroeste bonaerense** (Rojas, Colón, Pergamino, Junín, Ameghino, General Villegas), el
   **sudeste de Córdoba** y **Entre Ríos**: esas tormentas son primicia y llevan placa en redes.
+- **La placa la hace la propia guardia, en el momento (pedido del dueño, 23/12/2026).** Una foto sin la placa
+  del portal no se reconoce en el muro y nos quita presencia, y esperar a GitHub tarda 3–8 minutos. Para notas
+  con foto (no Reels): después de `publicar.py` y de agregar la nota a `herramientas/redes/cola.json`, corré
+  `python3 -I herramientas/redes/generar.py` (tarda menos de 1 segundo, deja `redes/<id>.jpg` y pasa la nota a
+  `hechas.json`). Mirá la placa con Read (sin logos de otros medios, título entero) y hacé **un solo commit** con
+  la nota, la placa, `cola.json` y `hechas.json`. Apenas está el push, publicá **Facebook e Instagram (y TikTok si
+  hay cupo) a la vez con la placa** (https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/redes/<id>.jpg),
+  con el link de la nota en Facebook. Los Reels (misterios, videos) los sigue haciendo GitHub porque necesitan
+  ffmpeg y voz: para esos, Facebook sale primero con la foto y el link, y el Reel cuando esté. Si `generar.py`
+  falla, no frenes: Facebook con la foto y el link, y la placa la hace GitHub.
 - **PRIMERO EL VIGÍA (23/12/2026), para gastar menos y llegar antes.** GitHub revisa los medios de la zona **cada 5
   minutos** sin usar Claude (rama `vigia`) y anota lo nuevo de Alcorta y la zona (y los misterios) en
   `pendientes.json`. Al empezar cada vuelta: `git clone -q --depth 1 -b vigia https://github.com/walterdaniel1969/noticias-alcorta-y-zona vigia`
