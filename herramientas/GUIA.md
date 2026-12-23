@@ -454,6 +454,12 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   Facebook e Instagram (páginas de comunas, radios como Radio Líder Bigand 90, bomberos) **no se pueden leer
   desde acá**: no lo intentes ni uses la sesión del dueño. Lo que publiquen ahí entra solo si otro medio lo
   levanta o si llega por mail.
+- **Misterios: el motor del portal (Analytics 25/11–22/12/2026).** De las 7 páginas más vistas, 5 son misterios:
+  la curva de Pastorino (2.000 vistas), el objeto con estela (1.200), los gritos de «la Llorona» (552), la Ruta 90
+  (291) y la «mujer» que dice… (151); el 90 % de los lectores llega por Facebook. Por eso: **al menos 3 misterios
+  nuevos por día** entre guardias y tandas (de la zona primero, después del país), cada uno con placa y Reel al
+  instante, con títulos que empiecen con «Misterios de la zona:» o «Misterios argentinos:» y un gancho concreto
+  (lugar + lo que vieron). Si al mediodía todavía no salió ninguno, la próxima guardia lo busca primero.
 - **Contenido valioso, con la misma prioridad que las primicias (pedido del dueño, 20/12/2026).** En cada
   vuelta buscá también contenido que la gente quiera leer y compartir, aunque no sea de última hora:
   - **Misterios y paranormales** de la zona y del país (sección 1 ter: leyendas, apariciones, luces en el
