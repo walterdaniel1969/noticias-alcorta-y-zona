@@ -482,6 +482,9 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
      nadie». Nada de leyendas antiguas, crímenes históricos, batallas ni casos de los 70, 80 o 90 (Pavón, Totoras
      1886, fantasma de 1930, Uritorco 1986, Madariaga 1993, etc.). Un lugar con fama vieja sirve solo si hay un
      hecho **nuevo y fechado** (alguien lo vio o lo filmó este año), y la nota se cuenta desde ese hecho nuevo.
+     **Excepción (dueño, 23/12/2026):** las **leyendas vivas de la zona sur cercana**, las que el boca a boca
+     mantiene hoy y la gente sigue contando (como la curva de Pastorino, la nota más leída del mes), sí sirven,
+     contadas desde lo que dicen hoy los vecinos.
   2. **Primero la zona sur cercana**, para no perder a los lectores locales (Analytics 23/12: Alcorta −85 % y
      Venado Tuerto −96 % mientras Santa Fe capital subía): Alcorta, Bigand, Máximo Paz, Peyrano, Santa Teresa,
      Carreras, Pavón Arriba, Juncal, Arteaga, Chabás, Firmat, Villa Constitución, Godeken, Cañada de Gómez,
