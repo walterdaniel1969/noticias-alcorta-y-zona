@@ -1,17 +1,91 @@
 [
- {"nombre": "Región 360", "tipo": "rss", "url": "https://region360.com.ar/feed/"},
- {"nombre": "Venado 24", "tipo": "rss", "url": "https://www.venado24.com.ar/rss"},
- {"nombre": "Sur24", "tipo": "rss", "url": "https://www.sur24.com.ar/feed/"},
- {"nombre": "El Correo de Firmat", "tipo": "rss", "url": "https://elcorreodefirmat.com.ar/feed/"},
- {"nombre": "Pueblo Regional", "tipo": "rss", "url": "https://puebloregional.com.ar/feed/"},
- {"nombre": "Casilda Plus", "tipo": "html", "url": "https://casildaplus.com/", "patron": "casildaplus\\.com/.+_a"},
- {"nombre": "La Cima / Radio Imagen", "tipo": "html", "url": "http://lacimaimagen.com.ar/", "patron": "lacimaimagen\\.com\\.ar/.*\\d"},
- {"nombre": "La Capital - La Región", "tipo": "html", "url": "https://www.lacapital.com.ar/secciones/laregion.html", "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html"},
- {"nombre": "La Capital - Policiales", "tipo": "html", "url": "https://www.lacapital.com.ar/secciones/policiales.html", "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html"},
- {"nombre": "La Capital - Alcorta", "tipo": "html", "url": "https://www.lacapital.com.ar/alcorta-a1004991.html", "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html", "todo": true},
- {"nombre": "Rosario3", "tipo": "html", "url": "https://www.rosario3.com/", "patron": "rosario3\\.com/.+\\.html"},
- {"nombre": "El Litoral - Regionales", "tipo": "html", "url": "https://www.ellitoral.com/regionales", "patron": "ellitoral\\.com/.+_0_"},
- {"nombre": "Aire de Santa Fe", "tipo": "html", "url": "https://www.airedesantafe.com.ar/", "patron": "airedesantafe\\.com\\.ar/.+-n\\d+"},
- {"nombre": "Conclusión", "tipo": "rss", "url": "https://www.conclusion.com.ar/feed/"},
- {"nombre": "El Ciudadano", "tipo": "html", "url": "https://www.elciudadano.com.ar/", "patron": "elciudadano\\.com\\.ar/.+"}
+ {
+  "nombre": "Región 360",
+  "tipo": "rss",
+  "url": "https://region360.com.ar/feed/"
+ },
+ {
+  "nombre": "Venado 24",
+  "tipo": "rss",
+  "url": "https://www.venado24.com.ar/rss"
+ },
+ {
+  "nombre": "Pueblo Regional",
+  "tipo": "rss",
+  "url": "https://puebloregional.com.ar/feed/"
+ },
+ {
+  "nombre": "Casilda Plus",
+  "tipo": "html",
+  "url": "https://casildaplus.com/",
+  "patron": "casildaplus\\.com/.+_a"
+ },
+ {
+  "nombre": "La Cima / Radio Imagen",
+  "tipo": "html",
+  "url": "http://lacimaimagen.com.ar/",
+  "patron": "lacimaimagen\\.com\\.ar/.*\\d"
+ },
+ {
+  "nombre": "La Capital - La Región",
+  "tipo": "html",
+  "url": "https://www.lacapital.com.ar/secciones/laregion.html",
+  "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html"
+ },
+ {
+  "nombre": "La Capital - Policiales",
+  "tipo": "html",
+  "url": "https://www.lacapital.com.ar/secciones/policiales.html",
+  "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html"
+ },
+ {
+  "nombre": "La Capital - Alcorta",
+  "tipo": "html",
+  "url": "https://www.lacapital.com.ar/alcorta-a1004991.html",
+  "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html",
+  "todo": true
+ },
+ {
+  "nombre": "Rosario3",
+  "tipo": "html",
+  "url": "https://www.rosario3.com/",
+  "patron": "rosario3\\.com/.+\\.html"
+ },
+ {
+  "nombre": "Aire de Santa Fe",
+  "tipo": "html",
+  "url": "https://www.airedesantafe.com.ar/",
+  "patron": "airedesantafe\\.com\\.ar/.+-n\\d+"
+ },
+ {
+  "nombre": "Conclusión",
+  "tipo": "rss",
+  "url": "https://www.conclusion.com.ar/feed/"
+ },
+ {
+  "nombre": "Sur24",
+  "tipo": "html",
+  "url": "https://www.sur24.com.ar/",
+  "patron": "sur24\\.com\\.ar/.+"
+ },
+ {
+  "nombre": "El Litoral - Regionales",
+  "tipo": "html",
+  "url": "https://www.ellitoral.com/index.php/um/regionales",
+  "patron": "ellitoral\\.com/.+_0_"
+ },
+ {
+  "nombre": "La Capital - Venado Tuerto",
+  "tipo": "html",
+  "url": "https://www.lacapital.com.ar/venado-tuerto-a22169.html",
+  "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html",
+  "todo": true
+ },
+ {
+  "nombre": "La Capital - Sur santafesino",
+  "tipo": "html",
+  "url": "https://www.lacapital.com.ar/sur-santafesino-a1019322.html",
+  "patron": "lacapital\\.com\\.ar/.+-n\\d+\\.html",
+  "todo": true
+ }
 ]
