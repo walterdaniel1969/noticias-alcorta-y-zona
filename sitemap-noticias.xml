@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T18:17:36-03:00</news:publication_date>
+      <news:title>Santa Fe: el río Paraná llegó a 5,49 metros y el INA prevé que pase los 6 metros en los primeros días de enero</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/milei-rosemblat-entrevista-casa-rosada-jubilados-no-se-les-pega</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -478,30 +486,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-21T18:42:36-03:00</news:publication_date>
       <news:title>Pullaro puso fecha: el nuevo puente carretero entre Santa Fe y Santo Tomé se inaugurará el 20 de marzo de 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/sur-santa-fe-aviso-corto-plazo-tormentas-fuertes-constitucion-general-lopez-caseros-hasta-1930</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T17:48:00-03:00</news:publication_date>
-      <news:title>Aviso a corto plazo: tormentas fuertes con posible granizo hasta las 19:30 en Constitución, General López, Caseros y Rosario</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/florentino-ameghino-tormenta-impactante-pedrada-piedras-granizo-21-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T17:12:56-03:00</news:publication_date>
-      <news:title>Tormentas en la región: impactante pedrada en Florentino Ameghino</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T16:48:52-03:00</news:publication_date>
-      <news:title>Alcorta: un auto y un camión térmico chocaron en San Lorenzo y Sarmiento y hubo derrame de gasoil</news:title>
     </news:news>
   </url>
 </urlset>

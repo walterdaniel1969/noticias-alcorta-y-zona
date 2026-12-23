@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:48:23 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:17:38 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Santa Fe: el río Paraná llegó a 5,49 metros y el INA prevé que pase los 6 metros en los primeros días de enero</title>
+      <link>https://noticiasalcortayzona.com/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos</guid>
+      <description>El agua sigue subiendo en el puerto santafesino: el pronóstico marca 5,63 metros para el 29 de diciembre y 6,01 para el 5 de enero. Ya hay 335 personas alojadas en dos centros municipales.</description>
+      <category>Provincia</category>
+      <pubDate>Wed, 23 Dec 2026 18:17:36 -0300</pubDate>
+      <enclosure url="https://media.lacapital.com.ar/p/4dd15bbba6959dd2af7b0ee1c82dbd2c/adjuntos/204/imagenes/103/609/0103609945/1200x675/smart/parana-rio-laguna-setubal.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://media.lacapital.com.ar/p/4dd15bbba6959dd2af7b0ee1c82dbd2c/adjuntos/204/imagenes/103/609/0103609945/1200x675/smart/parana-rio-laguna-setubal.jpg" medium="image" />
+    </item>
     <item>
       <title>Milei frente a Rosemblat en Casa Rosada: «A los jubilados no se les pega» y defendió el orden en las marchas del Congreso</title>
       <link>https://noticiasalcortayzona.com/notas/milei-rosemblat-entrevista-casa-rosada-jubilados-no-se-les-pega?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 15:54:04 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Vivís lejos de tu mamá o tu papá: lanzan un servicio por WhatsApp para acompañarlos a la distancia</title>
-      <link>https://noticiasalcortayzona.com/notas/puente-acompanamiento-whatsapp-2212?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/puente-acompanamiento-whatsapp-2212</guid>
-      <description>Puente hace check-in diario, ordena turnos y recetas, ayuda a detectar estafas y manda un informe semanal a los hijos. Abren 10 cupos fundadores con cobertura digital en todo el país.</description>
-      <category>Sociedad</category>
-      <pubDate>Tue, 22 Dec 2026 14:53:02 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/puente-acompanamiento-whatsapp-2212.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/puente-acompanamiento-whatsapp-2212.jpg" medium="image" />
     </item>
   </channel>
 </rss>
