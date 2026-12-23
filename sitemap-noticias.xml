@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/milei-entrevista-pedro-rosemblat-gelatina-casa-rosada-hoy-16-horas-como-verla</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T11:47:41-03:00</news:publication_date>
+      <news:title>Milei frente a Pedro Rosemblat: el mano a mano en Casa Rosada es hoy a las 16 y se verá por Gelatina</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/combustibles-gobierno-posterga-hasta-febrero-aumento-impuestos-nafta-gasoil-decreto-1525</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -494,94 +502,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-21T13:49:01-03:00</news:publication_date>
       <news:title>Paro de la CGT: el Gobierno dijo que no hubo acatamiento, hubo tensión en Avellaneda y Morón y la central anunció un plan de acción continuo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-repavimentacion-bulevar-25-de-mayo-reasfaltado-cinco-sectores-500-millones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
-      <news:title>Alcorta: repavimentaron dos tramos del Bulevar 25 de Mayo y avanza el reasfaltado de cinco sectores con más de 500 millones de pesos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-pullaro-inauguro-avenida-circunvalacion-rutas-8-y-33</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
-      <news:title>Venado Tuerto: Pullaro inauguró la avenida Circunvalación, que une las rutas 8 y 33 por fuera de la ciudad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/melincue-gabriela-bordon-trail-running-patagonia-run-el-cruce-100-km</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
-      <news:title>Melincué: Gabriela Bordón cerró el año con los 70 kilómetros de Patagonia Run y los 100 de El Cruce en la montaña</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-perpetua-jefe-los-saltenos-villazon-crimen-orona-empalme-graneros</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
-      <news:title>Rosario: condenaron a prisión perpetua al jefe de Los Salteños por ordenar desde la cárcel un crimen en Empalme Graneros</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/farmacias-santa-fe-mora-90-dias-obras-sociales-riesgo-cierre-cofa-colegio-rosario</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
-      <news:title>Las farmacias advierten que las obras sociales les pagan con hasta 90 días de atraso y que hay locales en riesgo de cierre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/coudet-nuevo-dt-elche-espana-contrato-2028-central</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T11:37:37-03:00</news:publication_date>
-      <news:title>El rosarino Eduardo «Chacho» Coudet vuelve a España: será el nuevo DT del Elche hasta 2028 y se aleja la chance de Central</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/milei-entrevista-laje-santilli-gobernador-bullrich-vice-paro-cgt-desesperados</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T10:47:42-03:00</news:publication_date>
-      <news:title>Milei lanzó a Santilli para gobernador bonaerense, dijo que Bullrich como vice «no le parece mal» y apuntó contra el paro de la CGT</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-tormentas-severas-posibles-fenomenos-tornadicos-video</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T10:07:48-03:00</news:publication_date>
-      <news:title>Sur de Santa Fe: alerta naranja por tormentas severas y no descartan fenómenos tornádicos desde este mediodía</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-los-andes-empato-1-1-en-bigand-independiente-pentacampeon-liga-del-sur</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T09:48:10-03:00</news:publication_date>
-      <news:title>Alcorta: Los Andes empató 1 a 1 en Bigand, pero no le alcanzó e Independiente se quedó con el título de la Liga del Sur</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/caputo-confirmo-llegaron-1800-millones-swap-china-deuda-9-enero-recompra-bonos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T08:48:04-03:00</news:publication_date>
-      <news:title>Caputo confirmó que llegaron 1.800 millones de dólares del swap con China para pagar la deuda del 9 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/verano-2027-empieza-hoy-17-50-solsticio-dia-mas-largo-alerta-naranja-tormentas-sur-santa-fe</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T07:52:45-03:00</news:publication_date>
-      <news:title>El verano empieza hoy a las 17:50 con el solsticio, el día más largo del año, y llega con alerta naranja por tormentas en el sur santafesino</news:title>
     </news:news>
   </url>
 </urlset>

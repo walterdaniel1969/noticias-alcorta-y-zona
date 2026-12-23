@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:19:05 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:47:43 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Milei frente a Pedro Rosemblat: el mano a mano en Casa Rosada es hoy a las 16 y se verá por Gelatina</title>
+      <link>https://noticiasalcortayzona.com/notas/milei-entrevista-pedro-rosemblat-gelatina-casa-rosada-hoy-16-horas-como-verla?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-entrevista-pedro-rosemblat-gelatina-casa-rosada-hoy-16-horas-como-verla</guid>
+      <description>El conductor de Gelatina, uno de los críticos más duros del Gobierno, había desafiado al Presidente después de que este difundiera videos hechos con inteligencia artificial en los que aparecía junto a otros periodistas.</description>
+      <category>Nación</category>
+      <pubDate>Wed, 23 Dec 2026 11:47:41 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
+    </item>
     <item>
       <title>Nafta y gasoil: el Gobierno vuelve a postergar los aumentos de impuestos a los combustibles hasta el 1° de febrero</title>
       <link>https://noticiasalcortayzona.com/notas/combustibles-gobierno-posterga-hasta-febrero-aumento-impuestos-nafta-gasoil-decreto-1525?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 11:55:10 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Cambios en Seguridad: Pullaro designó a Roque de Lima en lugar de Omar Pereira al frente de la Secretaría de Seguridad Pública de Santa Fe</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-pullaro-designo-roque-de-lima-secretario-seguridad-publica-reemplazo-omar-pereira?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-pullaro-designo-roque-de-lima-secretario-seguridad-publica-reemplazo-omar-pereira</guid>
-      <description>El decreto 3007/2026 oficializa la salida del excomandante de Gendarmería y Héroe de Malvinas desde el 1° de enero; el director de Policía, Claudio Blaser, sube a la Subsecretaría Zona Norte.</description>
-      <category>Provincia</category>
-      <pubDate>Tue, 22 Dec 2026 11:55:10 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-pullaro-designo-roque-de-lima-secretario-seguridad-publica-reemplazo-omar-pereira.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-pullaro-designo-roque-de-lima-secretario-seguridad-publica-reemplazo-omar-pereira.jpg" medium="image" />
     </item>
   </channel>
 </rss>
