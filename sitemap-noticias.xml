@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T21:47:25-03:00</news:publication_date>
+      <news:title>Superluna de Nochebuena: esta noche a las 22:28 llega la última luna llena gigante de 2026 y se ve desde la zona</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -446,14 +454,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-21T21:47:54-03:00</news:publication_date>
       <news:title>Rosario: evacuaron un edificio de Italia y 9 de Julio por un incendio que llegó a la cochera y una fuga de gas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/san-genaro-granizo-tamano-pelota-de-tenis-supercelda-isla-verde-cordoba-rafagas-120</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T20:52:29-03:00</news:publication_date>
-      <news:title>Tormenta severa: en San Genaro cayó granizo del tamaño de una pelota de tenis y una supercelda dejó daños en el sudeste de Córdoba</news:title>
     </news:news>
   </url>
 </urlset>

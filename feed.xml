@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:59:15 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:47:27 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Superluna de Nochebuena: esta noche a las 22:28 llega la última luna llena gigante de 2026 y se ve desde la zona</title>
+      <link>https://noticiasalcortayzona.com/notas/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe</guid>
+      <description>La llamada «Luna Fría» se verá hasta 14% más grande y 30% más brillante que una luna llena común. Basta mirar al este, sin telescopio.</description>
+      <category>Nacional</category>
+      <pubDate>Wed, 23 Dec 2026 21:47:25 -0300</pubDate>
+      <enclosure url="https://www.infobae.com/resizer/v2/AAKROQMMJRAOPIXRSEJWRE747M.jpeg?auth=84ade5c11cded81a2fe85aed33590d73bdd70881ada7406143eaaf413354f19d&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
+      <media:content url="https://www.infobae.com/resizer/v2/AAKROQMMJRAOPIXRSEJWRE747M.jpeg?auth=84ade5c11cded81a2fe85aed33590d73bdd70881ada7406143eaaf413354f19d&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+    </item>
     <item>
       <title>Accidente de tránsito en Alcorta: un motociclista fue trasladado al SAMCo</title>
       <link>https://noticiasalcortayzona.com/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 16:53:06 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/diputados-sanciono-presupuesto-2027-y-super-rigi-ya-son-ley.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/diputados-sanciono-presupuesto-2027-y-super-rigi-ya-son-ley.jpg" medium="image" />
-    </item>
-    <item>
-      <title>La Corte Suprema le cerró la puerta a Gildo Insfrán: no podrá ser candidato a un noveno mandato consecutivo en Formosa</title>
-      <link>https://noticiasalcortayzona.com/notas/corte-suprema-insfran-no-podra-ser-candidato-noveno-mandato-formosa?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/corte-suprema-insfran-no-podra-ser-candidato-noveno-mandato-formosa</guid>
-      <description>El máximo tribunal declaró inconstitucional la cláusula de la reforma de 2025 que le permitía contar su mandato actual como el primero; tampoco podrá volver a postularse el vicegobernador Eber Solís.</description>
-      <category>Nación</category>
-      <pubDate>Tue, 22 Dec 2026 16:53:06 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/corte-suprema-insfran-no-podra-ser-candidato-noveno-mandato-formosa.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/corte-suprema-insfran-no-podra-ser-candidato-noveno-mandato-formosa.jpg" medium="image" />
     </item>
   </channel>
 </rss>
