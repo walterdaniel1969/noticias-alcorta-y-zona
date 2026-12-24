@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-24T14:58:02-03:00</news:publication_date>
+      <news:title>Cayó la banda de las avionetas narco con base en Santa Fe: diez detenidos, entre ellos un policía y un excomunal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -382,22 +390,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-22T15:54:04-03:00</news:publication_date>
       <news:title>Misterios de la zona: el «Loco de los Techos», la sombra que saltaba de casa en casa en los barrios de Santa Fe después de la inundación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/puente-acompanamiento-whatsapp-2212</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T14:53:02-03:00</news:publication_date>
-      <news:title>Vivís lejos de tu mamá o tu papá: lanzan un servicio por WhatsApp para acompañarlos a la distancia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/senado-sin-quorum-se-cayo-sesion-acuerdo-comercial-estados-unidos-arti-2027</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T13:53:35-03:00</news:publication_date>
-      <news:title>Se cayó la sesión del Senado: el oficialismo no consiguió quórum y el acuerdo comercial con Estados Unidos pasa para 2027</news:title>
     </news:news>
   </url>
 </urlset>

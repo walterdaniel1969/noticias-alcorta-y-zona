@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:48:42 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:58:02 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Cayó la banda de las avionetas narco con base en Santa Fe: diez detenidos, entre ellos un policía y un excomunal</title>
+      <link>https://noticiasalcortayzona.com/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan</guid>
+      <description>Tras el tiroteo en la Ruta 8 cerca de Solís, la investigación terminó con 13 allanamientos en seis localidades santafesinas, incluida Roldán, y más de 900 kilos de cocaína secuestrados.</description>
+      <category>Policiales</category>
+      <pubDate>Thu, 24 Dec 2026 14:58:02 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/1tegvv2jTJ0-jWRbtG3AZJhnq9c=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/pdi_2.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/1tegvv2jTJ0-jWRbtG3AZJhnq9c=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/pdi_2.webp" medium="image" />
+    </item>
     <item>
       <title>Hughes: Nacho Scocco, el exgoleador de Newell&#x27;s y River, será el nuevo entrenador de la Primera de Hughes FBC</title>
       <link>https://noticiasalcortayzona.com/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 23 Dec 2026 06:33:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-gemelas-jazmin-amelie-david-arqueras-newells-a-talleres-de-cordoba.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-gemelas-jazmin-amelie-david-arqueras-newells-a-talleres-de-cordoba.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: tras la despedida de Mirtha Legrand de la TV, recuerdan la noche de 1989 en que condujo un desfile solidario en el Club Argentino</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-mirtha-legrand-despedida-tv-recuerdo-desfile-solidario-1989-club-argentino?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-mirtha-legrand-despedida-tv-recuerdo-desfile-solidario-1989-club-argentino</guid>
-      <description>Más de 900 personas fueron al «Gran Desfile de Moda» a beneficio de la Escuela Especial José Pedroni. Mirtha cumplirá 100 años el 23 de febrero.</description>
-      <category>Cultura</category>
-      <pubDate>Wed, 23 Dec 2026 06:33:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-mirtha-legrand-despedida-tv-recuerdo-desfile-solidario-1989-club-argentino.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-mirtha-legrand-despedida-tv-recuerdo-desfile-solidario-1989-club-argentino.jpg" medium="image" />
     </item>
   </channel>
 </rss>
