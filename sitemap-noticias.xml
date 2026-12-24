@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-24T18:23:47-03:00</news:publication_date>
+      <news:title>Noticias Alcorta y Zona les desea a todos una buena Nochebuena y una mejor Navidad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -342,54 +350,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
       <news:title>Santa Fe abrió la convocatoria para que pymes agroindustriales de la provincia expongan en Expoagro 2027, en San Nicolás</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/bancos-24-y-31-de-diciembre-abren-por-ahora-bancaria-pidio-asueto-bcra</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T17:52:56-03:00</news:publication_date>
-      <news:title>¿Abren los bancos el 24 y el 31 de diciembre? Por ahora sí, pero La Bancaria le pidió al Banco Central que dé asueto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/fuerte-choque-van-camion-ruta-40-lavalle-mendoza</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T17:30:06-03:00</news:publication_date>
-      <news:title>Fuerte choque entre una van y un camión en la Ruta 40</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/diputados-sanciono-presupuesto-2027-y-super-rigi-ya-son-ley</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T16:53:06-03:00</news:publication_date>
-      <news:title>Ya son ley: Diputados sancionó el Presupuesto 2027 y el Súper RIGI después de aceptar los cambios que hizo el Senado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/corte-suprema-insfran-no-podra-ser-candidato-noveno-mandato-formosa</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T16:53:06-03:00</news:publication_date>
-      <news:title>La Corte Suprema le cerró la puerta a Gildo Insfrán: no podrá ser candidato a un noveno mandato consecutivo en Formosa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/copa-argentina-2027-sorteo-central-douglas-haig-newells-canuelas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T16:53:06-03:00</news:publication_date>
-      <news:title>Copa Argentina 2027: Rosario Central debutará ante Douglas Haig de Pergamino y Newell&#x27;s jugará contra Cañuelas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-de-la-zona-loco-de-los-techos-santa-fe-barrio-centenario</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T15:54:04-03:00</news:publication_date>
-      <news:title>Misterios de la zona: el «Loco de los Techos», la sombra que saltaba de casa en casa en los barrios de Santa Fe después de la inundación</news:title>
     </news:news>
   </url>
 </urlset>

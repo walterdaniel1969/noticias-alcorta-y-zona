@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:59:45 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:23:47 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Noticias Alcorta y Zona les desea a todos una buena Nochebuena y una mejor Navidad</title>
+      <link>https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026</guid>
+      <description>El saludo del portal para los lectores de Alcorta y la zona.</description>
+      <category>Alcorta</category>
+      <pubDate>Thu, 24 Dec 2026 18:23:47 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026.jpg" medium="image" />
+    </item>
     <item>
       <title>Cayó la banda de las avionetas narco con base en Santa Fe: diez detenidos, entre ellos un policía y un excomunal</title>
       <link>https://noticiasalcortayzona.com/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 23 Dec 2026 06:33:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-clasico-newells-central-fixture-liga-profesional-2027-14-de-febrero-coloso.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-clasico-newells-central-fixture-liga-profesional-2027-14-de-febrero-coloso.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: las gemelas Jazmín y Amelie David, arqueras de 15 años, dejan Newell&#x27;s y seguirán su carrera en el fútbol femenino de Talleres de Córdoba</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-gemelas-jazmin-amelie-david-arqueras-newells-a-talleres-de-cordoba?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-gemelas-jazmin-amelie-david-arqueras-newells-a-talleres-de-cordoba</guid>
-      <description>Quedaron entre las cuatro elegidas en una prueba con 150 postulantes. Arrancan la pretemporada el 20 de enero: una en Reserva y la otra en la Sub 16.</description>
-      <category>Deportes</category>
-      <pubDate>Wed, 23 Dec 2026 06:33:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-gemelas-jazmin-amelie-david-arqueras-newells-a-talleres-de-cordoba.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-gemelas-jazmin-amelie-david-arqueras-newells-a-talleres-de-cordoba.jpg" medium="image" />
     </item>
   </channel>
 </rss>
