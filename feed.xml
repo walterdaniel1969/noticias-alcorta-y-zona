@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:35:58 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:48:09 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Argentina le paga hoy 332 millones de dólares al FMI y cierra los vencimientos del año, pero en enero llega el pago grande a bonistas</title>
+      <link>https://noticiasalcortayzona.com/notas/argentina-paga-hoy-332-millones-fmi-cierra-vencimientos-2026-enero-4400-millones-bonistas?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/argentina-paga-hoy-332-millones-fmi-cierra-vencimientos-2026-enero-4400-millones-bonistas</guid>
+      <description>Con este giro, los pagos al Fondo en 2026 suman unos 4.300 millones de dólares. El 9 de enero vencen cerca de 4.400 millones con los tenedores de bonos y en 2027 los compromisos con el FMI superan los 7.000 millones.</description>
+      <category>Economía</category>
+      <pubDate>Thu, 24 Dec 2026 09:48:09 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/tesoro-refinanciar-deuda.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/tesoro-refinanciar-deuda.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: la Cámara Federal confirmó el fallo que obliga a Nación a reparar las rutas 7, 8 y 33 en el sur santafesino</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-camara-federal-confirma-fallo-reparar-rutas-7-8-33-vialidad?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 18:59:13 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Alcorta: Papá Noel volverá a recorrer el pueblo en la autobomba de los Bomberos Voluntarios este 24 de diciembre</title>
-      <link>https://noticiasalcortayzona.com/notas/alcorta-papa-noel-autobomba-bomberos-24-diciembre-cierre-anfitriones-turisticos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-papa-noel-autobomba-bomberos-24-diciembre-cierre-anfitriones-turisticos</guid>
-      <description>Repartirá golosinas entre los chicos, como cada Nochebuena; el horario de salida y el recorrido se darán a conocer el miércoles. Además, cerró el ciclo 2026 de la capacitación de Anfitriones Turísticos.</description>
-      <category>Alcorta</category>
-      <pubDate>Tue, 22 Dec 2026 18:38:24 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg" medium="image" />
     </item>
   </channel>
 </rss>
