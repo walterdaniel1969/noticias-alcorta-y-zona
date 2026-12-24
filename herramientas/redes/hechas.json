@@ -1,14 +1,5 @@
 [
   {
-    "id": "serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos",
-    "categoria": "Internacional",
-    "fecha": "Sábado 12 de diciembre de 2026",
-    "titular": "Explosión en un complejo industrial en Serbia: al menos 11 personas murieron y 1.642 resultaron heridas",
-    "bajada": "La tragedia ocurrió en una fábrica de explosivos de Barič, a unos 30 kilómetros de Belgrado. Hubo incendios, casas dañadas y evacuación de vecinos.",
-    "foto": "https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&smart=true&width=1200&height=630&quality=85",
-    "archivo": "redes/serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos.jpg"
-  },
-  {
     "id": "rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre",
     "categoria": "Región",
     "fecha": "Sábado 12 de diciembre de 2026",
@@ -1844,5 +1835,15 @@
     "foto": "https://media.lacapital.com.ar/p/c8908f8c2614179140cb399cbec99813/adjuntos/203/imagenes/103/611/0103611257/1200x675/smart/image-2026-12-24t084809699.png",
     "intentos": 1,
     "archivo": "redes/funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo.jpg"
+  },
+  {
+    "id": "hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027",
+    "categoria": "Deportes",
+    "fecha": "Jueves 24 de diciembre de 2026",
+    "titular": "Hughes: Nacho Scocco, el exgoleador de Newell's y River, será el nuevo entrenador de la Primera de Hughes FBC",
+    "bajada": "El club lo confirmó en sus redes en plena Nochebuena. Reemplaza a Mariano De Nano y será su primera experiencia al frente de un plantel mayor, de cara a la Liga Deportiva del Sur 2027.",
+    "foto": "https://n2.cdnartic.ar/h4cYk0AGemFraf-LkTaaGrxLPME=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/scocco.webp",
+    "intentos": 1,
+    "archivo": "redes/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027.jpg"
   }
 ]
