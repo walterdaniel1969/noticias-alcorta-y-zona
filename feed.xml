@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:47:22 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:49:09 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>La mujer viajaba sola. Perdió el control del auto antes de llegar a San Eduardo y terminó volcada al costado del camino; la atendió primero el SIES local.</description>
       <category>Región</category>
       <pubDate>Wed, 23 Dec 2026 23:47:21 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/K9_Ly9P3DokDl3H3TSzR9L8xfQc=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/acc_4s_2.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/K9_Ly9P3DokDl3H3TSzR9L8xfQc=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/acc_4s_2.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/san-eduardo-vuelco-ruta-4s-ecosport-mujer-76-anos-hospital-venado-tuerto.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/san-eduardo-vuelco-ruta-4s-ecosport-mujer-76-anos-hospital-venado-tuerto.jpg" medium="image" />
     </item>
     <item>
       <title>Tiroteo entre Gendarmería y narcos en un peaje de la Ruta 8: secuestraron entre 700 y 800 kilos de cocaína que venían de Rosario</title>
@@ -25,8 +25,8 @@
       <description>Fue en el peaje Solís, en San Andrés de Giles. Hubo cinco detenidos y tres heridos leves, ninguno de bala. La droga, según la hipótesis principal, salía de Rosario hacia el conurbano.</description>
       <category>Policiales</category>
       <pubDate>Wed, 23 Dec 2026 23:47:21 -0300</pubDate>
-      <enclosure url="https://www.conclusion.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-23-184112.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.conclusion.com.ar/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-23-184112.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/ruta-8-peaje-solis-tiroteo-gendarmeria-narcos-700-kilos-cocaina-rosario.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/ruta-8-peaje-solis-tiroteo-gendarmeria-narcos-700-kilos-cocaina-rosario.jpg" medium="image" />
     </item>
     <item>
       <title>Superluna de Nochebuena: esta noche a las 22:28 llega la última luna llena gigante de 2026 y se ve desde la zona</title>
