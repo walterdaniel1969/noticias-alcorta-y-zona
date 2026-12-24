@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-assa-tercera-laguna-planta-cloacal-1890-millones-nadal-la-hermosa-fredriksson",
-    "categoria": "Región",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Firmat: Aguas Santafesinas amplía la planta cloacal con una inversión de más de $1.890 millones, primer paso para llevar cloacas a tres barrios",
-    "bajada": "La obra completa la tercera línea de lagunas de tratamiento, tiene un plazo de diez meses y es la base para que Nadal, La Hermosa y Fredriksson tengan el servicio en el futuro.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-3.00.41-PM.jpeg",
-    "archivo": "redes/firmat-assa-tercera-laguna-planta-cloacal-1890-millones-nadal-la-hermosa-fredriksson.jpg"
-  },
-  {
     "id": "elortondo-pelicula-encantador-sala-llena-galpon-ferrocarril-cicala",
     "categoria": "Cultura",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1841,5 +1832,14 @@
     "bajada": "El conductor contó que la vio a la vera de la ruta durante la madrugada del domingo y que, cuando frenó para mirar, ya había desaparecido.",
     "foto": "img/notas/alcorta-misterio-ruta-90-figura-blanca-carreras.jpg",
     "archivo": "redes/alcorta-misterio-ruta-90-figura-blanca-carreras.jpg"
+  },
+  {
+    "id": "superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe",
+    "categoria": "Nacional",
+    "fecha": "Miércoles 23 de diciembre de 2026",
+    "titular": "Superluna de Nochebuena: esta noche a las 22:28 llega la última luna llena gigante de 2026",
+    "bajada": "Se verá hasta 14% más grande y 30% más brillante. Basta mirar al este.",
+    "foto": "img/notas/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe.jpg",
+    "archivo": "redes/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe.jpg"
   }
 ]
