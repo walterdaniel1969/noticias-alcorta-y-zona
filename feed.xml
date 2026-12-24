@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:49:53 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:12:57 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Sube a naranja la alerta por tormentas en Nochebuena: General López, Constitución, Caseros y Rosario, con granizo y ráfagas fuertes</title>
+      <link>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-naranja-tormentas-nochebuena-general-lopez-constitucion-caseros-granizo?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-naranja-tormentas-nochebuena-general-lopez-constitucion-caseros-granizo</guid>
+      <description>El Servicio Meteorológico Nacional elevó el nivel para este jueves 24 en el sur de Santa Fe. Se esperan lluvias abundantes en poco tiempo, granizo y ráfagas de más de 90 km/h.</description>
+      <category>Región</category>
+      <pubDate>Thu, 24 Dec 2026 10:12:56 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg" medium="image" />
+    </item>
     <item>
       <title>Argentina le paga hoy 332 millones de dólares al FMI y cierra los vencimientos del año, pero en enero llega el pago grande a bonistas</title>
       <link>https://noticiasalcortayzona.com/notas/argentina-paga-hoy-332-millones-fmi-cierra-vencimientos-2026-enero-4400-millones-bonistas?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 21:47:40 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Messi vuelve al país con Inter Miami: jugará contra River en el Monumental el 19 de enero y ya arrancó la preventa de entradas</title>
-      <link>https://noticiasalcortayzona.com/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios</guid>
-      <description>Por ahora solo pueden comprar los socios de River, con precios de $70.000 a $190.000. Podría ser el último partido del rosarino en una cancha argentina como profesional.</description>
-      <category>Deportes</category>
-      <pubDate>Tue, 22 Dec 2026 18:59:13 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg" medium="image" />
     </item>
   </channel>
 </rss>
