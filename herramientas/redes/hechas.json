@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento",
-    "categoria": "Región",
-    "fecha": "Sábado 12 de diciembre de 2026",
-    "titular": "Venado Tuerto: el Presupuesto 2027 prevé 106.300 millones de pesos y pone el foco en el cierre del basural y el Área Recreativa Norte",
-    "bajada": "El equipo económico se reunió con los concejales y la idea es aprobarlo en una sesión extraordinaria el 23 de diciembre. El Municipio calcula una inflación de entre 25 y 30%.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/hacienda-2.jpg",
-    "archivo": "redes/venado-tuerto-presupuesto-2027-106300-millones-basural-area-recreativa-pavimento.jpg"
-  },
-  {
     "id": "venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital",
     "categoria": "Policiales",
     "fecha": "Sábado 12 de diciembre de 2026",
@@ -1842,5 +1833,15 @@
     "bajada": "Granizo y ráfagas de más de 90 km/h en General López, Constitución, Caseros y Rosario.",
     "foto": "img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg",
     "archivo": "redes/sur-santa-fe-alerta-naranja-tormentas-nochebuena-general-lopez-constitucion-caseros-granizo.jpg"
+  },
+  {
+    "id": "ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena",
+    "categoria": "Región",
+    "fecha": "Jueves 24 de diciembre de 2026",
+    "titular": "Rutas complicadas en Nochebuena: agua sobre la Ruta 33 entre Pujato y Zavalla y la Ruta 9 cortada en Tortugas",
+    "bajada": "Un canal desbordado cubrió la 33 en ambos sentidos y Seguridad Vial cortó por completo la 9 entre Tortugas y la ruta 15.",
+    "foto": "https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg",
+    "intentos": 1,
+    "archivo": "redes/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena.jpg"
   }
 ]
