@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:14:42 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:49:44 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Rutas complicadas en Nochebuena: agua sobre la Ruta 33 entre Pujato y Zavalla y la Ruta 9 cortada en Tortugas</title>
+      <link>https://noticiasalcortayzona.com/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena</guid>
+      <description>Un canal desbordado cubrió la 33 en ambos sentidos y Seguridad Vial cortó por completo la 9 entre Tortugas y la ruta 15. Piden extremar la precaución en los viajes de la previa.</description>
+      <category>Región</category>
+      <pubDate>Thu, 24 Dec 2026 12:49:43 -0300</pubDate>
+      <enclosure url="https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg" medium="image" />
+    </item>
     <item>
       <title>Sube a naranja la alerta por tormentas en Nochebuena: General López, Constitución, Caseros y Rosario, con granizo y ráfagas fuertes</title>
       <link>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-naranja-tormentas-nochebuena-general-lopez-constitucion-caseros-granizo?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 23:05:05 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/murio-clint-eastwood-96-anos-leyenda-hollywood.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/murio-clint-eastwood-96-anos-leyenda-hollywood.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Milei habló por cadena nacional: sin anuncios, defendió el ajuste, presentó un «muro» de 120 mil millones de dólares y prometió crecimiento en 2027</title>
-      <link>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-balance-2026-muro-120-mil-millones-dolar-2027-crecimiento?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-cadena-nacional-balance-2026-muro-120-mil-millones-dolar-2027-crecimiento</guid>
-      <description>En un mensaje grabado de unos 16 minutos, el Presidente atribuyó el freno de la economía a dos shocks, dijo que la inflación seguirá bajando y pidió brindar el jueves por «la Argentina» que se construye.</description>
-      <category>Nación</category>
-      <pubDate>Tue, 22 Dec 2026 21:47:40 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
     </item>
   </channel>
 </rss>

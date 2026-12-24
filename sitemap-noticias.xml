@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-24T12:49:43-03:00</news:publication_date>
+      <news:title>Rutas complicadas en Nochebuena: agua sobre la Ruta 33 entre Pujato y Zavalla y la Ruta 9 cortada en Tortugas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-naranja-tormentas-nochebuena-general-lopez-constitucion-caseros-granizo</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -374,70 +382,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-22T13:53:35-03:00</news:publication_date>
       <news:title>Se cayó la sesión del Senado: el oficialismo no consiguió quórum y el acuerdo comercial con Estados Unidos pasa para 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/maradona-veredicto-condenaron-seis-acusados-luque-10-anos-cosachov-9-forlini-8</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T12:46:54-03:00</news:publication_date>
-      <news:title>Muerte de Maradona: condenaron a los seis acusados; diez años de prisión para Luque, nueve para Cosachov y ocho para Forlini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-central-confirmo-almiron-dt-2027-libertadores-contratos-que-vencen</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:55:10-03:00</news:publication_date>
-      <news:title>Rosario Central confirmó a Jorge Almirón como DT para 2027, rechazó a Tigres y ahora define qué contratos renueva</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-pullaro-designo-roque-de-lima-secretario-seguridad-publica-reemplazo-omar-pereira</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:55:10-03:00</news:publication_date>
-      <news:title>Cambios en Seguridad: Pullaro designó a Roque de Lima en lugar de Omar Pereira al frente de la Secretaría de Seguridad Pública de Santa Fe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:55:10-03:00</news:publication_date>
-      <news:title>Milei habla hoy a las 20:30 por cadena nacional para hacer el balance de 2026 y explicar por qué la economía creció menos de lo esperado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/roldan-operativo-verano-controles-alcoholemia-ruta-9-cinco-positivos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
-      <news:title>Roldán: en el primer fin de semana del Operativo Verano controlaron 148 vehículos en la Ruta 9 y hubo cinco conductores alcoholizados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/general-lagos-lagos-ciudad-nueva-identidad-camino-a-municipio</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
-      <news:title>General Lagos presentó «Lagos Ciudad», su nueva identidad institucional, y empezó el camino para dejar de ser comuna y convertirse en municipio</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/senado-sesion-acuerdo-comercial-argentina-estados-unidos-arti</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
-      <news:title>El Senado sesiona hoy para tratar el acuerdo de comercio e inversiones con Estados Unidos, en la que puede ser la última sesión del año</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/ruta-provincial-4-pullaro-inauguro-ensanche-tres-puentes-elisa-san-cristobal</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T11:31:19-03:00</news:publication_date>
-      <news:title>Ruta Provincial 4: Pullaro inauguró el ensanche de tres puentes entre Elisa y San Cristóbal, una obra de más de 16.900 millones de pesos</news:title>
     </news:news>
   </url>
 </urlset>
