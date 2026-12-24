@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital",
-    "categoria": "Policiales",
-    "fecha": "Sábado 12 de diciembre de 2026",
-    "titular": "Venado Tuerto: dos accidentes de moto en menos de una hora el viernes a la noche; dos jóvenes terminaron en el hospital",
-    "bajada": "En calle Belgrano, una moto con dos ocupantes chocó de atrás a una Amarok estacionada. Antes, un motociclista de 39 años se cayó en Aufranc y Santa Fe.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/acc_moto.webp",
-    "archivo": "redes/venado-tuerto-dos-accidentes-moto-viernes-noche-aufranc-belgrano-amarok-hospital.jpg"
-  },
-  {
     "id": "serbia-explosion-fabrica-explosivos-baric-11-muertos-1642-heridos",
     "categoria": "Internacional",
     "fecha": "Sábado 12 de diciembre de 2026",
@@ -1843,5 +1834,15 @@
     "foto": "https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg",
     "intentos": 1,
     "archivo": "redes/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena.jpg"
+  },
+  {
+    "id": "funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo",
+    "categoria": "Región",
+    "fecha": "Jueves 24 de diciembre de 2026",
+    "titular": "Funes: un vecino de 35 años murió de forma inesperada en Rusia y su familia hace una colecta para repatriarlo",
+    "bajada": "Nicolás Marrone había viajado a pasar las fiestas con la familia de su esposa. Traer el cuerpo a la Argentina cuesta unos 25 mil euros.",
+    "foto": "https://media.lacapital.com.ar/p/c8908f8c2614179140cb399cbec99813/adjuntos/203/imagenes/103/611/0103611257/1200x675/smart/image-2026-12-24t084809699.png",
+    "intentos": 1,
+    "archivo": "redes/funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo.jpg"
   }
 ]
