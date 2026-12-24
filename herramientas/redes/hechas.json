@@ -1,14 +1,5 @@
 [
   {
-    "id": "elortondo-pelicula-encantador-sala-llena-galpon-ferrocarril-cicala",
-    "categoria": "Cultura",
-    "fecha": "Viernes 11 de diciembre de 2026",
-    "titular": "Elortondo: a sala llena, el pueblo vio «Encantador», la película filmada en sus calles, con su director y vecinos que hicieron de extras",
-    "bajada": "Unas 130 personas asistieron a la función gratuita en el Galpón del Ferrocarril, donde el director José María Cicala recibió una distinción por la declaración de interés de Diputados.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-1.14.52-PM1.jpeg",
-    "archivo": "redes/elortondo-pelicula-encantador-sala-llena-galpon-ferrocarril-cicala.jpg"
-  },
-  {
     "id": "wheelwright-nuevos-avistajes-serpientes-barrio-alonso-ferrocarril-recomendaciones",
     "categoria": "Región",
     "fecha": "Viernes 11 de diciembre de 2026",
@@ -1841,5 +1832,15 @@
     "bajada": "Se verá hasta 14% más grande y 30% más brillante. Basta mirar al este.",
     "foto": "img/notas/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe.jpg",
     "archivo": "redes/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe.jpg"
+  },
+  {
+    "id": "san-eduardo-vuelco-ruta-4s-ecosport-mujer-76-anos-hospital-venado-tuerto",
+    "categoria": "Región",
+    "fecha": "Miércoles 23 de diciembre de 2026",
+    "titular": "San Eduardo: volcó una EcoSport en la ruta 4S y su conductora, de 76 años, fue llevada al hospital de Venado Tuerto",
+    "bajada": "La mujer viajaba sola. Perdió el control del auto antes de llegar a San Eduardo y terminó volcada al costado del camino; la atendió primero el SIES local.",
+    "foto": "https://n2.cdnartic.ar/K9_Ly9P3DokDl3H3TSzR9L8xfQc=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/acc_4s_2.webp",
+    "intentos": 1,
+    "archivo": "redes/san-eduardo-vuelco-ruta-4s-ecosport-mujer-76-anos-hospital-venado-tuerto.jpg"
   }
 ]
