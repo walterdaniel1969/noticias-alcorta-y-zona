@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:19:10 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:47:11 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Hughes: Nacho Scocco, el exgoleador de Newell&#x27;s y River, será el nuevo entrenador de la Primera de Hughes FBC</title>
+      <link>https://noticiasalcortayzona.com/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027</guid>
+      <description>El club lo confirmó en sus redes en plena Nochebuena. Reemplaza a Mariano De Nano y será su primera experiencia al frente de un plantel mayor, de cara a la Liga Deportiva del Sur 2027.</description>
+      <category>Deportes</category>
+      <pubDate>Thu, 24 Dec 2026 13:47:10 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/h4cYk0AGemFraf-LkTaaGrxLPME=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/scocco.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/h4cYk0AGemFraf-LkTaaGrxLPME=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/scocco.webp" medium="image" />
+    </item>
     <item>
       <title>Funes: un vecino de 35 años murió de forma inesperada en Rusia y su familia hace una colecta para repatriarlo</title>
       <link>https://noticiasalcortayzona.com/notas/funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 23 Dec 2026 06:33:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-mirtha-legrand-despedida-tv-recuerdo-desfile-solidario-1989-club-argentino.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-mirtha-legrand-despedida-tv-recuerdo-desfile-solidario-1989-club-argentino.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Cadena nacional: Milei agradeció «18 meses difíciles», dijo que 2027 debería ser un año de crecimiento y habló de un blindaje de 120 mil millones de dólares</title>
-      <link>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-que-dijo-balance-2026-crecimiento-2027-blindaje-120-mil-millones?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-cadena-nacional-que-dijo-balance-2026-crecimiento-2027-blindaje-120-mil-millones</guid>
-      <description>En un mensaje grabado de 16 minutos, rodeado por casi todo el Gabinete, el Presidente hizo el balance del año, aseguró que el financiamiento de 2027 ya está cerrado y repasó las reformas aprobadas. No hubo anuncios de medidas nuevas.</description>
-      <category>Nación</category>
-      <pubDate>Tue, 22 Dec 2026 23:49:15 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
     </item>
   </channel>
 </rss>
