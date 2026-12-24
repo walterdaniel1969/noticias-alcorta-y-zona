@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/san-eduardo-vuelco-ruta-4s-ecosport-mujer-76-anos-hospital-venado-tuerto</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T23:47:21-03:00</news:publication_date>
+      <news:title>San Eduardo: volcó una EcoSport en la ruta 4S y su conductora, de 76 años, fue llevada al hospital de Venado Tuerto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/ruta-8-peaje-solis-tiroteo-gendarmeria-narcos-700-kilos-cocaina-rosario</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-23T23:47:21-03:00</news:publication_date>
+      <news:title>Tiroteo entre Gendarmería y narcos en un peaje de la Ruta 8: secuestraron entre 700 y 800 kilos de cocaína que venían de Rosario</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -438,14 +454,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-22T06:39:38-03:00</news:publication_date>
       <news:title>Inundaciones en el Chaco: ya son más de 2.000 los evacuados por la crecida del Paraná y el Paraguay y hay diez localidades en alerta roja</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/newells-berizzo-presentado-dt-2027-queria-volver-al-club-que-me-formo-pretemporada-26-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-21T22:47:53-03:00</news:publication_date>
-      <news:title>Newell&#x27;s presentó a Eduardo Berizzo como nuevo DT: «Quería volver al club que me formó» y la pretemporada arranca el 26</news:title>
     </news:news>
   </url>
 </urlset>
