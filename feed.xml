@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:49:44 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:51:33 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Un canal desbordado cubrió la 33 en ambos sentidos y Seguridad Vial cortó por completo la 9 entre Tortugas y la ruta 15. Piden extremar la precaución en los viajes de la previa.</description>
       <category>Región</category>
       <pubDate>Thu, 24 Dec 2026 12:49:43 -0300</pubDate>
-      <enclosure url="https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://media.lacapital.com.ar/p/63a8f63786f03de8a2256e3d6e2a595a/adjuntos/203/imagenes/103/611/0103611494/642x0/smart/ruta-33-inundada.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena.jpg" medium="image" />
     </item>
     <item>
       <title>Sube a naranja la alerta por tormentas en Nochebuena: General López, Constitución, Caseros y Rosario, con granizo y ráfagas fuertes</title>
