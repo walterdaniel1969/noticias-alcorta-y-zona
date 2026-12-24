@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-24T13:17:25-03:00</news:publication_date>
+      <news:title>Funes: un vecino de 35 años murió de forma inesperada en Rusia y su familia hace una colecta para repatriarlo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

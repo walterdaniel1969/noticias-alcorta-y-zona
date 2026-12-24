@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:51:33 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:17:28 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Funes: un vecino de 35 años murió de forma inesperada en Rusia y su familia hace una colecta para repatriarlo</title>
+      <link>https://noticiasalcortayzona.com/notas/funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo</guid>
+      <description>Nicolás Marrone había viajado a pasar las fiestas con la familia de su esposa. Traer el cuerpo a la Argentina cuesta unos 25 mil euros.</description>
+      <category>Región</category>
+      <pubDate>Thu, 24 Dec 2026 13:17:25 -0300</pubDate>
+      <enclosure url="https://media.lacapital.com.ar/p/c8908f8c2614179140cb399cbec99813/adjuntos/203/imagenes/103/611/0103611257/1200x675/smart/image-2026-12-24t084809699.png" type="image/png" length="0" />
+      <media:content url="https://media.lacapital.com.ar/p/c8908f8c2614179140cb399cbec99813/adjuntos/203/imagenes/103/611/0103611257/1200x675/smart/image-2026-12-24t084809699.png" medium="image" />
+    </item>
     <item>
       <title>Rutas complicadas en Nochebuena: agua sobre la Ruta 33 entre Pujato y Zavalla y la Ruta 9 cortada en Tortugas</title>
       <link>https://noticiasalcortayzona.com/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 23:49:15 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Murió Clint Eastwood, leyenda de Hollywood, a los 96 años</title>
-      <link>https://noticiasalcortayzona.com/notas/murio-clint-eastwood-96-anos-leyenda-hollywood?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/murio-clint-eastwood-96-anos-leyenda-hollywood</guid>
-      <description>La familia confirmó la noticia a través de su vocera. El actor y director, ganador del Oscar por «Los imperdonables» y «Million Dollar Baby», falleció este martes en su casa de Carmel, California.</description>
-      <category>Internacional</category>
-      <pubDate>Tue, 22 Dec 2026 23:05:05 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/murio-clint-eastwood-96-anos-leyenda-hollywood.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/murio-clint-eastwood-96-anos-leyenda-hollywood.jpg" medium="image" />
     </item>
   </channel>
 </rss>
