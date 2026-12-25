@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-incendio-colectivo-linea-alcorta-venado-tuerto-pellegrini-ovidio-lagos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-25T12:17:25-03:00</news:publication_date>
+      <news:title>Se prendió fuego en Rosario un colectivo de la línea que va a Venado Tuerto y termina su recorrido en Alcorta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/san-jose-de-la-esquina-balance-2026-mas-de-2500-millones-obras-30-cuadras-pavimento</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -238,22 +246,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-23T12:47:38-03:00</news:publication_date>
       <news:title>Venado Tuerto: sin recolección de residuos del 24 al 26 y colectivos solo hasta las 14 en Nochebuena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/milei-entrevista-pedro-rosemblat-gelatina-casa-rosada-hoy-16-horas-como-verla</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T11:47:41-03:00</news:publication_date>
-      <news:title>Milei frente a Pedro Rosemblat: el mano a mano en Casa Rosada es hoy a las 16 y se verá por Gelatina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/combustibles-gobierno-posterga-hasta-febrero-aumento-impuestos-nafta-gasoil-decreto-1525</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T07:17:37-03:00</news:publication_date>
-      <news:title>Nafta y gasoil: el Gobierno vuelve a postergar los aumentos de impuestos a los combustibles hasta el 1° de febrero</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:44:50 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:17:26 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Se prendió fuego en Rosario un colectivo de la línea que va a Venado Tuerto y termina su recorrido en Alcorta</title>
+      <link>https://noticiasalcortayzona.com/notas/rosario-incendio-colectivo-linea-alcorta-venado-tuerto-pellegrini-ovidio-lagos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-incendio-colectivo-linea-alcorta-venado-tuerto-pellegrini-ovidio-lagos</guid>
+      <description>El fuego empezó en el motor, en la parte trasera, sobre Ovidio Lagos y Pellegrini. Un chofer fue atendido por el SIES y los pasajeros siguieron viaje en otra unidad.</description>
+      <category>Región</category>
+      <pubDate>Fri, 25 Dec 2026 12:17:25 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/Colectivo-quemado-q.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/Colectivo-quemado-q.jpg" medium="image" />
+    </item>
     <item>
       <title>San José de la Esquina: la Municipalidad invirtió más de $2.500 millones en 2026 y pavimentó 30 cuadras en su primer año como ciudad</title>
       <link>https://noticiasalcortayzona.com/notas/san-jose-de-la-esquina-balance-2026-mas-de-2500-millones-obras-30-cuadras-pavimento?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 23 Dec 2026 14:47:07 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: sin recolección de residuos del 24 al 26 y colectivos solo hasta las 14 en Nochebuena</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio</guid>
-      <description>La Municipalidad informó cómo funcionarán la salud, el transporte urbano, el estacionamiento medido, la terminal y el cementerio durante las fiestas.</description>
-      <category>Región</category>
-      <pubDate>Wed, 23 Dec 2026 12:47:38 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-cementerio.jpg" medium="image" />
     </item>
   </channel>
 </rss>
