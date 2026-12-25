@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-motociclista-26-anos-herido-choco-contra-un-perro-falucho-y-peron",
-    "categoria": "Región",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Venado Tuerto: un motociclista de 26 años terminó en el hospital tras chocar contra un perro en Falucho y Perón",
-    "bajada": "Ocurrió el sábado a la mañana. El joven, que manejaba una Gilera Smash, fue atendido por el SIES y trasladado en ambulancia para una evaluación más completa.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/acc_falucho.webp",
-    "archivo": "redes/venado-tuerto-motociclista-26-anos-herido-choco-contra-un-perro-falucho-y-peron.jpg"
-  },
-  {
     "id": "firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced",
     "categoria": "Cultura",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1848,5 +1839,15 @@
     "foto": "https://i2.wp.com/lavozcasilda.com.ar/wp-content/uploads/2018/02/Club-Gentili-va.jpg?fit=1250%2C938&ssl=1",
     "intentos": 1,
     "archivo": "redes/casilda-club-gentili-52-lechones-y-medio-parrilla-record-nochebuena-video-viral.jpg"
+  },
+  {
+    "id": "rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586",
+    "categoria": "Región",
+    "fecha": "Viernes 25 de diciembre de 2026",
+    "titular": "Rufino: la Municipalidad compactó más de 200 autos y motos abandonados y la chatarra irá a la cooperadora de una escuela",
+    "bajada": "Eran vehículos que llevaban mucho tiempo en el Corralón y otros depósitos sin que nadie los reclamara. Lo que se obtenga por el metal será para la Escuela N.º 586.",
+    "foto": "https://n2.cdnartic.ar/0coqDRhd3KPszklo2fYvdO9WHAQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/compactacion_rufino.webp",
+    "intentos": 1,
+    "archivo": "redes/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586.jpg"
   }
 ]
