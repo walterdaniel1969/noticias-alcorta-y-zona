@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:19:18 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:17:13 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Rufino: la Municipalidad compactó más de 200 autos y motos abandonados y la chatarra irá a la cooperadora de una escuela</title>
+      <link>https://noticiasalcortayzona.com/notas/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586</guid>
+      <description>Eran vehículos que llevaban mucho tiempo en el Corralón y otros depósitos sin que nadie los reclamara. Lo que se obtenga por el metal será para la Escuela N.º 586.</description>
+      <category>Región</category>
+      <pubDate>Fri, 25 Dec 2026 14:17:12 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/0coqDRhd3KPszklo2fYvdO9WHAQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/compactacion_rufino.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/0coqDRhd3KPszklo2fYvdO9WHAQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/compactacion_rufino.webp" medium="image" />
+    </item>
     <item>
       <title>Casilda: el Club Gentili asó 52 lechones y medio para Nochebuena y el video del récord se hizo viral</title>
       <link>https://noticiasalcortayzona.com/notas/casilda-club-gentili-52-lechones-y-medio-parrilla-record-nochebuena-video-viral?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 23 Dec 2026 18:17:36 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Milei frente a Rosemblat en Casa Rosada: «A los jubilados no se les pega» y defendió el orden en las marchas del Congreso</title>
-      <link>https://noticiasalcortayzona.com/notas/milei-rosemblat-entrevista-casa-rosada-jubilados-no-se-les-pega?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/milei-rosemblat-entrevista-casa-rosada-jubilados-no-se-les-pega</guid>
-      <description>El mano a mano por el streaming Gelatina arrancó pasadas las 16.15. La primera pregunta fue por los jubilados y la represión en las protestas de los miércoles; el Presidente dijo que el problema previsional «no es de ahora».</description>
-      <category>Nación</category>
-      <pubDate>Wed, 23 Dec 2026 16:47:15 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
     </item>
   </channel>
 </rss>
