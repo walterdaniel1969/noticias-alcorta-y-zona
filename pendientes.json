@@ -1,89 +1,5 @@
 [
  {
-  "visto": "2026-12-24T13:22-03:00",
-  "fuente": "Región 360",
-  "titulo": "Accidente en el sur de Santa Fe: una conductora de 76 años perdió el control de su camioneta y terminó volcada y sumergida en un zanjón",
-  "link": "https://region360.com.ar/2026/12/24/accidente-en-el-sur-de-santa-fe-una-conductora-de-76-anos-perdio-el-control-de-su-camioneta-y-termino-volcada-y-sumergida-en-un-zanjon/",
-  "zona": [
-   "sur de santa fe"
-  ],
-  "misterio": false,
-  "urgente": true,
-  "alcorta": false
- },
- {
-  "visto": "2026-12-24T13:22-03:00",
-  "fuente": "Región 360",
-  "titulo": "Firmat: la mayoría de los comercios atenderá por la tarde este jueves 24 hasta las 19:30",
-  "link": "https://region360.com.ar/2026/12/24/firmat-la-mayoria-de-los-comercios-atendera-por-la-tarde-este-jueves-24-hasta-las-1930/",
-  "zona": [
-   "firmat"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
-  "visto": "2026-12-24T13:22-03:00",
-  "fuente": "Venado 24",
-  "titulo": "Nochebuena en Venado Tuerto y la región: anuncian una jornada cálida, con lluvias aisladas y una noche sin precipitaciones",
-  "link": "https://www.venado24.com.ar/venadotuerto/nochebuena-en-venado-tuerto-y-la-region-anuncian-una-jornada-calida-con-lluvias-aisladas-y-una-noche-sin-precipitaciones/",
-  "zona": [
-   "venado tuerto"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
-  "visto": "2026-12-24T13:22-03:00",
-  "fuente": "Conclusión",
-  "titulo": "Tiroteo narco en un peaje de la ruta 8: detuvieron a un policía y un exjefe comunal",
-  "link": "https://www.conclusion.com.ar/policiales/tiroteo-narco-en-un-peaje-de-la-ruta-8-detuvieron-a-un-policia-y-un-exjefe-comunal/12/2026/",
-  "zona": [
-   "ruta 8"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
-  "visto": "2026-12-24T13:22-03:00",
-  "fuente": "Sur24",
-  "titulo": "El tiempo durante las fiestas Navidad en Venado Tuerto: ¿mesa adentro o afuera para la cena de Nochebuena? El Servicio Meteorológico Nacional anticipa una noche con temperaturas agradables, cielo mayormente nublado y bajas probabilidades de precipitaciones.",
-  "link": "https://www.sur24.com.ar/noticias/navidad-en-venado-tuerto-mesa-adentro-o-afuera-para-la-cena-de-nochebuena",
-  "zona": [
-   "venado tuerto"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
-  "visto": "2026-12-24T13:22-03:00",
-  "fuente": "Sur24",
-  "titulo": "La Copa de la Liga Venadense 2027 ya tiene sus cruces definidos",
-  "link": "https://www.sur24.com.ar/noticias/la-copa-de-la-liga-venadense-2027-ya-tiene-sus-cruces-definidos",
-  "zona": [
-   "liga venadense"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
-  "visto": "2026-12-24T13:22-03:00",
-  "fuente": "Sur24",
-  "titulo": "Ignacio Scocco será el nuevo entrenador de la primera división de Hughes Foot Ball Club",
-  "link": "https://www.sur24.com.ar/noticias/ignacio-scocco-sera-el-nuevo-entrenador-de-la-primera-division-de-hughes-foot-ball-club",
-  "zona": [
-   "hughes"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
   "visto": "2026-12-24T18:23-03:00",
   "fuente": "Aire de Santa Fe",
   "titulo": "Alerta tránsito Complicaciones la Ruta Nacional 33: hay agua sobre la calzada entre Zavalla y Casilda",
@@ -154,6 +70,18 @@
   ],
   "misterio": false,
   "urgente": false,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-24T22:30-03:00",
+  "fuente": "Región 360",
+  "titulo": "El SMN emitió un alerta amarillo por tormentas fuertes para la mañana, tarde y noche del viernes 25 en el sur santafesino",
+  "link": "https://region360.com.ar/2026/12/24/el-smn-emitio-un-alerta-amarillo-por-tormentas-fuertes-para-la-manana-tarde-y-noche-del-viernes-25-en-el-sur-santafesino/",
+  "zona": [
+   "sur santafesino"
+  ],
+  "misterio": false,
+  "urgente": true,
   "alcorta": false
  }
 ]
