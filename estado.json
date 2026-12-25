@@ -1,5 +1,7 @@
 {
- "ultima_revision": "2026-12-24T22:30-03:00",
+ "ultima_revision": "2026-12-25T05:01-03:00",
  "fuentes": 15,
- "errores": []
+ "errores": [
+  "Pueblo Regional: URLError"
+ ]
 }
