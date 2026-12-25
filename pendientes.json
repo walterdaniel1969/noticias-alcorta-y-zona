@@ -1,17 +1,5 @@
 [
  {
-  "visto": "2026-12-25T14:03-03:00",
-  "fuente": "Sur24",
-  "titulo": "Rufino: compactaron más de 200 vehículos abandonados y lo recaudado será para una escuela",
-  "link": "https://www.sur24.com.ar/noticias/rufino-compactaron-mas-de-200-vehiculos-abandonados-y-lo-recaudado-sera-para-una-escuela",
-  "zona": [
-   "rufino"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
   "visto": "2026-12-25T16:53-03:00",
   "fuente": "Aire de Santa Fe",
   "titulo": "Preocupación por un nuevo hundimiento en barrio Sur de Santa Fe: la Policía señaliza el lugar",
@@ -20,6 +8,16 @@
    "sur de santa fe"
   ],
   "misterio": false,
+  "urgente": false,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-25T20:03-03:00",
+  "fuente": "Conclusión",
+  "titulo": "Las leyendas de Newell’s y Real Madrid, se enfrentarán en el Coloso",
+  "link": "https://www.conclusion.com.ar/deportes/las-leyendas-de-newells-y-real-madrid-se-enfrentaran-en-el-coloso/12/2026/",
+  "zona": [],
+  "misterio": true,
   "urgente": false,
   "alcorta": false
  }
