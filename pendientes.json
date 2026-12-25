@@ -82,5 +82,17 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-25T14:03-03:00",
+  "fuente": "Sur24",
+  "titulo": "Rufino: compactaron más de 200 vehículos abandonados y lo recaudado será para una escuela",
+  "link": "https://www.sur24.com.ar/noticias/rufino-compactaron-mas-de-200-vehiculos-abandonados-y-lo-recaudado-sera-para-una-escuela",
+  "zona": [
+   "rufino"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
