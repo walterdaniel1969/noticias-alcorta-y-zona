@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:24:24 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:47:55 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Navidad bajo alerta: el SMN anunció tormentas fuertes para todo el viernes 25 en el sur santafesino, con granizo y ráfagas de 90 km/h</title>
+      <link>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-amarilla-tormentas-fuertes-viernes-25-navidad-granizo-rafagas?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-amarilla-tormentas-fuertes-viernes-25-navidad-granizo-rafagas</guid>
+      <description>El aviso amarillo rige a la mañana, a la tarde y a la noche del día de Navidad. Pueden caer entre 40 y 70 milímetros, y más en algunos puntos.</description>
+      <category>Región</category>
+      <pubDate>Thu, 24 Dec 2026 22:47:54 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg" medium="image" />
+    </item>
     <item>
       <title>Noticias Alcorta y Zona les desea a todos una buena Nochebuena y una mejor Navidad</title>
       <link>https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 23 Dec 2026 06:33:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-galgo-lolito-hallado-pozo-ciego-basural-internado-hogar-amor-de-galgo.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-galgo-lolito-hallado-pozo-ciego-basural-internado-hogar-amor-de-galgo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: el primer clásico de 2027 entre Newell&#x27;s y Central será en el Coloso, en la cuarta fecha del Apertura, el fin de semana del 14 de febrero</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-clasico-newells-central-fixture-liga-profesional-2027-14-de-febrero-coloso?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-clasico-newells-central-fixture-liga-profesional-2027-14-de-febrero-coloso</guid>
-      <description>Con el sorteo del fixture de la Liga Profesional, Newell&#x27;s debutará en casa ante Barracas Central y Central visitará a Deportivo Riestra el fin de semana del 24 de enero.</description>
-      <category>Deportes</category>
-      <pubDate>Wed, 23 Dec 2026 06:33:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-clasico-newells-central-fixture-liga-profesional-2027-14-de-febrero-coloso.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-clasico-newells-central-fixture-liga-profesional-2027-14-de-febrero-coloso.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/sur-santa-fe-alerta-amarilla-tormentas-fuertes-viernes-25-navidad-granizo-rafagas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-24T22:47:54-03:00</news:publication_date>
+      <news:title>Navidad bajo alerta: el SMN anunció tormentas fuertes para todo el viernes 25 en el sur santafesino, con granizo y ráfagas de 90 km/h</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -270,86 +278,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-22T23:05:05-03:00</news:publication_date>
       <news:title>Murió Clint Eastwood, leyenda de Hollywood, a los 96 años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/milei-cadena-nacional-balance-2026-muro-120-mil-millones-dolar-2027-crecimiento</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T21:47:40-03:00</news:publication_date>
-      <news:title>Milei habló por cadena nacional: sin anuncios, defendió el ajuste, presentó un «muro» de 120 mil millones de dólares y prometió crecimiento en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:59:13-03:00</news:publication_date>
-      <news:title>Messi vuelve al país con Inter Miami: jugará contra River en el Monumental el 19 de enero y ya arrancó la preventa de entradas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-papa-noel-autobomba-bomberos-24-diciembre-cierre-anfitriones-turisticos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>Alcorta: Papá Noel volverá a recorrer el pueblo en la autobomba de los Bomberos Voluntarios este 24 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/general-lagos-hallaron-cuerpo-hombre-descampado-la-rosetta-urquiza-y-los-robles</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>General Lagos: encontraron el cuerpo de un hombre en un descampado del barrio La Rosetta y investigan cómo murió</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-clubes-piletas-reto-marron-regatas-ger-bancario-protocolos-sanciones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>Rosario: Regatas, Gimnasia y Esgrima y Bancario activaron protocolos por el «reto marrón», el desafío viral que contamina piletas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-apsv-mitad-vehiculos-sin-revision-tecnica-operativo-verano-rto</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>Firmat: la Agencia de Seguridad Vial advirtió que cerca de la mitad de los vehículos sale a la ruta sin la revisión técnica al día</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/arroyo-seco-escrituras-12-viviendas-barrio-asuncion-80-promotores-gerontologicos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>Arroyo Seco: doce familias del barrio Asunción firmaron las escrituras de sus viviendas y completaron el último paso para ser dueñas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-temporal-mujer-murio-electrocutada-barrio-chalet-san-cristobal-familias-evacuadas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>Temporal en Santa Fe: una mujer murió electrocutada en la capital y más de 20 familias fueron evacuadas en San Cristóbal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/epe-facturas-unico-vencimiento-recargo-en-la-proxima-boleta</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>EPE: las facturas de luz tendrán un único vencimiento por cuota y el recargo por pagar tarde llegará en la boleta siguiente</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-expoagro-2027-convocatoria-pymes-santa-fe-expone-inscripcion-31-enero</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-22T18:38:24-03:00</news:publication_date>
-      <news:title>Santa Fe abrió la convocatoria para que pymes agroindustriales de la provincia expongan en Expoagro 2027, en San Nicolás</news:title>
     </news:news>
   </url>
 </urlset>

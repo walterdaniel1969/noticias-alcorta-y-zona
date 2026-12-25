@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre",
-    "categoria": "Región",
-    "fecha": "Sábado 12 de diciembre de 2026",
-    "titular": "Alerta amarillo para Rosario y la región",
-    "bajada": "El Servicio Meteorológico Nacional (SMN) lanzó a media mañana de este sábado un alerta amarillo para Rosario y la región, vigente durante la tarde.",
-    "foto": "img/notas/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg",
-    "archivo": "redes/rosario-region-alerta-amarillo-tormentas-sabado-12-diciembre.jpg"
-  },
-  {
     "id": "elortondo-firmat-teko-gerez-damian-palacios-campeones-olimpia-venadense-basquet",
     "categoria": "Deportes",
     "fecha": "Sábado 12 de diciembre de 2026",
@@ -1846,5 +1837,14 @@
     "foto": "https://n2.cdnartic.ar/1tegvv2jTJ0-jWRbtG3AZJhnq9c=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/pdi_2.webp",
     "intentos": 1,
     "archivo": "redes/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan.jpg"
+  },
+  {
+    "id": "sur-santa-fe-alerta-amarilla-tormentas-fuertes-viernes-25-navidad-granizo-rafagas",
+    "categoria": "Región",
+    "fecha": "Jueves 24 de diciembre de 2026",
+    "titular": "Navidad bajo alerta: tormentas fuertes todo el viernes 25 en el sur santafesino, con granizo y ráfagas de 90 km/h",
+    "bajada": "Rige a la mañana, a la tarde y a la noche. Pueden caer entre 40 y 70 mm.",
+    "foto": "img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg",
+    "archivo": "redes/sur-santa-fe-alerta-amarilla-tormentas-fuertes-viernes-25-navidad-granizo-rafagas.jpg"
   }
 ]
