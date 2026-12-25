@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:17:13 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:18:11 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Eran vehículos que llevaban mucho tiempo en el Corralón y otros depósitos sin que nadie los reclamara. Lo que se obtenga por el metal será para la Escuela N.º 586.</description>
       <category>Región</category>
       <pubDate>Fri, 25 Dec 2026 14:17:12 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/0coqDRhd3KPszklo2fYvdO9WHAQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/compactacion_rufino.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/0coqDRhd3KPszklo2fYvdO9WHAQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/compactacion_rufino.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586.jpg" medium="image" />
     </item>
     <item>
       <title>Casilda: el Club Gentili asó 52 lechones y medio para Nochebuena y el video del récord se hizo viral</title>
