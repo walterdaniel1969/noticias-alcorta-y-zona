@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:18:18 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:18:05 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Casilda: el Club Gentili asó 52 lechones y medio para Nochebuena y el video del récord se hizo viral</title>
+      <link>https://noticiasalcortayzona.com/notas/casilda-club-gentili-52-lechones-y-medio-parrilla-record-nochebuena-video-viral?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-club-gentili-52-lechones-y-medio-parrilla-record-nochebuena-video-viral</guid>
+      <description>Siete cocineros arrancaron a las 6 de la mañana con leña de algarrobo sobre una parrilla de 15 metros. Todos los lechones estaban vendidos por encargo.</description>
+      <category>Región</category>
+      <pubDate>Fri, 25 Dec 2026 13:18:05 -0300</pubDate>
+      <enclosure url="https://i2.wp.com/lavozcasilda.com.ar/wp-content/uploads/2018/02/Club-Gentili-va.jpg?fit=1250%2C938&amp;ssl=1" type="image/webp" length="0" />
+      <media:content url="https://i2.wp.com/lavozcasilda.com.ar/wp-content/uploads/2018/02/Club-Gentili-va.jpg?fit=1250%2C938&amp;ssl=1" medium="image" />
+    </item>
     <item>
       <title>Se prendió fuego en Rosario un colectivo de la línea que va a Venado Tuerto y termina su recorrido en Alcorta</title>
       <link>https://noticiasalcortayzona.com/notas/rosario-incendio-colectivo-linea-alcorta-venado-tuerto-pellegrini-ovidio-lagos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 23 Dec 2026 16:47:15 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/milei-cadena-nacional-hoy-2030-balance-2026-brindis-gabinete.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: tres detenidos en nuevos allanamientos por narcomenudeo y se acerca el primer derrumbe de un búnker en la ciudad</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker</guid>
-      <description>La PDI allanó dos casas de calle Las Heras y detuvo a dos hombres y una mujer. En paralelo, la Fiscalía pidió inactivar un búnker denunciado por los vecinos durante años.</description>
-      <category>Policiales</category>
-      <pubDate>Wed, 23 Dec 2026 14:47:07 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker.jpg" medium="image" />
     </item>
   </channel>
 </rss>
