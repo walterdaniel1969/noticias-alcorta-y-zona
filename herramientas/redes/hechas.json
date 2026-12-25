@@ -1,14 +1,5 @@
 [
   {
-    "id": "perez-vuelve-a-caer-el-negro-walter-ocho-allanamientos-narcomenudeo-siete-detenidos",
-    "categoria": "Policiales",
-    "fecha": "Sábado 12 de diciembre de 2026",
-    "titular": "Pérez: ocho allanamientos por venta de drogas y vuelve a quedar detenido «el Negro Walter», un condenado por narcotráfico",
-    "bajada": "La PDI detuvo a siete adultos tras denuncias anónimas de vecinos. Secuestraron cocaína, casi medio millón de pesos, 14 celulares y una moto con pedido de captura.",
-    "foto": "https://media.lacapital.com.ar/p/ecaca295594ec78c22ec11d3938b1aa6/adjuntos/203/imagenes/103/587/0103587417/1200x675/smart/whatsapp-image-2026-12-11-at-140129.jpeg",
-    "archivo": "redes/perez-vuelve-a-caer-el-negro-walter-ocho-allanamientos-narcomenudeo-siete-detenidos.jpg"
-  },
-  {
     "id": "river-campeon-torneo-clausura-2026-penales-rosario-central-la-plata",
     "categoria": "Deportes",
     "fecha": "Sábado 12 de diciembre de 2026",
@@ -1846,5 +1837,15 @@
     "bajada": "El crimen ocurrió en la medianoche del jueves en Espinosa y Cerrillos; horas después, un tiroteo en Manantiales al 3700 dejó a un hombre con fractura de fémur y a una mujer herida por esquirlas.",
     "foto": "https://media.diariouno.com.ar/p/71bbeaee966dfe15796cd474a08a2af9/adjuntos/298/imagenes/009/868/0009868011/1200x675/smart/policia-rosario.jpg",
     "archivo": "redes/rosario-nochebuena-violenta-joven-asesinado-via-honda-balacera-manantiales-siete-detenidos.jpg"
+  },
+  {
+    "id": "rosario-incendio-colectivo-linea-alcorta-venado-tuerto-pellegrini-ovidio-lagos",
+    "categoria": "Región",
+    "fecha": "Viernes 25 de diciembre de 2026",
+    "titular": "Se prendió fuego en Rosario el colectivo de la línea que termina su recorrido en Alcorta",
+    "bajada": "El fuego empezó en el motor, sobre Ovidio Lagos y Pellegrini. Un chofer fue atendido por el SIES.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Colectivo-quemado-q.jpg",
+    "intentos": 1,
+    "archivo": "redes/rosario-incendio-colectivo-linea-alcorta-venado-tuerto-pellegrini-ovidio-lagos.jpg"
   }
 ]
