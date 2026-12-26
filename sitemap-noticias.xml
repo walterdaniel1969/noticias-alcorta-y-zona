@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:30:35-03:00</news:publication_date>
+      <news:title>Casilda: después de 15 años sin habilitaciones, Servcas anunció unas 2.000 nuevas conexiones domiciliarias de gas natural</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:30:35-03:00</news:publication_date>
+      <news:title>Rosario: el río Paraná superó los cinco metros en Navidad y entró en nivel de alerta, a 29 centímetros del de evacuación</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/general-lopez-mas-de-540-vecinos-se-capacitaron-en-oficios-2026</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:30:35-03:00</news:publication_date>
+      <news:title>General López: más de 540 vecinos de Venado Tuerto, Firmat y la región terminaron cursos gratuitos de oficios en 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/newells-gonzalo-rios-segundo-refuerzo-pretemporada-berizzo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:30:35-03:00</news:publication_date>
+      <news:title>Rosario: Newell&#x27;s está cerca de cerrar a Gonzalo Ríos, volante de Independiente Rivadavia, y hoy arranca la pretemporada en Bella Vista</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/pauny-trabajadores-vendieron-dos-tractores-para-cobrar-sueldos-crisis-maquinaria-agricola-vassalli-firmat</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:30:35-03:00</news:publication_date>
+      <news:title>Crisis de la maquinaria agrícola: los obreros de Pauny armaron y vendieron dos tractores para cobrar parte de los sueldos, y Vassalli de Firmat también sufre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/ansv-118-alcoholemias-positivas-controles-nacionales-navidad-2026</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T06:30:35-03:00</news:publication_date>
+      <news:title>Navidad en las rutas: la ANSV controló más de 10.000 vehículos y encontró 118 conductores alcoholizados, uno con más de 3 gramos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -190,70 +238,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-24T06:33:16-03:00</news:publication_date>
       <news:title>Quini 6: un apostador de Villa Nueva, Córdoba, acertó la Revancha y ganó más de 3.050 millones de pesos antes de Navidad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/san-eduardo-vuelco-ruta-4s-ecosport-mujer-76-anos-hospital-venado-tuerto</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T23:47:21-03:00</news:publication_date>
-      <news:title>San Eduardo: volcó una EcoSport en la ruta 4S y su conductora, de 76 años, fue llevada al hospital de Venado Tuerto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/ruta-8-peaje-solis-tiroteo-gendarmeria-narcos-700-kilos-cocaina-rosario</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T23:47:21-03:00</news:publication_date>
-      <news:title>Tiroteo entre Gendarmería y narcos en un peaje de la Ruta 8: secuestraron entre 700 y 800 kilos de cocaína que venían de Rosario</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/superluna-nochebuena-luna-fria-hoy-22-28-como-verla-sur-santa-fe</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T21:47:25-03:00</news:publication_date>
-      <news:title>Superluna de Nochebuena: esta noche a las 22:28 llega la última luna llena gigante de 2026 y se ve desde la zona</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T19:58:02-03:00</news:publication_date>
-      <news:title>Accidente de tránsito en Alcorta: un motociclista fue trasladado al SAMCo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/elortondo-pirotecnia-redes-sociales-denuncia-vecinos-operativo-policial</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T19:17:26-03:00</news:publication_date>
-      <news:title>Elortondo: mostraron en redes una gran compra de pirotecnia, los vecinos denunciaron y terminó en un operativo policial</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rio-parana-5-49-metros-santa-fe-ina-preve-mas-de-6-en-enero-335-asistidos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T18:17:36-03:00</news:publication_date>
-      <news:title>Santa Fe: el río Paraná llegó a 5,49 metros y el INA prevé que pase los 6 metros en los primeros días de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/milei-rosemblat-entrevista-casa-rosada-jubilados-no-se-les-pega</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T16:47:15-03:00</news:publication_date>
-      <news:title>Milei frente a Rosemblat en Casa Rosada: «A los jubilados no se les pega» y defendió el orden en las marchas del Congreso</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-narcomenudeo-tres-detenidos-las-heras-primer-derrumbe-bunker</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T14:47:07-03:00</news:publication_date>
-      <news:title>Firmat: tres detenidos en nuevos allanamientos por narcomenudeo y se acerca el primer derrumbe de un búnker en la ciudad</news:title>
     </news:news>
   </url>
 </urlset>
