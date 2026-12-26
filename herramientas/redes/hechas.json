@@ -1,14 +1,5 @@
 [
   {
-    "id": "misterios-de-la-zona-batalla-de-pavon-la-inexplicable-retirada-de-urquiza",
-    "categoria": "Región",
-    "fecha": "Domingo 10 de enero de 2027",
-    "titular": "Misterios de la zona: la Batalla de Pavón y la retirada de Urquiza que nadie pudo explicar",
-    "bajada": "En 1861, a orillas del arroyo Pavón, el jefe de la Confederación dejó el campo de batalla con 4.000 hombres sin usar cuando todavía podía ganar. Esa decisión cambió la historia argentina y sigue siendo un enigma.",
-    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Batalla_de_Pavon.jpg",
-    "archivo": "redes/misterios-de-la-zona-batalla-de-pavon-la-inexplicable-retirada-de-urquiza.jpg"
-  },
-  {
     "id": "misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar",
     "categoria": "Región",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1853,5 +1844,15 @@
     "foto": "https://media.lacapital.com.ar/p/780f4c969bea823be377a75c0ad0a4ab/adjuntos/203/imagenes/103/613/0103613766/1200x675/smart/image-8.jpg",
     "intentos": 1,
     "archivo": "redes/newells-gonzalo-rios-segundo-refuerzo-pretemporada-berizzo.jpg"
+  },
+  {
+    "id": "venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado",
+    "categoria": "Policiales",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "Venado Tuerto: choque y vuelco en San Martín y Avellaneda, un auto quedó con las ruedas para arriba y su conductor fue hospitalizado",
+    "bajada": "Un Fiat Duna y un Ford Ka chocaron este sábado a la mañana en pleno centro. El conductor del Ka, de 30 años, fue trasladado en ambulancia; la mujer que manejaba el Duna fue atendida en el lugar.",
+    "foto": "https://n2.cdnartic.ar/40WJNAlAUdYwI3Lt0VRFwd-NgZg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/choque_y_vuelco.webp",
+    "intentos": 1,
+    "archivo": "redes/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg"
   }
 ]
