@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:31:59 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:04:33 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Casilda: un automóvil volcó en la Ruta 33 y su conductor debió ser rescatado por los Bomberos</title>
+      <link>https://noticiasalcortayzona.com/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre</guid>
+      <description>Fue en la madrugada de este sábado, pasando el Frigorífico Rafaela. El auto impactó contra una alcantarilla y el conductor quedó atrapado.</description>
+      <category>Región</category>
+      <pubDate>Sat, 26 Dec 2026 11:04:31 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre.jpg" medium="image" />
+    </item>
     <item>
       <title>Casilda: después de 15 años sin habilitaciones, Servcas anunció unas 2.000 nuevas conexiones domiciliarias de gas natural</title>
       <link>https://noticiasalcortayzona.com/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-parque-industrial-diez-trabajadores-terminaron-secundario-segundas-oportunidades.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-parque-industrial-diez-trabajadores-terminaron-secundario-segundas-oportunidades.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Quini 6: un apostador de Villa Nueva, Córdoba, acertó la Revancha y ganó más de 3.050 millones de pesos antes de Navidad</title>
-      <link>https://noticiasalcortayzona.com/notas/quini-6-revancha-apostador-villa-nueva-cordoba-gano-3050-millones-domingo-9400-millones?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/quini-6-revancha-apostador-villa-nueva-cordoba-gano-3050-millones-domingo-9400-millones</guid>
-      <description>Fue en el sorteo 3.437 de este miércoles. El Siempre Sale tuvo 20 ganadores, y el domingo se pondrán en juego unos 9.400 millones.</description>
-      <category>Nación</category>
-      <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/quini-6-revancha-apostador-villa-nueva-cordoba-gano-3050-millones-domingo-9400-millones.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/quini-6-revancha-apostador-villa-nueva-cordoba-gano-3050-millones-domingo-9400-millones.jpg" medium="image" />
     </item>
   </channel>
 </rss>
