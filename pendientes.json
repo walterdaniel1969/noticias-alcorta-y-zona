@@ -46,5 +46,29 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-26T12:44-03:00",
+  "fuente": "Pueblo Regional",
+  "titulo": "Rescataron un carpincho en Venado Tuerto y brindaron recomendaciones ante la aparición de fauna silvestre",
+  "link": "https://puebloregional.com.ar/rescataron-un-carpincho-en-venado-tuerto-y-brindaron-recomendaciones-ante-la-aparicion-de-fauna-silvestre/",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": true,
+  "urgente": false,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-26T12:44-03:00",
+  "fuente": "Sur24",
+  "titulo": "Consejos para los vecinos Rescataron un carpincho en Venado Tuerto e intensifican las recomendaciones ante la aparición de fauna silvestre El operativo se realizó junto al equipo provincial de Fauna tras el resguardo del ejemplar en el CAR. Las autoridades recordaron que las especies autóctonas están protegidas por la Ley 4830 y difundieron pautas de actuación en zonas urbanas, hogares y rutas.",
+  "link": "https://www.sur24.com.ar/noticias/rescataron-un-carpincho-en-venado-tuerto-e-intensifican-las-recomendaciones-ante-la-aparicion-de-fauna-silvestre",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": true,
+  "urgente": false,
+  "alcorta": false
  }
 ]
