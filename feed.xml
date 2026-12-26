@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:17:13 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:18:08 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Un Fiat Duna y un Ford Ka chocaron este sábado a la mañana en pleno centro. El conductor del Ka, de 30 años, fue trasladado en ambulancia; la mujer que manejaba el Duna fue atendida en el lugar.</description>
       <category>Policiales</category>
       <pubDate>Sat, 26 Dec 2026 12:17:12 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/40WJNAlAUdYwI3Lt0VRFwd-NgZg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/choque_y_vuelco.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/40WJNAlAUdYwI3Lt0VRFwd-NgZg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/choque_y_vuelco.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg" medium="image" />
     </item>
     <item>
       <title>Casilda: un automóvil volcó en la Ruta 33 y su conductor debió ser rescatado por los Bomberos</title>
