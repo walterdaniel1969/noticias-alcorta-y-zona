@@ -22,5 +22,29 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-26T11:39-03:00",
+  "fuente": "Pueblo Regional",
+  "titulo": "Venado Tuerto: por un monto de 106.300 millones de pesos fue aprobado por unanimidad el Presupuesto 2027",
+  "link": "https://puebloregional.com.ar/venado-tuerto-por-un-monto-de-106-300-millones-de-pesos-fue-aprobado-por-unanimidad-el-presupuesto-2027/",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-26T11:39-03:00",
+  "fuente": "Sur24",
+  "titulo": "Choque y vuelco en Venado Tuerto: un conductor debió ser hospitalizado",
+  "link": "https://www.sur24.com.ar/noticias/choque-y-vuelco-en-venado-tuerto-un-conductor-debio-ser-hospitalizado",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
