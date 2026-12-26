@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:18:53 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:17:00 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>San Lorenzo: descarrilaron y volcaron tres vagones cisterna de NCA con restos de aceite durante una maniobra</title>
+      <link>https://noticiasalcortayzona.com/notas/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan</guid>
+      <description>Ocurrió este sábado cerca de Chile y San Juan, no hubo heridos y una grúa de gran porte trabaja para levantar los vagones. Es el segundo descarrilamiento de NCA en la región en dos semanas.</description>
+      <category>Región</category>
+      <pubDate>Sat, 26 Dec 2026 19:16:59 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/e4FRapRGQu7Gsk-Z1mrpBbwhCKQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/descarrilamiento.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/e4FRapRGQu7Gsk-Z1mrpBbwhCKQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/descarrilamiento.webp" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: rescataron un carpincho en la ciudad y piden a los vecinos no tocar ni alimentar a la fauna silvestre</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-condena-motociclista-muerte-peaton-72-anos-2-de-abril-juan-b-justo.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-condena-motociclista-muerte-peaton-72-anos-2-de-abril-juan-b-justo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario en Nochebuena y Navidad: residuos solo hasta las 12 del jueves, colectivos con horario festivo y estacionamiento gratis en el centro</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-estacionamiento?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-estacionamiento</guid>
-      <description>El viernes 25 no hay que sacar la basura. Los centros de distrito atienden hasta el mediodía del 24 y las guardias de salud están garantizadas.</description>
-      <category>Región</category>
-      <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-estacionamiento.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-servicios-municipales-nochebuena-navidad-recoleccion-colectivos-estacionamiento.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T19:16:59-03:00</news:publication_date>
+      <news:title>San Lorenzo: descarrilaron y volcaron tres vagones cisterna de NCA con restos de aceite durante una maniobra</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -142,30 +150,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-24T22:47:54-03:00</news:publication_date>
       <news:title>Navidad bajo alerta: el SMN anunció tormentas fuertes para todo el viernes 25 en el sur santafesino, con granizo y ráfagas de 90 km/h</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-24T18:23:47-03:00</news:publication_date>
-      <news:title>Noticias Alcorta y Zona les desea a todos una buena Nochebuena y una mejor Navidad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-24T14:58:02-03:00</news:publication_date>
-      <news:title>Cayó la banda de las avionetas narco con base en Santa Fe: diez detenidos, entre ellos un policía y un excomunal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-24T13:47:10-03:00</news:publication_date>
-      <news:title>Hughes: Nacho Scocco, el exgoleador de Newell&#x27;s y River, será el nuevo entrenador de la Primera de Hughes FBC</news:title>
     </news:news>
   </url>
 </urlset>
