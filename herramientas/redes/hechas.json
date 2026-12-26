@@ -1,14 +1,5 @@
 [
   {
-    "id": "misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar",
-    "categoria": "Región",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Misterios de la zona: la noche en que Roberto Pastorino vio una enorme bola de luz en la curva de la Ruta 8 y calló durante décadas",
-    "bajada": "A fines de los 70, el dueño de la estación de servicio que le dio nombre a la famosa curva se detuvo de noche ante una luz que subía y bajaba sin hacer ruido. Al otro día, la radio contó que habían visto un plato volador en Amenábar.",
-    "foto": "https://media.lacapital.com.ar/p/5c8f3b29db1994b25e7be696409adc34/adjuntos/203/imagenes/030/381/0030381437/motel12jpg.jpg",
-    "archivo": "redes/misterios-de-la-zona-roberto-pastorino-ovni-curva-ruta-8-anos-70-amenabar.jpg"
-  },
-  {
     "id": "alcorta-bomberos-capacitaron-primeros-auxilios-anfitriones-turisticos",
     "categoria": "Alcorta",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1853,5 +1844,15 @@
     "bajada": "Un Fiat Duna y un Ford Ka chocaron este sábado a la mañana en Venado Tuerto. El conductor del Ka, de 30 años, fue trasladado en ambulancia; la mujer que manejaba el Duna fue atendida en el lugar.",
     "foto": "img/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg",
     "archivo": "redes/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg"
+  },
+  {
+    "id": "venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830",
+    "categoria": "Región",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "Venado Tuerto: rescataron un carpincho en la ciudad y piden a los vecinos no tocar ni alimentar a la fauna silvestre",
+    "bajada": "El animal estuvo resguardado en el CAR hasta que intervino el equipo provincial de Fauna. Con los ríos crecidos por El Niño, avisan que pueden aparecer más especies en zonas urbanas y en las rutas.",
+    "foto": "https://n2.cdnartic.ar/34gvHojH2hHfro9bbzHewdSvFe8=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/carpincho3.webp",
+    "intentos": 1,
+    "archivo": "redes/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830.jpg"
   }
 ]
