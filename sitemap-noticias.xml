@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T13:18:12-03:00</news:publication_date>
+      <news:title>Venado Tuerto: rescataron un carpincho en la ciudad y piden a los vecinos no tocar ni alimentar a la fauna silvestre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -158,22 +166,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-24T13:47:10-03:00</news:publication_date>
       <news:title>Hughes: Nacho Scocco, el exgoleador de Newell&#x27;s y River, será el nuevo entrenador de la Primera de Hughes FBC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/funes-nicolas-marrone-murio-rusia-familia-colecta-repatriar-cuerpo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-24T13:17:25-03:00</news:publication_date>
-      <news:title>Funes: un vecino de 35 años murió de forma inesperada en Rusia y su familia hace una colecta para repatriarlo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-24T12:49:43-03:00</news:publication_date>
-      <news:title>Rutas complicadas en Nochebuena: agua sobre la Ruta 33 entre Pujato y Zavalla y la Ruta 9 cortada en Tortugas</news:title>
     </news:news>
   </url>
 </urlset>
