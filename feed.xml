@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:05:05 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:17:13 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: choque y vuelco en San Martín y Avellaneda, un auto quedó con las ruedas para arriba y su conductor fue hospitalizado</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado</guid>
+      <description>Un Fiat Duna y un Ford Ka chocaron este sábado a la mañana en pleno centro. El conductor del Ka, de 30 años, fue trasladado en ambulancia; la mujer que manejaba el Duna fue atendida en el lugar.</description>
+      <category>Policiales</category>
+      <pubDate>Sat, 26 Dec 2026 12:17:12 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/40WJNAlAUdYwI3Lt0VRFwd-NgZg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/choque_y_vuelco.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/40WJNAlAUdYwI3Lt0VRFwd-NgZg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/choque_y_vuelco.webp" medium="image" />
+    </item>
     <item>
       <title>Casilda: un automóvil volcó en la Ruta 33 y su conductor debió ser rescatado por los Bomberos</title>
       <link>https://noticiasalcortayzona.com/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-constitucion-operativo-seguridad-control-fiestas-gendarmeria-prefectura-alcoholemia.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/villa-constitucion-operativo-seguridad-control-fiestas-gendarmeria-prefectura-alcoholemia.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: diez trabajadores del Parque Industrial terminaron el secundario con el programa Segundas Oportunidades</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-parque-industrial-diez-trabajadores-terminaron-secundario-segundas-oportunidades?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-parque-industrial-diez-trabajadores-terminaron-secundario-segundas-oportunidades</guid>
-      <description>Son empleados de Garro Fabril, Grupo Corven y la Cooperativa de Obras Sanitarias. El programa empezó en 2017, ya suma 150 egresados y seguirá en 2027.</description>
-      <category>Región</category>
-      <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-parque-industrial-diez-trabajadores-terminaron-secundario-segundas-oportunidades.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-parque-industrial-diez-trabajadores-terminaron-secundario-segundas-oportunidades.jpg" medium="image" />
     </item>
   </channel>
 </rss>
