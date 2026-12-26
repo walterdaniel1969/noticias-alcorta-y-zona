@@ -1,14 +1,5 @@
 [
   {
-    "id": "alcorta-bomberos-capacitaron-primeros-auxilios-anfitriones-turisticos",
-    "categoria": "Alcorta",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Alcorta: los Bomberos Voluntarios capacitaron en primeros auxilios a los futuros Anfitriones Turísticos del pueblo",
-    "bajada": "El curso intensivo, organizado por el Municipio, es obligatorio para quienes quieran trabajar formalmente como Anfitriones Turísticos de Alcorta.",
-    "foto": "https://lacimaimagen.com.ar/archivos/imagenes_/v3.jpeg",
-    "archivo": "redes/alcorta-bomberos-capacitaron-primeros-auxilios-anfitriones-turisticos.jpg"
-  },
-  {
     "id": "venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos",
     "categoria": "Región",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1854,5 +1845,15 @@
     "foto": "https://n2.cdnartic.ar/34gvHojH2hHfro9bbzHewdSvFe8=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/carpincho3.webp",
     "intentos": 1,
     "archivo": "redes/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830.jpg"
+  },
+  {
+    "id": "san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan",
+    "categoria": "Región",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "San Lorenzo: descarrilaron y volcaron tres vagones cisterna de NCA con restos de aceite durante una maniobra",
+    "bajada": "Ocurrió este sábado cerca de Chile y San Juan, no hubo heridos y una grúa de gran porte trabaja para levantar los vagones. Es el segundo descarrilamiento de NCA en la región en dos semanas.",
+    "foto": "https://n2.cdnartic.ar/e4FRapRGQu7Gsk-Z1mrpBbwhCKQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/descarrilamiento.webp",
+    "intentos": 1,
+    "archivo": "redes/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan.jpg"
   }
 ]
