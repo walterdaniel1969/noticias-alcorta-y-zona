@@ -1,41 +1,5 @@
 [
   {
-    "id": "firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced",
-    "categoria": "Cultura",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Firmat: la Polifónica Mercedaria da hoy su concierto de villancicos de Navidad en la parroquia Virgen de la Merced",
-    "bajada": "Será después de la misa de las 19, en San Martín y Buenos Aires. Este año el coro suma a los chicos de las catequesis de las parroquias de la ciudad.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-7.49.12-PM.jpeg",
-    "archivo": "redes/firmat-polifonica-mercedaria-concierto-villancicos-navidad-hoy-parroquia-la-merced.jpg"
-  },
-  {
-    "id": "misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta",
-    "categoria": "Alcorta",
-    "fecha": "Domingo 20 de diciembre de 2026",
-    "titular": "Misterios de la zona: ¿quién mandó a matar a Francisco Netri, el abogado del Grito de Alcorta?",
-    "bajada": "En 1916, un joven lo mató a balazos en pleno centro de Rosario y dijo que fue por una deuda. Al otro día apareció el recibo que probaba que esa deuda estaba pagada. Más de cien años después, nadie sabe quién estuvo detrás.",
-    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Grito_de_Alcorta_1912.jpg",
-    "archivo": "redes/misterios-de-la-zona-quien-mando-a-matar-a-francisco-netri-grito-de-alcorta.jpg"
-  },
-  {
-    "id": "misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886",
-    "categoria": "Región",
-    "fecha": "Domingo 27 de diciembre de 2026",
-    "titular": "Misterios de la zona: las siete cruces de hierro de Totoras y el crimen de 1886 que nunca se aclaró",
-    "bajada": "Una familia de agricultores y un peón fueron asesinados en la colonia que hoy es Totoras. Hubo presos durante más de treinta años, una confesión en el lecho de muerte y versiones que todavía no coinciden.",
-    "foto": "https://www.conclusion.com.ar/wp-content/uploads/2026/02/CRUZtotoDEF.jpg",
-    "archivo": "redes/misterios-de-la-zona-las-siete-cruces-de-hierro-de-totoras-crimen-1886.jpg"
-  },
-  {
-    "id": "misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas",
-    "categoria": "Provincia",
-    "fecha": "Domingo 3 de enero de 2027",
-    "titular": "Misterios de la zona: el «fantasma desnudo» que revolucionó a la ciudad de Santa Fe en 1930",
-    "bajada": "Un hombre alto, desnudo, de ojos de fuego y bigote larguísimo. Un joven que se desmayó, una persecución con policías, bomberos, soldados y 200 vecinos, y un albañil detenido. El caso nunca se resolvió.",
-    "foto": "https://www.ellitoral.com/images/2022/03/15/5lvrybhgS_870x580__1.jpg",
-    "archivo": "redes/misterios-de-la-zona-el-fantasma-desnudo-de-santa-fe-1930-barrio-de-las-cavas.jpg"
-  },
-  {
     "id": "misterios-de-la-zona-batalla-de-pavon-la-inexplicable-retirada-de-urquiza",
     "categoria": "Región",
     "fecha": "Domingo 10 de enero de 2027",
@@ -1849,5 +1813,45 @@
     "foto": "https://n2.cdnartic.ar/0coqDRhd3KPszklo2fYvdO9WHAQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/compactacion_rufino.webp",
     "intentos": 1,
     "archivo": "redes/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586.jpg"
+  },
+  {
+    "id": "casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos",
+    "categoria": "Región",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "Casilda: después de 15 años sin habilitaciones, Servcas anunció unas 2.000 nuevas conexiones domiciliarias de gas natural",
+    "bajada": "Una nueva placa reguladora amplía la capacidad de la red. Se harán unas 100 conexiones por mes, respetando la lista de espera.",
+    "foto": "https://media.lacapital.com.ar/p/8a870960417fec4f836b1f756146bc72/adjuntos/203/imagenes/103/612/0103612731/2026-12-24-servcas-casilda-gas-1.jpg",
+    "intentos": 1,
+    "archivo": "redes/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos.jpg"
+  },
+  {
+    "id": "rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad",
+    "categoria": "Región",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "Rosario: el río Paraná superó los cinco metros en Navidad y entró en nivel de alerta, a 29 centímetros del de evacuación",
+    "bajada": "Prefectura midió 5,01 metros el viernes a las 14. El INA prevé un pico en la primera semana de enero y que el río siga alto hasta marzo.",
+    "foto": "https://media.lacapital.com.ar/p/2fa92f75b7fd7c8eab16c0428372a4ad/adjuntos/203/imagenes/103/613/0103613411/1200x675/smart/crecida-del-parana.png",
+    "intentos": 1,
+    "archivo": "redes/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad.jpg"
+  },
+  {
+    "id": "general-lopez-mas-de-540-vecinos-se-capacitaron-en-oficios-2026",
+    "categoria": "Región",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "General López: más de 540 vecinos de Venado Tuerto, Firmat y la región terminaron cursos gratuitos de oficios en 2026",
+    "bajada": "Hubo siete cursos, de plomería y gomería a construcción en seco y reparación de lavarropas. Los mejores promedios se llevaron kits de herramientas.",
+    "foto": "https://media.lacapital.com.ar/p/c7cc142357c95e38ede79821b9264e5e/adjuntos/203/imagenes/103/611/0103611478/oficios.jpg",
+    "intentos": 1,
+    "archivo": "redes/general-lopez-mas-de-540-vecinos-se-capacitaron-en-oficios-2026.jpg"
+  },
+  {
+    "id": "newells-gonzalo-rios-segundo-refuerzo-pretemporada-berizzo",
+    "categoria": "Deportes",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "Rosario: Newell's está cerca de cerrar a Gonzalo Ríos, volante de Independiente Rivadavia, y hoy arranca la pretemporada en Bella Vista",
+    "bajada": "Sería el segundo refuerzo de Toto Berizzo después de Lorenzo Faravelli. El mediocampista de 27 años firmaría hasta diciembre de 2029.",
+    "foto": "https://media.lacapital.com.ar/p/780f4c969bea823be377a75c0ad0a4ab/adjuntos/203/imagenes/103/613/0103613766/1200x675/smart/image-8.jpg",
+    "intentos": 1,
+    "archivo": "redes/newells-gonzalo-rios-segundo-refuerzo-pretemporada-berizzo.jpg"
   }
 ]
