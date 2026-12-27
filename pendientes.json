@@ -34,5 +34,30 @@
   "misterio": true,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-26T22:14-03:00",
+  "fuente": "Región 360",
+  "titulo": "Ruta 33: pese a la rapidez de los Bomberos un auto fue consumido por las llamas en jurisdicción de Firmat",
+  "link": "https://region360.com.ar/2026/12/26/ruta-33-pese-a-la-rapidez-de-los-bomberos-un-auto-fue-consumido-por-las-llamas-en-jurisdiccion-de-firmat/",
+  "zona": [
+   "firmat",
+   "ruta 33"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-26T22:14-03:00",
+  "fuente": "Venado 24",
+  "titulo": "Rescataron un carpincho en Venado Tuerto y brindan recomendaciones por aparición de fauna silvestre",
+  "link": "https://www.venado24.com.ar/sin-categoria/rescataron-un-carpincho-en-venado-tuerto-y-brindan-recomendaciones-por-aparicion-de-fauna-silvestre/",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": true,
+  "urgente": false,
+  "alcorta": false
  }
 ]
