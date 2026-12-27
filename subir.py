@@ -6,6 +6,8 @@
 
 nota.json: {"id","categoria","titular","bajada","parrafos":[...],"alt","pie","foto_de","fuente","redes":true|false,"segundo":0.5}
   Obligatorios: titular, parrafos, redes. id, bajada y pie se completan solos.
+  Con foto arma además el Reel para redes (formato de los Misterios, pedido del dueño 27/12/2026) e imprime REEL <link>.
+  Para el Reel: "titular_corto", "carteles" (hasta 3) y "formato":"placa" si no lleva Reel (necrológicas). Ver GUIA.md, sección 7.
   id: minúsculas, números y guiones. redes=false si el dueño ya la subió a sus redes.
 """
 import glob, json, os, re, subprocess, sys, tempfile, unicodedata
@@ -57,6 +59,23 @@ for i in range(3):
     git("fetch", "-q", "--depth", "1", "origin", rama); git("reset", "-q", "--hard", "FETCH_HEAD")
 else:
     sys.exit("No se pudo subir: " + r.stderr)
-print("EN CAMINO https://noticiasalcortayzona.com/notas/" + ID)
+print("EN CAMINO https://noticiasalcortayzona.com/notas/" + ID, flush=True)
 sha = git("rev-parse", "HEAD").stdout.strip()
-print(f"MEDIA https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/{sha}/notas/{ID}.{'mp4' if VIDEO else 'jpg'}")
+print(f"MEDIA https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/{sha}/notas/{ID}.{'mp4' if VIDEO else 'jpg'}", flush=True)
+
+if not VIDEO and nota.get("formato") != "placa":
+    try:  # el portal ya salió: si el Reel falla, en redes va MEDIA
+        t = tempfile.mkdtemp(); url = git("remote", "get-url", "origin").stdout.strip()
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "--single-branch", "-b", "main", "--filter=blob:none", "--no-checkout", url, t], check=True)
+        subprocess.run(["git", "-C", t, "sparse-checkout", "set", "--no-cone", "/herramientas/redes/*.py", "/herramientas/redes/logo.png", "/herramientas/redes/fuentes/"], check=True)
+        subprocess.run(["git", "-C", t, "checkout", "-q", "main"], check=True)
+        sys.path.insert(0, t + "/herramientas/redes")
+        import datetime, generar
+        h = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
+        dias = "Lunes Martes Miércoles Jueves Viernes Sábado Domingo".split()
+        meses = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+        n = dict(nota, foto=os.path.abspath(f"notas/{ID}.jpg"), fecha=f"{dias[h.weekday()]} {h.day} de {meses[h.month - 1]} de {h.year}")
+        generar.reel_de_nota(n, t + "/reel.mp4")
+        print("REEL " + generar.subir_reel(t + "/reel.mp4", ID))
+    except Exception as e:
+        print("SIN REEL, usar MEDIA en redes:", e)
