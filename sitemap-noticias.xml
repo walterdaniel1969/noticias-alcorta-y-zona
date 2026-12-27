@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:51:24-03:00</news:publication_date>
+      <news:title>Autopista Rosario–Santa Fe: tránsito restringido en el km 103, a la altura de Arocena, por el desborde del arroyo Colastiné</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-policias-salvaron-nena-un-ano-siete-meses-comisaria-12-hospital-gutierrez</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

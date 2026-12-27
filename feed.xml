@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:48:16 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:51:27 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Autopista Rosario–Santa Fe: tránsito restringido en el km 103, a la altura de Arocena, por el desborde del arroyo Colastiné</title>
+      <link>https://noticiasalcortayzona.com/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine</guid>
+      <description>El agua cubre el carril lento en sentido a Rosario y hay reducción de calzada. La APSV pide circular con extrema precaución.</description>
+      <category>Provincia</category>
+      <pubDate>Sun, 27 Dec 2026 18:51:24 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: una nena de un año y siete meses llegó inconsciente a la Comisaría 12ª y dos policías le salvaron la vida camino al hospital</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-policias-salvaron-nena-un-ano-siete-meses-comisaria-12-hospital-gutierrez?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 24 Dec 2026 22:47:54 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-alerta-amarilla-miercoles-23-nochebuena-pronostico-navidad-tormentas.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Noticias Alcorta y Zona les desea a todos una buena Nochebuena y una mejor Navidad</title>
-      <link>https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026</guid>
-      <description>El saludo del portal para los lectores de Alcorta y la zona.</description>
-      <category>Alcorta</category>
-      <pubDate>Thu, 24 Dec 2026 18:23:47 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/saludo-noticias-alcorta-y-zona-buena-nochebuena-y-mejor-navidad-2026.jpg" medium="image" />
     </item>
   </channel>
 </rss>
