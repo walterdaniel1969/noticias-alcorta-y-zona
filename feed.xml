@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:04:19 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:52:06 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Disturbios en Alcorta: golpes de puño y corridas a la salida de un boliche quedaron registrados en video</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-disturbios-golpes-de-puno-corridas-salida-boliche-video-27-diciembre?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-disturbios-golpes-de-puno-corridas-salida-boliche-video-27-diciembre</guid>
+      <description>La gresca se desató en la intersección de avenida 25 de Mayo y Sarmiento y requirió la intervención policial. No hubo detenidos ni heridos de gravedad.</description>
+      <category>Alcorta</category>
+      <pubDate>Sun, 27 Dec 2026 20:52:04 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-disturbios-golpes-de-puno-corridas-salida-boliche-video-27-diciembre.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-disturbios-golpes-de-puno-corridas-salida-boliche-video-27-diciembre.jpg" medium="image" />
+    </item>
     <item>
       <title>Quién es «Mari», la mujer que la cuidó desde los cinco años y le donó un riñón a Jimena Barón: qué dice la ley sobre la donación</title>
       <link>https://noticiasalcortayzona.com/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 25 Dec 2026 06:43:11 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-nochebuena-violenta-joven-asesinado-via-honda-balacera-manantiales-siete-detenidos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-nochebuena-violenta-joven-asesinado-via-honda-balacera-manantiales-siete-detenidos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Navidad política: Milei saludó con una función matemática que se convierte en árbol, Bullrich ya habló de 2027 y Kicillof de «tiempos complicados»</title>
-      <link>https://noticiasalcortayzona.com/notas/navidad-2026-saludos-politicos-milei-funcion-matematica-bullrich-kicillof-caputo?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/navidad-2026-saludos-politicos-milei-funcion-matematica-bullrich-kicillof-caputo</guid>
-      <description>El Presidente compartió un video breve; Caputo pidió paz, Pettovello deseó felices fiestas y varios gobernadores recordaron a las familias golpeadas por las inundaciones.</description>
-      <category>Nación</category>
-      <pubDate>Fri, 25 Dec 2026 06:43:11 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/navidad-2026-saludos-politicos-milei-funcion-matematica-bullrich-kicillof-caputo.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/navidad-2026-saludos-politicos-milei-funcion-matematica-bullrich-kicillof-caputo.jpg" medium="image" />
     </item>
   </channel>
 </rss>
