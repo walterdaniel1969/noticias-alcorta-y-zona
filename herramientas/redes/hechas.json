@@ -1,14 +1,5 @@
 [
   {
-    "id": "laguna-la-picasa-mortandad-de-peces-pejerrey-ruta-7-aaron-castellanos",
-    "categoria": "Región",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Laguna La Picasa: un pescador filmó cientos de peces muertos, sobre todo pejerreyes, en la costa junto a la Ruta 7",
-    "bajada": "Las imágenes son del jueves, en el tramo entre Aarón Castellanos y Diego de Alvear. Los cambios bruscos de temperatura y la falta de oxígeno en el agua aparecen entre las causas posibles.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/9cc03825b5b547babb0f24ec29adb608-1.jpg",
-    "archivo": "redes/laguna-la-picasa-mortandad-de-peces-pejerrey-ruta-7-aaron-castellanos.jpg"
-  },
-  {
     "id": "venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron",
     "categoria": "Región",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1876,5 +1867,15 @@
     "foto": "img/notas/ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio.jpg",
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/4a86c599688fc677e3d8710858b54bda514f5612/1798408663-ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio.mp4",
     "archivo": "redes/ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio.jpg"
+  },
+  {
+    "id": "river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018",
+    "categoria": "Deportes",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "River Plate volvió a ser el club más convocante del mundo por cuarto año seguido: promedió 85.018 hinchas por partido en el Monumental",
+    "bajada": "El ranking de Transfermarkt lo ubica por encima del Borussia Dortmund, el Inter, el Bayern Múnich y el Milan.",
+    "foto": "img/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg",
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/9fb50d11a9bd785629713e52b882c1a716301d3a/1798408999-river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.mp4",
+    "archivo": "redes/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg"
   }
 ]
