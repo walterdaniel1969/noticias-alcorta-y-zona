@@ -137,9 +137,9 @@ con «Fotos en el portal» (pasó el 21/12). Alcanza con `titular`, `parrafos` y
 **Carril directo (22/12/2026):** apenas `subir.py` termina, `portal.js` muestra la primicia en la portada (franja «Recién publicada»)
 y abre el link de la nota completa, leyéndola de la rama `buzon`, sin esperar a Cloudflare (cada publicación tarda ~75 s y van en fila).
 No esperes el deploy para avisarle al dueño: con `EN CAMINO` ya se ve.
-**Redes (27/12/2026, las noticias van como Reel):** si mandó una foto, `subir.py` publica la nota en el portal y enseguida arma el Reel e
-imprime `REEL <link>` (unos 40 s): programá ese link como Reel en IG + FB + TikTok (sección 7, recuadro del principio). Sumá en `nota.json`
-`"titular_corto"` y `"carteles"`. Si no aparece `REEL`, o es un aviso necrológico (`"formato": "placa"`), usá el link `MEDIA`.
+**Redes (27/12/2026, lo que manda el dueño es primicia: placa común, sin demorar):** si mandó una foto, `subir.py` publica la nota en el portal y a los
+2–3 segundos imprime `PLACA <link>`: programá esa placa en IG + FB + TikTok (POST). Si no aparece `PLACA`, usá el link `MEDIA`. Solo si el dueño pide
+Reel para esa nota, poné `"reel": true` en `nota.json` (con `"titular_corto"` y `"carteles"`) y usá el link `REEL` (unos 40 s).
 Si mandó un video, va el link `MEDIA`, que sirve al instante: programalo en Metricool para el minuto siguiente en IG + FB (y TikTok si hay cupo). En ese caso `"redes": false`,
 así no se genera además una placa repetida. No le preguntes al dueño si va a redes: va siempre, salvo que diga que ya la subió.
 **Orden obligatorio (pedido del dueño, 21/12/2026): portal y redes a la vez, al instante.** Corré `subir.py` y enseguida programá
@@ -196,7 +196,12 @@ como una clave nueva.
 
 ## 7. Redes: placas y Reels de las notas de Alcorta y la zona
 
-> **TODAS LAS NOTICIAS SALEN COMO REEL (pedido del dueño, 27/12/2026). Esto manda sobre lo que diga «placa» más abajo.**
+> **PRIMICIA = PLACA COMÚN AL INSTANTE. EL RESTO DE LAS NOTICIAS = REEL (pedidos del dueño, 27/12/2026). Esto manda sobre lo de abajo.**
+> - **Primicia** es todo lo que manda el dueño por el chat y todo lo urgente que encuentra la guardia (choques, incendios, policiales, alertas,
+>   cortes, fallecimientos, anuncios y resultados de último momento). En `cola.json` lleva `"primicia": true`: `generar.py` hace solo la placa
+>   (menos de 1 segundo) y se publica ya, sin armar ni esperar el Reel. No se publica después el Reel de la misma nota. Ante la duda, es primicia.
+> - **El resto** (tanda de la mañana, obras, agenda, historias de vecinos, curiosidades, información útil, debate) va como Reel, así:
+>
 > El dueño quiere en las noticias el mismo formato animado de los Misterios (el de las hamacas de Firmat): apertura,
 > pin del lugar, titular con palabra resaltada, carteles, música y cierre.
 > - `python3 -I herramientas/redes/generar.py` arma la placa y **el Reel** de cada nota de `cola.json` (35–40 s por nota;
@@ -455,13 +460,13 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   de lugares terminaba en el sur de Santa Fe. Con alerta o tormenta en curso, buscá en cada vuelta «granizo», «tornado» y
   «temporal» + hoy también en el **noroeste bonaerense** (Rojas, Colón, Pergamino, Junín, Ameghino, General Villegas), el
   **sudeste de Córdoba** y **Entre Ríos**: esas tormentas son primicia y llevan placa en redes.
-- **La placa y el Reel los hace la propia guardia, en el momento (pedidos del dueño, 23 y 27/12/2026; en redes va el Reel, ver el recuadro de la sección 7).** Una foto sin la placa
+- **La placa y el Reel los hace la propia guardia, en el momento (pedidos del dueño, 23 y 27/12/2026; primicia: placa; el resto: Reel; ver el recuadro de la sección 7).** Una foto sin la placa
   del portal no se reconoce en el muro y nos quita presencia, y esperar a GitHub tarda 3–8 minutos. Para notas
   con foto (no Reels): después de `publicar.py` y de agregar la nota a `herramientas/redes/cola.json`, corré
-  `python3 -I herramientas/redes/generar.py` (unos 40 segundos, deja `redes/<id>.jpg`, imprime el link `REEL` y pasa la nota a
+  `python3 -I herramientas/redes/generar.py` (con `"primicia": true` tarda 1 segundo; si no, unos 40 y además imprime el link `REEL`; deja `redes/<id>.jpg` y pasa la nota a
   `hechas.json`). Mirá la placa con Read (sin logos de otros medios, título entero) y hacé **un solo commit** con
   la nota, la placa, `cola.json` y `hechas.json`. Apenas está el push, publicá **Facebook e Instagram (y TikTok si
-  hay cupo) a la vez con el Reel** (el link `REEL`; si falló, la placa: https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/redes/<id>.jpg),
+  hay cupo) a la vez** (primicia: la placa; el resto: el link `REEL`, o la placa si falló: https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/redes/<id>.jpg),
   con el link de la nota en Facebook. Los Reels (misterios, videos) los sigue haciendo GitHub porque necesitan
   ffmpeg y voz: para esos, Facebook sale primero con la foto y el link, y el Reel cuando esté. Si `generar.py`
   falla, no frenes: Facebook con la foto y el link, y la placa la hace GitHub.

@@ -8,7 +8,8 @@ herramientas/redes/cola.json. Para cada nota de la cola:
     un Reel con el formato de los Misterios (pedido del dueño, 27/12/2026). Ese Reel NO va a main (pesaría
     mucho): se sube a la rama "reels", que guarda solo los últimos, y el link queda en hechas.json ("reel").
     Opcionales para ese Reel: "titular_corto" (hasta ~70 letras), "carteles" (hasta 3, ver
-    reel_de_nota) y "fotos" (más fotos del hecho). "formato": "placa" -> solo la placa (necrológicas).
+    reel_de_nota) y "fotos" (más fotos del hecho). "primicia": true -> solo la placa, para no demorar
+    (pedido del dueño, 27/12/2026). "formato": "placa" -> solo la placa (necrológicas).
 Las notas procesadas pasan a herramientas/redes/hechas.json.
 
 Placa semanal de recomendados (enlaces de afiliado de /recomendados.json):
@@ -320,7 +321,7 @@ def subir_reel(video, ident, guardar=8):
             raise RuntimeError("git " + a[0] + ": " + p.stderr[-300:])
         return p
 
-    nombre = f"{int(time.time())}-{ident}.mp4"
+    nombre = f"{int(time.time())}-{ident}{os.path.splitext(video)[1]}"  # también sirve para una placa .jpg
     blob = git("hash-object", "-w", video).stdout.strip()
     for intento in range(4):
         previo = git("ls-remote", "origin", "refs/heads/reels").stdout.split()
@@ -329,7 +330,7 @@ def subir_reel(video, ident, guardar=8):
         if previo:
             git("fetch", "-q", "--depth", "1", "origin", previo)
             filas = git("ls-tree", previo).stdout.splitlines()
-        filas = sorted((f for f in filas if f.endswith(".mp4")), key=lambda f: f.split("\t")[1])[-(guardar - 1):]
+        filas = sorted((f for f in filas if f.endswith((".mp4", ".jpg"))), key=lambda f: f.split("\t")[1])[-(guardar - 1):]
         filas.append(f"100644 blob {blob}\t{nombre}")
         arbol = git("mktree", "--missing", entrada="\n".join(filas) + "\n").stdout.strip()
         sha = git("commit-tree", arbol, "-m", "[CF-Pages-Skip] [skip ci] Reels para redes").stdout.strip()
@@ -363,7 +364,7 @@ def main():
             else:
                 destino = os.path.join(SALIDA, n["id"] + ".jpg")
                 placa(n, destino)
-                if n.get("formato") != "placa":
+                if n.get("formato") != "placa" and not n.get("primicia"):
                     try:  # sin Reel no se frena: sale con la placa
                         with tempfile.TemporaryDirectory() as tmp:
                             video = os.path.join(tmp, "reel.mp4")
