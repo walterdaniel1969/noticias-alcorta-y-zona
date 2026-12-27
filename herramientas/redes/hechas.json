@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-segunda-recorrida-antiguo-hospital-248-vecinos-centro-justicia-penal",
-    "categoria": "Región",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Venado Tuerto: 148 vecinos hicieron la segunda recorrida por la obra del antiguo hospital y ya son 248 los que conocieron por dentro el futuro Centro de Justicia Penal",
-    "bajada": "La visita la organizó la diputada Sofía Galnares a pedido de quienes no habían podido ir a la primera. El edificio tendrá oficinas judiciales, un centro de seguridad y laboratorios forenses.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-7.52.22-AM1.jpeg",
-    "archivo": "redes/venado-tuerto-segunda-recorrida-antiguo-hospital-248-vecinos-centro-justicia-penal.jpg"
-  },
-  {
     "id": "laguna-la-picasa-mortandad-de-peces-pejerrey-ruta-7-aaron-castellanos",
     "categoria": "Región",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1875,5 +1866,15 @@
     "foto": "img/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.jpg",
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/ca89ac5717900852609fc922e6701049c4ea99af/1798408410-autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.mp4",
     "archivo": "redes/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.jpg"
+  },
+  {
+    "id": "ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio",
+    "categoria": "Alcorta",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "Persecución y disparos en Ezeiza: dos policías de la Ciudad quedaron detenidos por balear un auto en el que iban un joven y tres menores",
+    "bajada": "Fue tras un roce de tránsito en Paso de la Patria y Mitre. Hallaron cuatro vainas y dos impactos en el auto; no hubo heridos. Los acusan de intento de homicidio.",
+    "foto": "img/notas/ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio.jpg",
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/4a86c599688fc677e3d8710858b54bda514f5612/1798408663-ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio.mp4",
+    "archivo": "redes/ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio.jpg"
   }
 ]
