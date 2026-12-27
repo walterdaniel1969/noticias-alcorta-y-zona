@@ -1,42 +1,5 @@
 [
   {
-    "id": "venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos",
-    "categoria": "Región",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Venado Tuerto: la tormenta de la madrugada voló parte de un techo en calle Camarero y tiró árboles sobre Libertad y Las Heras",
-    "bajada": "Con alerta naranja para el sur santafesino, los Bomberos Voluntarios atendieron tres emergencias entre las 23.50 del sábado y las 0.30 del domingo. Por la tarde vuelven las chances de lluvia.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/techo_volado.webp",
-    "archivo": "redes/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg"
-  },
-  {
-    "id": "rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro",
-    "categoria": "Región",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Rosario: la tormenta de la madrugada tumbó un árbol de gran porte sobre un auto estacionado en 3 de Febrero al 600",
-    "bajada": "Pasó cerca de las 4 en pleno centro y obligó a cortar el tránsito por un rato. Para la tarde del domingo se pronostican tormentas fuertes y sigue el alerta amarillo.",
-    "foto": "https://media.lacapital.com.ar/p/956b614b734c289ada6a1de32d4e9bca/adjuntos/203/imagenes/103/589/0103589510/1200x675/smart/tormenta.jpg",
-    "archivo": "redes/rosario-tormenta-arbol-cayo-sobre-auto-3-de-febrero-al-600-centro.jpg"
-  },
-  {
-    "id": "firmat-joven-22-anos-amenazo-con-cuchilla-y-causo-danos-comisaria-13",
-    "categoria": "Policiales",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Firmat: un joven de 22 años amenazó con una cuchilla a los policías de la Comisaría 13ª, escapó y volvió para romper la puerta",
-    "bajada": "Quedó aprehendido y la Fiscalía le notificó una causa por atentado y resistencia a la autoridad, lesiones leves agravadas y daño agravado.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/photo-output-1.jpeg",
-    "intentos": 1,
-    "archivo": "redes/firmat-joven-22-anos-amenazo-con-cuchilla-y-causo-danos-comisaria-13.jpg"
-  },
-  {
-    "id": "fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico",
-    "categoria": "Policiales",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Fray Luis Beltrán: choque fatal en San Martín y Falucho, murió un hombre de 40 años y un nene de 7 está en estado crítico",
-    "bajada": "El accidente ocurrió este domingo entre un Fiat 128, una Renault Duster y una Volkswagen Amarok. Hay además otros cuatro heridos, tres de ellos menores.",
-    "foto": "img/notas/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico.jpg",
-    "archivo": "redes/fray-luis-beltran-choque-fatal-san-martin-y-falucho-murio-hombre-nene-7-anos-critico.jpg"
-  },
-  {
     "id": "firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen",
     "categoria": "Región",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1855,5 +1818,42 @@
     "foto": "https://n2.cdnartic.ar/e4FRapRGQu7Gsk-Z1mrpBbwhCKQ=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/descarrilamiento.webp",
     "intentos": 1,
     "archivo": "redes/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan.jpg"
+  },
+  {
+    "id": "firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc",
+    "categoria": "Policiales",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "Firmat: un auto se prendió fuego en la colectora de la Ruta 33 y quedó destruido pese a la rápida llegada de los Bomberos",
+    "bajada": "Ocurrió este sábado cerca de las 21:30, a la altura de calle Martín Fierro. Trabajaron tres dotaciones, que cerraron las válvulas del equipo de GNC. No hubo heridos.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-10.08.03-PM.jpeg",
+    "intentos": 3,
+    "error": "cannot identify image file <_io.BytesIO object at 0x7fddab36c810>"
+  },
+  {
+    "id": "general-lopez-ruta-94-villa-canas-teodelina-bacheo-plan-vial-nueve-tramos",
+    "categoria": "Región",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "Villa Cañás y Teodelina: Vialidad trabaja en la Ruta 94 dentro de un plan que repara nueve tramos de rutas provinciales",
+    "bajada": "Vialidad trabaja en el tramo Villa Cañás–Teodelina: cuáles son los otros ocho tramos y cuánta plata se invirtió 👉",
+    "foto": "https://n2.cdnartic.ar/SPRZLOxA-6xF1rFryM-EMi6AEys=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/obras_ruta.webp",
+    "archivo": "redes/general-lopez-ruta-94-villa-canas-teodelina-bacheo-plan-vial-nueve-tramos.jpg"
+  },
+  {
+    "id": "venado-tuerto-tup-navidad-686-jovenes-refuerzo-ano-nuevo",
+    "categoria": "Región",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "Venado Tuerto: el colectivo gratis de Navidad llevó a 686 jóvenes a los festejos y el Municipio lo reforzará para Año Nuevo",
+    "bajada": "En Navidad llevó a 686 chicos a los festejos. Lo que vieron los choferes y cómo será para Año Nuevo 👉",
+    "foto": "https://n2.cdnartic.ar/KH34b08BWIfWHCOiLFdT7ZqWVWk=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2024/12/bolichebus.jpg",
+    "archivo": "redes/venado-tuerto-tup-navidad-686-jovenes-refuerzo-ano-nuevo.jpg"
+  },
+  {
+    "id": "region-nucleo-lluvias-godeken-199-mm-soja-atrasada-trigo-bigand",
+    "categoria": "Región",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "Godeken, Bigand y la región núcleo: con hasta 199 mm en una semana, la siembra de soja de segunda tiene el mayor atraso en cinco años",
+    "bajada": "Faltan sembrar 670.000 hectáreas. Qué pasa en los lotes de Bigand y cuándo vuelven a trabajar las máquinas 👉",
+    "foto": "https://n2.cdnartic.ar/MrIb1NJqCKa1UBD28hi8RkfS0qo=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2025/12/siembra_de_soja.jpeg",
+    "archivo": "redes/region-nucleo-lluvias-godeken-199-mm-soja-atrasada-trigo-bigand.jpg"
   }
 ]
