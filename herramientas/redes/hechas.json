@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-choque-auto-moto-chacabuco-y-belgrano-hombre-y-nena-heridos",
-    "categoria": "Policiales",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Venado Tuerto: un hombre de 48 años y una nena de 8 terminaron en el hospital tras chocar en moto con un auto en Chacabuco y Belgrano",
-    "bajada": "El choque fue este domingo cerca de las 11.10 entre un Fiat Cronos y una Motomel Blitz. El hombre tiene una lesión en la pierna y la nena, raspones en un brazo y una pierna.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/acc_vt.webp",
-    "archivo": "redes/venado-tuerto-choque-auto-moto-chacabuco-y-belgrano-hombre-y-nena-heridos.jpg"
-  },
-  {
     "id": "venado-tuerto-segunda-recorrida-antiguo-hospital-248-vecinos-centro-justicia-penal",
     "categoria": "Región",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1874,5 +1865,15 @@
     ],
     "intentos": 1,
     "archivo": "redes/venado-tuerto-policias-salvaron-nena-un-ano-siete-meses-comisaria-12-hospital-gutierrez.jpg"
+  },
+  {
+    "id": "autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine",
+    "categoria": "Provincia",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "Autopista Rosario–Santa Fe: tránsito restringido en el km 103, a la altura de Arocena, por el desborde del arroyo Colastiné",
+    "bajada": "El agua cubre el carril lento en sentido a Rosario y hay reducción de calzada. La APSV pide circular con extrema precaución.",
+    "foto": "img/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.jpg",
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/ca89ac5717900852609fc922e6701049c4ea99af/1798408410-autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.mp4",
+    "archivo": "redes/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine.jpg"
   }
 ]
