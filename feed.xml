@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:39:09 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:51:43 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>El sueldo que se corta el día 20: cuánto ya está gastado antes de cobrar</title>
+      <link>https://noticiasalcortayzona.com/notas/sueldo-en-orden-2712?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/sueldo-en-orden-2712</guid>
+      <description>Cuotas de tarjeta, billeteras y préstamos chicos que nadie suma. Una cuenta simple muestra que, en un hogar típico, más del 80% del ingreso ya está comprometido antes de cobrarlo. Un kit descargable, con muestra gratuita, ayuda a verlo claro.</description>
+      <category>Sociedad</category>
+      <pubDate>Sun, 27 Dec 2026 06:51:03 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/sueldo-en-orden-2712.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/sueldo-en-orden-2712.jpg" medium="image" />
+    </item>
     <item>
       <title>Villa Cañás y Teodelina: Vialidad trabaja en la Ruta 94 dentro de un plan que repara nueve tramos de rutas provinciales</title>
       <link>https://noticiasalcortayzona.com/notas/general-lopez-ruta-94-villa-canas-teodelina-bacheo-plan-vial-nueve-tramos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 24 Dec 2026 14:58:02 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-cae-banda-narco-avionetas-900-kilos-cocaina-diez-detenidos-policia-excomunal-roldan.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Hughes: Nacho Scocco, el exgoleador de Newell&#x27;s y River, será el nuevo entrenador de la Primera de Hughes FBC</title>
-      <link>https://noticiasalcortayzona.com/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027</guid>
-      <description>El club lo confirmó en sus redes en plena Nochebuena. Reemplaza a Mariano De Nano y será su primera experiencia al frente de un plantel mayor, de cara a la Liga Deportiva del Sur 2027.</description>
-      <category>Deportes</category>
-      <pubDate>Thu, 24 Dec 2026 13:47:10 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/hughes-nacho-scocco-nuevo-dt-primera-hughes-fbc-liga-del-sur-2027.jpg" medium="image" />
     </item>
   </channel>
 </rss>

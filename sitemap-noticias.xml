@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/sueldo-en-orden-2712</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-27T06:51:03-03:00</news:publication_date>
+      <news:title>El sueldo que se corta el día 20: cuánto ya está gastado antes de cobrar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/general-lopez-ruta-94-villa-canas-teodelina-bacheo-plan-vial-nueve-tramos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -166,46 +174,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-25T12:17:25-03:00</news:publication_date>
       <news:title>Se prendió fuego en Rosario un colectivo de la línea que va a Venado Tuerto y termina su recorrido en Alcorta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/san-jose-de-la-esquina-balance-2026-mas-de-2500-millones-obras-30-cuadras-pavimento</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T06:43:11-03:00</news:publication_date>
-      <news:title>San José de la Esquina: la Municipalidad invirtió más de $2.500 millones en 2026 y pavimentó 30 cuadras en su primer año como ciudad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-nochebuena-violenta-joven-asesinado-via-honda-balacera-manantiales-siete-detenidos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T06:43:11-03:00</news:publication_date>
-      <news:title>Rosario: Nochebuena violenta en el sudoeste, con un joven asesinado por la espalda en Vía Honda y una balacera con dos heridos y siete detenidos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/navidad-2026-saludos-politicos-milei-funcion-matematica-bullrich-kicillof-caputo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T06:43:11-03:00</news:publication_date>
-      <news:title>Navidad política: Milei saludó con una función matemática que se convierte en árbol, Bullrich ya habló de 2027 y Kicillof de «tiempos complicados»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/papa-leon-xiv-misa-nochebuena-2026-paz-de-la-navidad-todo-el-mundo-urbi-et-orbi</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T06:43:11-03:00</news:publication_date>
-      <news:title>El papa León XIV pidió en la misa de Nochebuena que «la paz de la Navidad» crezca en todo el mundo y hoy da la bendición Urbi et Orbi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/onu-catherine-pollard-guyanesa-primera-mujer-al-frente-secretaria-general-interina-guterres</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T06:43:11-03:00</news:publication_date>
-      <news:title>ONU: la diplomática guyanesa Catherine Pollard será la primera mujer al frente del organismo, de forma interina, tras la salida de Guterres</news:title>
     </news:news>
   </url>
 </urlset>
