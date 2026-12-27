@@ -1,5 +1,7 @@
 {
- "ultima_revision": "2026-12-27T20:10-03:00",
+ "ultima_revision": "2026-12-27T20:15-03:00",
  "fuentes": 15,
- "errores": []
+ "errores": [
+  "Venado 24: TimeoutError"
+ ]
 }
