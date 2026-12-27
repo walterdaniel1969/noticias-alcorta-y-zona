@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron",
-    "categoria": "Región",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "Venado Tuerto: encontraron una comadreja escondida dentro de un placard y Bomberos y Policía la devolvieron a su hábitat",
-    "bajada": "Pasó el domingo cerca del mediodía en una casa de calle Iturraspe al 1700. El animal fue capturado sin problemas y liberado lejos de la zona urbana.",
-    "foto": "img/notas/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron.jpg",
-    "archivo": "redes/venado-tuerto-comadreja-en-un-placard-iturraspe-1700-bomberos-y-policia-la-liberaron.jpg"
-  },
-  {
     "id": "acebal-entradera-violenta-dos-detenidos-villa-gobernador-galvez-4-5-millones-camaras",
     "categoria": "Policiales",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1877,5 +1868,15 @@
     "foto": "img/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg",
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/9fb50d11a9bd785629713e52b882c1a716301d3a/1798408999-river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.mp4",
     "archivo": "redes/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg"
+  },
+  {
+    "id": "jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina",
+    "categoria": "Cultura",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "Quién es «Mari», la mujer que la cuidó desde los cinco años y le donó un riñón a Jimena Barón: qué dice la ley sobre la donación",
+    "bajada": "El trasplante se hizo el 21 de diciembre en la Fundación Favaloro. Sin parentesco, la Ley Justina exige autorización judicial previa.",
+    "foto": "img/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg",
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/3f4dc345c5ffca95ebff90dccbb6624add84eb86/1798409147-jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.mp4",
+    "archivo": "redes/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg"
   }
 ]
