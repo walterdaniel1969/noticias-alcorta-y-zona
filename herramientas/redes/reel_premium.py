@@ -38,7 +38,8 @@ Todo se anima cuadro a cuadro en Python (Pillow + numpy) y se codifica con ffmpe
     después se compacta en un zócalo con texto corrido.
   - Carteles por escena: "capitulo" (número + título revelado con máscara y subrayado que
     barre), "dato" (número que cuenta solo dentro de un anillo que se dibuja), "cita" (comillas
-    que saltan y texto a máquina), "lugar" (pin que cae, rebota y deja ondas).
+    que saltan y texto a máquina), "lugar" (pin que cae, rebota y deja ondas),
+    "texto" (como la cita pero sin comillas: un dato de la nota).
   - Transiciones entre tomas: látigo con desenfoque de movimiento, zoom que atraviesa, barrido
     de marca, destello de luz cálida, glitch con cortes RGB y golpe de zoom.
   - Popups propios: "Leé la nota" (tarjeta de vidrio con toque animado) y "Seguinos" (campana
@@ -535,7 +536,7 @@ class Plantilla:
                 if e.texto.get("estilo", "capitulo") == "capitulo":
                     num += 1
                 ini = e.t0 + (0.35 if e.indice else max(self.t_compacta + 0.3, 0.35))
-                dur = min(e.dur - (ini - e.t0) - 0.25, 3.6 if e.texto.get("estilo") != "cita" else 4.6)
+                dur = min(e.dur - (ini - e.t0) - 0.25, 3.6 if e.texto.get("estilo") not in ("cita", "texto") else 4.6)
                 if dur > 1.2:
                     self.carteles.append((ini, dur, e, num))
         self.n_carteles = num
@@ -578,7 +579,7 @@ class Plantilla:
             self.sfx.append((t0, "whoosh2", 0.25))
             if est == "dato":
                 self.sfx += [(t0 + 0.4 + k * 0.06, "tic", 0.5) for k in range(14)] + [(t0 + 1.3, "pop", 0.4)]
-            elif est == "cita":
+            elif est in ("cita", "texto"):
                 self.sfx.append((t0 + 0.1, "pop", 0.35))
             elif est == "lugar":
                 self.sfx.append((t0 + 0.3, "pop", 0.35))
@@ -775,10 +776,14 @@ class Plantilla:
             s["pre"], s["suf"] = tx.get("prefijo", ""), tx.get("sufijo", "")
             s["etq"] = pildora(tx.get("etiqueta", "").upper(), fuente(38), (12, 12, 16, 225), BLANCO, padx=30, alto=74)
             s["cache"] = {}
-        elif est == "cita":
-            s["comilla"] = texto_con_sombra("«", fuente(220, "serif"), AMARILLO, 160, 10)
+        elif est in ("cita", "texto"):  # "texto": el mismo cartel, sin comillas (dato de la nota, no una frase de alguien)
+            s["comilla"] = texto_con_sombra("«", fuente(220, "serif"), AMARILLO, 160, 10) if est == "cita" else None
             s["ft"] = fuente(54)
-            s["lineas"] = [" ".join(l) for l in envolver(tx.get("texto", ""), s["ft"], W - 220)][:4]
+            lineas = envolver(tx.get("texto", ""), s["ft"], W - 220)
+            while len(lineas) > 4 and s["ft"].size > 42:
+                s["ft"] = fuente(s["ft"].size - 4)
+                lineas = envolver(tx.get("texto", ""), s["ft"], W - 220)
+            s["lineas"] = [" ".join(l) for l in lineas][:4 if est == "cita" else 5]
             s["autor"] = pildora("— " + tx.get("autor", "").upper(), fuente(28), ROJO, BLANCO, padx=22, alto=56, radio=10) if tx.get("autor") else None
             s["cache"] = {}
         elif est == "lugar":
@@ -1069,11 +1074,12 @@ class Plantilla:
             pegar(L, spr, cx, cy, escala=max(0.01, esc) * salto, alpha=a)
             q = prog(t, t0 + 1.2, 0.5)
             pegar(L, s["etq"], cx, cy + rr + 56 + 30 * (1 - out_cubic(q)), escala=0.8 + 0.2 * out_back(q), alpha=q * (1 - ps))
-        elif est == "cita":
-            x, y = 80, 520
+        elif est in ("cita", "texto"):
+            x, y = 80, 520 if est == "cita" else 330
+            alto_com = 150 if s["comilla"] else 20
             a = 1 - ps
             total_l = len(s["lineas"])
-            alto_c = 150 + total_l * int(s["ft"].size * 1.25) + (96 if s["autor"] else 30)
+            alto_c = alto_com + total_l * int(s["ft"].size * 1.25) + (96 if s["autor"] else 30 if est == "cita" else 62)
             qp = out_expo(prog(t, t0, 0.5))
             dd = ImageDraw.Draw(L)
             if qp > 0:
@@ -1082,11 +1088,12 @@ class Plantilla:
                                      fill=(12, 12, 18, int(185 * a)), outline=(255, 255, 255, int(60 * a)), width=2)
                 dd.rounded_rectangle((x - 40, y - 30, x - 26, y - 30 + alto_c * out_cubic(prog(t, t0 + 0.2, 0.6))), radius=7,
                                      fill=ROJO + (int(255 * a),))
-            pegar(L, s["comilla"], x - 20, y - 60, escala=max(0.01, out_elastic(prog(t, t0, 0.8))), alpha=a,
-                  rot=-10 * (1 - out_cubic(pe)), ancla=(0, 0))
+            if s["comilla"]:
+                pegar(L, s["comilla"], x - 20, y - 60, escala=max(0.01, out_elastic(prog(t, t0, 0.8))), alpha=a,
+                      rot=-10 * (1 - out_cubic(pe)), ancla=(0, 0))
             total = sum(len(l) for l in s["lineas"])
             n = int(total * prog(t, t0 + 0.35, min(2.2, 0.045 * total)))
-            yy = y + 150
+            yy = y + alto_com
             for ln in s["lineas"]:
                 vis = ln[:max(0, n)]
                 n -= len(ln)

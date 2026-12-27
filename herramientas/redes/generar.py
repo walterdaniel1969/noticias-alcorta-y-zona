@@ -4,7 +4,11 @@
 Lo corre GitHub Actions (.github/workflows/placas.yml) cada vez que cambia
 herramientas/redes/cola.json. Para cada nota de la cola:
   - si tiene "video" (ruta del repo, ej. video/x.mp4) -> redes/<id>.mp4 (Reel 1080x1920)
-  - si no -> descarga "foto" (URL o ruta del repo) -> redes/<id>.jpg (placa 1080x1350)
+  - si no -> descarga "foto" (URL o ruta del repo) -> redes/<id>.jpg (placa 1080x1350) y ADEMÁS
+    un Reel con el formato de los Misterios (pedido del dueño, 27/12/2026). Ese Reel NO va a main (pesaría
+    mucho): se sube a la rama "reels", que guarda solo los últimos, y el link queda en hechas.json ("reel").
+    Opcionales para ese Reel: "titular_corto" (hasta ~70 letras), "carteles" (hasta 3, ver
+    reel_de_nota) y "fotos" (más fotos del hecho). "formato": "placa" -> solo la placa (necrológicas).
 Las notas procesadas pasan a herramientas/redes/hechas.json.
 
 Placa semanal de recomendados (enlaces de afiliado de /recomendados.json):
@@ -19,9 +23,11 @@ Formato de cada nota en cola.json:
 import io
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -85,6 +91,8 @@ def abrir_foto(ref):
         with urllib.request.urlopen(req, timeout=60) as r:
             datos = r.read()
         return Image.open(io.BytesIO(datos)).convert("RGB")
+    if os.path.isabs(ref) and os.path.exists(ref):
+        return Image.open(ref).convert("RGB")
     return Image.open(os.path.join(RAIZ, ref.lstrip("/"))).convert("RGB")
 
 
@@ -243,6 +251,95 @@ def reel(n, salida):
         subprocess.run(viejo, check=True)
 
 
+# ------------------------------------------------- Reel de una nota con foto
+def frases(texto, tope=105, maximo=3):
+    """Parte la bajada en frases cortas para los carteles, sin cortar palabras ni datos."""
+    limpio = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]", "", texto or "").strip()
+    salida = []
+    for f in re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡0-9])", limpio):
+        f = f.strip()
+        if len(f) > tope:  # frase larga: dos carteles, cortando en la coma o el punto y coma más centrado
+            cortes = [m.end() for m in re.finditer(r"[;,:]\s", f) if 25 < m.end() < len(f) - 25]
+            if cortes:
+                c = min(cortes, key=lambda k: abs(k - len(f) / 2))
+                salida += [f[:c].rstrip(" ,;:") + "…", "…" + f[c:].strip()]
+                continue
+        if f:
+            salida.append(f)
+    return salida[:maximo]
+
+
+def guion_de_nota(n, fotos):
+    """Mismo formato que los Reels de Misterios: apertura con titular y pin del lugar, un cartel por escena,
+    tarjeta «Leé la nota», cierre con la web, y música original.
+
+    "carteles" (opcional, hasta 3) son como los "texto" de reel_premium.py, por ejemplo:
+      {"estilo": "dato", "valor": "5:28", "etiqueta": "el llamado a los bomberos"}
+      {"estilo": "capitulo", "titulo": "Quedó atrapado", "subtitulo": "Usaron herramientas de rescate"}
+      {"estilo": "texto", "texto": "El auto chocó contra una alcantarilla"}
+      {"estilo": "cita", "texto": "...", "autor": "..."}   (solo frases textuales de la fuente)
+    Si no están, salen solos de la bajada.
+    """
+    carteles = (n.get("carteles") or [{"estilo": "texto", "texto": f} for f in frases(n.get("bajada"))])[:3]
+    escenas = [{"duracion": 4.5}] + [{"duracion": 4.5, "texto": c} for c in carteles] + [{"duracion": 4.5}]
+    for i, e in enumerate(escenas):
+        e["archivo"] = fotos[i % len(fotos)]
+    return {"categoria": n["categoria"], "titular": n.get("titular_corto") or n["titular"], "fecha": n.get("fecha", ""),
+            "subtitulos": False, "musica": "auto", "escenas": escenas}
+
+
+def reel_de_nota(n, salida):
+    with tempfile.TemporaryDirectory() as tmp:
+        rutas = []
+        for i, ref in enumerate([n["foto"], *n.get("fotos", [])][:5]):
+            try:
+                ruta = os.path.join(tmp, f"foto{i}.jpg")
+                abrir_foto(ref).save(ruta, quality=95)
+                rutas.append(ruta)
+            except Exception:
+                if not i:
+                    raise
+        guion = os.path.join(tmp, "guion.json")
+        with open(guion, "w", encoding="utf-8") as f:
+            json.dump(guion_de_nota(n, rutas), f, ensure_ascii=False)
+        subprocess.run([sys.executable, os.path.join(AQUI, "reel_premium.py"), "--guion", guion, salida,
+                        "--sin-subtitulos"], check=True)
+
+
+def subir_reel(video, ident, guardar=8):
+    """Sube el Reel a la rama "reels" (un solo commit, sin historia, con los últimos) y devuelve su link."""
+    env = dict(os.environ, GIT_INDEX_FILE=os.path.join(tempfile.mkdtemp(), "indice"))
+    for k in ("GIT_AUTHOR_NAME", "GIT_COMMITTER_NAME"):
+        env[k] = "placas-bot"
+    for k in ("GIT_AUTHOR_EMAIL", "GIT_COMMITTER_EMAIL"):
+        env[k] = "placas-bot@users.noreply.github.com"
+
+    def git(*a, ok=True, entrada=None):
+        p = subprocess.run(["git", "-C", RAIZ, *a], env=env, text=True, capture_output=True, input=entrada)
+        if ok and p.returncode:
+            raise RuntimeError("git " + a[0] + ": " + p.stderr[-300:])
+        return p
+
+    nombre = f"{int(time.time())}-{ident}.mp4"
+    blob = git("hash-object", "-w", video).stdout.strip()
+    for intento in range(4):
+        previo = git("ls-remote", "origin", "refs/heads/reels").stdout.split()
+        previo = previo[0] if previo else ""
+        filas = []
+        if previo:
+            git("fetch", "-q", "--depth", "1", "origin", previo)
+            filas = git("ls-tree", previo).stdout.splitlines()
+        filas = sorted((f for f in filas if f.endswith(".mp4")), key=lambda f: f.split("\t")[1])[-(guardar - 1):]
+        filas.append(f"100644 blob {blob}\t{nombre}")
+        arbol = git("mktree", "--missing", entrada="\n".join(filas) + "\n").stdout.strip()
+        sha = git("commit-tree", arbol, "-m", "[CF-Pages-Skip] [skip ci] Reels para redes").stdout.strip()
+        p = git("push", "-q", f"--force-with-lease=refs/heads/reels:{previo}", "origin", f"{sha}:refs/heads/reels", ok=False)
+        if p.returncode == 0:
+            return f"https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/{sha}/{nombre}"
+        time.sleep(2 + intento * 2)
+    raise RuntimeError("no se pudo subir el Reel: " + p.stderr[-300:])
+
+
 # -------------------------------------------------------------------- main
 def leer(ruta):
     if not os.path.exists(ruta):
@@ -266,6 +363,15 @@ def main():
             else:
                 destino = os.path.join(SALIDA, n["id"] + ".jpg")
                 placa(n, destino)
+                if n.get("formato") != "placa":
+                    try:  # sin Reel no se frena: sale con la placa
+                        with tempfile.TemporaryDirectory() as tmp:
+                            video = os.path.join(tmp, "reel.mp4")
+                            reel_de_nota(n, video)
+                            n["reel"] = subir_reel(video, n["id"])
+                        print("REEL", n["reel"])
+                    except Exception as e:
+                        print("Aviso: quedó solo la placa de", n["id"], e, file=sys.stderr)
             n["archivo"] = "redes/" + os.path.basename(destino)
             hechas.append(n)
             print("OK", n["id"], "->", n["archivo"])

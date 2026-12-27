@@ -137,8 +137,10 @@ con «Fotos en el portal» (pasó el 21/12). Alcanza con `titular`, `parrafos` y
 **Carril directo (22/12/2026):** apenas `subir.py` termina, `portal.js` muestra la primicia en la portada (franja «Recién publicada»)
 y abre el link de la nota completa, leyéndola de la rama `buzon`, sin esperar a Cloudflare (cada publicación tarda ~75 s y van en fila).
 No esperes el deploy para avisarle al dueño: con `EN CAMINO` ya se ve.
-**Redes en paralelo, sin esperar la placa ni el portal:** `subir.py` imprime el link `MEDIA` del video o la foto, que sirve
-al instante: programalo en Metricool para el minuto siguiente en IG + FB (y TikTok si hay cupo). En ese caso `"redes": false`,
+**Redes (27/12/2026, las noticias van como Reel):** si mandó una foto, `subir.py` publica la nota en el portal y enseguida arma el Reel e
+imprime `REEL <link>` (unos 40 s): programá ese link como Reel en IG + FB + TikTok (sección 7, recuadro del principio). Sumá en `nota.json`
+`"titular_corto"` y `"carteles"`. Si no aparece `REEL`, o es un aviso necrológico (`"formato": "placa"`), usá el link `MEDIA`.
+Si mandó un video, va el link `MEDIA`, que sirve al instante: programalo en Metricool para el minuto siguiente en IG + FB (y TikTok si hay cupo). En ese caso `"redes": false`,
 así no se genera además una placa repetida. No le preguntes al dueño si va a redes: va siempre, salvo que diga que ya la subió.
 **Orden obligatorio (pedido del dueño, 21/12/2026): portal y redes a la vez, al instante.** Corré `subir.py` y enseguida programá
 las redes con el link `MEDIA`, en el minuto más cercano que acepte Metricool. Sin preguntas, sin mandarle links ni borradores y sin
@@ -193,6 +195,24 @@ Primera, Matutina, Vespertina y Nocturna), desde el monitor de loterías de LA N
 como una clave nueva.
 
 ## 7. Redes: placas y Reels de las notas de Alcorta y la zona
+
+> **TODAS LAS NOTICIAS SALEN COMO REEL (pedido del dueño, 27/12/2026). Esto manda sobre lo que diga «placa» más abajo.**
+> El dueño quiere en las noticias el mismo formato animado de los Misterios (el de las hamacas de Firmat): apertura,
+> pin del lugar, titular con palabra resaltada, carteles, música y cierre.
+> - `python3 -I herramientas/redes/generar.py` arma la placa y **el Reel** de cada nota de `cola.json` (35–40 s por nota;
+>   dale 5 minutos de timeout). Imprime `REEL <link>` y lo guarda en `hechas.json` como `"reel"`. El video se sube solo a la rama
+>   `reels`, que guarda los últimos 8: **programalo enseguida** (Metricool se queda con su copia). No lo agregues a main.
+> - En `cola.json` sumá siempre, además de lo de siempre: `"titular_corto"` (hasta 70 letras, con «Localidad: ») y
+>   `"carteles"` (3, con los datos más fuertes de la nota). Estilos: `{"estilo":"dato","valor":"686","etiqueta":"jóvenes viajaron gratis"}`
+>   (etiqueta hasta 30 letras), `{"estilo":"capitulo","titulo":"Quedó atrapado","subtitulo":"Usaron herramientas de rescate"}` (título hasta 24 letras,
+>   subtítulo hasta 38), `{"estilo":"texto","texto":"..."}` (hasta 100 letras) y `{"estilo":"cita","texto":"...","autor":"..."}` (solo frases
+>   textuales de la fuente). Todo tiene que estar en la nota: nada inventado. Sin `carteles`, salen solos de la bajada.
+>   Si hay más fotos reales del hecho, `"fotos": ["url", ...]`.
+> - Se publica en Instagram, Facebook y TikTok como Reel (punto 4: `REEL`, `utm_medium=reel`, TikTok con `autoAddMusic` false), con la `media` = el
+>   link `REEL`. En Facebook, el link de la nota va en el texto **y también en `firstCommentText`**.
+> - Una sola publicación por nota y por red: no publiques además la placa. **La placa sola** (`redes/<id>.jpg`) queda para cuando el
+>   Reel falle (no frenes la noticia) y para los avisos necrológicos, que van con `"formato": "placa"`. Farmacia, quinielas, recomendados y
+>   publicidad siguen como estaban.
 
 Solo para notas de **Alcorta y la zona** (categoría Alcorta, o Región / Policiales / Deportes / Cultura
 de una localidad de la zona listada en la sección 1). Las de Provincia, Nación e Internacional NO van.
@@ -435,13 +455,13 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   de lugares terminaba en el sur de Santa Fe. Con alerta o tormenta en curso, buscá en cada vuelta «granizo», «tornado» y
   «temporal» + hoy también en el **noroeste bonaerense** (Rojas, Colón, Pergamino, Junín, Ameghino, General Villegas), el
   **sudeste de Córdoba** y **Entre Ríos**: esas tormentas son primicia y llevan placa en redes.
-- **La placa la hace la propia guardia, en el momento (pedido del dueño, 23/12/2026).** Una foto sin la placa
+- **La placa y el Reel los hace la propia guardia, en el momento (pedidos del dueño, 23 y 27/12/2026; en redes va el Reel, ver el recuadro de la sección 7).** Una foto sin la placa
   del portal no se reconoce en el muro y nos quita presencia, y esperar a GitHub tarda 3–8 minutos. Para notas
   con foto (no Reels): después de `publicar.py` y de agregar la nota a `herramientas/redes/cola.json`, corré
-  `python3 -I herramientas/redes/generar.py` (tarda menos de 1 segundo, deja `redes/<id>.jpg` y pasa la nota a
+  `python3 -I herramientas/redes/generar.py` (unos 40 segundos, deja `redes/<id>.jpg`, imprime el link `REEL` y pasa la nota a
   `hechas.json`). Mirá la placa con Read (sin logos de otros medios, título entero) y hacé **un solo commit** con
   la nota, la placa, `cola.json` y `hechas.json`. Apenas está el push, publicá **Facebook e Instagram (y TikTok si
-  hay cupo) a la vez con la placa** (https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/redes/<id>.jpg),
+  hay cupo) a la vez con el Reel** (el link `REEL`; si falló, la placa: https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/redes/<id>.jpg),
   con el link de la nota en Facebook. Los Reels (misterios, videos) los sigue haciendo GitHub porque necesitan
   ffmpeg y voz: para esos, Facebook sale primero con la foto y el link, y el Reel cuando esté. Si `generar.py`
   falla, no frenes: Facebook con la foto y el link, y la placa la hace GitHub.
