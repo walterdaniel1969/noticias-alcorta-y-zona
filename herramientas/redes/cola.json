@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "venado-tuerto-policias-salvaron-nena-un-ano-siete-meses-comisaria-12-hospital-gutierrez",
+    "categoria": "Policiales",
+    "fecha": "Domingo 27 de diciembre de 2026",
+    "titular": "Venado Tuerto: llegó inconsciente a la comisaría y dos policías le salvaron la vida a una nena camino al hospital",
+    "bajada": "Tiene un año y siete meses. Qué hicieron los policías en el patrullero y cómo está ahora 👉",
+    "foto": "https://n2.cdnartic.ar/91a5fxboJbAST2dkAk2hxYOaTbo=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/bebe_salvada.webp",
+    "primicia": true,
+    "titular_corto": "Venado Tuerto: policías salvaron a una nena camino al hospital",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "1 año y 7 meses",
+        "etiqueta": "tenía la nena"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "No respondía",
+        "subtitulo": "La llevaron en el patrullero"
+      },
+      {
+        "estilo": "texto",
+        "texto": "En el viaje recuperó la consciencia y quedó en observación en el Hospital Gutiérrez."
+      }
+    ],
+    "intentos": 1
+  }
+]

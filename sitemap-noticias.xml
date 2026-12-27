@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-policias-salvaron-nena-un-ano-siete-meses-comisaria-12-hospital-gutierrez</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-27T18:47:18-03:00</news:publication_date>
+      <news:title>Venado Tuerto: una nena de un año y siete meses llegó inconsciente a la Comisaría 12ª y dos policías le salvaron la vida camino al hospital</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/sueldo-en-orden-2712</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -150,30 +158,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-26T06:30:35-03:00</news:publication_date>
       <news:title>Navidad en las rutas: la ANSV controló más de 10.000 vehículos y encontró 118 conductores alcoholizados, uno con más de 3 gramos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rufino-compactacion-200-vehiculos-abandonados-corralon-cooperadora-escuela-586</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T14:17:12-03:00</news:publication_date>
-      <news:title>Rufino: la Municipalidad compactó más de 200 autos y motos abandonados y la chatarra irá a la cooperadora de una escuela</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-club-gentili-52-lechones-y-medio-parrilla-record-nochebuena-video-viral</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T13:18:05-03:00</news:publication_date>
-      <news:title>Casilda: el Club Gentili asó 52 lechones y medio para Nochebuena y el video del récord se hizo viral</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-incendio-colectivo-linea-alcorta-venado-tuerto-pellegrini-ovidio-lagos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-25T12:17:25-03:00</news:publication_date>
-      <news:title>Se prendió fuego en Rosario un colectivo de la línea que va a Venado Tuerto y termina su recorrido en Alcorta</news:title>
     </news:news>
   </url>
 </urlset>
