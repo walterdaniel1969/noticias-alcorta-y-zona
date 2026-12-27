@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/clorinda-rio-paraguay-record-historico-9-41-metros-supera-1983-evacuacion-alberdi</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-26T21:47:39-03:00</news:publication_date>
+      <news:title>El río Paraguay rompió el récord de 1983 frente a Clorinda: 9,41 metros y piden a las familias que se autoevacúen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
