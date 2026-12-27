@@ -376,5 +376,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-27T12:05-03:00",
+  "fuente": "Aire de Santa Fe",
+  "titulo": "Tiroteo en un peaje de la Ruta 8: cinco detenidos y cocaína secuestrada cerca de San Antonio de Areco",
+  "link": "https://www.airedesantafe.com.ar/policiales/troteo-la-ruta-8-cinco-detenidos-y-mas-media-tonelada-cocaina-secuestrada-cerca-san-antonio-areco-n681196",
+  "zona": [
+   "ruta 8"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
