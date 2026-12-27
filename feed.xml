@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:48:29 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:17:26 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Firmat: un auto se prendió fuego en la colectora de la Ruta 33 y quedó destruido pese a la rápida llegada de los Bomberos</title>
+      <link>https://noticiasalcortayzona.com/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc</guid>
+      <description>Ocurrió este sábado cerca de las 21:30, a la altura de calle Martín Fierro. Trabajaron tres dotaciones, que cerraron las válvulas del equipo de GNC. No hubo heridos.</description>
+      <category>Policiales</category>
+      <pubDate>Sat, 26 Dec 2026 23:17:25 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-10.08.03-PM.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-10.08.03-PM.jpeg" medium="image" />
+    </item>
     <item>
       <title>El río Paraguay rompió el récord de 1983 frente a Clorinda: 9,41 metros y piden a las familias que se autoevacúen</title>
       <link>https://noticiasalcortayzona.com/notas/clorinda-rio-paraguay-record-historico-9-41-metros-supera-1983-evacuacion-alberdi?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-estacionamiento-medido-contrato-un-ano-mas-hora-880-pesos-enero.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-estacionamiento-medido-contrato-un-ano-mas-hora-880-pesos-enero.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Melincué: entraron a una casa de calle Sarmiento y se llevaron herramientas, una garrafa y hasta el lechón de las fiestas que estaba en el freezer</title>
-      <link>https://noticiasalcortayzona.com/notas/melincue-robo-casa-calle-sarmiento-motosierra-garrafa-lechon-del-freezer?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/melincue-robo-casa-calle-sarmiento-motosierra-garrafa-lechon-del-freezer</guid>
-      <description>La hija del dueño descubrió el robo el miércoles a la mañana. No había aberturas forzadas y los ladrones habrían usado un fondo con mucha vegetación para no ser vistos.</description>
-      <category>Policiales</category>
-      <pubDate>Thu, 24 Dec 2026 06:33:16 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/melincue-robo-casa-calle-sarmiento-motosierra-garrafa-lechon-del-freezer.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/melincue-robo-casa-calle-sarmiento-motosierra-garrafa-lechon-del-freezer.jpg" medium="image" />
     </item>
   </channel>
 </rss>
