@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen",
-    "categoria": "Región",
-    "fecha": "Domingo 13 de diciembre de 2026",
-    "titular": "Firmat: cayeron 30 milímetros en 15 minutos y el agua arrastró varios metros un auto estacionado en Hipólito Yrigoyen al 1800",
-    "bajada": "Fue durante la tormenta que acompañó el alerta naranja. Un vecino de la zona rural midió 43 milímetros en el mismo lapso; el auto no tenía a nadie adentro y el agua bajó rápido.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/d259cd3d947343fa94e076690d2d5df4.jpg",
-    "archivo": "redes/firmat-temporal-30-mm-en-15-minutos-agua-arrastro-auto-hipolito-yrigoyen.jpg"
-  },
-  {
     "id": "venado-tuerto-choque-auto-moto-chacabuco-y-belgrano-hombre-y-nena-heridos",
     "categoria": "Policiales",
     "fecha": "Domingo 13 de diciembre de 2026",
@@ -1855,5 +1846,32 @@
     "bajada": "Faltan sembrar 670.000 hectáreas. Qué pasa en los lotes de Bigand y cuándo vuelven a trabajar las máquinas 👉",
     "foto": "https://n2.cdnartic.ar/MrIb1NJqCKa1UBD28hi8RkfS0qo=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2025/12/siembra_de_soja.jpeg",
     "archivo": "redes/region-nucleo-lluvias-godeken-199-mm-soja-atrasada-trigo-bigand.jpg"
+  },
+  {
+    "id": "prueba-reel-casilda",
+    "categoria": "Región",
+    "fecha": "Sábado 26 de diciembre de 2026",
+    "titular": "Casilda: un automóvil volcó en la Ruta 33 y su conductor debió ser rescatado por los Bomberos",
+    "titular_corto": "Casilda: volcó un auto en la Ruta 33 y rescataron al conductor",
+    "bajada": "Fue en la madrugada de este sábado, pasando el Frigorífico Rafaela.",
+    "foto": "img/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre.jpg",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "5:28",
+        "etiqueta": "el llamado a los bomberos"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Quedó atrapado",
+        "subtitulo": "Usaron herramientas de rescate"
+      },
+      {
+        "estilo": "texto",
+        "texto": "El auto chocó contra una alcantarilla y terminó de costado sobre la ruta"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/d0ea5b993bdba5385212dfc2bf50d5e2a437dbb1/1798407728-prueba-reel-casilda.mp4",
+    "archivo": "redes/prueba-reel-casilda.jpg"
   }
 ]
