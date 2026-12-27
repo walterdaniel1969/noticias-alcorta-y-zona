@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:01:42 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:03:38 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Quién es «Mari», la mujer que la cuidó desde los cinco años y le donó un riñón a Jimena Barón: qué dice la ley sobre la donación</title>
+      <link>https://noticiasalcortayzona.com/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina</guid>
+      <description>El trasplante se hizo el 21 de diciembre en la Fundación Favaloro. Sin parentesco, la Ley Justina exige autorización judicial previa.</description>
+      <category>Cultura</category>
+      <pubDate>Sun, 27 Dec 2026 19:03:37 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg" medium="image" />
+    </item>
     <item>
       <title>River Plate volvió a ser el club más convocante del mundo por cuarto año seguido: promedió 85.018 hinchas por partido en el Monumental</title>
       <link>https://noticiasalcortayzona.com/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 25 Dec 2026 06:43:11 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/navidad-2026-saludos-politicos-milei-funcion-matematica-bullrich-kicillof-caputo.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/navidad-2026-saludos-politicos-milei-funcion-matematica-bullrich-kicillof-caputo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>El papa León XIV pidió en la misa de Nochebuena que «la paz de la Navidad» crezca en todo el mundo y hoy da la bendición Urbi et Orbi</title>
-      <link>https://noticiasalcortayzona.com/notas/papa-leon-xiv-misa-nochebuena-2026-paz-de-la-navidad-todo-el-mundo-urbi-et-orbi?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/papa-leon-xiv-misa-nochebuena-2026-paz-de-la-navidad-todo-el-mundo-urbi-et-orbi</guid>
-      <description>En su segunda Nochebuena como Papa, recordó el mensaje de Pablo VI en plena Guerra Fría. Este viernes, a las 8 de la mañana de Argentina, imparte la bendición desde el balcón de San Pedro.</description>
-      <category>Internacional</category>
-      <pubDate>Fri, 25 Dec 2026 06:43:11 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/papa-leon-xiv-misa-nochebuena-2026-paz-de-la-navidad-todo-el-mundo-urbi-et-orbi.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/papa-leon-xiv-misa-nochebuena-2026-paz-de-la-navidad-todo-el-mundo-urbi-et-orbi.jpg" medium="image" />
     </item>
   </channel>
 </rss>
