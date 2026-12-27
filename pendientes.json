@@ -340,5 +340,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-27T08:50-03:00",
+  "fuente": "Sur24",
+  "titulo": "Domingo cálido y despejado en Venado Tuerto: la máxima alcanzará los 29 °C sin probabilidad de lluvias",
+  "link": "https://www.sur24.com.ar/noticias/domingo-calido-y-despejado-en-venado-tuerto-la-maxima-alcanzara-los-29-c",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
