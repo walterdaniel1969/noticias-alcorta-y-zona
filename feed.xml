@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:56:38 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:01:03 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>River Plate volvió a ser el club más convocante del mundo por cuarto año seguido: promedió 85.018 hinchas por partido en el Monumental</title>
+      <link>https://noticiasalcortayzona.com/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018</guid>
+      <description>El ranking de Transfermarkt lo ubica por encima del Borussia Dortmund, el Inter, el Bayern Múnich y el Milan.</description>
+      <category>Deportes</category>
+      <pubDate>Sun, 27 Dec 2026 19:01:03 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg" medium="image" />
+    </item>
     <item>
       <title>Persecución y disparos en Ezeiza: dos policías de la Ciudad quedaron detenidos por balear un auto en el que iban un joven y tres menores</title>
       <link>https://noticiasalcortayzona.com/notas/ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 25 Dec 2026 06:43:11 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/papa-leon-xiv-misa-nochebuena-2026-paz-de-la-navidad-todo-el-mundo-urbi-et-orbi.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/papa-leon-xiv-misa-nochebuena-2026-paz-de-la-navidad-todo-el-mundo-urbi-et-orbi.jpg" medium="image" />
-    </item>
-    <item>
-      <title>ONU: la diplomática guyanesa Catherine Pollard será la primera mujer al frente del organismo, de forma interina, tras la salida de Guterres</title>
-      <link>https://noticiasalcortayzona.com/notas/onu-catherine-pollard-guyanesa-primera-mujer-al-frente-secretaria-general-interina-guterres?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/onu-catherine-pollard-guyanesa-primera-mujer-al-frente-secretaria-general-interina-guterres</guid>
-      <description>Tendrá un mandato de dos meses, del 1 de enero al 28 de febrero de 2027, mientras las potencias del Consejo de Seguridad no se ponen de acuerdo sobre el reemplazo definitivo; el argentino Rafael Grossi está entre los candidatos.</description>
-      <category>Internacional</category>
-      <pubDate>Fri, 25 Dec 2026 06:43:11 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/onu-catherine-pollard-guyanesa-primera-mujer-al-frente-secretaria-general-interina-guterres.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/onu-catherine-pollard-guyanesa-primera-mujer-al-frente-secretaria-general-interina-guterres.jpg" medium="image" />
     </item>
   </channel>
 </rss>
