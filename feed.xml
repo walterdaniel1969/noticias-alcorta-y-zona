@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:40:26 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:54:13 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>El pronóstico prevé máximas de hasta 32 grados, ráfagas de hasta 68 km/h y entre 5 y 20 milímetros de lluvia en la región, que se concentrarían el miércoles.</description>
       <category>Región</category>
       <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
-      <enclosure url="https://media.airedesantafe.com.ar/p/7dbfb82d807fe6dae557cef5e511048b/adjuntos/268/imagenes/003/867/0003867149/1200x675/smart/mesa-adentro-o-afuera-el-tiempo-nochebuena-y-navidad-santa-fe.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://media.airedesantafe.com.ar/p/7dbfb82d807fe6dae557cef5e511048b/adjuntos/268/imagenes/003/867/0003867149/1200x675/smart/mesa-adentro-o-afuera-el-tiempo-nochebuena-y-navidad-santa-fe.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027.jpg" medium="image" />
     </item>
     <item>
       <title>Chabás: un auto se prendió fuego el sábado a la noche en la Ruta 23 S, en el camino al cementerio, y trabajaron tres dotaciones de Bomberos</title>
@@ -25,8 +25,8 @@
       <description>El incendio fue cerca de las 22 y los Bomberos Voluntarios tardaron alrededor de una hora en apagarlo y asegurar la zona. No hubo víctimas.</description>
       <category>Región</category>
       <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
-      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/Bomberos-Chabas.webp" type="image/webp" length="0" />
-      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/Bomberos-Chabas.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/chabas-se-incendio-un-auto-ruta-23s-camino-al-cementerio-tres-dotaciones-bomberos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/chabas-se-incendio-un-auto-ruta-23s-camino-al-cementerio-tres-dotaciones-bomberos.jpg" medium="image" />
     </item>
     <item>
       <title>Rosario: Newell&#x27;s arrancó la pretemporada con Berizzo en el Griffa, hoy presenta a Faravelli y ya tiene en carpeta otros dos refuerzos</title>
