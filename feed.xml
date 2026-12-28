@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:18:53 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:19:12 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Feriados 2027: el calendario completo y los ocho fines de semana largos que ya se pueden agendar</title>
+      <link>https://noticiasalcortayzona.com/notas/feriados-2027-calendario-completo-ocho-fines-de-semana-largos-argentina?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/feriados-2027-calendario-completo-ocho-fines-de-semana-largos-argentina</guid>
+      <description>El año arranca con uno, porque el 1° de enero cae viernes. Semana Santa puede sumar hasta cinco días seguidos y todavía falta definir qué pasa en noviembre.</description>
+      <category>Nación</category>
+      <pubDate>Mon, 28 Dec 2026 09:19:12 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/feriados-2027-calendario-completo-ocho-fines-de-semana-largos-argentina.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/feriados-2027-calendario-completo-ocho-fines-de-semana-largos-argentina.jpg" medium="image" />
+    </item>
     <item>
       <title>General López: las escuelas técnicas dejaron de recibir $225 millones de Nación, según un informe del CEPA</title>
       <link>https://noticiasalcortayzona.com/notas/general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 26 Dec 2026 06:30:35 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad.jpg" medium="image" />
-    </item>
-    <item>
-      <title>General López: más de 540 vecinos de Venado Tuerto, Firmat y la región terminaron cursos gratuitos de oficios en 2026</title>
-      <link>https://noticiasalcortayzona.com/notas/general-lopez-mas-de-540-vecinos-se-capacitaron-en-oficios-2026?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/general-lopez-mas-de-540-vecinos-se-capacitaron-en-oficios-2026</guid>
-      <description>Hubo siete cursos, de plomería y gomería a construcción en seco y reparación de lavarropas. Los mejores promedios se llevaron kits de herramientas.</description>
-      <category>Región</category>
-      <pubDate>Sat, 26 Dec 2026 06:30:35 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/general-lopez-mas-de-540-vecinos-se-capacitaron-en-oficios-2026.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/general-lopez-mas-de-540-vecinos-se-capacitaron-en-oficios-2026.jpg" medium="image" />
     </item>
   </channel>
 </rss>
