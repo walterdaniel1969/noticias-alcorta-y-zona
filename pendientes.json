@@ -1,17 +1,5 @@
 [
  {
-  "visto": "2026-12-28T12:06-03:00",
-  "fuente": "Sur24",
-  "titulo": "Iniciativa solidaria Venado Tuerto: organizan una colecta para las familias afectadas por las inundaciones en el norte del país Las donaciones se recibirán del 4 al 8 de enero en un gimnasio de calle 25 de Mayo al 2025 y serán trasladadas en camión hacia Chaco, Formosa y Corrientes.",
-  "link": "https://www.sur24.com.ar/noticias/venado-tuerto-organizan-una-colecta-para-las-familias-afectadas-por-las-inundaciones-en-el-norte-del-pais",
-  "zona": [
-   "venado tuerto"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
   "visto": "2026-12-28T12:32-03:00",
   "fuente": "Sur24",
   "titulo": "Venado Tuerto refuerza el control de mosquitos con aplicaciones terrestres y prevé fumigación aérea",
@@ -191,5 +179,17 @@
   "misterio": false,
   "urgente": true,
   "alcorta": true
+ },
+ {
+  "visto": "2026-12-28T18:07-03:00",
+  "fuente": "Venado 24",
+  "titulo": "El PDP llevará lista propia de Diputados a las PASO, pero estalló una interna que llegó hasta Venado Tuerto",
+  "link": "https://www.venado24.com.ar/sin-categoria/el-pdp-llevara-lista-propia-de-diputados-a-las-paso-pero-estallo-una-interna-que-llego-hasta-venado-tuerto/",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
