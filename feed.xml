@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:24:08 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:48:29 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: Bomberos liberaron a un adolescente que quedó con la pierna atrapada en la rueda de una moto en calle Pavón</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-bomberos-rescataron-adolescente-pierna-atrapada-moto-pavon-500-samco?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-bomberos-rescataron-adolescente-pierna-atrapada-moto-pavon-500-samco</guid>
+      <description>Pasó en la madrugada de este lunes, cerca de las 2. Usaron un separador de rescate y el chico fue llevado al SAMCo con un traumatismo en la pierna izquierda.</description>
+      <category>Alcorta</category>
+      <pubDate>Mon, 28 Dec 2026 18:48:28 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos.jpg" medium="image" />
+    </item>
     <item>
       <title>Elortondo: detuvieron a un hombre que circulaba en moto con marihuana fraccionada en diez envoltorios</title>
       <link>https://noticiasalcortayzona.com/notas/elortondo-detenido-moto-marihuana-fraccionada-9-de-julio-y-sarmiento-alcaidia?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 27 Dec 2026 06:37:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/san-cristobal-dos-muertos-monoxido-grupo-electrogeno-corte-de-luz.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/san-cristobal-dos-muertos-monoxido-grupo-electrogeno-corte-de-luz.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Navidad 2026: las ventas de los comercios pymes crecieron apenas 0,1% y casi nueve de cada diez tuvieron que salir con promociones</title>
-      <link>https://noticiasalcortayzona.com/notas/came-ventas-navidenas-pymes-subieron-0-1-por-ciento-2026?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/came-ventas-navidenas-pymes-subieron-0-1-por-ciento-2026</guid>
-      <description>El ticket promedio fue de 65.173 pesos. Perfumería, calzado e indumentaria subieron; juguetes, librería y celulares cayeron, según la CAME.</description>
-      <category>Economía</category>
-      <pubDate>Sun, 27 Dec 2026 06:37:37 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/came-ventas-navidenas-pymes-subieron-0-1-por-ciento-2026.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/came-ventas-navidenas-pymes-subieron-0-1-por-ciento-2026.jpg" medium="image" />
     </item>
   </channel>
 </rss>
