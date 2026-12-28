@@ -1,14 +1,5 @@
 [
   {
-    "id": "ciclismo-firmatenses-campeones-y-subcampeones-revancha-interprovincial-maximo-paz",
-    "categoria": "Deportes",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "Máximo Paz y Firmat: ciclistas firmatenses ganaron tres títulos y dos subcampeonatos en el cierre del Campeonato Revancha Interprovincial",
-    "bajada": "La última fecha se corrió el sábado en Máximo Paz. Ysaías Barrios y Andrea Ponce de León son bicampeones 2026 en sus categorías.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-7.26.16-PM.jpeg",
-    "archivo": "redes/ciclismo-firmatenses-campeones-y-subcampeones-revancha-interprovincial-maximo-paz.jpg"
-  },
-  {
     "id": "rosario-tres-obreros-heridos-por-electrocucion-en-rioja-entre-maipu-y-san-martin",
     "categoria": "Región",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1936,5 +1927,16 @@
       "bomba-solar-250w-pozos-60m"
     ],
     "archivo": "redes/recomendados-2026-12-28.jpg"
+  },
+  {
+    "id": "estados-unidos-bombardeo-cuba-astillero-la-habana-trump-drones-misiles",
+    "categoria": "Internacional",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Estados Unidos bombardeó Cuba: atacó un astillero y una instalación militar en el puerto de La Habana",
+    "bajada": "Trump dijo que el objetivo fue el programa cubano de drones y misiles y advirtió que, si hay represalias, la respuesta será «mucho más potente». Cuba denunció una violación de su soberanía.",
+    "foto": "https://img.lagaceta.com.ar/fotos/notas/2026/12/03/1165386_202612022058240000001.jpg",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/estados-unidos-bombardeo-cuba-astillero-la-habana-trump-drones-misiles.jpg"
   }
 ]
