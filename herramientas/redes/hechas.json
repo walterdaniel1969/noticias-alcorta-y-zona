@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-tres-obreros-heridos-por-electrocucion-en-rioja-entre-maipu-y-san-martin",
-    "categoria": "Región",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "Rosario: tres obreros que trabajaban en una conexión de agua sufrieron una descarga eléctrica en pleno microcentro",
-    "bajada": "Pasó este lunes alrededor de las 10.15 en Rioja entre Maipú y San Martín. Uno de los trabajadores quedó con pérdida de visión y dolor en el pecho.",
-    "foto": "https://media.lacapital.com.ar/p/b5d2886f77f9c2d404681f699e753370/adjuntos/203/imagenes/103/591/0103591487/1200x675/smart/operarios-electrocutados-rioja-y-maipu.png",
-    "archivo": "redes/rosario-tres-obreros-heridos-por-electrocucion-en-rioja-entre-maipu-y-san-martin.jpg"
-  },
-  {
     "id": "recomendados-2026-12-14",
     "tipo": "recomendados",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1938,5 +1929,32 @@
     "primicia": true,
     "intentos": 1,
     "archivo": "redes/estados-unidos-bombardeo-cuba-astillero-la-habana-trump-drones-misiles.jpg"
+  },
+  {
+    "id": "general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa",
+    "categoria": "Región",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "General López: las escuelas técnicas dejaron de recibir $225 millones de Nación, según un informe del CEPA",
+    "bajada": "El recorte alcanza a 15 establecimientos de nueve localidades, entre ellas Venado Tuerto, Rufino, Villa Cañás, Firmat y Elortondo.",
+    "foto": "img/notas/general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa.jpg",
+    "titular_corto": "General López: el recorte nacional que golpea a las escuelas técnicas",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "$225 M",
+        "etiqueta": "que no llegaron a 15 escuelas"
+      },
+      {
+        "estilo": "dato",
+        "valor": "-93,9%",
+        "etiqueta": "fondos técnicos en Santa Fe"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Para 2027 el faltante proyectado en el departamento supera los $1.500 millones, según el CEPA"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/b82f34352af2d14b422606e81c0b91a038208897/1798460433-general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa.mp4",
+    "archivo": "redes/general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa.jpg"
   }
 ]
