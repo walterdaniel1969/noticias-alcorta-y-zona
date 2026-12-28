@@ -1,14 +1,5 @@
 [
   {
-    "id": "bigand-asalto-rural-hallaron-la-hilux-robada-y-creen-que-la-banda-no-es-de-la-region",
-    "categoria": "Policiales",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "Bigand: encontraron abandonada la camioneta del asalto rural y los investigadores creen que la banda no es de la región",
-    "bajada": "Tres encapuchados armados ataron a un matrimonio en su casa de campo, a 12 kilómetros del pueblo, y se llevaron dólares, pesos y la Toyota Hilux.",
-    "foto": "https://lanuevasenda.com.ar/wp-content/uploads/2026/12/pelli.webp",
-    "archivo": "redes/bigand-asalto-rural-hallaron-la-hilux-robada-y-creen-que-la-banda-no-es-de-la-region.jpg"
-  },
-  {
     "id": "san-francisco-di-gregorio-canal-21-km-hasta-el-godeken-la-chispa-contra-anegamientos",
     "categoria": "Región",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1971,5 +1962,35 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/347a5e5b42e47cc8680769b89073d0b60f08f4c5/1798469400-venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa.mp4",
     "archivo": "redes/venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa.jpg"
+  },
+  {
+    "id": "venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo",
+    "categoria": "Región",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Venado Tuerto: fumigan los barrios contra los mosquitos con una camioneta y preparan la aplicación con avión",
+    "bajada": "La Dirección de Medio Ambiente prioriza los barrios con más vegetación, trata las larvas en las cunetas y espera el clima justo para la fumigación aérea.",
+    "foto": "https://n2.cdnartic.ar/k4nIEWoV_w482GtEWEZq1ScIKzU=/1500x0/filters:no_upscale():format(webp):quality(60)/https://sur24.cdnartic.ar/media/2026/12/fumigacion.webp",
+    "fotos": [
+      "https://n2.cdnartic.ar/-n3fdK6fnxx7kkDnAKpATkZR7KQ=/1500x0/filters:no_upscale():format(webp):quality(60)/https://sur24.cdnartic.ar/media/2026/12/fumigacion_2.webp"
+    ],
+    "titular_corto": "Venado Tuerto: guerra a los mosquitos, por tierra y con avión",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Fumigan los barrios",
+        "subtitulo": "Primero los de más vegetación"
+      },
+      {
+        "estilo": "cita",
+        "texto": "La intención es poder realizar la fumigación con avión en el corto plazo",
+        "autor": "Juliana Santi, Medio Ambiente"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Piden revisar los patios, sacar recipientes con agua y mantener el pasto corto"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/98bde156b133f858d64720d2d4405ebf675a35dd/1798474869-venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo.mp4",
+    "archivo": "redes/venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo.jpg"
   }
 ]
