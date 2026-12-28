@@ -23,5 +23,18 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-28T09:06-03:00",
+  "fuente": "Sur24",
+  "titulo": "Fútbol provincial Cuatro representantes de la Liga Venadense y un clásico cañaseño que promete en la Copa Federación Studebaker, Sportsman, Racing Club de Teodelina y Sportivo Rivadavia serán los encargados de representar al fútbol regional en la competencia provincial, que comenzará el próximo 31 de enero.",
+  "link": "https://www.sur24.com.ar/noticias/cuatro-representantes-de-la-liga-venadense-y-un-clasico-canaseno-que-promete-en-la-copa-federacion",
+  "zona": [
+   "teodelina",
+   "liga venadense"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
