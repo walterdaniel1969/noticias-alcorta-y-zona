@@ -1,17 +1,5 @@
 [
  {
-  "visto": "2026-12-28T13:27-03:00",
-  "fuente": "Sur24",
-  "titulo": "Venado Tuerto: dictaron la prisión preventiva al acusado por robo calificado a un kiosco local",
-  "link": "https://www.sur24.com.ar/noticias/venado-tuerto-dictaron-la-prision-preventiva-al-imputado-por-el-robo-calificado-a-un-kiosco-local",
-  "zona": [
-   "venado tuerto"
-  ],
-  "misterio": false,
-  "urgente": true,
-  "alcorta": false
- },
- {
   "visto": "2026-12-28T13:31-03:00",
   "fuente": "Sur24",
   "titulo": "Ignacio Scocco será el nuevo entrenador de la primera división de Hughes Foot Ball Club",
@@ -211,6 +199,18 @@
   "link": "https://www.sur24.com.ar/noticias/elortondo-homenajeo-a-dionisio-aizcorbe-el-artista-que-construyo-un-castillo-de-estilo-gaudiano-en-la-rioja",
   "zona": [
    "elortondo"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-28T19:27-03:00",
+  "fuente": "Región 360",
+  "titulo": "(Galería de fotos) AnasoR no cierra en enero: balance de muestras y grilla de Talleres de Verano en Firmat",
+  "link": "https://region360.com.ar/2026/12/28/anasor-no-cierra-en-enero-balance-de-muestras-y-grilla-de-talleres-de-verano-en-firmat/",
+  "zona": [
+   "firmat"
   ],
   "misterio": false,
   "urgente": false,
