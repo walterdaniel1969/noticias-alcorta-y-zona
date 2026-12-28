@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:20:56 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:22:26 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Elortondo: detuvieron a un hombre que circulaba en moto con marihuana fraccionada en diez envoltorios</title>
+      <link>https://noticiasalcortayzona.com/notas/elortondo-detenido-moto-marihuana-fraccionada-9-de-julio-y-sarmiento-alcaidia?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/elortondo-detenido-moto-marihuana-fraccionada-9-de-julio-y-sarmiento-alcaidia</guid>
+      <description>Fue en la esquina de 9 de Julio y Sarmiento. La Fiscalía Regional 3 lo acusa de tenencia de droga para vender y quedó alojado en la Alcaidía.</description>
+      <category>Policiales</category>
+      <pubDate>Mon, 28 Dec 2026 17:22:24 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo.jpg" medium="image" />
+    </item>
     <item>
       <title>Messi respondió la carta de una nena de 11 años y mandará donaciones a los inundados de Paso de la Patria, Corrientes</title>
       <link>https://noticiasalcortayzona.com/notas/messi-donaciones-inundados-paso-de-la-patria-corrientes-carta-nena-11-anos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 27 Dec 2026 06:37:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/came-ventas-navidenas-pymes-subieron-0-1-por-ciento-2026.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/came-ventas-navidenas-pymes-subieron-0-1-por-ciento-2026.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: un auto se prendió fuego en la colectora de la Ruta 33 y quedó destruido pese a la rápida llegada de los Bomberos</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc</guid>
-      <description>Ocurrió este sábado cerca de las 21:30, a la altura de calle Martín Fierro. Trabajaron tres dotaciones, que cerraron las válvulas del equipo de GNC. No hubo heridos.</description>
-      <category>Policiales</category>
-      <pubDate>Sat, 26 Dec 2026 23:17:25 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc.jpg" medium="image" />
     </item>
   </channel>
 </rss>
