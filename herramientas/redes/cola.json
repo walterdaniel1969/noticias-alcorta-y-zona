@@ -1,1 +1,89 @@
-[]
+[
+  {
+    "id": "sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027",
+    "categoria": "Región",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Sur de Santa Fe: el miércoles vuelven las tormentas, ¿y el brindis de Año Nuevo?",
+    "bajada": "Cuánta lluvia se espera, qué temperatura habrá a la medianoche del 31 y qué pasa desde el 3 de enero 👉",
+    "foto": "https://media.airedesantafe.com.ar/p/7dbfb82d807fe6dae557cef5e511048b/adjuntos/268/imagenes/003/867/0003867149/1200x675/smart/mesa-adentro-o-afuera-el-tiempo-nochebuena-y-navidad-santa-fe.jpg",
+    "titular_corto": "Sur de Santa Fe: tormentas el miércoles y un Año Nuevo sin lluvia",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Miércoles 30",
+        "subtitulo": "Vuelven las lluvias y tormentas"
+      },
+      {
+        "estilo": "dato",
+        "valor": "21 °C",
+        "etiqueta": "a la hora del brindis"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Desde el domingo 3 de enero los modelos muestran otro período de lluvias y tormentas."
+      }
+    ]
+  },
+  {
+    "id": "chabas-se-incendio-un-auto-ruta-23s-camino-al-cementerio-tres-dotaciones-bomberos",
+    "categoria": "Región",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Chabás: un auto se prendió fuego en la Ruta 23 S, en el camino al cementerio",
+    "bajada": "Trabajaron tres dotaciones de Bomberos Voluntarios. Lo que se sabe del incendio 👉",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Bomberos-Chabas.webp",
+    "titular_corto": "Chabás: se incendió un auto en el camino al cementerio",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "3",
+        "etiqueta": "dotaciones de Bomberos"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Sábado, 22 horas",
+        "subtitulo": "Ruta 23 S, camino al cementerio"
+      },
+      {
+        "estilo": "texto",
+        "texto": "No hubo víctimas: los daños fueron solo materiales en el vehículo."
+      }
+    ]
+  },
+  {
+    "id": "rosario-newells-pretemporada-berizzo-faravelli-presentacion-ausencias",
+    "categoria": "Deportes",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Rosario: Newell's arrancó la pretemporada con Berizzo y hoy presenta a Faravelli",
+    "bajada": "Quién faltó, a quiénes licenciaron y qué otros refuerzos están en carpeta 👉",
+    "foto": "https://media.lacapital.com.ar/p/ee94cc5e58c9e42b19834b0211aaef1d/adjuntos/203/imagenes/103/614/0103614946/prete.jpg",
+    "titular_corto": "Rosario: Newell's arrancó la pretemporada con Berizzo",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "33",
+        "etiqueta": "jugadores el primer día"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Faravelli",
+        "subtitulo": "Firmó por dos temporadas"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Hay amistosos en estudio con Unión el 9 de enero y con Sarmiento de Junín el 16."
+      }
+    ]
+  },
+  {
+    "id": "recomendados-2026-12-28",
+    "tipo": "recomendados",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Recomendados de la semana",
+    "productos": [
+      "ventilador-pie-kanjihome-18",
+      "pileta-pelopincho-1010-500l",
+      "guirnalda-estrellas-lunas-3m",
+      "bomba-solar-250w-pozos-60m"
+    ]
+  }
+]
