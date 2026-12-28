@@ -84,5 +84,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-28T13:27-03:00",
+  "fuente": "Sur24",
+  "titulo": "Venado Tuerto: dictaron la prisión preventiva al acusado por robo calificado a un kiosco local",
+  "link": "https://www.sur24.com.ar/noticias/venado-tuerto-dictaron-la-prision-preventiva-al-imputado-por-el-robo-calificado-a-un-kiosco-local",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
