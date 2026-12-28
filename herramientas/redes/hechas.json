@@ -1,14 +1,5 @@
 [
   {
-    "id": "san-francisco-di-gregorio-canal-21-km-hasta-el-godeken-la-chispa-contra-anegamientos",
-    "categoria": "Región",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "San Francisco: la senadora Di Gregorio gestiona un canal de 21 kilómetros hasta el Gödeken-La Chispa para terminar con los anegamientos",
-    "bajada": "La obra moverá más de 193 mil metros cúbicos de tierra, sumará alcantarillas en caminos, en la Ruta 94 y en el ferrocarril, y beneficiará también a parte de Cafferata.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-9.21.38-AM2.jpeg",
-    "archivo": "redes/san-francisco-di-gregorio-canal-21-km-hasta-el-godeken-la-chispa-contra-anegamientos.jpg"
-  },
-  {
     "id": "venado-tuerto-juan-chiavassa-presenta-three-on-three-su-disco-de-jazz-el-miercoles-en-1927",
     "categoria": "Cultura",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1992,5 +1983,16 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/98bde156b133f858d64720d2d4405ebf675a35dd/1798474869-venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo.mp4",
     "archivo": "redes/venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo.jpg"
+  },
+  {
+    "id": "firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico",
+    "categoria": "Policiales",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Firmat: derribaron cinco búnkeres de venta de drogas en barrio Fredriksson y el intendente avisó que van por más",
+    "bajada": "La demolición, en un terreno de calle Ascasubi al 800, nació de denuncias anónimas de vecinos y del Municipio. La causa ya dejó siete personas en prisión preventiva.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-11.31.24-AM1.jpeg",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico.jpg"
   }
 ]
