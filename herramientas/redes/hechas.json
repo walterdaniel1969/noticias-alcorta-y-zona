@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-este-martes-no-habra-recoleccion-de-residuos-por-el-dia-del-camionero",
-    "categoria": "Región",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "Rosario: este martes no habrá recolección de residuos por el Día del Camionero y hoy el servicio nocturno se adelanta a las 18",
-    "bajada": "El municipio pide no sacar la basura el martes 15; el servicio se normaliza desde la medianoche del miércoles.",
-    "foto": "https://media.lacapital.com.ar/p/83b0f7e37c7dce625a24fee218ed46e1/adjuntos/203/imagenes/100/195/0100195194/1200x675/smart/recoleccion-residuosjpg.jpg",
-    "archivo": "redes/rosario-este-martes-no-habra-recoleccion-de-residuos-por-el-dia-del-camionero.jpg"
-  },
-  {
     "id": "bombal-leonardo-fayos-dejo-de-ser-el-dt-de-bombal-juniors-club",
     "categoria": "Deportes",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1994,5 +1985,33 @@
     "foto": "img/notas/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo.jpg",
     "primicia": true,
     "archivo": "redes/villada-reincidente-condena-unificada-ocho-anos-tres-meses-droga-arma-melincue.jpg"
+  },
+  {
+    "id": "messi-donaciones-inundados-paso-de-la-patria-corrientes-carta-nena-11-anos",
+    "categoria": "Nación",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Messi respondió la carta de una nena de 11 años y mandará donaciones a los inundados de Paso de la Patria, Corrientes",
+    "bajada": "La chica no le pidió plata ni camisetas: le pidió colchones, alimentos, agua y pañales para su pueblo.",
+    "foto": "img/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg",
+    "titular_corto": "Paso de la Patria: Messi responde la carta de una nena inundada",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "No pidió camisetas",
+        "subtitulo": "Colchones, comida, agua y pañales"
+      },
+      {
+        "estilo": "dato",
+        "valor": "80 %",
+        "etiqueta": "del pueblo afectado por el agua"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Messi llamó al padre",
+        "subtitulo": "Le pidió la dirección para el envío"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/df9ac946e5632239451a2a9271d0b98cdd031907/1798481979-messi-donaciones-inundados-paso-de-la-patria-corrientes-carta-nena-11-anos.mp4",
+    "archivo": "redes/messi-donaciones-inundados-paso-de-la-patria-corrientes-carta-nena-11-anos.jpg"
   }
 ]

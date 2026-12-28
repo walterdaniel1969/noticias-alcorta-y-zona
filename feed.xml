@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:48:41 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:18:44 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Messi respondió la carta de una nena de 11 años y mandará donaciones a los inundados de Paso de la Patria, Corrientes</title>
+      <link>https://noticiasalcortayzona.com/notas/messi-donaciones-inundados-paso-de-la-patria-corrientes-carta-nena-11-anos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/messi-donaciones-inundados-paso-de-la-patria-corrientes-carta-nena-11-anos</guid>
+      <description>La chica no le pidió plata ni camisetas: le pidió colchones, alimentos, agua y pañales para su pueblo, donde el agua afectó a 8 de cada 10 vecinos. El padre contó que Messi lo llamó para pedirle la dirección.</description>
+      <category>Nación</category>
+      <pubDate>Mon, 28 Dec 2026 15:18:43 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/messi-inter-miami-river-monumental-19-enero-preventa-entradas-precios.jpg" medium="image" />
+    </item>
     <item>
       <title>Villada: declararon reincidente a un vecino condenado por venta de droga y arma, y seguirá preso hasta 2032</title>
       <link>https://noticiasalcortayzona.com/notas/villada-reincidente-condena-unificada-ocho-anos-tres-meses-droga-arma-melincue?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 26 Dec 2026 23:17:25 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc.jpg" medium="image" />
-    </item>
-    <item>
-      <title>El río Paraguay rompió el récord de 1983 frente a Clorinda: 9,41 metros y piden a las familias que se autoevacúen</title>
-      <link>https://noticiasalcortayzona.com/notas/clorinda-rio-paraguay-record-historico-9-41-metros-supera-1983-evacuacion-alberdi?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/clorinda-rio-paraguay-record-historico-9-41-metros-supera-1983-evacuacion-alberdi</guid>
-      <description>La Prefectura midió el nivel más alto de la historia en Puerto Pilcomayo, más de tres metros por encima de la cota de evacuación. Del otro lado, Paraguay ordenó evacuar Alberdi y se esperan más lluvias en el Litoral.</description>
-      <category>Nacional</category>
-      <pubDate>Sat, 26 Dec 2026 21:47:39 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/clorinda-rio-paraguay-record-historico-9-41-metros-supera-1983-evacuacion-alberdi.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/clorinda-rio-paraguay-record-historico-9-41-metros-supera-1983-evacuacion-alberdi.jpg" medium="image" />
     </item>
   </channel>
 </rss>
