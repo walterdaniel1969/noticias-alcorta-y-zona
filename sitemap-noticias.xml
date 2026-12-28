@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/estados-unidos-bombardeo-cuba-astillero-la-habana-trump-drones-misiles</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T07:53:49-03:00</news:publication_date>
+      <news:title>Estados Unidos bombardeó Cuba: atacó un astillero y una instalación militar en el puerto de La Habana</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
