@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:19:39 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:17:08 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Firmat: derribaron cinco búnkeres de venta de drogas en barrio Fredriksson y el intendente avisó que van por más</title>
+      <link>https://noticiasalcortayzona.com/notas/firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico</guid>
+      <description>La demolición, en un terreno de calle Ascasubi al 800, nació de denuncias anónimas de vecinos y del Municipio. La causa ya dejó siete personas en prisión preventiva.</description>
+      <category>Policiales</category>
+      <pubDate>Mon, 28 Dec 2026 14:17:07 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-11.31.24-AM1.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-11.31.24-AM1.jpeg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: fumigan los barrios contra los mosquitos con una camioneta y preparan la aplicación con avión</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 26 Dec 2026 19:16:59 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: rescataron un carpincho en la ciudad y piden a los vecinos no tocar ni alimentar a la fauna silvestre</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830</guid>
-      <description>El animal estuvo resguardado en el CAR hasta que intervino el equipo provincial de Fauna. Con los ríos crecidos por El Niño, avisan que pueden aparecer más especies en zonas urbanas y en las rutas.</description>
-      <category>Región</category>
-      <pubDate>Sat, 26 Dec 2026 13:18:12 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830.jpg" medium="image" />
     </item>
   </channel>
 </rss>

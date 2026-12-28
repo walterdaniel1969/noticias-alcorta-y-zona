@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T14:17:07-03:00</news:publication_date>
+      <news:title>Firmat: derribaron cinco búnkeres de venta de drogas en barrio Fredriksson y el intendente avisó que van por más</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
