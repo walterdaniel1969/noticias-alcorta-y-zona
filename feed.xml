@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:32:49 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:47:15 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: arman una campaña solidaria para llenar un camión con donaciones para los inundados de Chaco, Corrientes y Formosa</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa</guid>
+      <description>Se reciben ropa, alimentos, pañales, frazadas y agua del 4 al 8 de enero en 25 de Mayo 2025; también piden aportes para el combustible del camión.</description>
+      <category>Región</category>
+      <pubDate>Mon, 28 Dec 2026 11:47:14 -0300</pubDate>
+      <enclosure url="https://www.venado24.com.ar/archivos24//uploads/2026/12/inundaciones677.png" type="image/png" length="0" />
+      <media:content url="https://www.venado24.com.ar/archivos24//uploads/2026/12/inundaciones677.png" medium="image" />
+    </item>
     <item>
       <title>Grabois y Bregman cruzaron a Milei por respaldar a Estados Unidos contra Cuba, horas antes del bombardeo</title>
       <link>https://noticiasalcortayzona.com/notas/grabois-bregman-criticas-milei-respaldo-estados-unidos-cuba-ataque?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 26 Dec 2026 12:17:12 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Casilda: un automóvil volcó en la Ruta 33 y su conductor debió ser rescatado por los Bomberos</title>
-      <link>https://noticiasalcortayzona.com/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre</guid>
-      <description>Fue en la madrugada de este sábado, pasando el Frigorífico Rafaela. El auto impactó contra una alcantarilla y el conductor quedó atrapado.</description>
-      <category>Región</category>
-      <pubDate>Sat, 26 Dec 2026 11:04:31 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre.jpg" medium="image" />
     </item>
   </channel>
 </rss>

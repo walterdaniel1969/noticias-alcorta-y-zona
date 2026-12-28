@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T11:47:14-03:00</news:publication_date>
+      <news:title>Venado Tuerto: arman una campaña solidaria para llenar un camión con donaciones para los inundados de Chaco, Corrientes y Formosa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/grabois-bregman-criticas-milei-respaldo-estados-unidos-cuba-ataque</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -230,14 +238,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-26T12:17:12-03:00</news:publication_date>
       <news:title>Venado Tuerto: choque y vuelco en San Martín y Avellaneda, un auto quedó con las ruedas para arriba y su conductor fue hospitalizado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-26T11:04:31-03:00</news:publication_date>
-      <news:title>Casilda: un automóvil volcó en la Ruta 33 y su conductor debió ser rescatado por los Bomberos</news:title>
     </news:news>
   </url>
 </urlset>
