@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:17:07 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:18:18 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Nació en el pueblo en 1921 y construyó la obra sin planos, con piedra del lugar. Hoy se cumplen 22 años de su muerte.</description>
       <category>Cultura</category>
       <pubDate>Mon, 28 Dec 2026 19:17:06 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/ckpZ8QjnseD5rDbgLCUF5ELylYM=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/reconocimiento_dionisio.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/ckpZ8QjnseD5rDbgLCUF5ELylYM=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/reconocimiento_dionisio.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja.jpg" medium="image" />
     </item>
     <item>
       <title>Alcorta: Bomberos liberaron a un adolescente que quedó con la pierna atrapada en la rueda de una moto en calle Pavón</title>
