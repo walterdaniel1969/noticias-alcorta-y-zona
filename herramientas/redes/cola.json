@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja",
+    "categoria": "Cultura",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Elortondo homenajeó a Dionisio Aizcorbe, el vecino que se fue a las sierras de La Rioja y levantó un castillo inspirado en Gaudí",
+    "bajada": "Nació en el pueblo en 1921 y construyó la obra sin planos, con piedra del lugar. Hoy se cumplen 22 años de su muerte.",
+    "foto": "https://n2.cdnartic.ar/ckpZ8QjnseD5rDbgLCUF5ELylYM=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/reconocimiento_dionisio.webp",
+    "titular_corto": "Elortondo: homenaje al vecino que levantó un castillo gaudiano",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "1921",
+        "etiqueta": "nació en Elortondo"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Sin planos",
+        "subtitulo": "Piedra y cemento de las sierras riojanas"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Queríamos recuperar la historia de Dionisio",
+        "autor": "Anabel Riccardo, Cultura Elortondo"
+      }
+    ],
+    "intentos": 1
+  }
+]

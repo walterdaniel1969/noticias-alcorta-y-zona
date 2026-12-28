@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T19:17:06-03:00</news:publication_date>
+      <news:title>Elortondo homenajeó a Dionisio Aizcorbe, el vecino que se fue a las sierras de La Rioja y levantó un castillo inspirado en Gaudí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-bomberos-rescataron-adolescente-pierna-atrapada-moto-pavon-500-samco</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -262,14 +270,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-26T21:47:39-03:00</news:publication_date>
       <news:title>El río Paraguay rompió el récord de 1983 frente a Clorinda: 9,41 metros y piden a las familias que se autoevacúen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/san-lorenzo-descarrilaron-tres-vagones-cisterna-nca-restos-de-aceite-chile-y-san-juan</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-26T19:16:59-03:00</news:publication_date>
-      <news:title>San Lorenzo: descarrilaron y volcaron tres vagones cisterna de NCA con restos de aceite durante una maniobra</news:title>
     </news:news>
   </url>
 </urlset>
