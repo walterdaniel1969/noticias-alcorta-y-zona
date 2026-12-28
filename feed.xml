@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:19:55 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:38:40 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>¿Terminás tirando verduras? Cómo convertirlas en frascos que se venden</title>
+      <link>https://noticiasalcortayzona.com/notas/frascos-que-venden-2812?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/frascos-que-venden-2812</guid>
+      <description>Conservas artesanales de cebolla morada, berenjena y ají, con ingredientes sencillos y una presentación que enamora. Un ebook de 85 páginas reúne 73 recetas, conservación segura, costos en pesos y ventas por WhatsApp, con muestra gratuita.</description>
+      <category>Sociedad</category>
+      <pubDate>Mon, 28 Dec 2026 09:37:58 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/frascos-que-venden-2812.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/frascos-que-venden-2812.jpg" medium="image" />
+    </item>
     <item>
       <title>Feriados 2027: el calendario completo y los ocho fines de semana largos que ya se pueden agendar</title>
       <link>https://noticiasalcortayzona.com/notas/feriados-2027-calendario-completo-ocho-fines-de-semana-largos-argentina?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 26 Dec 2026 06:30:35 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario: el río Paraná superó los cinco metros en Navidad y entró en nivel de alerta, a 29 centímetros del de evacuación</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad</guid>
-      <description>Prefectura midió 5,01 metros el viernes a las 14. El INA prevé un pico en la primera semana de enero y que el río siga alto hasta marzo.</description>
-      <category>Región</category>
-      <pubDate>Sat, 26 Dec 2026 06:30:35 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-rio-parana-supero-cinco-metros-nivel-de-alerta-navidad.jpg" medium="image" />
     </item>
   </channel>
 </rss>
