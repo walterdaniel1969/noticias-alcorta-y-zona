@@ -1,14 +1,5 @@
 [
   {
-    "id": "alcorta-samco-mas-de-72-mil-consultas-en-2026-y-80-mil-con-el-caps",
-    "categoria": "Alcorta",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Alcorta: el SAMCo ya superó las 72.000 consultas médicas en 2026 y con el CAPS las atenciones pasan las 80.000",
-    "bajada": "El hospital promedia unas 6.000 consultas por mes en el edificio central y cada vez atiende a más pacientes que llegan de localidades vecinas.",
-    "foto": "https://noticiasalcortayzona.com/img/alcorta-samco-fachada-hospital-maiztegui.jpg",
-    "archivo": "redes/alcorta-samco-mas-de-72-mil-consultas-en-2026-y-80-mil-con-el-caps.jpg"
-  },
-  {
     "id": "venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2015,5 +2006,34 @@
     "foto": "img/notas/alcorta-choque-auto-camion-termico-san-lorenzo-y-sarmiento-derrame-gasoil-bomberos.jpg",
     "primicia": true,
     "archivo": "redes/alcorta-bomberos-rescataron-adolescente-pierna-atrapada-moto-pavon-500-samco.jpg"
+  },
+  {
+    "id": "elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja",
+    "categoria": "Cultura",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Elortondo homenajeó a Dionisio Aizcorbe, el vecino que se fue a las sierras de La Rioja y levantó un castillo inspirado en Gaudí",
+    "bajada": "Nació en el pueblo en 1921 y construyó la obra sin planos, con piedra del lugar. Hoy se cumplen 22 años de su muerte.",
+    "foto": "https://n2.cdnartic.ar/ckpZ8QjnseD5rDbgLCUF5ELylYM=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/reconocimiento_dionisio.webp",
+    "titular_corto": "Elortondo: homenaje al vecino que levantó un castillo gaudiano",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "1921",
+        "etiqueta": "nació en Elortondo"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Sin planos",
+        "subtitulo": "Piedra y cemento de las sierras riojanas"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Queríamos recuperar la historia de Dionisio",
+        "autor": "Anabel Riccardo, Cultura Elortondo"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/020d98cbf87ad7c119ca0e083e5f876975b16f10/1798496386-elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja.mp4",
+    "archivo": "redes/elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja.jpg"
   }
 ]
