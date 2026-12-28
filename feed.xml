@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:17:25 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:18:53 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>El recorte alcanza a 15 establecimientos de nueve localidades, entre ellas Venado Tuerto, Rufino, Villa Cañás, Firmat y Elortondo. Para 2027, el faltante proyectado en el departamento supera los $1.500 millones.</description>
       <category>Región</category>
       <pubDate>Mon, 28 Dec 2026 09:17:25 -0300</pubDate>
-      <enclosure url="https://www.venado24.com.ar/archivos24//uploads/2026/12/escuela-tecnica-salta-cropped.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.venado24.com.ar/archivos24//uploads/2026/12/escuela-tecnica-salta-cropped.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa.jpg" medium="image" />
     </item>
     <item>
       <title>Estados Unidos bombardeó Cuba: atacó un astillero y una instalación militar en el puerto de La Habana</title>
