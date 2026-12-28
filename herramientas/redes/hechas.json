@@ -1,18 +1,5 @@
 [
   {
-    "id": "recomendados-2026-12-14",
-    "tipo": "recomendados",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "Recomendados de la semana",
-    "productos": [
-      "ventilador-pie-kanjihome-18",
-      "pileta-pelopincho-1010-500l",
-      "guirnalda-cortina-led-3x3",
-      "bordeadora-inalambrica-telescopica"
-    ],
-    "archivo": "redes/recomendados-2026-12-14.jpg"
-  },
-  {
     "id": "bigand-asalto-rural-hallaron-la-hilux-robada-y-creen-que-la-banda-no-es-de-la-region",
     "categoria": "Policiales",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1956,5 +1943,33 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/b82f34352af2d14b422606e81c0b91a038208897/1798460433-general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa.mp4",
     "archivo": "redes/general-lopez-escuelas-tecnicas-dejaron-de-recibir-225-millones-recorte-nacional-cepa.jpg"
+  },
+  {
+    "id": "venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa",
+    "categoria": "Región",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Venado Tuerto: arman una campaña solidaria para llenar un camión con donaciones para los inundados de Chaco, Corrientes y Formosa",
+    "bajada": "Se reciben ropa, alimentos, pañales, frazadas y agua del 4 al 8 de enero en 25 de Mayo 2025; también piden aportes para el combustible del camión.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/inundaciones677.png",
+    "titular_corto": "Venado Tuerto: un camión solidario para los inundados del norte",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Un camión solidario",
+        "subtitulo": "Para Chaco, Corrientes y Formosa"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Ropa, alimentos, pañales, frazadas y agua, en cajas o bolsas bien cerradas"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Hoy por ellos, mañana por nosotros",
+        "autor": "Mensaje de la campaña"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/347a5e5b42e47cc8680769b89073d0b60f08f4c5/1798469400-venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa.mp4",
+    "archivo": "redes/venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa.jpg"
   }
 ]
