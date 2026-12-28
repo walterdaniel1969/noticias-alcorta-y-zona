@@ -96,5 +96,29 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-28T13:31-03:00",
+  "fuente": "Sur24",
+  "titulo": "Ignacio Scocco será el nuevo entrenador de la primera división de Hughes Foot Ball Club",
+  "link": "https://www.sur24.com.ar/noticias/ignacio-scocco-sera-el-nuevo-entrenador-de-la-primera-division-de-hughes-foot-ball-club",
+  "zona": [
+   "hughes"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-28T13:31-03:00",
+  "fuente": "Sur24",
+  "titulo": "La Copa de la Liga Venadense 2027 ya tiene sus cruces definidos",
+  "link": "https://www.sur24.com.ar/noticias/la-copa-de-la-liga-venadense-2027-ya-tiene-sus-cruces-definidos",
+  "zona": [
+   "liga venadense"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
