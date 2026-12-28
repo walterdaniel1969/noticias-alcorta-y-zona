@@ -10,5 +10,18 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-28T09:01-03:00",
+  "fuente": "Venado 24",
+  "titulo": "Recortes nacionales a escuelas técnicas: cómo golpeó el recorte en Venado Tuerto y General López",
+  "link": "https://www.venado24.com.ar/venadotuerto/recortes-nacionales-a-escuelas-tecnicas-como-golpeo-el-recorte-en-venado-tuerto-y-general-lopez/",
+  "zona": [
+   "venado tuerto",
+   "general lopez"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
