@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:39:31 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:32:04 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Grabois y Bregman cruzaron a Milei por respaldar a Estados Unidos contra Cuba, horas antes del bombardeo</title>
+      <link>https://noticiasalcortayzona.com/notas/grabois-bregman-criticas-milei-respaldo-estados-unidos-cuba-ataque?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/grabois-bregman-criticas-milei-respaldo-estados-unidos-cuba-ataque</guid>
+      <description>El Presidente había dicho que apoyar «la liberación del pueblo cubano» es una obligación moral. Los diputados opositores lo acusaron de alentar una invasión.</description>
+      <category>Nación</category>
+      <pubDate>Mon, 28 Dec 2026 10:32:03 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/grabois-bregman-criticas-milei-respaldo-estados-unidos-cuba-ataque.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/grabois-bregman-criticas-milei-respaldo-estados-unidos-cuba-ataque.jpg" medium="image" />
+    </item>
     <item>
       <title>¿Terminás tirando verduras? Cómo convertirlas en frascos que se venden</title>
       <link>https://noticiasalcortayzona.com/notas/frascos-que-venden-2812?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 26 Dec 2026 11:04:31 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-vuelco-ruta-33-conductor-rescatado-bomberos-26-diciembre.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Casilda: después de 15 años sin habilitaciones, Servcas anunció unas 2.000 nuevas conexiones domiciliarias de gas natural</title>
-      <link>https://noticiasalcortayzona.com/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos</guid>
-      <description>Una nueva placa reguladora amplía la capacidad de la red. Se harán unas 100 conexiones por mes, respetando la lista de espera.</description>
-      <category>Región</category>
-      <pubDate>Sat, 26 Dec 2026 06:30:35 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-servcas-2000-nuevas-conexiones-gas-natural-tras-15-anos.jpg" medium="image" />
     </item>
   </channel>
 </rss>
