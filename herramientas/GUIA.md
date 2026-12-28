@@ -301,6 +301,10 @@ de una localidad de la zona listada en la sección 1). Las de Provincia, Nación
      falta facebookData / instagramData en `getBrandSettings`: no programes en esa red (programarías posts que
      rebotan y le llegan como mails) y avisale al dueño **una sola vez** (mirá el registro: si ya se avisó
      de esa desconexión, no repitas). Si hay «no hemos podido procesar el pago»: avisale una vez.
+   - **No avisar (pedido del dueño, 28/12/2026):** los correos de Metricool «Nuevo inicio de sesión» y
+     «Verifica tu dirección de correo» (aunque digan Chrome - Windows o Reino Unido) y las publicaciones que el
+     dueño carga directamente en Metricool (por ejemplo, textos en mayúsculas con otras fuentes) son del dueño:
+     no son un problema ni una alerta, no se los menciones. Solo contá esas publicaciones para los cupos de 7.7.
    - Siempre `autoPublish: true` (con false, Metricool le manda al dueño el mail para publicar a mano).
    - Anotá en el registro cuántas TikTok había en las 24 h (ej.: «TikTok 9/12 en 24 h»).
    El portal vive de Facebook (84 % de las visitas llegan desde redes): cada nota de la zona tiene que estar
