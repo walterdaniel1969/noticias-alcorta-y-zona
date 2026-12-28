@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:48:29 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:17:59 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: fumigan los barrios contra los mosquitos con una camioneta y preparan la aplicación con avión</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-control-mosquitos-fumigacion-terrestre-barrios-avion-corto-plazo</guid>
+      <description>La Dirección de Medio Ambiente prioriza los barrios con más vegetación, trata las larvas en las cunetas y espera el clima justo para la fumigación aérea. Qué tienen que hacer los vecinos en sus patios.</description>
+      <category>Región</category>
+      <pubDate>Mon, 28 Dec 2026 13:17:59 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/k4nIEWoV_w482GtEWEZq1ScIKzU=/1500x0/filters:no_upscale():format(webp):quality(60)/https://sur24.cdnartic.ar/media/2026/12/fumigacion.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/k4nIEWoV_w482GtEWEZq1ScIKzU=/1500x0/filters:no_upscale():format(webp):quality(60)/https://sur24.cdnartic.ar/media/2026/12/fumigacion.webp" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: arman una campaña solidaria para llenar un camión con donaciones para los inundados de Chaco, Corrientes y Formosa</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-campana-solidaria-camion-donaciones-inundados-chaco-corrientes-formosa?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sat, 26 Dec 2026 13:18:12 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-rescataron-carpincho-fauna-silvestre-recomendaciones-ley-4830.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: choque y vuelco en San Martín y Avellaneda, un auto quedó con las ruedas para arriba y su conductor fue hospitalizado</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado</guid>
-      <description>Un Fiat Duna y un Ford Ka chocaron este sábado a la mañana en Venado Tuerto. El conductor del Ka, de 30 años, fue trasladado en ambulancia; la mujer que manejaba el Duna fue atendida en el lugar.</description>
-      <category>Policiales</category>
-      <pubDate>Sat, 26 Dec 2026 12:17:12 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-choque-vuelco-san-martin-avellaneda-ford-ka-conductor-hospitalizado.jpg" medium="image" />
     </item>
   </channel>
 </rss>
