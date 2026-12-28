@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-juan-chiavassa-presenta-three-on-three-su-disco-de-jazz-el-miercoles-en-1927",
-    "categoria": "Cultura",
-    "fecha": "Lunes 14 de diciembre de 2026",
-    "titular": "Venado Tuerto: el baterista Juan Chiavassa presenta este miércoles «Three On Three», el disco que grabó con dos músicos de Nueva York",
-    "bajada": "El álbum salió en noviembre por un sello británico y se presenta en formato cena show en 1927 Multiespacio, desde las 21.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/chiavassa_trio.webp",
-    "archivo": "redes/venado-tuerto-juan-chiavassa-presenta-three-on-three-su-disco-de-jazz-el-miercoles-en-1927.jpg"
-  },
-  {
     "id": "rosario-este-martes-no-habra-recoleccion-de-residuos-por-el-dia-del-camionero",
     "categoria": "Región",
     "fecha": "Lunes 14 de diciembre de 2026",
@@ -1993,5 +1984,15 @@
     "foto": "img/notas/firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico.jpg",
     "primicia": true,
     "archivo": "redes/firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico.jpg"
+  },
+  {
+    "id": "villada-reincidente-condena-unificada-ocho-anos-tres-meses-droga-arma-melincue",
+    "categoria": "Policiales",
+    "fecha": "Lunes 28 de diciembre de 2026",
+    "titular": "Villada: declararon reincidente a un vecino condenado por venta de droga y arma, y seguirá preso hasta 2032",
+    "bajada": "El juez Aldo Baravalle unificó en Melincué una pena de cuatro años con otra federal previa: en total, ocho años y tres meses de prisión efectiva.",
+    "foto": "img/notas/firmat-condenan-dos-hermanas-venta-droga-calle-cuyo.jpg",
+    "primicia": true,
+    "archivo": "redes/villada-reincidente-condena-unificada-ocho-anos-tres-meses-droga-arma-melincue.jpg"
   }
 ]
