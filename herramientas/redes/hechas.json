@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-romina-galarza-volvio-a-dar-clases-de-baile-en-anasor-tras-meses-de-recuperacion",
-    "categoria": "Cultura",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Firmat: la profesora de baile Romina Galarza volvió a dar clases en Anasor cinco meses después de ser atropellada por una moto",
-    "bajada": "La embistieron el 12 de julio mientras festejaba el título mundial de la Selección; estuvo 17 días internada y este lunes volvió a bailar con sus alumnas.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-11.35.43-AM.jpeg",
-    "archivo": "redes/firmat-romina-galarza-volvio-a-dar-clases-de-baile-en-anasor-tras-meses-de-recuperacion.jpg"
-  },
-  {
     "id": "chabas-escuela-especial-2071-maria-montessori-inauguro-aula-mil-aulas-fanelli",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2159,5 +2150,33 @@
     "primicia": true,
     "intentos": 1,
     "archivo": "redes/venado-tuerto-estafa-vivienda-steel-frame-roma-construcciones-tres-acusados-reparacion.jpg"
+  },
+  {
+    "id": "alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90",
+    "categoria": "Alcorta",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Alcorta: el senador Germán Giacomino dijo que el gas natural llegará al pueblo entre fines de 2028 y principios de 2029",
+    "bajada": "El legislador contó cómo avanza la obra después de recorrer Santa Teresa, Peyrano y Máximo Paz.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/pullaro-alcorta-ambulancias-guardia-elortondo-hospital.jpg",
+    "titular_corto": "Alcorta: cuándo llega el gas natural, según Giacomino",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Gas natural",
+        "subtitulo": "Fines de 2028 o principios de 2029"
+      },
+      {
+        "estilo": "texto",
+        "texto": "El gasoducto de la Ruta 90 pasa por Santa Teresa, Peyrano, Máximo Paz, Alcorta, Juncal y Carreras"
+      },
+      {
+        "estilo": "dato",
+        "valor": "2",
+        "etiqueta": "inviernos más sin red, como mínimo"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/ac0e0ad38a56ee2d0d7c64eddb7fee56ae28647c/1798575871-alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90.mp4",
+    "archivo": "redes/alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90.jpg"
   }
 ]

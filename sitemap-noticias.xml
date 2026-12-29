@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T17:23:25-03:00</news:publication_date>
+      <news:title>Alcorta: el senador Germán Giacomino dijo que el gas natural llegará al pueblo entre fines de 2028 y principios de 2029</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-estafa-vivienda-steel-frame-roma-construcciones-tres-acusados-reparacion</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

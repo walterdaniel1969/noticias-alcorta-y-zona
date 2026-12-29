@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:19:54 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:23:26 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: el senador Germán Giacomino dijo que el gas natural llegará al pueblo entre fines de 2028 y principios de 2029</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90</guid>
+      <description>El legislador del departamento Constitución contó cómo avanza la obra después de recorrer Santa Teresa, Peyrano y Máximo Paz, hizo un balance del año y confirmó que irá por la reelección.</description>
+      <category>Alcorta</category>
+      <pubDate>Tue, 29 Dec 2026 17:23:25 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/pullaro-alcorta-ambulancias-guardia-elortondo-hospital.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/pullaro-alcorta-ambulancias-guardia-elortondo-hospital.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: acusan a tres personas por estafa con una casa de steel frame que un vecino pagó en 2020 y nunca se construyó</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-estafa-vivienda-steel-frame-roma-construcciones-tres-acusados-reparacion?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Chabás: un auto se prendió fuego el sábado a la noche en la Ruta 23 S, en el camino al cementerio, y trabajaron tres dotaciones de Bomberos</title>
-      <link>https://noticiasalcortayzona.com/notas/chabas-se-incendio-un-auto-ruta-23s-camino-al-cementerio-tres-dotaciones-bomberos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/chabas-se-incendio-un-auto-ruta-23s-camino-al-cementerio-tres-dotaciones-bomberos</guid>
-      <description>El incendio fue cerca de las 22 y los Bomberos Voluntarios tardaron alrededor de una hora en apagarlo y asegurar la zona. No hubo víctimas.</description>
-      <category>Región</category>
-      <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/chabas-se-incendio-un-auto-ruta-23s-camino-al-cementerio-tres-dotaciones-bomberos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/chabas-se-incendio-un-auto-ruta-23s-camino-al-cementerio-tres-dotaciones-bomberos.jpg" medium="image" />
     </item>
   </channel>
 </rss>
