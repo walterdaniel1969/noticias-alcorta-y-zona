@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:25:54 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:48:00 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: el Tiro Federal vuelve a la vida tras años de abandono y el predio ya recibe otra vez a los vecinos</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica</guid>
+      <description>A casi un mes de asumir, la nueva comisión directiva que encabeza Gustavo Martelli ordenó y puso en condiciones el predio, que volvió a llenarse de gente que va a hacer actividad física.</description>
+      <category>Alcorta</category>
+      <pubDate>Tue, 29 Dec 2026 17:48:00 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-preocupacion-abandono-espacio-conmemorativo-grito-de-alcorta-federacion-agraria.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-preocupacion-abandono-espacio-conmemorativo-grito-de-alcorta-federacion-agraria.jpg" medium="image" />
+    </item>
     <item>
       <title>Alcorta: el senador Germán Giacomino dijo que el gas natural llegará al pueblo entre fines de 2028 y principios de 2029</title>
       <link>https://noticiasalcortayzona.com/notas/alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 28 Dec 2026 07:53:49 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/estados-unidos-bombardeo-cuba-astillero-la-habana-trump-drones-misiles.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/estados-unidos-bombardeo-cuba-astillero-la-habana-trump-drones-misiles.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Sur de Santa Fe: la semana arranca estable, el miércoles 30 vuelven las tormentas y el brindis de Año Nuevo sería sin lluvia</title>
-      <link>https://noticiasalcortayzona.com/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027</guid>
-      <description>El pronóstico prevé máximas de hasta 32 grados, ráfagas de hasta 68 km/h y entre 5 y 20 milímetros de lluvia en la región, que se concentrarían el miércoles.</description>
-      <category>Región</category>
-      <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/sur-de-santa-fe-tormentas-miercoles-30-buen-tiempo-ano-nuevo-2027.jpg" medium="image" />
     </item>
   </channel>
 </rss>

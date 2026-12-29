@@ -1,14 +1,5 @@
 [
   {
-    "id": "chabas-escuela-especial-2071-maria-montessori-inauguro-aula-mil-aulas-fanelli",
-    "categoria": "Región",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Chabás: la Escuela Especial N° 2071 «María Montessori» inauguró un aula nueva del programa Mil Aulas",
-    "bajada": "El intendente Lucas Fanelli cortó la cinta y destacó que en un año y medio se hicieron seis aulas y dos baños en la ciudad.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-4.24.04-PM.jpeg",
-    "archivo": "redes/chabas-escuela-especial-2071-maria-montessori-inauguro-aula-mil-aulas-fanelli.jpg"
-  },
-  {
     "id": "carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo",
     "categoria": "Deportes",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2178,5 +2169,33 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/ac0e0ad38a56ee2d0d7c64eddb7fee56ae28647c/1798575871-alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90.mp4",
     "archivo": "redes/alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90.jpg"
+  },
+  {
+    "id": "alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica",
+    "categoria": "Alcorta",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Alcorta: el Tiro Federal vuelve a la vida tras años de abandono y el predio ya recibe otra vez a los vecinos",
+    "bajada": "A casi un mes de asumir, la nueva comisión directiva que encabeza Gustavo Martelli ordenó y puso en condiciones el predio.",
+    "foto": "img/notas/alcorta-preocupacion-abandono-espacio-conmemorativo-grito-de-alcorta-federacion-agraria.jpg",
+    "titular_corto": "Alcorta: el Tiro Federal vuelve a la vida tras años de abandono",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Nueva comisión",
+        "subtitulo": "Encabezada por Gustavo Martelli"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Pasto cortado, bancos y mesas recién pintados: el predio luce renovado"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Volvieron los vecinos",
+        "subtitulo": "Van a hacer actividad física"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/3a1166001244fa521abca2c821898446a2e97fb4/1798577340-alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.mp4",
+    "archivo": "redes/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.jpg"
   }
 ]
