@@ -1,14 +1,5 @@
 [
   {
-    "id": "santa-isabel-150-vecinos-recibieron-certificados-cierre-talleres-educativos-y-culturales",
-    "categoria": "Región",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Santa Isabel: más de 150 vecinos participaron del cierre de los talleres educativos y culturales y recibieron sus certificados",
-    "bajada": "La jornada se hizo en El Centenario, con presentaciones artísticas y stands con los trabajos del año. El gobierno local anunció que en 2027 sumará más propuestas de formación y capacitación laboral.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-5.18.21-PM-e1797281912301.jpeg",
-    "archivo": "redes/santa-isabel-150-vecinos-recibieron-certificados-cierre-talleres-educativos-y-culturales.jpg"
-  },
-  {
     "id": "caseros-porfiri-y-la-ministra-tejeda-arman-la-agenda-2027-para-las-localidades-del-departamento",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2150,5 +2141,16 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/47d00c70a8e2f7befe7c74ef7913bbb6167dd3e0/1798553981-venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte.mp4",
     "archivo": "redes/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte.jpg"
+  },
+  {
+    "id": "villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos",
+    "categoria": "Región",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Villa Cañás: la Municipalidad secuestró pirotecnia que se vendía sin autorización en dos comercios, tras denuncias de vecinos",
+    "bajada": "El operativo lo hizo el Juzgado de Faltas con la Ordenanza 1038/15, a dos días de Año Nuevo. Hay una línea para denunciar.",
+    "foto": "https://n2.cdnartic.ar/fQniwuGsnT23DfYPsAthJinz_rM=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/pirotecnia_vc.webp",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg"
   }
 ]
