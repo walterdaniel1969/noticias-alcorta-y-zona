@@ -1,14 +1,5 @@
 [
   {
-    "id": "godeken-carnavales-2027-5-y-6-de-febrero-inscripcion-comparsa-sol-naciente",
-    "categoria": "Cultura",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Gödeken: los Carnavales 2027 serán el viernes 5 y el sábado 6 de febrero y la comparsa Sol Naciente abre la inscripción hasta el 26",
-    "bajada": "La Comuna confirmó las dos noches del corso y anticipó que la grilla artística se conocerá en las próximas semanas. La batucada ensaya los martes a las 18.30.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.12.10-PM.jpeg",
-    "archivo": "redes/godeken-carnavales-2027-5-y-6-de-febrero-inscripcion-comparsa-sol-naciente.jpg"
-  },
-  {
     "id": "santa-isabel-150-vecinos-recibieron-certificados-cierre-talleres-educativos-y-culturales",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2130,5 +2121,34 @@
       }
     ],
     "archivo": "redes/casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio.jpg"
+  },
+  {
+    "id": "venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte",
+    "categoria": "Región",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Venado Tuerto: el Presupuesto 2027 ronda los $107 mil millones y promete una cuadra de pavimento cada cinco días",
+    "bajada": "El Concejo lo aprobó por unanimidad. Incluye maquinaria para cerrar el basural a cielo abierto, obras en el Área Recreativa Norte y un fondo de unos $500 millones para la emergencia hídrica.",
+    "foto": "https://n2.cdnartic.ar/uiffjw3miAqoHHun9ACzCTpvAYw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/santiago_meardi.webp",
+    "titular_corto": "Venado Tuerto: Presupuesto 2027 de $107 mil millones",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "$107 mil M",
+        "etiqueta": "Presupuesto 2027"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Aprobado por unanimidad",
+        "subtitulo": "Tras tres semanas de debate"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Una cuadra cada cinco días",
+        "autor": "Santiago Meardi, concejal"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/47d00c70a8e2f7befe7c74ef7913bbb6167dd3e0/1798553981-venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte.mp4",
+    "archivo": "redes/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte.jpg"
   }
 ]
