@@ -1,14 +1,5 @@
 [
   {
-    "id": "carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo",
-    "categoria": "Deportes",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Carreras: el recuerdo del «Tati» Angelini, el piloto que fue referente de Dodge en el TC y murió a los 31 años en un accidente aéreo",
-    "bajada": "Corrió 169 carreras en el Turismo Carretera, ganó tres finales y había sido segundo en Paraná dos semanas antes de estrellarse con su avioneta cerca de su pueblo, en septiembre de 2018.",
-    "foto": "img/carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo.jpg",
-    "archivo": "redes/carreras-tati-angelini-recuerdo-piloto-tc-dodge-murio-a-los-31-en-accidente-aereo.jpg"
-  },
-  {
     "id": "firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia",
     "categoria": "Región",
     "fecha": "Miércoles 16 de diciembre de 2026",
@@ -2197,5 +2188,15 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/3a1166001244fa521abca2c821898446a2e97fb4/1798577340-alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.mp4",
     "archivo": "redes/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.jpg"
+  },
+  {
+    "id": "alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm",
+    "categoria": "Alcorta",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Alcorta y el departamento Constitución, bajo alerta naranja por tormentas fuertes para el miércoles",
+    "bajada": "Granizo, ráfagas de más de 90 km/h y hasta 120 mm en pocas horas, según el SMN.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg",
+    "primicia": true,
+    "archivo": "redes/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm.jpg"
   }
 ]

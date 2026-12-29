@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T19:47:42-03:00</news:publication_date>
+      <news:title>Alcorta y el departamento Constitución, bajo alerta naranja por tormentas fuertes para la madrugada y la mañana del miércoles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T19:47:42-03:00</news:publication_date>
+      <news:title>Venado Tuerto: un segundo parque solar de casi 6 millones de dólares sobre la Ruta 4S daría energía para 3.200 familias</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/adorni-prohibicion-salir-del-pais-inhibicion-bienes-evasion-lopez-biscayart-angeletti</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -302,38 +318,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-27T20:52:04-03:00</news:publication_date>
       <news:title>Disturbios en Alcorta: golpes de puño y corridas a la salida de un boliche quedaron registrados en video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-27T19:03:37-03:00</news:publication_date>
-      <news:title>Quién es «Mari», la mujer que la cuidó desde los cinco años y le donó un riñón a Jimena Barón: qué dice la ley sobre la donación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-27T19:01:03-03:00</news:publication_date>
-      <news:title>River Plate volvió a ser el club más convocante del mundo por cuarto año seguido: promedió 85.018 hinchas por partido en el Monumental</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/ezeiza-persecucion-disparos-dos-policias-de-la-ciudad-detenidos-intento-de-homicidio</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-27T18:56:02-03:00</news:publication_date>
-      <news:title>Persecución y disparos en Ezeiza: dos policías de la Ciudad quedaron detenidos por balear un auto en el que iban un joven y tres menores</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/autopista-rosario-santa-fe-km-103-arocena-transito-restringido-desborde-arroyo-colastine</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-27T18:51:24-03:00</news:publication_date>
-      <news:title>Autopista Rosario–Santa Fe: tránsito restringido en el km 103, a la altura de Arocena, por el desborde del arroyo Colastiné</news:title>
     </news:news>
   </url>
 </urlset>
