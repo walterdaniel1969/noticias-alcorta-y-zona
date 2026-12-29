@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:47:43 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:49:19 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>El SMN subió el nivel del aviso: puede haber granizo, ráfagas de más de 90 km/h y entre 50 y 120 milímetros en pocas horas. A la tarde sigue un alerta amarillo por viento.</description>
       <category>Alcorta</category>
       <pubDate>Tue, 29 Dec 2026 19:47:42 -0300</pubDate>
-      <enclosure url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: un segundo parque solar de casi 6 millones de dólares sobre la Ruta 4S daría energía para 3.200 familias</title>
@@ -25,8 +25,8 @@
       <description>El ente regulador nacional publicó el pedido de la empresa Coral para conectar a la red una planta de 5 MW frente al frigorífico DistriMeat. Hay cinco días hábiles para objeciones.</description>
       <category>Región</category>
       <pubDate>Tue, 29 Dec 2026 19:47:42 -0300</pubDate>
-      <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.43.16-PM-1-1-scaled.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-12.43.16-PM-1-1-scaled.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias.jpg" medium="image" />
     </item>
     <item>
       <title>Causa por evasión: la Justicia le prohibió salir del país a Manuel Adorni y a su esposa e inhibió sus bienes</title>
