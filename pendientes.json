@@ -118,5 +118,17 @@
   "misterio": true,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-29T19:48-03:00",
+  "fuente": "Sur24",
+  "titulo": "Doble alerta amarilla en el sur santafesino: prevén fuertes tormentas y ráfagas de viento de hasta 90 km/h",
+  "link": "https://www.sur24.com.ar/noticias/doble-alerta-amarilla-en-el-sur-santafesino-preven-fuertes-tormentas-y-rafagas-de-viento-de-hasta-90-kmh",
+  "zona": [
+   "sur santafesino"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
