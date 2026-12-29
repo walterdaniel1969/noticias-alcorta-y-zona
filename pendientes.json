@@ -94,5 +94,19 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-29T16:38-03:00",
+  "fuente": "La Cima / Radio Imagen",
+  "titulo": "Germán Giacomino anunció que el gas natural llegará a Alcorta entre fines de 2028 y principios de 2029 Entrevista. En diálogo con Radio Imagen, el senador por el departamento Constitución detalló el cronograma de avance de la obra tras su paso por Santa Teresa, Peyrano y Máximo Paz. Además, realizó un balance de 2026 y confirmó que buscará renovar su banca en las próximas elecciones.",
+  "link": "http://lacimaimagen.com.ar/index.php?s=nota&id=4106&pos=1",
+  "zona": [
+   "alcorta",
+   "maximo paz",
+   "peyrano"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": true
  }
 ]
