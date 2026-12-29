@@ -83,5 +83,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-29T13:28-03:00",
+  "fuente": "Sur24",
+  "titulo": "Venado Tuerto: tres años de prisión para uno de los involucrados en el robo de una motocicleta",
+  "link": "https://www.sur24.com.ar/noticias/venado-tuerto-tres-anos-de-prision-para-uno-de-los-involucrados-en-el-robo-de-una-motocicleta",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
