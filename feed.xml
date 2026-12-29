@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:48:50 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:49:50 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Lo ordenó el juez en lo Penal Económico Javier López Biscayart, que además le pidió a la DGI un informe sobre los impuestos que el matrimonio habría dejado de pagar.</description>
       <category>Nación</category>
       <pubDate>Tue, 29 Dec 2026 18:48:50 -0300</pubDate>
-      <enclosure url="https://www.infobae.com/resizer/v2/LXOIWUARQZHRZEMW6VE32SCIPY?auth=57c9f1e93458b84a5a7e0c5193326a9b908775b3c85f258c824733576a2b4fe5&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
-      <media:content url="https://www.infobae.com/resizer/v2/LXOIWUARQZHRZEMW6VE32SCIPY?auth=57c9f1e93458b84a5a7e0c5193326a9b908775b3c85f258c824733576a2b4fe5&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/adorni-prohibicion-salir-del-pais-inhibicion-bienes-evasion-lopez-biscayart-angeletti.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/adorni-prohibicion-salir-del-pais-inhibicion-bienes-evasion-lopez-biscayart-angeletti.jpg" medium="image" />
     </item>
     <item>
       <title>Alcorta: el Tiro Federal vuelve a la vida tras años de abandono y el predio ya recibe otra vez a los vecinos</title>
