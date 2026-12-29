@@ -1,14 +1,5 @@
 [
   {
-    "id": "caseros-porfiri-y-la-ministra-tejeda-arman-la-agenda-2027-para-las-localidades-del-departamento",
-    "categoria": "Región",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Departamento Caseros: el diputado Fido Porfiri y la ministra Victoria Tejeda empezaron a armar la agenda de trabajo 2027 para los pueblos",
-    "bajada": "La idea es planificar a partir de las necesidades de cada localidad, con programas provinciales como Santa Fe Nutre y Buenas Prácticas, que financia mejoras en espacios comunitarios.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.37.47-PM.jpeg",
-    "archivo": "redes/caseros-porfiri-y-la-ministra-tejeda-arman-la-agenda-2027-para-las-localidades-del-departamento.jpg"
-  },
-  {
     "id": "rosario-vecinos-ayudaron-a-encontrar-una-lechuza-rescatada-que-se-habia-escapado",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2152,5 +2143,15 @@
     "primicia": true,
     "intentos": 1,
     "archivo": "redes/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg"
+  },
+  {
+    "id": "venado-tuerto-tres-anos-condicional-joven-18-robo-honda-xr-gobernador-cullen-300",
+    "categoria": "Policiales",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Venado Tuerto: tres años de prisión condicional para un joven de 18 por el robo de una Honda XR",
+    "bajada": "Admitió ser coautor del robo de la moto, que estaba con traba en la vereda de calle Cullen. Qué pasa con el otro acusado.",
+    "foto": "img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg",
+    "primicia": true,
+    "archivo": "redes/venado-tuerto-tres-anos-condicional-joven-18-robo-honda-xr-gobernador-cullen-300.jpg"
   }
 ]

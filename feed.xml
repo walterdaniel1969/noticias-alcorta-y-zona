@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:18:23 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:48:08 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: condenaron a un joven de 18 años a tres años de prisión condicional por el robo de una Honda XR en calle Cullen</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-tres-anos-condicional-joven-18-robo-honda-xr-gobernador-cullen-300?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-tres-anos-condicional-joven-18-robo-honda-xr-gobernador-cullen-300</guid>
+      <description>Admitió en un juicio abreviado ser coautor del robo de la moto, que estaba con traba en la vereda. El otro acusado sigue en prisión preventiva.</description>
+      <category>Policiales</category>
+      <pubDate>Tue, 29 Dec 2026 13:48:06 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" medium="image" />
+    </item>
     <item>
       <title>Villa Cañás: la Municipalidad secuestró pirotecnia que se vendía sin autorización en dos comercios, tras denuncias de vecinos</title>
       <link>https://noticiasalcortayzona.com/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Inundaciones en el Litoral: buscan en Chaco a una mujer de 24 años y a dos nenes de 7 y 3 que desaparecieron en medio de la crecida</title>
-      <link>https://noticiasalcortayzona.com/notas/chaco-buscan-mujer-24-anos-y-dos-ninos-crecida-el-palmar-inundaciones-litoral?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/chaco-buscan-mujer-24-anos-y-dos-ninos-crecida-el-palmar-inundaciones-litoral</guid>
-      <description>La búsqueda se concentra en la zona rural de El Palmar. Ya hay más de 5.000 evacuados en siete provincias y Karina Milei recorrió con ministros Corrientes y Chaco.</description>
-      <category>Nación</category>
-      <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/chaco-buscan-mujer-24-anos-y-dos-ninos-crecida-el-palmar-inundaciones-litoral.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/chaco-buscan-mujer-24-anos-y-dos-ninos-crecida-el-palmar-inundaciones-litoral.jpg" medium="image" />
     </item>
   </channel>
 </rss>
