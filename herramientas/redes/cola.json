@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "id": "reel-misterio-ruta-237-luces",
+  "categoria": "Misterios argentinos",
+  "fecha": "Martes 29 de diciembre de 2026",
+  "titular": "Las luces del cerro en la Ruta 237",
+  "bajada": "Un camionero filmó luces extrañas sobre un cerro en la madrugada de Navidad. Dice que no es la primera vez.",
+  "foto": "img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg",
+  "guion": "herramientas/redes/guiones/reel-misterio-ruta-237-luces.json",
+  "sin_subtitulos": true
+ }
+]

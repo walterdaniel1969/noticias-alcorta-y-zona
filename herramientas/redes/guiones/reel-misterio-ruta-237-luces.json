@@ -1,0 +1,53 @@
+{
+  "categoria": "Misterios argentinos",
+  "titular": "Las luces del cerro en la Ruta 237",
+  "fecha": "Ruta 237, madrugada de Navidad",
+  "subtitulos": false,
+  "musica": "auto",
+  "escenas": [
+    {
+      "archivo": "img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "lugar",
+        "texto": "Ruta 237, entre Valle Encantado y Villa Llanquín"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "dato",
+        "valor": "2 AM",
+        "etiqueta": "del 25 de diciembre"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Dos luces que suben",
+        "subtitulo": "Las filmó un camionero, tres minutos"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "capitulo",
+        "titulo": "Las volvió a ver",
+        "subtitulo": "Ya en marcha, en sentido contrario"
+      }
+    },
+    {
+      "archivo": "img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg",
+      "duracion": 4.5,
+      "texto": {
+        "estilo": "cita",
+        "texto": "Es raro, pero no es la primera vez que veo esto",
+        "autor": "Tomás, camionero"
+      }
+    }
+  ]
+}
