@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-vecinos-ayudaron-a-encontrar-una-lechuza-rescatada-que-se-habia-escapado",
-    "categoria": "Región",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Rosario: vecinos se sumaron a la búsqueda de una lechuza rescatada que se escapó durante un vuelo de práctica y apareció el domingo",
-    "bajada": "El ave, cuidada por una veterinaria desde enero, no puede valerse sola en libertad. La Provincia recuerda que ante fauna silvestre en riesgo hay que llamar al 911.",
-    "foto": "https://media.lacapital.com.ar/p/24a262addd52adb88be45e8d8be196ce/adjuntos/203/imagenes/103/591/0103591603/1200x675/smart/lechuza-campanario.png",
-    "archivo": "redes/rosario-vecinos-ayudaron-a-encontrar-una-lechuza-rescatada-que-se-habia-escapado.jpg"
-  },
-  {
     "id": "perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca",
     "categoria": "Policiales",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2153,5 +2144,16 @@
     "foto": "img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg",
     "primicia": true,
     "archivo": "redes/venado-tuerto-tres-anos-condicional-joven-18-robo-honda-xr-gobernador-cullen-300.jpg"
+  },
+  {
+    "id": "venado-tuerto-incendio-lavadero-vivienda-amincton-400-joven-19-inhalacion-humo-sies",
+    "categoria": "Policiales",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Venado Tuerto: se incendió el lavadero de una casa y una joven de 19 años fue asistida por inhalar humo",
+    "bajada": "Pasó a las 9 en calle Amincton al 400. Cuando llegaron los Bomberos el fuego ya estaba apagado.",
+    "foto": "https://n2.cdnartic.ar/Ny_fUULAPXglHminNTd5VLrMn54=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/incendio_vivienda2.webp",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/venado-tuerto-incendio-lavadero-vivienda-amincton-400-joven-19-inhalacion-humo-sies.jpg"
   }
 ]
