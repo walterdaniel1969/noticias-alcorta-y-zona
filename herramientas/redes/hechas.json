@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia",
-    "categoria": "Región",
-    "fecha": "Miércoles 16 de diciembre de 2026",
-    "titular": "Firmat: vandalizaron el Bosque Norte y la Casa Joven, rompieron 35 luminarias y la Municipalidad hizo la denuncia penal",
-    "bajada": "Según el municipio, los daños superan los 4 millones de pesos y fueron hechos a propósito. Piden avisar a la Patrulla Urbana (103) o al 911 ante cualquier movimiento sospechoso.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-9.55.52-PM.jpeg",
-    "archivo": "redes/firmat-vandalizaron-bosque-norte-casa-joven-35-luminarias-danos-4-millones-denuncia.jpg"
-  },
-  {
     "id": "rosario-monito-titi-barrio-las-flores-rescatado-trasladado-mundo-aparte",
     "categoria": "Región",
     "fecha": "Miércoles 16 de diciembre de 2026",
@@ -2198,5 +2189,34 @@
     "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-tormenta-alerta-naranja-arboles-caidos-techo-camarero-bomberos.jpg",
     "primicia": true,
     "archivo": "redes/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm.jpg"
+  },
+  {
+    "id": "venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias",
+    "categoria": "Región",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Venado Tuerto: un segundo parque solar de casi 6 millones de dólares sobre la Ruta 4S daría energía para 3.200 familias",
+    "bajada": "El ente regulador nacional publicó el pedido de Coral para conectar a la red una planta de 5 MW frente al frigorífico DistriMeat.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias.jpg",
+    "titular_corto": "Venado Tuerto: se viene un segundo parque solar en la Ruta 4S",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "US$ 5,9 M",
+        "etiqueta": "de inversión estimada"
+      },
+      {
+        "estilo": "dato",
+        "valor": "3.200",
+        "etiqueta": "familias, consumo equivalente"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Ruta 4S y calle 120",
+        "subtitulo": "Frente al frigorífico DistriMeat"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/439b47c4f81f47bb8c89eed03ced99fb2aef2c2c/1798584775-venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias.mp4",
+    "archivo": "redes/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias.jpg"
   }
 ]
