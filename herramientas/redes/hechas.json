@@ -1,14 +1,5 @@
 [
   {
-    "id": "granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3",
-    "categoria": "Policiales",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Granadero Baigorria: un motociclista murió en la autopista Rosario-Santa Fe tras chocar detrás de un camión y ser embestido por un auto",
-    "bajada": "Ocurrió poco después de la medianoche en el kilómetro 3. Iba en una Honda Wave, frenó de golpe detrás de un camión, cayó al asfalto y un Renault Sandero no pudo esquivarlo.",
-    "foto": "img/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg",
-    "archivo": "redes/granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3.jpg"
-  },
-  {
     "id": "rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2110,5 +2101,16 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/239f6c891d176a7a9fe2a0d696a571b71195504e/1798537803-firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.mp4",
     "archivo": "redes/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.jpg"
+  },
+  {
+    "id": "reel-misterio-ruta-237-luces",
+    "categoria": "Misterios argentinos",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Las luces del cerro en la Ruta 237",
+    "bajada": "Un camionero filmó luces extrañas sobre un cerro en la madrugada de Navidad. Dice que no es la primera vez.",
+    "foto": "img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg",
+    "guion": "herramientas/redes/guiones/reel-misterio-ruta-237-luces.json",
+    "sin_subtitulos": true,
+    "archivo": "redes/reel-misterio-ruta-237-luces.mp4"
   }
 ]
