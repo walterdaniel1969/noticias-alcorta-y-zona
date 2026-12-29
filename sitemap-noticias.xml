@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T09:17:19-03:00</news:publication_date>
+      <news:title>Misterios argentinos: un camionero filmó luces extrañas sobre un cerro de la Ruta 237 en plena madrugada de Navidad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -254,14 +262,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-27T18:47:18-03:00</news:publication_date>
       <news:title>Venado Tuerto: una nena de un año y siete meses llegó inconsciente a la Comisaría 12ª y dos policías le salvaron la vida camino al hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/sueldo-en-orden-2712</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-27T06:51:03-03:00</news:publication_date>
-      <news:title>El sueldo que se corta el día 20: cuánto ya está gastado antes de cobrar</news:title>
     </news:news>
   </url>
 </urlset>
