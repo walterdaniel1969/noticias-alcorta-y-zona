@@ -1,14 +1,5 @@
 [
   {
-    "id": "perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca",
-    "categoria": "Policiales",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Pérez: grave choque entre un auto y un camión en la Ruta 33, activaron el Código Rojo y un herido fue trasladado en helicóptero al HECA",
-    "bajada": "Fue esta tarde, metros antes del empalme con la Ruta Provincial 14. Uno de los ocupantes sufrió una fractura expuesta, pero está hemodinámicamente estable.",
-    "foto": "img/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca.jpg",
-    "archivo": "redes/perez-choque-auto-camion-ruta-33-codigo-rojo-helicoptero-sanitario-heca.jpg"
-  },
-  {
     "id": "venado-tuerto-clausuran-comercio-maxwell-435-venta-pirotecnia-allanamiento-pdi",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2155,5 +2146,16 @@
     "primicia": true,
     "intentos": 1,
     "archivo": "redes/venado-tuerto-incendio-lavadero-vivienda-amincton-400-joven-19-inhalacion-humo-sies.jpg"
+  },
+  {
+    "id": "melincue-mutual-amfac-querellante-garbolino-dalmasso-presunta-estafa-cheques-comunales",
+    "categoria": "Región",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Melincué: admiten a una mutual como querellante en la causa por presunta estafa contra Garbolino",
+    "bajada": "La jueza rechazó los planteos de la defensa. Investigan préstamos respaldados con cheques comunales que rebotaron.",
+    "foto": "https://n2.cdnartic.ar/i_tDuzV-YiHM8pUz-bs_OdbOSUE=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/garbolino.webp",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/melincue-mutual-amfac-querellante-garbolino-dalmasso-presunta-estafa-cheques-comunales.jpg"
   }
 ]
