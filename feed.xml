@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:18:33 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:19:30 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>La jueza Silvina Marinucci rechazó los planteos de la defensa. La investigación apunta a préstamos gestionados a nombre de la Comuna y respaldados con cheques comunales que terminaron rebotando.</description>
       <category>Región</category>
       <pubDate>Tue, 29 Dec 2026 15:18:32 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/i_tDuzV-YiHM8pUz-bs_OdbOSUE=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/garbolino.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/i_tDuzV-YiHM8pUz-bs_OdbOSUE=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/garbolino.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/melincue-mutual-amfac-querellante-garbolino-dalmasso-presunta-estafa-cheques-comunales.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/melincue-mutual-amfac-querellante-garbolino-dalmasso-presunta-estafa-cheques-comunales.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: se incendió el lavadero de una casa de calle Amincton y una joven de 19 años fue asistida por inhalar humo</title>
