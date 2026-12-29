@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/adorni-prohibicion-salir-del-pais-inhibicion-bienes-evasion-lopez-biscayart-angeletti</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:48:50-03:00</news:publication_date>
+      <news:title>Causa por evasión: la Justicia le prohibió salir del país a Manuel Adorni y a su esposa e inhibió sus bienes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -326,14 +334,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-27T18:51:24-03:00</news:publication_date>
       <news:title>Autopista Rosario–Santa Fe: tránsito restringido en el km 103, a la altura de Arocena, por el desborde del arroyo Colastiné</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-policias-salvaron-nena-un-ano-siete-meses-comisaria-12-hospital-gutierrez</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-27T18:47:18-03:00</news:publication_date>
-      <news:title>Venado Tuerto: una nena de un año y siete meses llegó inconsciente a la Comisaría 12ª y dos policías le salvaron la vida camino al hospital</news:title>
     </news:news>
   </url>
 </urlset>
