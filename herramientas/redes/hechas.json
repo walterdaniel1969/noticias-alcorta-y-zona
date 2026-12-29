@@ -1,14 +1,5 @@
 [
   {
-    "id": "los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril",
-    "categoria": "Región",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Los Quirquinchos: la Comuna prepara una «Noche Mágica» navideña con Papá Noel, música y feria el domingo 20 en el predio del ferrocarril",
-    "bajada": "El encuentro arranca a las 20 y habrá un buzón para cartas navideñas; además, la Comuna sortea premios entre los vecinos que decoren sus casas.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-12.05.25-PM.jpeg",
-    "archivo": "redes/los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril.jpg"
-  },
-  {
     "id": "granadero-baigorria-motociclista-murio-autopista-rosario-santa-fe-km-3",
     "categoria": "Policiales",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2091,5 +2082,33 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/588aba34e2ae36828ccb05c8c052c83d2d94502f/1798537195-venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.mp4",
     "archivo": "redes/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.jpg"
+  },
+  {
+    "id": "firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano",
+    "categoria": "Cultura",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Firmat: AnasoR no cierra en enero y abre talleres de verano de arte, ciencia, fotografía, folklore y piano desde el 4 de enero",
+    "bajada": "El espacio creativo de Córdoba y Perito Moreno cerró el año con una muestra de sus alumnos y la presentación de su taller de tango junto a Firmatango.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.jpg",
+    "titular_corto": "Firmat: AnasoR abre talleres de verano desde el 4 de enero",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "6",
+        "etiqueta": "talleres de verano"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Desde el 4 de enero",
+        "subtitulo": "Arte, ciencia, fotografía, folklore, piano"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Inscripciones al 3465 596587 o en @anasorespaciocreativo"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/239f6c891d176a7a9fe2a0d696a571b71195504e/1798537803-firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.mp4",
+    "archivo": "redes/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.jpg"
   }
 ]
