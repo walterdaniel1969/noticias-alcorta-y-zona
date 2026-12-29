@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:50:33 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:47:25 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: se incendió el lavadero de una casa de calle Amincton y una joven de 19 años fue asistida por inhalar humo</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-incendio-lavadero-vivienda-amincton-400-joven-19-inhalacion-humo-sies?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-incendio-lavadero-vivienda-amincton-400-joven-19-inhalacion-humo-sies</guid>
+      <description>Pasó este martes a las 9 de la mañana. Cuando llegaron los Bomberos el fuego ya estaba apagado; la chica recibió oxígeno hasta que llegó el SIES.</description>
+      <category>Policiales</category>
+      <pubDate>Tue, 29 Dec 2026 14:47:23 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/Ny_fUULAPXglHminNTd5VLrMn54=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/incendio_vivienda2.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/Ny_fUULAPXglHminNTd5VLrMn54=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/incendio_vivienda2.webp" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: condenaron a un joven de 18 años a tres años de prisión condicional por el robo de una Honda XR en calle Cullen</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-tres-anos-condicional-joven-18-robo-honda-xr-gobernador-cullen-300?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-emergencia-agropecuaria-islas-parana-primera-vez-crecida-el-nino.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-emergencia-agropecuaria-islas-parana-primera-vez-crecida-el-nino.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Aumentos de enero: suben prepagas, gas, alquileres y expensas, la nafta zafa hasta febrero y la jubilación mínima con bono llega a $530.694</title>
-      <link>https://noticiasalcortayzona.com/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694</guid>
-      <description>Las prepagas aumentan entre 1,77% y 2,95%. Los contratos de alquiler por ICL que se actualizan el 1 de enero suben 31,81% si son anuales.</description>
-      <category>Economía</category>
-      <pubDate>Mon, 28 Dec 2026 06:39:09 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694.jpg" medium="image" />
     </item>
   </channel>
 </rss>
