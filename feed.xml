@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:18:23 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:17:28 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Casilda: sigue detenido el conductor que mató a un joven en la Ruta 33; la alcoholemia dio 1,90</title>
+      <link>https://noticiasalcortayzona.com/notas/casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio</guid>
+      <description>El hombre, de 61 años, está imputado por homicidio culposo agravado por el choque del 19 de diciembre en el que murió un joven de 27 años que caminaba por la banquina. La defensa apeló y ahora decide la Cámara.</description>
+      <category>Policiales</category>
+      <pubDate>Tue, 29 Dec 2026 10:17:27 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena.jpg" medium="image" />
+    </item>
     <item>
       <title>Misterios argentinos: un camionero filmó luces extrañas sobre un cerro de la Ruta 237 en plena madrugada de Navidad</title>
       <link>https://noticiasalcortayzona.com/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 27 Dec 2026 19:03:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg" medium="image" />
-    </item>
-    <item>
-      <title>River Plate volvió a ser el club más convocante del mundo por cuarto año seguido: promedió 85.018 hinchas por partido en el Monumental</title>
-      <link>https://noticiasalcortayzona.com/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018</guid>
-      <description>El ranking de Transfermarkt lo ubica por encima del Borussia Dortmund, el Inter, el Bayern Múnich y el Milan.</description>
-      <category>Deportes</category>
-      <pubDate>Sun, 27 Dec 2026 19:01:03 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/river-plate-club-mas-convocante-del-mundo-cuarto-ano-seguido-transfermarkt-85018.jpg" medium="image" />
     </item>
   </channel>
 </rss>

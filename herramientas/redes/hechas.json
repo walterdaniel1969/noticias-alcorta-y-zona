@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total",
-    "categoria": "Región",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Rosario: descarriló el tren a Buenos Aires en avenida Francia y Güemes, cuatro vagones quedaron fuera de las vías y hay corte total",
-    "bajada": "Iban 55 pasajeros y ninguno resultó herido. Se cayó el paso peatonal y volver a encarrilar la formación llevará varias horas: piden usar Suipacha, Ovidio Lagos o el túnel Illia.",
-    "foto": "img/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg",
-    "archivo": "redes/rosario-descarrilo-tren-rosario-retiro-avenida-francia-y-guemes-cuatro-vagones-corte-total.jpg"
-  },
-  {
     "id": "godeken-carnavales-2027-5-y-6-de-febrero-inscripcion-comparsa-sol-naciente",
     "categoria": "Cultura",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2112,5 +2103,32 @@
     "guion": "herramientas/redes/guiones/reel-misterio-ruta-237-luces.json",
     "sin_subtitulos": true,
     "archivo": "redes/reel-misterio-ruta-237-luces.mp4"
+  },
+  {
+    "id": "casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio",
+    "categoria": "Policiales",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Casilda: sigue detenido el conductor que mató a un joven en la Ruta 33; la alcoholemia dio 1,90",
+    "bajada": "Tiene 61 años y está imputado por homicidio culposo agravado. La defensa apeló y ahora decide la Cámara.",
+    "foto": "img/notas/ruta-33-agua-calzada-pujato-zavalla-ruta-9-cortada-tortugas-nochebuena.jpg",
+    "primicia": true,
+    "titular_corto": "Casilda: sigue detenido el conductor que mató a un joven en la Ruta 33",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "1,90",
+        "etiqueta": "dio la alcoholemia"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Homicidio culposo agravado",
+        "subtitulo": "La defensa apeló"
+      },
+      {
+        "estilo": "texto",
+        "texto": "El joven de 27 años caminaba por la banquina con un amigo."
+      }
+    ],
+    "archivo": "redes/casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio.jpg"
   }
 ]
