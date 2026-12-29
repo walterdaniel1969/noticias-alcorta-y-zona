@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T11:16:50-03:00</news:publication_date>
+      <news:title>Venado Tuerto: el Presupuesto 2027 ronda los $107 mil millones y promete una cuadra de pavimento cada cinco días</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

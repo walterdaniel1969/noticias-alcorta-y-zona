@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:17:28 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:16:52 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: el Presupuesto 2027 ronda los $107 mil millones y promete una cuadra de pavimento cada cinco días</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte</guid>
+      <description>El Concejo lo aprobó por unanimidad. Incluye maquinaria para cerrar el basural a cielo abierto, obras en el Área Recreativa Norte y un fondo de unos $500 millones para la emergencia hídrica.</description>
+      <category>Región</category>
+      <pubDate>Tue, 29 Dec 2026 11:16:50 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/uiffjw3miAqoHHun9ACzCTpvAYw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/santiago_meardi.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/uiffjw3miAqoHHun9ACzCTpvAYw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/santiago_meardi.webp" medium="image" />
+    </item>
     <item>
       <title>Casilda: sigue detenido el conductor que mató a un joven en la Ruta 33; la alcoholemia dio 1,90</title>
       <link>https://noticiasalcortayzona.com/notas/casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Sun, 27 Dec 2026 20:52:04 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-disturbios-golpes-de-puno-corridas-salida-boliche-video-27-diciembre.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-disturbios-golpes-de-puno-corridas-salida-boliche-video-27-diciembre.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Quién es «Mari», la mujer que la cuidó desde los cinco años y le donó un riñón a Jimena Barón: qué dice la ley sobre la donación</title>
-      <link>https://noticiasalcortayzona.com/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina</guid>
-      <description>El trasplante se hizo el 21 de diciembre en la Fundación Favaloro. Sin parentesco, la Ley Justina exige autorización judicial previa.</description>
-      <category>Cultura</category>
-      <pubDate>Sun, 27 Dec 2026 19:03:37 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/jimena-baron-mari-le-dono-un-rinon-trasplante-favaloro-ley-justina.jpg" medium="image" />
     </item>
   </channel>
 </rss>
