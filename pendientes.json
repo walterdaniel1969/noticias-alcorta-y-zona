@@ -1,17 +1,5 @@
 [
  {
-  "visto": "2026-12-29T12:58-03:00",
-  "fuente": "Sur24",
-  "titulo": "La Municipalidad de Villa Cañás decomisó pirotecnia en dos comercios de la ciudad",
-  "link": "https://www.sur24.com.ar/noticias/la-municipalidad-de-villa-canas-decomiso-pirotecnia-en-dos-comercios-de-la-ciudad",
-  "zona": [
-   "villa canas"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
   "visto": "2026-12-29T13:28-03:00",
   "fuente": "Sur24",
   "titulo": "Venado Tuerto: tres años de prisión para uno de los involucrados en el robo de una motocicleta",
@@ -108,5 +96,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-29T18:58-03:00",
+  "fuente": "La Cima / Radio Imagen",
+  "titulo": "Alcorta y la región, bajo alerta naranja por fuertes lluvias para este miércoles La advertencia que abarca a la localidad y al resto de la provincia de Santa Fe",
+  "link": "http://lacimaimagen.com.ar/index.php?s=nota&id=4110&pos=1",
+  "zona": [
+   "alcorta"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": true
  }
 ]
