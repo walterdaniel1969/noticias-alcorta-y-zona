@@ -108,5 +108,17 @@
   "misterio": false,
   "urgente": true,
   "alcorta": true
+ },
+ {
+  "visto": "2026-12-29T19:08-03:00",
+  "fuente": "Pueblo Regional",
+  "titulo": "Estafa inmobiliaria en Venado Tuerto: entregó $1,8 millones por una casa industrializada que jamás se levantó",
+  "link": "https://puebloregional.com.ar/estafa-inmobiliaria-en-venado-tuerto-entrego-18-millones-por-una-casa-industrializada-que-jamas-se-levanto/",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
