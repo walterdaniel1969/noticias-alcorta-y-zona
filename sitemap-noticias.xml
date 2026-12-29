@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
+      <news:title>Casilda: murió a los 76 años Juan Carlos Bacalini, el exintendente que gobernó la ciudad entre 2007 y 2015, y decretaron dos días de duelo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
+      <news:title>Venado Tuerto: el natatorio del Parque Municipal estrena un doble tobogán en espiral y quedó renovado para el verano</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
+      <news:title>Firmat: AnasoR no cierra en enero y abre talleres de verano de arte, ciencia, fotografía, folklore y piano desde el 4 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
+      <news:title>Rosario y la región: alerta amarillo por tormentas fuertes el miércoles a la mañana, con granizo y ráfagas de hasta 90 km/h</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-ley-14508-provincia-se-hace-cargo-ruta-nacional-a012-convenio-vialidad</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
+      <news:title>Santa Fe: ya es ley el convenio con Nación para que la Provincia se encargue de las obras y el mantenimiento de la Ruta Nacional A012</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/luz-y-gas-2027-decreto-1541-descuentos-adicionales-hasta-25-por-ciento-subsidios-focalizados</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
+      <news:title>Luz y gas en 2027: el Gobierno habilitó descuentos adicionales de hasta 25% para los hogares con subsidios focalizados</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/inundaciones-litoral-mas-de-20-mil-evacuados-formosa-rio-paraguay-crecida-historica-alerta-tormentas</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
+      <news:title>Inundaciones en el Litoral: ya son más de 20 mil los evacuados, casi 14 mil en Formosa por la crecida histórica del río Paraguay</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -254,22 +310,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-27T06:37:37-03:00</news:publication_date>
       <news:title>Navidad 2026: las ventas de los comercios pymes crecieron apenas 0,1% y casi nueve de cada diez tuvieron que salir con promociones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-auto-incendiado-colectora-ruta-33-martin-fierro-bomberos-gnc</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-26T23:17:25-03:00</news:publication_date>
-      <news:title>Firmat: un auto se prendió fuego en la colectora de la Ruta 33 y quedó destruido pese a la rápida llegada de los Bomberos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/clorinda-rio-paraguay-record-historico-9-41-metros-supera-1983-evacuacion-alberdi</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-26T21:47:39-03:00</news:publication_date>
-      <news:title>El río Paraguay rompió el récord de 1983 frente a Clorinda: 9,41 metros y piden a las familias que se autoevacúen</news:title>
     </news:news>
   </url>
 </urlset>
