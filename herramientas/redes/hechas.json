@@ -1,32 +1,5 @@
 [
   {
-    "id": "venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora",
-    "categoria": "Región",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Venado Tuerto: el ministro Enrico confirmó que la Circunvalación se inaugura este domingo 20 con un acto en la rotonda de calle Espora",
-    "bajada": "Son unos 12 kilómetros con cinco rotondas, bicisendas e iluminación LED que conectan la Ruta 8 con la Ruta 33 y se empalmarán con la nueva Ruta Provincial 96.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-9.01.34-PM.jpeg",
-    "archivo": "redes/venado-tuerto-circunvalacion-se-inaugura-el-domingo-20-a-las-18-rotonda-espora.jpg"
-  },
-  {
-    "id": "hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido",
-    "categoria": "Policiales",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Hughes: en un megaoperativo secuestraron un camión Ford Cargo que no tenía su número de identificación y aprehendieron al conductor",
-    "bajada": "A la unidad le faltaban la placa identificatoria y los stickers de seguridad con el número VIN, por lo que se investiga una posible adulteración.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-11.22.31-PM.jpeg",
-    "archivo": "redes/hughes-megaoperativo-camion-ford-cargo-sin-numero-vin-conductor-aprehendido.jpg"
-  },
-  {
-    "id": "megavoltios-cierra-el-ano-en-venado-tuerto-viernes-18-y-noche-blanca-de-firmat",
-    "categoria": "Cultura",
-    "fecha": "Martes 15 de diciembre de 2026",
-    "titular": "Firmat y Venado Tuerto: la banda de rock Megavoltios cierra el año con un show el viernes en el 1927 y otro gratis en la Noche Blanca",
-    "bajada": "El grupo firmatense toca el viernes 18 en Venado junto a El Gordo Tramposo y el domingo 20 en la Noche Blanca de Firmat, con entrada libre.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-5.18.26-PM4.jpeg",
-    "archivo": "redes/megavoltios-cierra-el-ano-en-venado-tuerto-viernes-18-y-noche-blanca-de-firmat.jpg"
-  },
-  {
     "id": "los-quirquinchos-noche-magica-navidena-domingo-20-predio-del-ferrocarril",
     "categoria": "Región",
     "fecha": "Martes 15 de diciembre de 2026",
@@ -2035,5 +2008,88 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/020d98cbf87ad7c119ca0e083e5f876975b16f10/1798496386-elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja.mp4",
     "archivo": "redes/elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja.jpg"
+  },
+  {
+    "id": "casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo",
+    "categoria": "Región",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Casilda: murió a los 76 años Juan Carlos Bacalini, el exintendente que gobernó la ciudad entre 2007 y 2015, y decretaron dos días de duelo",
+    "bajada": "Antes de llegar a la intendencia fue concejal, diputado y senador provincial. La Municipalidad lo despidió como alguien que «dejó una huella en la historia» de la ciudad.",
+    "foto": "https://www.miradorprovincial.com/wp-content/uploads/2026/12/bf7j0z1RI_1300x655__1.jpg.jpg",
+    "primicia": true,
+    "formato": "placa",
+    "titular_corto": "Casilda: murió el exintendente Juan Carlos Bacalini",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "76",
+        "etiqueta": "años tenía"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Intendente 2007-2015",
+        "subtitulo": "Dos mandatos seguidos en Casilda"
+      },
+      {
+        "estilo": "texto",
+        "texto": "La Municipalidad decretó dos días de duelo en la ciudad"
+      }
+    ],
+    "archivo": "redes/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo.jpg"
+  },
+  {
+    "id": "rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados",
+    "categoria": "Región",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Rosario y la región: alerta amarillo por tormentas fuertes el miércoles a la mañana, con granizo y ráfagas de hasta 90 km/h",
+    "bajada": "El martes llega a 31 grados con chances de tormentas aisladas a la tarde. Después mejora: el jueves 31 será fresco y Año Nuevo, con unos 30 grados.",
+    "foto": "https://media.lacapital.com.ar/p/f6a0b7a3f6beba893c25e42027441239/adjuntos/203/imagenes/103/618/0103618386/2026-12-28-clima-by-vbenedetto-81069224.jpg",
+    "primicia": true,
+    "titular_corto": "Rosario y la región: alerta amarillo por tormentas el miércoles",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "90 km/h",
+        "etiqueta": "ráfagas posibles"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Miércoles a la mañana",
+        "subtitulo": "Tormentas fuertes y granizo ocasional"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Año Nuevo, con nubosidad variable y unos 30 grados"
+      }
+    ],
+    "archivo": "redes/rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados.jpg"
+  },
+  {
+    "id": "venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano",
+    "categoria": "Región",
+    "fecha": "Martes 29 de diciembre de 2026",
+    "titular": "Venado Tuerto: el natatorio del Parque Municipal estrena un doble tobogán en espiral y quedó renovado para el verano",
+    "bajada": "Abre de lunes a lunes de 14 a 20 hasta el 28 de febrero, pero cierra el 31 de diciembre y el 1 de enero. Para el carnet hay que pasar por controles de salud.",
+    "foto": "https://n2.cdnartic.ar/LMARwCJw-rAn5KlbN3P_bNlI8nk=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/parque_municipal.webp",
+    "titular_corto": "Venado Tuerto: el natatorio del Parque estrena doble tobogán",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "6 metros",
+        "etiqueta": "de recorrido por tubo"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "De 14 a 20",
+        "subtitulo": "De lunes a lunes hasta el 28 de febrero"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Este verano empezó a venir mucha gente nueva",
+        "autor": "Sebastián Gallo, Espacios Públicos"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/588aba34e2ae36828ccb05c8c052c83d2d94502f/1798537195-venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.mp4",
+    "archivo": "redes/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.jpg"
   }
 ]
