@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:17:34 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:19:16 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>La Fiscalía acordó una probation: deberá vivir en San Justo, pagarle 200.000 pesos a la mujer y no podrá portar armas ni acercarse a ella.</description>
       <category>Policiales</category>
       <pubDate>Wed, 30 Dec 2026 12:17:32 -0300</pubDate>
-      <enclosure url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-policia-acusado-agredir-pareja-probation-no-podra-ingresar-a-la-ciudad-un-ano.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-policia-acusado-agredir-pareja-probation-no-podra-ingresar-a-la-ciudad-un-ano.jpg" medium="image" />
     </item>
     <item>
       <title>Santa Fe: los haberes de diciembre se pagan del 4 al 8 de enero y el primer turno cobra el 31</title>
