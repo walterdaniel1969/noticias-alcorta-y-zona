@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:19:36 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:25:24 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: el Municipio y la Mutual Amfac inauguraron 256 nuevos nichos en el cementerio local</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion</guid>
+      <description>La obra la hizo la mutual después de ganar la licitación pública que lanzó la gestión municipal para ampliar la capacidad del predio.</description>
+      <category>Alcorta</category>
+      <pubDate>Wed, 30 Dec 2026 17:25:23 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.jpg" medium="image" />
+    </item>
     <item>
       <title>Paritaria estatal sin oferta: el Gobierno no llevó propuesta, pasó a cuarto intermedio y ATE avisa un 2027 de alta conflictividad</title>
       <link>https://noticiasalcortayzona.com/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 09:17:19 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Casilda: murió a los 76 años Juan Carlos Bacalini, el exintendente que gobernó la ciudad entre 2007 y 2015, y decretaron dos días de duelo</title>
-      <link>https://noticiasalcortayzona.com/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo</guid>
-      <description>Antes de llegar a la intendencia fue concejal, diputado y senador provincial. La Municipalidad lo despidió como alguien que «dejó una huella en la historia» de la ciudad.</description>
-      <category>Región</category>
-      <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo.jpg" medium="image" />
     </item>
   </channel>
 </rss>

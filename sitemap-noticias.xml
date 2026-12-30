@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T17:25:23-03:00</news:publication_date>
+      <news:title>Alcorta: el Municipio y la Mutual Amfac inauguraron 256 nuevos nichos en el cementerio local</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -302,14 +310,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-28T18:48:28-03:00</news:publication_date>
       <news:title>Alcorta: Bomberos liberaron a un adolescente que quedó con la pierna atrapada en la rueda de una moto en calle Pavón</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/elortondo-detenido-moto-marihuana-fraccionada-9-de-julio-y-sarmiento-alcaidia</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T17:22:24-03:00</news:publication_date>
-      <news:title>Elortondo: detuvieron a un hombre que circulaba en moto con marihuana fraccionada en diez envoltorios</news:title>
     </news:news>
   </url>
 </urlset>

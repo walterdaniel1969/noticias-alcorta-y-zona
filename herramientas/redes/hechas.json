@@ -1,14 +1,5 @@
 [
   {
-    "id": "alcorta-134-anos-festejos-domingo-20-lunes-21-cuatro-arboles-navidad-escuelas-de-verano",
-    "categoria": "Alcorta",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Alcorta: el pueblo festeja sus 134 años el domingo 20 y el lunes 21, con cuatro árboles navideños ya encendidos en sus plazas",
-    "bajada": "Habrá dos jornadas de actividades abiertas a toda la región. Además, se abrió la inscripción para las Escuelas de Verano 2027 en el Polideportivo La Pluma.",
-    "foto": "img/notas/alcorta-encendido-arbolito-navidad-martes-8-plazoleta-albert-sabin.jpg",
-    "archivo": "redes/alcorta-134-anos-festejos-domingo-20-lunes-21-cuatro-arboles-navidad-escuelas-de-verano.jpg"
-  },
-  {
     "id": "alcorta-independiente-bigand-campeon-reserva-liga-del-sur-dio-vuelta-final-ante-los-andes",
     "categoria": "Deportes",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2349,5 +2340,32 @@
     "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg",
     "primicia": true,
     "archivo": "redes/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos.jpg"
+  },
+  {
+    "id": "alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion",
+    "categoria": "Alcorta",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Alcorta: el Municipio y la Mutual Amfac inauguraron 256 nuevos nichos en el cementerio local",
+    "bajada": "La obra la hizo la mutual después de ganar la licitación pública que lanzó la gestión municipal para ampliar la capacidad del predio.",
+    "foto": "img/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.jpg",
+    "titular_corto": "Alcorta: inauguraron 256 nuevos nichos en el cementerio",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "256",
+        "etiqueta": "nichos nuevos en el cementerio"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Obra de Amfac",
+        "subtitulo": "La mutual ganó la licitación pública"
+      },
+      {
+        "estilo": "texto",
+        "texto": "El objetivo: ampliar la capacidad del cementerio de Alcorta"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/e3f4206300be2c54a328ca903a80d9359453b76c/1798662277-alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.mp4",
+    "archivo": "redes/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.jpg"
   }
 ]
