@@ -118,5 +118,29 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-30T16:04-03:00",
+  "fuente": "Casilda Plus",
+  "titulo": "Allanamientos en Casilda por pirotecnia y dos personas aprehendidas (()=>{let root=document.currentScript.closest('.widget-article-story');root.style.fontSize=`${root.getBoundingClientRect().width*0.06}px`})()",
+  "link": "https://casildaplus.com/actualidad/seguridad/allanamientos-en-casilda-por-pirotecnia-y-dos-personas-aprehendidas_a6b351e0081a7620217be307d?output=story",
+  "zona": [
+   "casilda"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-30T16:04-03:00",
+  "fuente": "Sur24",
+  "titulo": "Turismo en el sur-sur Teodelina abrió la temporada de verano: complejo \"El Edén\", eventos masivos y obras clave para 2027 El presidente comunal Joaquín Poleri destacó la alta concurrencia en el natatorio remodelado, anticipó las celebraciones de enero y febrero, y detalló la agenda de infraestructura hídrica y servicios públicos para el distrito.",
+  "link": "https://www.sur24.com.ar/noticias/teodelina-abrio-la-temporada-de-verano-complejo-el-eden-eventos-masivos-y-obras-clave-para-2027",
+  "zona": [
+   "teodelina"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
