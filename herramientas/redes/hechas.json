@@ -2347,7 +2347,7 @@
     "fecha": "Miércoles 30 de diciembre de 2026",
     "titular": "Alcorta: el Municipio y la Mutual Amfac inauguraron 256 nuevos nichos en el cementerio local",
     "bajada": "La obra la hizo la mutual después de ganar la licitación pública que lanzó la gestión municipal para ampliar la capacidad del predio.",
-    "foto": "img/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica.jpg",
+    "foto": "img/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.jpg",
     "titular_corto": "Alcorta: inauguraron 256 nuevos nichos en el cementerio",
     "carteles": [
       {
@@ -2362,10 +2362,13 @@
       },
       {
         "estilo": "texto",
-        "texto": "El objetivo: ampliar la capacidad del cementerio de Alcorta"
+        "texto": "En Alcorta fallecen en promedio entre 80 y 90 personas por año"
       }
     ],
-    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/e3f4206300be2c54a328ca903a80d9359453b76c/1798662277-alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.mp4",
+    "fotos": [
+      "img/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion-interior.jpg"
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/3ea734f18613d3359643af5fc3a6f9fa010a33f4/1798666787-alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.mp4",
     "archivo": "redes/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.jpg"
   }
 ]

@@ -91,6 +91,9 @@ localidad al principio del título) y en las placas de redes.
 - **Siempre fotos reales del hecho.** Pedido del dueño (29/11/2026): **no usar ilustraciones,
   dibujos ni imágenes generadas** (nada de placas armadas en `img/`). Si una noticia no tiene
   ninguna foto real que se pueda usar, elegí otra noticia.
+- **Nunca una foto de otro lugar u otro hecho, ni aclarándolo en el pie** (30/12/2026: los nichos del cementerio salieron
+  con una foto del Tiro Federal y el dueño tuvo que pedir la corrección). Sin foto del hecho, la nota no sale ni va a redes.
+  La Cima (lacimaimagen.com.ar) no abre desde la terminal, pero sí con el navegador en la nube.
 - Si no podés abrir la foto para revisarla: las fotos oficiales (Gobierno de Santa Fe, municipios,
   comunas, Fiscalía, MPA, policía) se pueden usar igual. Las de medios revisalas en la placa que
   genera GitHub Actions (`redes/<id>.jpg`, después de `git pull`): si se ve un logo de otro medio,
