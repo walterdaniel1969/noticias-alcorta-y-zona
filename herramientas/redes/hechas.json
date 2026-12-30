@@ -1,14 +1,5 @@
 [
   {
-    "id": "peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado",
-    "categoria": "Policiales",
-    "fecha": "Miércoles 16 de diciembre de 2026",
-    "titular": "Peyrano: un empresario agropecuario admitió en un juicio abreviado que facilitaba sus campos para avionetas con cocaína",
-    "bajada": "Eduardo Andrés Delpiano, de 48 años, reconoció ante la Justicia Federal su participación en una red narco con ramificaciones en el sur de Santa Fe y el norte bonaerense. Prestaba campos con pistas de aterrizaje.",
-    "foto": "https://images-tools.cadena3.com/tools/r/9b14500b-6eca-479f-b923-fe5b8d458b60.jpg?width=1200&height=740",
-    "archivo": "redes/peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado.jpg"
-  },
-  {
     "id": "firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes",
     "categoria": "Región",
     "fecha": "Miércoles 16 de diciembre de 2026",
@@ -2309,5 +2300,15 @@
     "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg",
     "primicia": true,
     "archivo": "redes/venado-tuerto-policia-acusado-agredir-pareja-probation-no-podra-ingresar-a-la-ciudad-un-ano.jpg"
+  },
+  {
+    "id": "firmat-condenado-4-anos-8-meses-200-gramos-marihuana-denuncias-vecinos-buzones-de-la-vida",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Firmat: condenaron a un joven a 4 años y 8 meses de prisión efectiva por guardar marihuana para vender",
+    "bajada": "La causa nació de denuncias de vecinos en los Buzones de la Vida.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg",
+    "primicia": true,
+    "archivo": "redes/firmat-condenado-4-anos-8-meses-200-gramos-marihuana-denuncias-vecinos-buzones-de-la-vida.jpg"
   }
 ]
