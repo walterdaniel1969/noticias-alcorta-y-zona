@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-venado-tuerto-tati-buljubasich-nuevo-director-deportivo-rosario-central",
-    "categoria": "Deportes",
-    "fecha": "Miércoles 16 de diciembre de 2026",
-    "titular": "Firmat y Venado Tuerto: el exarquero «Tati» Buljubasich es el nuevo director deportivo de Rosario Central",
-    "bajada": "Nacido en Firmat y criado en Venado Tuerto, vuelve al club después de 16 años como gerente deportivo de Universidad Católica de Chile, donde se ganaron 12 títulos.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/buljabasich-central-1280x855.jpg",
-    "archivo": "redes/firmat-venado-tuerto-tati-buljubasich-nuevo-director-deportivo-rosario-central.jpg"
-  },
-  {
     "id": "general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio",
     "categoria": "Región",
     "fecha": "Miércoles 16 de diciembre de 2026",
@@ -2290,5 +2281,32 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/1374b3375918f8d2d36ed2ba46bc9bf12b666bd0/1798623891-villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda.mp4",
     "archivo": "redes/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda.jpg"
+  },
+  {
+    "id": "alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria",
+    "categoria": "Alcorta",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Alcorta: un chico sufrió heridas en la cara al ser atacado por un perro y la familia hizo la denuncia en la comisaría",
+    "bajada": "Fue durante el fin de semana. Un profesional de la salud lo atendió enseguida y el comisario Fernando Larroquette confirmó que la denuncia quedó radicada.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/accidente-transito-motocicleta-canino-alvear-salvatori-alcorta-23-diciembre.jpg",
+    "titular_corto": "Alcorta: un chico herido en la cara por el ataque de un perro",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Herido en el rostro",
+        "subtitulo": "Lo atendieron enseguida"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Hubo denuncia",
+        "subtitulo": "Los padres fueron a la comisaría"
+      },
+      {
+        "estilo": "texto",
+        "texto": "El comisario Fernando Larroquette confirmó que la denuncia quedó radicada."
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/fbcdcff6684b134a2d1dbc98d02b25825c9f17d3/1798624320-alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria.mp4",
+    "archivo": "redes/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria.jpg"
   }
 ]
