@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:01:38 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:17:34 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: un policía acusado de agredir a su pareja, también policía, no podrá entrar a la ciudad durante un año</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-policia-acusado-agredir-pareja-probation-no-podra-ingresar-a-la-ciudad-un-ano?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-policia-acusado-agredir-pareja-probation-no-podra-ingresar-a-la-ciudad-un-ano</guid>
+      <description>La Fiscalía acordó una probation: deberá vivir en San Justo, pagarle 200.000 pesos a la mujer y no podrá portar armas ni acercarse a ella.</description>
+      <category>Policiales</category>
+      <pubDate>Wed, 30 Dec 2026 12:17:32 -0300</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" medium="image" />
+    </item>
     <item>
       <title>Santa Fe: los haberes de diciembre se pagan del 4 al 8 de enero y el primer turno cobra el 31</title>
       <link>https://noticiasalcortayzona.com/notas/santa-fe-haberes-diciembre-cronograma-pago-4-al-8-enero-2027?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/aumentos-enero-2027-prepagas-gas-luz-alquileres-jubilacion-minima-530694.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Inundaciones en el Litoral: ya son más de 20 mil los evacuados, casi 14 mil en Formosa por la crecida histórica del río Paraguay</title>
-      <link>https://noticiasalcortayzona.com/notas/inundaciones-litoral-mas-de-20-mil-evacuados-formosa-rio-paraguay-crecida-historica-alerta-tormentas?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/inundaciones-litoral-mas-de-20-mil-evacuados-formosa-rio-paraguay-crecida-historica-alerta-tormentas</guid>
-      <description>En Santa Fe hay 1.352 desplazados. Siguen buscando a una mujer y dos chicos en Chaco y el miércoles vuelve el alerta por tormentas en la región.</description>
-      <category>Nación</category>
-      <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
-      <enclosure url="https://www.infobae.com/resizer/v2/3KZILGRD25A4VNK3ODXTIXBQDM.jpeg?width=1200&amp;height=630" type="image/webp" length="0" />
-      <media:content url="https://www.infobae.com/resizer/v2/3KZILGRD25A4VNK3ODXTIXBQDM.jpeg?width=1200&amp;height=630" medium="image" />
     </item>
   </channel>
 </rss>

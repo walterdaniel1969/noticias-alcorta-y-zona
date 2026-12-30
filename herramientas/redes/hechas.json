@@ -1,14 +1,5 @@
 [
   {
-    "id": "general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio",
-    "categoria": "Región",
-    "fecha": "Miércoles 16 de diciembre de 2026",
-    "titular": "General López: el quirófano móvil hizo 761 castraciones de perros y gatos en 2026, casi el doble que el año pasado",
-    "bajada": "La senadora Leticia Di Gregorio presentó el balance: en tres años ya se castraron 1.527 animales y el programa seguirá en 2027 con nuevas recorridas por los pueblos.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-8.25.07-AM1-scaled.jpeg",
-    "archivo": "redes/general-lopez-quirofano-movil-761-castraciones-2026-casi-duplico-di-gregorio.jpg"
-  },
-  {
     "id": "peyrano-empresario-delpiano-admitio-facilitar-campos-avionetas-cocaina-juicio-abreviado",
     "categoria": "Policiales",
     "fecha": "Miércoles 16 de diciembre de 2026",
@@ -2308,5 +2299,15 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/fbcdcff6684b134a2d1dbc98d02b25825c9f17d3/1798624320-alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria.mp4",
     "archivo": "redes/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria.jpg"
+  },
+  {
+    "id": "venado-tuerto-policia-acusado-agredir-pareja-probation-no-podra-ingresar-a-la-ciudad-un-ano",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Venado Tuerto: un policía acusado de agredir a su pareja, también policía, no podrá entrar a la ciudad durante un año",
+    "bajada": "La Fiscalía acordó una probation: deberá vivir en San Justo, pagarle 200.000 pesos a la mujer y no podrá portar armas ni acercarse a ella.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg",
+    "primicia": true,
+    "archivo": "redes/venado-tuerto-policia-acusado-agredir-pareja-probation-no-podra-ingresar-a-la-ciudad-un-ano.jpg"
   }
 ]
