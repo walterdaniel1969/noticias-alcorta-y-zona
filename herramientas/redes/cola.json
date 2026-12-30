@@ -1,1 +1,102 @@
-[]
+[
+ {
+  "id": "alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria",
+  "categoria": "Alcorta",
+  "fecha": "Miércoles 30 de diciembre de 2026",
+  "titular": "Alcorta: un chico sufrió heridas en la cara al ser atacado por un perro y la familia hizo la denuncia en la comisaría",
+  "bajada": "Fue durante el fin de semana. Un profesional de la salud lo atendió enseguida y el comisario Fernando Larroquette confirmó que la denuncia quedó radicada.",
+  "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/pullaro-alcorta-ambulancias-guardia-elortondo-hospital.jpg",
+  "titular_corto": "Alcorta: un chico herido en la cara por el ataque de un perro",
+  "carteles": [
+   {
+    "estilo": "capitulo",
+    "titulo": "Herido en el rostro",
+    "subtitulo": "Lo atendieron enseguida"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Hubo denuncia",
+    "subtitulo": "Los padres fueron a la comisaría"
+   },
+   {
+    "estilo": "texto",
+    "texto": "El comisario Fernando Larroquette confirmó que la denuncia quedó radicada."
+   }
+  ]
+ },
+ {
+  "id": "melincue-casino-despide-el-ano-amapola-en-vivo-sorteo-15-millones-miercoles-30",
+  "categoria": "Región",
+  "fecha": "Miércoles 30 de diciembre de 2026",
+  "titular": "Melincué: el Casino despide el año este miércoles con Amapola en vivo, entrada libre y un sorteo de 15 millones de pesos entre ocho ganadores",
+  "bajada": "La fiesta arranca a las 22 en el salón de usos múltiples, es para mayores de 18 y para participar del sorteo hay que retirar un cupón gratis.",
+  "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-8.50.01-AM.jpeg",
+  "titular_corto": "Melincué: el Casino despide el año con Amapola y un sorteo millonario",
+  "carteles": [
+   {
+    "estilo": "dato",
+    "valor": "$15 M",
+    "etiqueta": "en efectivo para 8 ganadores"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Miércoles 30, 22 h",
+    "subtitulo": "Salón de usos múltiples"
+   },
+   {
+    "estilo": "texto",
+    "texto": "Entrada libre para mayores de 18. El cupón para el sorteo es gratis."
+   }
+  ]
+ },
+ {
+  "id": "firmat-tienda-la-union-100-anos-comercio-historico-cuatro-generaciones",
+  "categoria": "Región",
+  "fecha": "Miércoles 30 de diciembre de 2026",
+  "titular": "Firmat: la tienda La Unión cumplió 100 años y la Municipalidad la declaró Comercio Histórico de la ciudad",
+  "bajada": "La fundaron en 1926 inmigrantes españoles en Córdoba y Sarmiento; hoy va por la cuarta generación, con Eduardo Hernández y sus hijas al frente.",
+  "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-5.52.18-PM.jpeg",
+  "titular_corto": "Firmat: La Unión cumplió 100 años y es Comercio Histórico",
+  "carteles": [
+   {
+    "estilo": "dato",
+    "valor": "1926",
+    "etiqueta": "abrió en Córdoba y Sarmiento"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Cuarta generación",
+    "subtitulo": "Eduardo Hernández y sus hijas"
+   },
+   {
+    "estilo": "texto",
+    "texto": "La fundaron inmigrantes españoles: los hermanos Garma y Manuel Hernández Álvarez."
+   }
+  ]
+ },
+ {
+  "id": "villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda",
+  "categoria": "Región",
+  "fecha": "Miércoles 30 de diciembre de 2026",
+  "titular": "Villa Constitución: renuevan las veredas de la esquina de San Martín e Hipólito Yrigoyen, un rincón histórico del centro",
+  "bajada": "La obra es parte del plan «Villa Más Linda» y no habrá cortes totales de calle, aunque puede haber desvíos peatonales.",
+  "foto": "https://media.lacapital.com.ar/p/dd485a741754c7064a0319add541159a/adjuntos/203/imagenes/103/619/0103619238/1200x675/smart/villa-constitucion-reparacion-veredas-3.jpeg",
+  "titular_corto": "Villa Constitución: renuevan las veredas de una esquina histórica",
+  "carteles": [
+   {
+    "estilo": "capitulo",
+    "titulo": "San Martín e Yrigoyen",
+    "subtitulo": "Edificios de valor histórico"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Sin cortes totales",
+    "subtitulo": "Puede haber desvíos peatonales"
+   },
+   {
+    "estilo": "texto",
+    "texto": "Es parte del plan «Villa Más Linda», que ya restauró la fuente de la Plaza Constitución."
+   }
+  ]
+ }
+]
