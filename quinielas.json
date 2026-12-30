@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:02:00-03:00",
+ "actualizado": "2026-12-30T19:01:12-03:00",
  "dias": {
   "2026-12-22": {
    "Ciudad (ex Nacional)": {
@@ -187,7 +187,8 @@
    "Provincia de Bs. As.": {
     "Matutina": "9003",
     "Previa": "6458",
-    "Primera": "8770"
+    "Primera": "8770",
+    "Vespertina": "2192"
    },
    "Santa Fe": {
     "Matutina": "9388",
