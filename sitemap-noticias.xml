@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T15:17:02-03:00</news:publication_date>
+      <news:title>Teodelina: las chicas de Racing van contra Rosario Central en el debut de la Copa Federación 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-condenado-4-anos-8-meses-200-gramos-marihuana-denuncias-vecinos-buzones-de-la-vida</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -294,22 +302,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-28T15:18:43-03:00</news:publication_date>
       <news:title>Messi respondió la carta de una nena de 11 años y mandará donaciones a los inundados de Paso de la Patria, Corrientes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villada-reincidente-condena-unificada-ocho-anos-tres-meses-droga-arma-melincue</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T14:47:41-03:00</news:publication_date>
-      <news:title>Villada: declararon reincidente a un vecino condenado por venta de droga y arma, y seguirá preso hasta 2032</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-derribaron-cinco-bunkeres-droga-barrio-fredriksson-ascasubi-microtrafico</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T14:17:07-03:00</news:publication_date>
-      <news:title>Firmat: derribaron cinco búnkeres de venta de drogas en barrio Fredriksson y el intendente avisó que van por más</news:title>
     </news:news>
   </url>
 </urlset>

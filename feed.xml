@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:18:34 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:17:04 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Teodelina: las chicas de Racing van contra Rosario Central en el debut de la Copa Federación 2027</title>
+      <link>https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027</guid>
+      <description>El equipo femenino, único representante de la Liga Venadense, jugará la ida de los octavos en Rosario y la vuelta en su cancha. El torneo arranca el 14 de febrero.</description>
+      <category>Deportes</category>
+      <pubDate>Wed, 30 Dec 2026 15:17:02 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/_TVpu2_d6gu2mXeQf2n5iIgJih8=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/racing_teo.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/_TVpu2_d6gu2mXeQf2n5iIgJih8=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/racing_teo.webp" medium="image" />
+    </item>
     <item>
       <title>Firmat: condenaron a un joven a 4 años y 8 meses de prisión efectiva por guardar marihuana para vender</title>
       <link>https://noticiasalcortayzona.com/notas/firmat-condenado-4-anos-8-meses-200-gramos-marihuana-denuncias-vecinos-buzones-de-la-vida?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario y la región: alerta amarillo por tormentas fuertes el miércoles a la mañana, con granizo y ráfagas de hasta 90 km/h</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados</guid>
-      <description>El martes llega a 31 grados con chances de tormentas aisladas a la tarde. Después mejora: el jueves 31 será fresco y Año Nuevo, con unos 30 grados.</description>
-      <category>Región</category>
-      <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados.jpg" medium="image" />
     </item>
   </channel>
 </rss>
