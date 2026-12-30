@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T17:17:58-03:00</news:publication_date>
+      <news:title>Paritaria estatal sin oferta: el Gobierno no llevó propuesta, pasó a cuarto intermedio y ATE avisa un 2027 de alta conflictividad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

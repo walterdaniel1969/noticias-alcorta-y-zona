@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:20:36 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:18:38 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Paritaria estatal sin oferta: el Gobierno no llevó propuesta, pasó a cuarto intermedio y ATE avisa un 2027 de alta conflictividad</title>
+      <link>https://noticiasalcortayzona.com/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil</guid>
+      <description>La audiencia de este miércoles duró diez minutos. ATE pedía una suma fija de $500.000 y aumentos por encima de la inflación, y advirtió que las respuestas que no aparezcan en la paritaria se buscarán en las calles.</description>
+      <category>Nación</category>
+      <pubDate>Wed, 30 Dec 2026 17:17:58 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil.jpg" medium="image" />
+    </item>
     <item>
       <title>Casilda: allanaron dos casas por venta de pirotecnia sin permiso y aprehendieron a dos personas</title>
       <link>https://noticiasalcortayzona.com/notas/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: el natatorio del Parque Municipal estrena un doble tobogán en espiral y quedó renovado para el verano</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano</guid>
-      <description>Abre de lunes a lunes de 14 a 20 hasta el 28 de febrero, pero cierra el 31 de diciembre y el 1 de enero. Para el carnet hay que pasar por controles de salud.</description>
-      <category>Región</category>
-      <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.jpg" medium="image" />
     </item>
   </channel>
 </rss>
