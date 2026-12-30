@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes",
-    "categoria": "Región",
-    "fecha": "Miércoles 16 de diciembre de 2026",
-    "titular": "Firmat y el sur santafesino: un halo solar sorprendió al mediodía y llega una alerta amarilla por tormentas para el jueves y el viernes",
-    "bajada": "El anillo luminoso alrededor del sol se forma con cristales de hielo en nubes altas y suele anticipar cambios de tiempo. El SMN prevé entre 30 y 60 milímetros en la región.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/IMG_2706-scaled-e1797435062430.jpg",
-    "archivo": "redes/firmat-sur-santa-fe-halo-solar-cielo-mediodia-alerta-amarilla-tormentas-jueves-viernes.jpg"
-  },
-  {
     "id": "elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral",
     "categoria": "Policiales",
     "fecha": "Miércoles 16 de diciembre de 2026",
@@ -2310,5 +2301,33 @@
     "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg",
     "primicia": true,
     "archivo": "redes/firmat-condenado-4-anos-8-meses-200-gramos-marihuana-denuncias-vecinos-buzones-de-la-vida.jpg"
+  },
+  {
+    "id": "venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti",
+    "categoria": "Región",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Venado Tuerto: con una frase, «¿Está Ángela?», las mujeres podrán pedir ayuda en bares y boliches cuando se sientan en riesgo",
+    "bajada": "Chiarella y Bellatti acordaron avanzar con el protocolo «Preguntá por Ángela». ¿Estás de acuerdo?",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti.jpg",
+    "titular_corto": "Venado Tuerto: «¿Está Ángela?», la frase para pedir ayuda en la noche",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Una frase clave",
+        "subtitulo": "Preguntar por «Ángela» en el bar"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Ayuda discreta",
+        "subtitulo": "Personal capacitado para asistir"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Bares, pubs, boliches y comercios deberán adherir. ¿Debería llegar a los pueblos de la zona?"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/2bf9e229e8f54d152aa256d279571456a8bbdfcf/1798647613-venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti.mp4",
+    "archivo": "redes/venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti.jpg"
   }
 ]
