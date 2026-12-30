@@ -3,6 +3,25 @@
 Portal: https://noticiasalcortayzona.com (Cloudflare Pages, se publica solo al hacer push a `main`).
 Repositorio: walterdaniel1969/noticias-alcorta-y-zona.
 
+## 0. Verificar antes de publicar — OBLIGATORIO en cada nota (pedido del dueño, 30/12/2026)
+
+Vale para todas las notas que buscan y arman los agentes (guardias y tanda), primicias incluidas. Manda sobre cualquier
+otra regla de esta guía. Es parte de hacer la noticia y lleva segundos; el dueño no tiene que descubrir los errores.
+
+1. **Leé la fuente completa.** Nunca escribas solo con el título y la bajada. Si WebFetch no abre la página, buscala con
+   WebSearch y abrí el resultado; si tampoco, abrila con el navegador en la nube (`mcp__remote-browser__...`, si está
+   disponible: no es el navegador del dueño; La Cima abre así) o buscá otro medio que cuente el mismo hecho. Respetá los
+   muros de pago y los bloqueos: ahí se pasa a otra fuente.
+2. **La foto es de esa noticia** (sección 3). La nota original casi siempre la tiene: mirala entera, no solo el título.
+3. **Antes del push y de Metricool** corré `python3 -I herramientas/revisar.py <id>` y mirá con Read la imagen que deja en
+   `/tmp/revisar-<id>.jpg` (foto, placa y cuadros del Reel). Contestate: ¿lo que se ve es de esta noticia? ¿el lugar, las
+   personas y los carteles son los correctos?
+4. **Compará el texto con la fuente**: nombres, cargos, números, fechas y lugares iguales; nada que la fuente no diga (ni
+   frases de relleno como «un reclamo habitual en la zona»).
+5. **Si algo no coincide, corregilo y volvé a mirar** antes de publicar. Nunca publiques sabiendo que algo está mal, ni lo
+   resuelvas aclarándolo en el pie o en el registro.
+6. En el registro sumá «verificada: foto y texto» solo si hiciste estos pasos.
+
 ## 1. Qué publicar
 
 - **8 notas por tanda** (hay 3 tandas por día: 6:21, 11:21 y 18:21, antes de los picos de lectura de la
@@ -91,9 +110,12 @@ localidad al principio del título) y en las placas de redes.
 - **Siempre fotos reales del hecho.** Pedido del dueño (29/11/2026): **no usar ilustraciones,
   dibujos ni imágenes generadas** (nada de placas armadas en `img/`). Si una noticia no tiene
   ninguna foto real que se pueda usar, elegí otra noticia.
-- **Nunca una foto de otro lugar u otro hecho, ni aclarándolo en el pie** (30/12/2026: los nichos del cementerio salieron
-  con una foto del Tiro Federal y el dueño tuvo que pedir la corrección). Sin foto del hecho, la nota no sale ni va a redes.
-  La Cima (lacimaimagen.com.ar) no abre desde la terminal, pero sí con el navegador en la nube.
+- **Nunca una foto de otro lugar, otra persona u otro hecho, ni aclarándolo en el pie** (30/12/2026: los nichos del cementerio
+  salieron con una foto del Tiro Federal). Buscá la foto en este orden: 1) la nota original, abierta por todos los caminos de
+  la sección 0; 2) otro medio o la página oficial con el mismo hecho; 3) una foto de archivo **del mismo lugar, institución o
+  persona de la que habla la nota** (el mismo cementerio, el mismo club, el mismo funcionario), con «Foto de archivo» en el pie.
+  No sirven: la foto de otro caso policial, de otro accidente, de otra calle o de otro pueblo. Si no aparece ninguna, no
+  completes con cualquiera: seguí con otra nota, anotala como pendiente en el registro y la próxima guardia vuelve a buscar.
 - Si no podés abrir la foto para revisarla: las fotos oficiales (Gobierno de Santa Fe, municipios,
   comunas, Fiscalía, MPA, policía) se pueden usar igual. Las de medios revisalas en la placa que
   genera GitHub Actions (`redes/<id>.jpg`, después de `git pull`): si se ve un logo de otro medio,
@@ -459,10 +481,9 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   a las 09:53. Por eso: la vuelta de las **00:40** revisa todo lo que se jugó o pasó a la noche, y la de las **07:40**
   mira **toda la noche (desde las 23:00)**, no solo las últimas 3 horas. Resultados de clubes de la zona: buscalos
   apenas termina el partido (Región 360, El Correo de Firmat, páginas de las ligas, búsqueda «<club> resultado hoy»).
-- **Alcorta nunca se deja por falta de foto (auditoría 21/12/2026):** la repavimentación de Bulevar 25 de Mayo
-  estuvo en La Cima desde el 18/12 y salió recién el 21/12 porque «no tenía foto propia». Una nota de Alcorta sin
-  foto del hecho sale igual, al instante, con una **foto de archivo del lugar** ya usada en el portal (calle,
-  edificio de la Comuna, club, plaza) y el pie «Foto de archivo».
+- **Alcorta nunca se deja por falta de foto (auditoría 21/12/2026, corregido el 30/12/2026):** si no aparece la foto, se busca por
+  todos los caminos de las secciones 0 y 3 (la mayoría de las veces está en La Cima) y, si no, se usa una de archivo del
+  **mismo** lugar o institución de la nota. Ya no vale «cualquier foto de Alcorta».
 - **Temporales (21/12/2026):** el granizo en Rojas y Florentino Ameghino lo encontró el dueño, no la guardia, porque la lista
   de lugares terminaba en el sur de Santa Fe. Con alerta o tormenta en curso, buscá en cada vuelta «granizo», «tornado» y
   «temporal» + hoy también en el **noroeste bonaerense** (Rojas, Colón, Pergamino, Junín, Ameghino, General Villegas), el
@@ -471,7 +492,7 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   del portal no se reconoce en el muro y nos quita presencia, y esperar a GitHub tarda 3–8 minutos. Para notas
   con foto (no Reels): después de `publicar.py` y de agregar la nota a `herramientas/redes/cola.json`, corré
   `python3 -I herramientas/redes/generar.py` (con `"primicia": true` tarda 1 segundo; si no, unos 40 y además imprime el link `REEL`; deja `redes/<id>.jpg` y pasa la nota a
-  `hechas.json`). Mirá la placa con Read (sin logos de otros medios, título entero) y hacé **un solo commit** con
+  `hechas.json`). Hacé la verificación de la sección 0 (`revisar.py`; además, sin logos de otros medios y título entero) y después hacé **un solo commit** con
   la nota, la placa, `cola.json` y `hechas.json`. Apenas está el push, publicá **Facebook e Instagram (y TikTok si
   hay cupo) a la vez** (primicia: la placa; el resto: el link `REEL`, o la placa si falló: https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/redes/<id>.jpg),
   con el link de la nota en Facebook. Los Reels (misterios, videos) los sigue haciendo GitHub porque necesitan
@@ -578,7 +599,7 @@ Por eso, además de las 3 tandas, una tarea revisa las fuentes **cada hora, de 7
   publicalo al instante con su placa (y Reel en los misterios, sección 1 ter) y no repitas temas ya publicados.
 - **Si no hay nada nuevo y caliente ni contenido valioso, no publiques nada** y terminá sin mensajes. No completes con notas flojas.
 - **Si hay:** nota con `destacada: true` si es de Alcorta o muy fuerte, foto según la sección 3 (sin logos;
-  si no hay foto real usable, foto de archivo del lugar ya usada en el portal y aclarado en el pie), y
+  si no hay foto del hecho, solo de archivo del mismo lugar, institución o persona, como dice la sección 3), y
   **placa en IG + FB + TikTok al instante (2–3 minutos, lo mínimo que acepta Metricool), como todas: sin tope propio y sin
   separación**, respetando el blindaje contra bloqueos de la sección 7.7 (TikTok máximo 12 en 24 h). Si la placa no se puede generar, la nota igual se publica.
 - Mismo cuidado que siempre: sin nombres de víctimas no confirmados por la Policía, sin menores
