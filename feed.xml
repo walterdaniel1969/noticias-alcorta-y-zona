@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:17:53 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:19:33 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Casilda: allanaron dos casas por venta de pirotecnia sin permiso y aprehendieron a dos personas</title>
+      <link>https://noticiasalcortayzona.com/notas/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos</guid>
+      <description>La PDI secuestró baterías, volcanes, petardos y un mortero en Ovidio Lagos al 2200 y Güemes al 3500, a un día de Año Nuevo. La causa empezó con una denuncia de la Municipalidad.</description>
+      <category>Policiales</category>
+      <pubDate>Wed, 30 Dec 2026 16:19:33 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" medium="image" />
+    </item>
     <item>
       <title>Teodelina: las chicas de Racing van contra Rosario Central en el debut de la Copa Federación 2027</title>
       <link>https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Firmat: AnasoR no cierra en enero y abre talleres de verano de arte, ciencia, fotografía, folklore y piano desde el 4 de enero</title>
-      <link>https://noticiasalcortayzona.com/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano</guid>
-      <description>El espacio creativo de Córdoba y Perito Moreno cerró el año con una muestra de sus alumnos y la presentación de su taller de tango junto a Firmatango.</description>
-      <category>Cultura</category>
-      <pubDate>Tue, 29 Dec 2026 06:37:00 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano.jpg" medium="image" />
     </item>
   </channel>
 </rss>

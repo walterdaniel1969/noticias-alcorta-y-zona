@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T16:19:33-03:00</news:publication_date>
+      <news:title>Casilda: allanaron dos casas por venta de pirotecnia sin permiso y aprehendieron a dos personas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -294,14 +302,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-28T17:22:24-03:00</news:publication_date>
       <news:title>Elortondo: detuvieron a un hombre que circulaba en moto con marihuana fraccionada en diez envoltorios</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/messi-donaciones-inundados-paso-de-la-patria-corrientes-carta-nena-11-anos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T15:18:43-03:00</news:publication_date>
-      <news:title>Messi respondió la carta de una nena de 11 años y mandará donaciones a los inundados de Paso de la Patria, Corrientes</news:title>
     </news:news>
   </url>
 </urlset>

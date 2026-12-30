@@ -1,14 +1,5 @@
 [
   {
-    "id": "hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero",
-    "categoria": "Región",
-    "fecha": "Miércoles 16 de diciembre de 2026",
-    "titular": "Hughes: suspendieron la Fiesta de Fin de Año que se había pasado al sábado 19 en la plaza Rivadavia y la Comuna evalúa un evento en enero",
-    "bajada": "Ya se había postergado por la alerta naranja del 12 de diciembre. Ahora se cayó porque varias atracciones no podían estar en la nueva fecha y el pronóstico anticipa tormentas.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/Plaza-Hughes.jpeg",
-    "archivo": "redes/hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero.jpg"
-  },
-  {
     "id": "alcorta-134-anos-festejos-domingo-20-lunes-21-cuatro-arboles-navidad-escuelas-de-verano",
     "categoria": "Alcorta",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2348,5 +2339,15 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/2dd60fce20d3efee64f2950573e76c847e27f614/1798654777-teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027.mp4",
     "archivo": "redes/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027.jpg"
+  },
+  {
+    "id": "casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos",
+    "categoria": "Policiales",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Casilda: allanaron dos casas por venta de pirotecnia sin permiso y aprehendieron a dos personas",
+    "bajada": "La PDI secuestró baterías, volcanes, petardos y un mortero, a un día de Año Nuevo.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg",
+    "primicia": true,
+    "archivo": "redes/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos.jpg"
   }
 ]
