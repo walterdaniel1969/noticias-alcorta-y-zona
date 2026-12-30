@@ -1,14 +1,5 @@
 [
   {
-    "id": "elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral",
-    "categoria": "Policiales",
-    "fecha": "Miércoles 16 de diciembre de 2026",
-    "titular": "Elortondo: detuvieron a un hombre que amenazó de muerte a su familia y a los policías con una cuchilla en calle Austria",
-    "bajada": "Tenía una restricción perimetral vigente respecto de la casa y de su padre. Le secuestraron dos cuchillas y quedó detenido por disposición de la Fiscalía.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.33.15-AM.jpeg",
-    "archivo": "redes/elortondo-detenido-amenazo-familia-y-policias-con-cuchillas-restriccion-perimetral.jpg"
-  },
-  {
     "id": "hughes-suspendieron-fiesta-fin-de-ano-plaza-rivadavia-sabado-19-posible-evento-enero",
     "categoria": "Región",
     "fecha": "Miércoles 16 de diciembre de 2026",
@@ -2329,5 +2320,33 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/2bf9e229e8f54d152aa256d279571456a8bbdfcf/1798647613-venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti.mp4",
     "archivo": "redes/venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti.jpg"
+  },
+  {
+    "id": "teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027",
+    "categoria": "Deportes",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Teodelina: las chicas de Racing van contra Rosario Central en el debut de la Copa Federación 2027",
+    "bajada": "El equipo femenino, único representante de la Liga Venadense, jugará la ida en Rosario y la vuelta en su cancha.",
+    "foto": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027.jpg",
+    "titular_corto": "Teodelina: las chicas de Racing debutan ante Rosario Central",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Octavos de final",
+        "subtitulo": "Ida en Rosario, vuelta en Teodelina"
+      },
+      {
+        "estilo": "dato",
+        "valor": "14/2",
+        "etiqueta": "arranca la Copa Federación"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Subcampeonas 2026",
+        "subtitulo": "Únicas de la Liga Venadense"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/2dd60fce20d3efee64f2950573e76c847e27f614/1798654777-teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027.mp4",
+    "archivo": "redes/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027.jpg"
   }
 ]
