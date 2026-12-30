@@ -1,17 +1,5 @@
 [
  {
-  "visto": "2026-12-30T12:19-03:00",
-  "fuente": "Sur24",
-  "titulo": "Renovación Guillermo Fraysse fue elegido como nuevo presidente del Círculo Vecinalista de Venado Tuerto El dirigente del barrio Iturbide asumió la conducción de la entidad por los próximos dos años. Estará acompañado por Luis Tonso como secretario y contará con la representación de los 27 barrios de la ciudad, en una jornada que incluyó el acompañamiento del intendente Leonel Chiarella.",
-  "link": "https://www.sur24.com.ar/noticias/guillermo-fraysse-fue-elegido-como-nuevo-presidente-del-circulo-vecinalista-de-venado-tuerto",
-  "zona": [
-   "venado tuerto"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
   "visto": "2026-12-30T12:24-03:00",
   "fuente": "Región 360",
   "titulo": "Centro Económico Firmat: entregaron 39 vouchers de CAME por $2.340.000 que deberán canjearse en el comercio local",
@@ -190,5 +178,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-30T18:19-03:00",
+  "fuente": "La Cima / Radio Imagen",
+  "titulo": "Los Reyes Magos llegan a Alcorta: habrá merienda y regalos en la Medialuna del Ferrocarril",
+  "link": "http://lacimaimagen.com.ar/index.php?s=nota&id=4114&pos=1",
+  "zona": [
+   "alcorta"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": true
  }
 ]
