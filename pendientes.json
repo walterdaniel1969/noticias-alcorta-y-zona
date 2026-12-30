@@ -154,5 +154,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": true
+ },
+ {
+  "visto": "2026-12-30T18:04-03:00",
+  "fuente": "Pueblo Regional",
+  "titulo": "Un joven de Firmat recibió 4 años y 8 meses de prisión por microtráfico",
+  "link": "https://puebloregional.com.ar/un-joven-de-firmat-recibio-4-anos-y-8-meses-de-prision-por-microtrafico/",
+  "zona": [
+   "firmat"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
