@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:17:19 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:18:34 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>En el allanamiento de abril le secuestraron unos 200 gramos de marihuana y elementos para fraccionarla. La causa nació de denuncias de vecinos en los Buzones de la Vida.</description>
       <category>Policiales</category>
       <pubDate>Wed, 30 Dec 2026 13:17:17 -0300</pubDate>
-      <enclosure url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/main/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-condenado-4-anos-8-meses-200-gramos-marihuana-denuncias-vecinos-buzones-de-la-vida.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-condenado-4-anos-8-meses-200-gramos-marihuana-denuncias-vecinos-buzones-de-la-vida.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: con una frase, «¿Está Ángela?», las mujeres podrán pedir ayuda en bares y boliches cuando se sientan en riesgo</title>
@@ -25,8 +25,8 @@
       <description>El intendente Leonel Chiarella y la diputada Rosana Bellatti acordaron avanzar con el protocolo «Preguntá por Ángela», que capacita al personal de la noche para asistir de forma rápida y discreta.</description>
       <category>Región</category>
       <pubDate>Wed, 30 Dec 2026 13:17:17 -0300</pubDate>
-      <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-12.56.38-PM-scaled.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-12.56.38-PM-scaled.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-pregunta-por-angela-protocolo-bares-boliches-chiarella-bellatti.jpg" medium="image" />
     </item>
     <item>
       <title>Venado Tuerto: un policía acusado de agredir a su pareja, también policía, no podrá entrar a la ciudad durante un año</title>
