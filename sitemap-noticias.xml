@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-adolescente-14-perseguido-disparo-dos-detenidos-revolver-22-allanamientos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:17:24-03:00</news:publication_date>
+      <news:title>Venado Tuerto: persiguieron a un chico de 14 años y un disparo le rozó la cabeza; hay dos adolescentes detenidos y un revólver secuestrado</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
