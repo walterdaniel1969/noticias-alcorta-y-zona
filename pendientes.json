@@ -288,5 +288,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T12:50-03:00",
+  "fuente": "Casilda Plus",
+  "titulo": "Sanford y Los Molinos: 21 instituciones recibieron aportes para fortalecer sus actividades (()=>{let root=document.currentScript.closest('.widget-article-story');root.style.fontSize=`${root.getBoundingClientRect().width*0.06}px`})()",
+  "link": "https://casildaplus.com/actualidad/politica/sanford-y-los-molinos--21-instituciones-recibieron-aportes-para-fortalecer-sus-actividades_a6b365ae881a7620217d8804d?output=story",
+  "zona": [
+   "sanford"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
