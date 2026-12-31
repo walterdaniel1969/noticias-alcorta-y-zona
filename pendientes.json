@@ -276,5 +276,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T12:45-03:00",
+  "fuente": "Sur24",
+  "titulo": "Villa Cañás reconoció a más de 350 deportistas destacados del 2026",
+  "link": "https://www.sur24.com.ar/noticias/villa-canas-reconocio-a-mas-de-350-deportistas-destacados-del-2026",
+  "zona": [
+   "villa canas"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
