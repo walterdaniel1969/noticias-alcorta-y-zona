@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T23:14:29-03:00</news:publication_date>
+      <news:title>Alcorta: accidente vehicular en la rotonda de las rutas 90 y 178, piden circular con precaución</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

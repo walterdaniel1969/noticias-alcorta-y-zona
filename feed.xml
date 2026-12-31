@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:49:29 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:14:32 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: accidente vehicular en la rotonda de las rutas 90 y 178, piden circular con precaución</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia</guid>
+      <description>Ocurrió alrededor de las 23 de este miércoles. En el lugar trabajan los Bomberos Voluntarios de Alcorta y la Policía.</description>
+      <category>Alcorta</category>
+      <pubDate>Wed, 30 Dec 2026 23:14:29 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia.jpg" medium="image" />
+    </item>
     <item>
       <title>De La Habana a Venado Tuerto: Orestes Peralta, vecino cubano, cuenta cómo se vive en la isla la crisis y la amenaza militar</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 13:48:06 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-fiscalia-pide-7-anos-cinco-hechos-barrio-san-vicente.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Villa Cañás: la Municipalidad secuestró pirotecnia que se vendía sin autorización en dos comercios, tras denuncias de vecinos</title>
-      <link>https://noticiasalcortayzona.com/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos</guid>
-      <description>El operativo lo hizo el Juzgado de Faltas con la Ordenanza 1038/15 en la mano, a dos días de Año Nuevo. Hay una línea para denunciar.</description>
-      <category>Región</category>
-      <pubDate>Tue, 29 Dec 2026 13:17:17 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" medium="image" />
     </item>
   </channel>
 </rss>
