@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-laguna-el-hinojo-ya-es-paisaje-protegido-ley-484-hectareas",
-    "categoria": "Región",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Venado Tuerto: la Laguna El Hinojo ya es Paisaje Protegido provincial y quedan resguardadas 484 hectáreas",
-    "bajada": "Diputados le dio sanción definitiva en sesión extraordinaria al proyecto de Sofía Galnares. La laguna era reserva municipal desde 2017 y ahora entra al sistema provincial de áreas protegidas.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/el-hinojo1-1024x680-1.jpeg",
-    "archivo": "redes/venado-tuerto-laguna-el-hinojo-ya-es-paisaje-protegido-ley-484-hectareas.jpg"
-  },
-  {
     "id": "venado-tuerto-legislatura-aprobo-pliegos-dos-nuevos-jueces-penales-vuletic-iturraspe",
     "categoria": "Región",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2488,5 +2479,16 @@
     "primicia": true,
     "intentos": 1,
     "archivo": "redes/venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200.jpg"
+  },
+  {
+    "id": "chovet-imputaron-vecino-amenazas-presidente-comunal-mauricio-lucic-prohibicion-acercamiento",
+    "categoria": "Policiales",
+    "fecha": "Jueves 31 de diciembre de 2026",
+    "titular": "Chovet: imputaron a un vecino por amenazas al presidente comunal Mauricio Lucic y sigue la prohibición de acercamiento",
+    "bajada": "La fiscal Vanina Servidio Pozzi confirmó que la imputación se hizo el miércoles en Fiscalía. Ahora la causa busca a los testigos del hecho.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2025/04/Comuna-de-Chovet.jpg",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/chovet-imputaron-vecino-amenazas-presidente-comunal-mauricio-lucic-prohibicion-acercamiento.jpg"
   }
 ]
