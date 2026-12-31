@@ -242,5 +242,15 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T09:15-03:00",
+  "fuente": "Aire de Santa Fe",
+  "titulo": "Misterio en Rafaela: qué provocó los destrozos en el árbol de Navidad",
+  "link": "https://www.airedesantafe.com.ar/actualidad/misterio-rafaela-que-provoco-los-destrozos-el-arbol-navidad-n681946",
+  "zona": [],
+  "misterio": true,
+  "urgente": false,
+  "alcorta": false
  }
 ]
