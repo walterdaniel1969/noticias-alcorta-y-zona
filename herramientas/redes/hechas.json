@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-red-de-refugios-climaticos-verano-mas-de-90-puntos-agua-y-sombra",
-    "categoria": "Región",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Rosario: ya funciona la red de refugios climáticos para el verano, con más de 90 lugares frescos y agua potable gratis",
-    "bajada": "Hay bibliotecas, centros de distrito, polideportivos y plazas con sombra y bebederos. Funcionan en el horario de cada institución y el año pasado los usaron unas 10 mil personas.",
-    "foto": "https://media.lacapital.com.ar/p/aed9e94be91e14da1ff3571825c379e5/adjuntos/203/imagenes/102/879/0102879384/1200x675/smart/refugios-3.jpg",
-    "archivo": "redes/rosario-red-de-refugios-climaticos-verano-mas-de-90-puntos-agua-y-sombra.jpg"
-  },
-  {
     "id": "rosario-canta-la-navidad-concierto-gratis-viernes-18-monumento-coro-iema",
     "categoria": "Cultura",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2510,5 +2501,16 @@
     "foto": "img/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066.jpg",
     "primicia": true,
     "archivo": "redes/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066.jpg"
+  },
+  {
+    "id": "venado-tuerto-adolescente-14-perseguido-disparo-dos-detenidos-revolver-22-allanamientos",
+    "categoria": "Policiales",
+    "fecha": "Jueves 31 de diciembre de 2026",
+    "titular": "Venado Tuerto: persiguieron a un chico de 14 años y un disparo le rozó la cabeza; hay dos adolescentes detenidos y un revólver secuestrado",
+    "bajada": "Tras tres allanamientos de este jueves cayó un joven de 16 años, que se suma a otro de 17 detenido antes. Un tercer implicado, mayor de edad, sigue prófugo.",
+    "foto": "https://n2.cdnartic.ar/q1JtBC16Hi6My9R7vMtBhONiF38=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/allanamiento.webp",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/venado-tuerto-adolescente-14-perseguido-disparo-dos-detenidos-revolver-22-allanamientos.jpg"
   }
 ]
