@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:54:22-03:00",
+ "actualizado": "2026-12-31T16:48:22-03:00",
  "dias": {
   "2026-12-23": {
    "Ciudad (ex Nacional)": {
@@ -175,14 +175,17 @@
   },
   "2026-12-31": {
    "Ciudad (ex Nacional)": {
+    "Nocturna": "3895",
     "Previa": "1160",
     "Primera": "4556"
    },
    "Córdoba": {
+    "Nocturna": "6765",
     "Previa": "3511",
     "Primera": "0690"
    },
    "Provincia de Bs. As.": {
+    "Nocturna": "8118",
     "Previa": "0467",
     "Primera": "4556"
    },
