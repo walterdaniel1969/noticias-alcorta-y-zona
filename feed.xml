@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:21:12 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:47:34 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Firmat: nuevos allanamientos por venta de drogas en barrio Fredriksson terminaron con dos detenidos y droga fraccionada secuestrada</title>
+      <link>https://noticiasalcortayzona.com/notas/firmat-allanamientos-pdi-barrio-fredriksson-dos-detenidos-droga-fraccionada-fiscal-stampella?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-allanamientos-pdi-barrio-fredriksson-dos-detenidos-droga-fraccionada-fiscal-stampella</guid>
+      <description>La PDI trabajó desde las 18 del miércoles hasta las 3 de la madrugada en dos casas. Una de ellas, en Las Heras al 800, fue allanada por tercera vez en el mes.</description>
+      <category>Policiales</category>
+      <pubDate>Thu, 31 Dec 2026 16:47:33 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-allanamientos-pdi-barrio-fredriksson-dos-detenidos-droga-fraccionada-fiscal-stampella.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-allanamientos-pdi-barrio-fredriksson-dos-detenidos-droga-fraccionada-fiscal-stampella.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: persiguieron a un chico de 14 años y un disparo le rozó la cabeza; hay dos adolescentes detenidos y un revólver secuestrado</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-adolescente-14-perseguido-disparo-dos-detenidos-revolver-22-allanamientos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria-foto.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria-foto.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Melincué: el Casino despide el año este miércoles con Amapola en vivo, entrada libre y un sorteo de 15 millones de pesos entre ocho ganadores</title>
-      <link>https://noticiasalcortayzona.com/notas/melincue-casino-despide-el-ano-amapola-en-vivo-sorteo-15-millones-miercoles-30?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/melincue-casino-despide-el-ano-amapola-en-vivo-sorteo-15-millones-miercoles-30</guid>
-      <description>La fiesta arranca a las 22 en el salón de usos múltiples, es para mayores de 18 y para participar del sorteo hay que retirar un cupón gratis.</description>
-      <category>Región</category>
-      <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/melincue-casino-despide-el-ano-amapola-en-vivo-sorteo-15-millones-miercoles-30.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/melincue-casino-despide-el-ano-amapola-en-vivo-sorteo-15-millones-miercoles-30.jpg" medium="image" />
     </item>
   </channel>
 </rss>

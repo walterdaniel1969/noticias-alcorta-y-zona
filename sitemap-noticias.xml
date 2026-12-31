@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-allanamientos-pdi-barrio-fredriksson-dos-detenidos-droga-fraccionada-fiscal-stampella</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T16:47:33-03:00</news:publication_date>
+      <news:title>Firmat: nuevos allanamientos por venta de drogas en barrio Fredriksson terminaron con dos detenidos y droga fraccionada secuestrada</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-adolescente-14-perseguido-disparo-dos-detenidos-revolver-22-allanamientos</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -326,30 +334,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T17:23:25-03:00</news:publication_date>
       <news:title>Alcorta: el senador Germán Giacomino dijo que el gas natural llegará al pueblo entre fines de 2028 y principios de 2029</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-estafa-vivienda-steel-frame-roma-construcciones-tres-acusados-reparacion</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T16:18:09-03:00</news:publication_date>
-      <news:title>Venado Tuerto: acusan a tres personas por estafa con una casa de steel frame que un vecino pagó en 2020 y nunca se construyó</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/melincue-mutual-amfac-querellante-garbolino-dalmasso-presunta-estafa-cheques-comunales</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T15:18:32-03:00</news:publication_date>
-      <news:title>Melincué: la Justicia admitió a una mutual como querellante en la causa por presunta estafa contra el presidente comunal Silvio Garbolino</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-incendio-lavadero-vivienda-amincton-400-joven-19-inhalacion-humo-sies</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T14:47:23-03:00</news:publication_date>
-      <news:title>Venado Tuerto: se incendió el lavadero de una casa de calle Amincton y una joven de 19 años fue asistida por inhalar humo</news:title>
     </news:news>
   </url>
 </urlset>
