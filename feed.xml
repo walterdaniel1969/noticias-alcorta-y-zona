@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:33:18 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:17:54 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Villa Cañás reconoció a más de 350 deportistas y equipos que fueron campeones y subcampeones en 2026</title>
+      <link>https://noticiasalcortayzona.com/notas/villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros</guid>
+      <description>La Dirección de Deportes municipal entregó las distinciones en el escenario Los Tres Maestros. Hubo premiados en 18 disciplinas, del atletismo y el básquet a la colombofilia y el tiro.</description>
+      <category>Deportes</category>
+      <pubDate>Thu, 31 Dec 2026 13:17:53 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/uMY8uv8ZW9WlVBD_OO7H2YEoNbg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/deportistas_vc2.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/uMY8uv8ZW9WlVBD_OO7H2YEoNbg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/deportistas_vc2.webp" medium="image" />
+    </item>
     <item>
       <title>Chovet: imputaron a un vecino por amenazas al presidente comunal Mauricio Lucic y sigue la prohibición de acercamiento</title>
       <link>https://noticiasalcortayzona.com/notas/chovet-imputaron-vecino-amenazas-presidente-comunal-mauricio-lucic-prohibicion-acercamiento?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Puerto General San Martín: peligran 12 puestos de vigiladores en la aceitera Cofco por un cambio de empresa de seguridad</title>
-      <link>https://noticiasalcortayzona.com/notas/puerto-general-san-martin-cofco-peligran-12-puestos-vigiladores-sutravip?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/puerto-general-san-martin-cofco-peligran-12-puestos-vigiladores-sutravip</guid>
-      <description>La firma Securion reemplazará a Alfa Team, que tiene 24 guardias en la planta, y el sindicato denuncia que prevé achicar el personal a la mitad.</description>
-      <category>Región</category>
-      <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/puerto-general-san-martin-cofco-peligran-12-puestos-vigiladores-sutravip.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/puerto-general-san-martin-cofco-peligran-12-puestos-vigiladores-sutravip.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros",
+    "categoria": "Deportes",
+    "fecha": "Jueves 31 de diciembre de 2026",
+    "titular": "Villa Cañás reconoció a más de 350 deportistas y equipos que fueron campeones y subcampeones en 2026",
+    "bajada": "La Dirección de Deportes municipal entregó las distinciones en el escenario Los Tres Maestros. Hubo premiados en 18 disciplinas, del atletismo y el básquet a la colombofilia y el tiro.",
+    "foto": "https://n2.cdnartic.ar/uMY8uv8ZW9WlVBD_OO7H2YEoNbg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/deportistas_vc2.webp",
+    "titular_corto": "Villa Cañás: premiaron a más de 350 deportistas del 2026",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "+350",
+        "etiqueta": "deportistas y equipos premiados"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "18 disciplinas",
+        "subtitulo": "Campeones y subcampeones del año"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Motivo de orgullo para toda la ciudad",
+        "autor": "Norberto Gizzi, intendente"
+      }
+    ],
+    "intentos": 1
+  }
+]
