@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:17:16-03:00</news:publication_date>
+      <news:title>El agro liquidó USD 30.011 millones en 2026, un 4% menos que en 2025, pese a un diciembre muy fuerte</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/maximo-paz-mataron-diez-animales-campo-madrugada-walter-bucasovich</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

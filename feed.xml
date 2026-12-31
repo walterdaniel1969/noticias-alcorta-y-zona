@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:48:10 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:17:17 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>El agro liquidó USD 30.011 millones en 2026, un 4% menos que en 2025, pese a un diciembre muy fuerte</title>
+      <link>https://noticiasalcortayzona.com/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec</guid>
+      <description>En diciembre, las cerealeras y aceiteras ingresaron USD 2.879 millones, un 183% más que un año atrás, empujadas por el maíz y el trigo. Desde el 1° de enero rige una baja gradual de retenciones.</description>
+      <category>Economía</category>
+      <pubDate>Thu, 31 Dec 2026 08:17:16 -0300</pubDate>
+      <enclosure url="https://www.infobae.com/resizer/v2/JS3IEXY3DVF53D3SLVLA25ESOE.jpg?auth=291d65408d7b13af82e1fc3ba06fceb1bd44ae27a229d49039d39c72a24b149f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
+      <media:content url="https://www.infobae.com/resizer/v2/JS3IEXY3DVF53D3SLVLA25ESOE.jpg?auth=291d65408d7b13af82e1fc3ba06fceb1bd44ae27a229d49039d39c72a24b149f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+    </item>
     <item>
       <title>Máximo Paz: entraron a un campo de madrugada y mataron diez animales</title>
       <link>https://noticiasalcortayzona.com/notas/maximo-paz-mataron-diez-animales-campo-madrugada-walter-bucasovich?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
       <enclosure url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288356O_1.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288356O_1.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Estado nacional: quienes se vayan por acuerdo no podrán volver por cinco años y en 2027 seguirá la regla de una contratación cada dos bajas</title>
-      <link>https://noticiasalcortayzona.com/notas/decreto-1540-estado-nacional-retiros-cinco-anos-sin-volver-una-contratacion-cada-dos-bajas?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/decreto-1540-estado-nacional-retiros-cinco-anos-sin-volver-una-contratacion-cada-dos-bajas</guid>
-      <description>Lo dispuso el decreto 1540/2026, publicado este martes en el Boletín Oficial. Recontratar a alguien indemnizado en los 12 meses siguientes requerirá un permiso especial.</description>
-      <category>Nación</category>
-      <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/decreto-1540-estado-nacional-retiros-cinco-anos-sin-volver-una-contratacion-cada-dos-bajas.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/decreto-1540-estado-nacional-retiros-cinco-anos-sin-volver-una-contratacion-cada-dos-bajas.jpg" medium="image" />
     </item>
   </channel>
 </rss>
