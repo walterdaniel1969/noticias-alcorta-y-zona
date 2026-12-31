@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-central-almiron-analiza-oferta-de-renovacion-y-pidio-unos-dias-para-decidir",
-    "categoria": "Deportes",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Rosario Central: Jorge Almirón tiene sobre la mesa la oferta para renovar y pidió unos días para decidir si sigue en Arroyito",
-    "bajada": "Belloso y el nuevo director deportivo, «Tati» Buljubasich, quieren que continúe. En un año dirigió 50 partidos, con 28 triunfos, y ganó la Supercopa Internacional.",
-    "foto": "https://media.lacapital.com.ar/p/e6835901d3d6cf81d4b01a7978356248/adjuntos/203/imagenes/103/596/0103596338/almironcml.jpg",
-    "archivo": "redes/rosario-central-almiron-analiza-oferta-de-renovacion-y-pidio-unos-dias-para-decidir.jpg"
-  },
-  {
     "id": "rosario-red-de-refugios-climaticos-verano-mas-de-90-puntos-agua-y-sombra",
     "categoria": "Región",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2509,5 +2500,15 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/05b42ae75a2bdf9e370e101a5a55b4328581b23c/1798734035-villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros.mp4",
     "archivo": "redes/villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros.jpg"
+  },
+  {
+    "id": "venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066",
+    "categoria": "Región",
+    "fecha": "Jueves 31 de diciembre de 2026",
+    "titular": "Venado Tuerto: en la noche de Año Nuevo rige la Pirotecnia Cero y el Municipio recuerda la línea para denunciar",
+    "bajada": "La ordenanza 4652/15 prohíbe tener, guardar, vender y usar pirotecnia en la ciudad. Las denuncias se reciben en el 3462-520066.",
+    "foto": "img/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066.jpg",
+    "primicia": true,
+    "archivo": "redes/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066.jpg"
   }
 ]

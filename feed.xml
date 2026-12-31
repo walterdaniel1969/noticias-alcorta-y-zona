@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:18:52 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:53:17 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: en la noche de Año Nuevo rige la Pirotecnia Cero y el Municipio recuerda la línea para denunciar</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066</guid>
+      <description>La ordenanza 4652/15 prohíbe tener, guardar, vender y usar pirotecnia en la ciudad. Las denuncias se reciben en el 3462-520066.</description>
+      <category>Región</category>
+      <pubDate>Thu, 31 Dec 2026 13:53:16 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066.jpg" medium="image" />
+    </item>
     <item>
       <title>Villa Cañás reconoció a más de 350 deportistas y equipos que fueron campeones y subcampeones en 2026</title>
       <link>https://noticiasalcortayzona.com/notas/villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/firmat-tienda-la-union-100-anos-comercio-historico-cuatro-generaciones.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/firmat-tienda-la-union-100-anos-comercio-historico-cuatro-generaciones.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Villa Constitución: renuevan las veredas de la esquina de San Martín e Hipólito Yrigoyen, un rincón histórico del centro</title>
-      <link>https://noticiasalcortayzona.com/notas/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda</guid>
-      <description>La obra es parte del plan «Villa Más Linda» y no habrá cortes totales de calle, aunque puede haber desvíos peatonales.</description>
-      <category>Región</category>
-      <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda.jpg" medium="image" />
     </item>
   </channel>
 </rss>
