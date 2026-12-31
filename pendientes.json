@@ -230,5 +230,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T09:05-03:00",
+  "fuente": "Región 360",
+  "titulo": "Sanford: gestiones al servicio de la comunidad y sus instituciones",
+  "link": "https://region360.com.ar/2026/12/31/sanford-gestiones-al-servicio-de-la-comunidad-y-sus-instituciones/",
+  "zona": [
+   "sanford"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
