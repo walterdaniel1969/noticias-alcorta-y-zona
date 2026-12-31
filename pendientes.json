@@ -94,5 +94,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T15:20-03:00",
+  "fuente": "Región 360",
+  "titulo": "Violento robo armado en Venado Tuerto: dos adolescentes de 16 y 17 años detenidos, tres allanamientos, un arma secuestrada y un prófugo",
+  "link": "https://region360.com.ar/2026/12/31/violento-robo-armado-en-venado-tuerto-dos-adolescentes-de-16-y-17-anos-detenidos-tres-allanamientos-un-arma-secuestrada-y-un-profugo/",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
