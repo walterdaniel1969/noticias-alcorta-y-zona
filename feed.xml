@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:01:47 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:48:29 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>De La Habana a Venado Tuerto: Orestes Peralta, vecino cubano, cuenta cómo se vive en la isla la crisis y la amenaza militar</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar</guid>
+      <description>Nació en La Habana en 1953, llegó a Venado Tuerto en 1995 y todavía tiene familia en Cuba. En un audio habló de apagones de hasta 22 horas, de la falta de petróleo y de la tensión con Estados Unidos.</description>
+      <category>Región</category>
+      <pubDate>Wed, 30 Dec 2026 22:48:27 -0300</pubDate>
+      <enclosure url="https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-6.33.52-PM.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-6.33.52-PM.jpeg" medium="image" />
+    </item>
     <item>
       <title>Crisis en OCA: Camioneros Santa Fe anunció paro por tiempo indeterminado y la Provincia dictó la conciliación obligatoria</title>
       <link>https://noticiasalcortayzona.com/notas/oca-camioneros-santa-fe-paro-conciliacion-obligatoria-14-dias?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 13:17:17 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: el Presupuesto 2027 ronda los $107 mil millones y promete una cuadra de pavimento cada cinco días</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte</guid>
-      <description>El Concejo lo aprobó por unanimidad. Incluye maquinaria para cerrar el basural a cielo abierto, obras en el Área Recreativa Norte y un fondo de unos $500 millones para la emergencia hídrica.</description>
-      <category>Región</category>
-      <pubDate>Tue, 29 Dec 2026 11:16:50 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-presupuesto-2027-107-mil-millones-pavimento-basural-area-recreativa-norte.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T22:48:27-03:00</news:publication_date>
+      <news:title>De La Habana a Venado Tuerto: Orestes Peralta, vecino cubano, cuenta cómo se vive en la isla la crisis y la amenaza militar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/oca-camioneros-santa-fe-paro-conciliacion-obligatoria-14-dias</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -310,14 +318,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
       <news:title>Inundaciones en el Litoral: ya son más de 20 mil los evacuados, casi 14 mil en Formosa por la crecida histórica del río Paraguay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/elortondo-homenaje-dionisio-aizcorbe-castillo-gaudiano-santa-vera-cruz-la-rioja</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T19:17:06-03:00</news:publication_date>
-      <news:title>Elortondo homenajeó a Dionisio Aizcorbe, el vecino que se fue a las sierras de La Rioja y levantó un castillo inspirado en Gaudí</news:title>
     </news:news>
   </url>
 </urlset>
