@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:53:06 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:22:56 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Chovet: imputaron a un vecino por amenazas al presidente comunal Mauricio Lucic y sigue la prohibición de acercamiento</title>
+      <link>https://noticiasalcortayzona.com/notas/chovet-imputaron-vecino-amenazas-presidente-comunal-mauricio-lucic-prohibicion-acercamiento?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/chovet-imputaron-vecino-amenazas-presidente-comunal-mauricio-lucic-prohibicion-acercamiento</guid>
+      <description>La fiscal Vanina Servidio Pozzi confirmó que la imputación se hizo el miércoles en Fiscalía. Ahora la causa busca a los testigos del hecho.</description>
+      <category>Policiales</category>
+      <pubDate>Thu, 31 Dec 2026 11:22:55 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2025/04/Comuna-de-Chovet.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2025/04/Comuna-de-Chovet.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: un auto chocó contra una camioneta estacionada y terminó volcado en Deán Funes al 200</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/puerto-general-san-martin-cofco-peligran-12-puestos-vigiladores-sutravip.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/puerto-general-san-martin-cofco-peligran-12-puestos-vigiladores-sutravip.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Santa Fe: a tres años de la ley de microtráfico, la Provincia ya derribó 172 búnkeres y cierra el año con la menor cifra de homicidios</title>
-      <link>https://noticiasalcortayzona.com/notas/santa-fe-ley-microtrafico-tres-anos-172-bunkeres-derribados-homicidios-mas-bajos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/santa-fe-ley-microtrafico-tres-anos-172-bunkeres-derribados-homicidios-mas-bajos</guid>
-      <description>Este martes cayeron cuatro puntos de venta en Villa Banana, Rosario, ligados a la familia Saravia. En 2026 hubo 159 homicidios dolosos en la provincia, 69 en Rosario.</description>
-      <category>Provincia</category>
-      <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
-      <enclosure url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288355O_1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288355O_1.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
