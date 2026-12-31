@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:37:50-03:00</news:publication_date>
+      <news:title>Venado Tuerto: después de ocho años, el boleto del TUP dejará de costar 10 pesos y pasará a 100 desde febrero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-colonias-municipales-mil-chicos-cinco-sedes-lunes-4-de-enero</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:37:50-03:00</news:publication_date>
+      <news:title>Venado Tuerto: con mil chicos inscriptos, el lunes 4 de enero arrancan las colonias municipales en cinco sedes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/general-lopez-80-familias-escrituras-tu-casa-tuya-diego-de-alvear-christophersen</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:37:50-03:00</news:publication_date>
+      <news:title>General López: 25 familias de Diego de Alvear y Christophersen firmaron para escriturar y ya son 80 en el año con Tu Casa, Tuya</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/chanar-ladeado-balance-2026-comuna-parque-solar-camaras-ambulancia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:37:50-03:00</news:publication_date>
+      <news:title>Chañar Ladeado: la Comuna cerró 2026 con 160 millones invertidos en el Parque Solar, una ambulancia nueva y más de 60 cámaras</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:37:50-03:00</news:publication_date>
+      <news:title>Rosario: detuvieron a Joaquín «Chirola» Ruiz, señalado como administrador de la plata de Los Menores, al bajar de un vuelo desde Madrid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/auh-libreta-anses-prorrogo-vencimiento-31-de-marzo-cobrar-20-por-ciento-retenido</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:37:50-03:00</news:publication_date>
+      <news:title>AUH: ANSES prorrogó hasta el 31 de marzo el plazo para presentar la Libreta y cobrar el 20% retenido</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/dolar-cierre-2026-subio-12-por-ciento-inflacion-30-reservas-bcra-riesgo-pais</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T06:37:50-03:00</news:publication_date>
+      <news:title>Dólar: el mayorista cerró 2026 en 1.630 pesos, subió 12% en el año y quedó muy por debajo de una inflación cercana al 30%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -270,62 +326,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T09:17:19-03:00</news:publication_date>
       <news:title>Misterios argentinos: un camionero filmó luces extrañas sobre un cerro de la Ruta 237 en plena madrugada de Navidad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-murio-juan-carlos-bacalini-exintendente-76-anos-dos-dias-de-duelo</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
-      <news:title>Casilda: murió a los 76 años Juan Carlos Bacalini, el exintendente que gobernó la ciudad entre 2007 y 2015, y decretaron dos días de duelo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-natatorio-parque-municipal-renovado-doble-tobogan-espiral-horarios-verano</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
-      <news:title>Venado Tuerto: el natatorio del Parque Municipal estrena un doble tobogán en espiral y quedó renovado para el verano</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-anasor-espacio-creativo-talleres-de-verano-4-de-enero-arte-ciencia-fotografia-piano</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
-      <news:title>Firmat: AnasoR no cierra en enero y abre talleres de verano de arte, ciencia, fotografía, folklore y piano desde el 4 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-y-la-region-alerta-amarillo-tormentas-fuertes-miercoles-30-granizo-anio-nuevo-30-grados</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
-      <news:title>Rosario y la región: alerta amarillo por tormentas fuertes el miércoles a la mañana, con granizo y ráfagas de hasta 90 km/h</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-ley-14508-provincia-se-hace-cargo-ruta-nacional-a012-convenio-vialidad</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
-      <news:title>Santa Fe: ya es ley el convenio con Nación para que la Provincia se encargue de las obras y el mantenimiento de la Ruta Nacional A012</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/luz-y-gas-2027-decreto-1541-descuentos-adicionales-hasta-25-por-ciento-subsidios-focalizados</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
-      <news:title>Luz y gas en 2027: el Gobierno habilitó descuentos adicionales de hasta 25% para los hogares con subsidios focalizados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/inundaciones-litoral-mas-de-20-mil-evacuados-formosa-rio-paraguay-crecida-historica-alerta-tormentas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T06:37:00-03:00</news:publication_date>
-      <news:title>Inundaciones en el Litoral: ya son más de 20 mil los evacuados, casi 14 mil en Formosa por la crecida histórica del río Paraguay</news:title>
     </news:news>
   </url>
 </urlset>

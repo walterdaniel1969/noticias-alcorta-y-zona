@@ -1,1 +1,131 @@
-[]
+[
+ {
+  "id": "venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana",
+  "categoria": "Región",
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "titular": "Venado Tuerto: después de ocho años, el boleto del TUP dejará de costar 10 pesos y pasará a 100 desde febrero",
+  "bajada": "En el segundo semestre de 2027 subirá a 200 pesos y en 2028 llegaría a media Unidad Tributaria Municipal. Además, habrá una línea directa a la Escuela Salesiana y un servicio especial para Año Nuevo.",
+  "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/tup-colectivo-3.jpg",
+  "titular_corto": "Venado Tuerto: el boleto del TUP pasa de 10 a 100 pesos",
+  "carteles": [
+   {
+    "estilo": "dato",
+    "valor": "$100",
+    "etiqueta": "el boleto desde febrero"
+   },
+   {
+    "estilo": "dato",
+    "valor": "$200",
+    "etiqueta": "en el 2° semestre de 2027"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Nueva línea",
+    "subtitulo": "Directa a la Escuela Salesiana"
+   }
+  ]
+ },
+ {
+  "id": "venado-tuerto-colonias-municipales-mil-chicos-cinco-sedes-lunes-4-de-enero",
+  "categoria": "Región",
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "titular": "Venado Tuerto: con mil chicos inscriptos, el lunes 4 de enero arrancan las colonias municipales en cinco sedes",
+  "bajada": "Hubo 1.400 preinscriptos, pero unas 400 familias todavía tienen que presentar la documentación. La colonia del Parque Belgrano sigue hasta el 12 de febrero.",
+  "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/colonia-vacaciones-3.jpg",
+  "titular_corto": "Venado Tuerto: mil chicos arrancan las colonias el lunes 4",
+  "carteles": [
+   {
+    "estilo": "dato",
+    "valor": "1.000",
+    "etiqueta": "chicos inscriptos"
+   },
+   {
+    "estilo": "dato",
+    "valor": "5",
+    "etiqueta": "sedes en simultáneo"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Hasta el 12 de febrero",
+    "subtitulo": "La colonia del Parque Belgrano"
+   }
+  ]
+ },
+ {
+  "id": "general-lopez-80-familias-escrituras-tu-casa-tuya-diego-de-alvear-christophersen",
+  "categoria": "Región",
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "titular": "General López: 25 familias de Diego de Alvear y Christophersen firmaron para escriturar y ya son 80 en el año con Tu Casa, Tuya",
+  "bajada": "Las próximas firmas serán entre enero y febrero, con Sancti Spiritu y Venado Tuerto confirmadas. En la primera etapa del programa hay unas 700 familias en condiciones de escriturar.",
+  "foto": "https://media.lacapital.com.ar/p/1eff9085fffc1bc9fdfc2c0434556e5f/adjuntos/203/imagenes/103/620/0103620964/1200x675/smart/gral-lopez-escrituras-2.jpeg",
+  "titular_corto": "General López: ya son 80 las familias que firmaron para escriturar",
+  "carteles": [
+   {
+    "estilo": "dato",
+    "valor": "25",
+    "etiqueta": "familias firmaron el martes"
+   },
+   {
+    "estilo": "dato",
+    "valor": "80",
+    "etiqueta": "familias en 2026"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Siguen en enero",
+    "subtitulo": "Sancti Spiritu y Venado Tuerto"
+   }
+  ]
+ },
+ {
+  "id": "chanar-ladeado-balance-2026-comuna-parque-solar-camaras-ambulancia",
+  "categoria": "Región",
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "titular": "Chañar Ladeado: la Comuna cerró 2026 con 160 millones invertidos en el Parque Solar, una ambulancia nueva y más de 60 cámaras",
+  "bajada": "La gestión de Federico Valle también informó 300 metros de pavimento, 20 mil metros de canales limpios y más de 101 mil kilos de residuos reciclados.",
+  "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-7.22.22-PM-e1798670230862.jpeg",
+  "titular_corto": "Chañar Ladeado: el balance 2026 de la Comuna",
+  "carteles": [
+   {
+    "estilo": "dato",
+    "valor": "$160 M",
+    "etiqueta": "en el Parque Solar"
+   },
+   {
+    "estilo": "dato",
+    "valor": "+60",
+    "etiqueta": "cámaras de seguridad"
+   },
+   {
+    "estilo": "capitulo",
+    "titulo": "Ambulancia 0 km",
+    "subtitulo": "Para el Hospital SAMCo"
+   }
+  ]
+ },
+ {
+  "id": "rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid",
+  "categoria": "Policiales",
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "titular": "Rosario: detuvieron a Joaquín «Chirola» Ruiz, señalado como administrador de la plata de Los Menores, al bajar de un vuelo desde Madrid",
+  "bajada": "Tenía pedido de captura internacional desde el 13 de diciembre por lavado de activos del narcotráfico. Lo encontraron entre los pasajeros de un vuelo directo que llegó a Rosario.",
+  "foto": "https://media.lacapital.com.ar/p/1bd3867af96ccb0270e5c5def6800c6d/adjuntos/203/imagenes/103/620/0103620950/federico-angelini.jpeg",
+  "titular_corto": "Rosario: cayó «Chirola» Ruiz, de Los Menores, al llegar de Madrid",
+  "carteles": [
+   {
+    "estilo": "capitulo",
+    "titulo": "Vuelo desde Madrid",
+    "subtitulo": "Lo detuvieron al llegar a Rosario"
+   },
+   {
+    "estilo": "dato",
+    "valor": "13/12",
+    "etiqueta": "pedido de captura internacional"
+   },
+   {
+    "estilo": "texto",
+    "texto": "Está acusado de lavado de activos del narcotráfico"
+   }
+  ]
+ }
+]
