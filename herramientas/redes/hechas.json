@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-hughes-firmat-allanamientos-pdi-apuestas-hipicas-ilegales-fiscal-raposo",
-    "categoria": "Policiales",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Venado Tuerto, Hughes y Firmat: la PDI allanó una agencia hípica y otros locales en una causa por apuestas ilegales",
-    "bajada": "La investigación está a cargo del fiscal Iván Raposo y apunta a la captación de apuestas hípicas por fuera de lo permitido, un delito previsto en el artículo 301 bis del Código Penal.",
-    "foto": "https://region360.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-8.26.24-PM.jpeg",
-    "archivo": "redes/venado-tuerto-hughes-firmat-allanamientos-pdi-apuestas-hipicas-ilegales-fiscal-raposo.jpg"
-  },
-  {
     "id": "casilda-veterinarias-unr-renunciaron-50-docentes-desde-2024-15-por-ciento-planta-salarios",
     "categoria": "Región",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2389,5 +2380,15 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/1ccf5a46d678342e73cb2a94719a837fa0479bb2/1798681861-venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar.mp4",
     "archivo": "redes/venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar.jpg"
+  },
+  {
+    "id": "alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia",
+    "categoria": "Alcorta",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "Alcorta: accidente vehicular en la rotonda de las rutas 90 y 178, piden circular con precaución",
+    "bajada": "Ocurrió alrededor de las 23 de este miércoles. En el lugar trabajan los Bomberos Voluntarios de Alcorta y la Policía.",
+    "foto": "img/notas/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia.jpg",
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/c5b8577a4d79c583f8dacb1f186e544025912770/1798683377-alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia.mp4",
+    "archivo": "redes/alcorta-accidente-vehicular-rotonda-rutas-90-y-178-bomberos-policia.jpg"
   }
 ]
