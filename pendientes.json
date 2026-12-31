@@ -252,5 +252,17 @@
   "misterio": true,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T10:35-03:00",
+  "fuente": "Sur24",
+  "titulo": "Venado Tuerto: chocó contra una camioneta estacionada y terminó con su auto volcado",
+  "link": "https://www.sur24.com.ar/noticias/venado-tuerto-choco-contra-una-camioneta-estacionada-y-termino-con-su-auto-volcado",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
