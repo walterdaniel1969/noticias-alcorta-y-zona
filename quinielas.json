@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T16:48:22-03:00",
+ "actualizado": "2026-12-31T18:19:07-03:00",
  "dias": {
   "2026-12-23": {
    "Ciudad (ex Nacional)": {
@@ -190,6 +190,7 @@
     "Primera": "4556"
    },
    "Santa Fe": {
+    "Nocturna": "0393",
     "Previa": "9486",
     "Primera": "7261"
    }
