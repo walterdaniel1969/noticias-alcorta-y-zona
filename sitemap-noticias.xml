@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T10:52:09-03:00</news:publication_date>
+      <news:title>Venado Tuerto: un auto chocó contra una camioneta estacionada y terminó volcado en Deán Funes al 200</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -334,22 +342,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T11:16:50-03:00</news:publication_date>
       <news:title>Venado Tuerto: el Presupuesto 2027 ronda los $107 mil millones y promete una cuadra de pavimento cada cinco días</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/casilda-ruta-33-sigue-detenido-conductor-61-anos-alcoholemia-1-90-joven-27-anos-murio</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T10:17:27-03:00</news:publication_date>
-      <news:title>Casilda: sigue detenido el conductor que mató a un joven en la Ruta 33; la alcoholemia dio 1,90</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/misterios-argentinos-ruta-237-camionero-luces-extranas-navidad-valle-encantado</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T09:17:19-03:00</news:publication_date>
-      <news:title>Misterios argentinos: un camionero filmó luces extrañas sobre un cerro de la Ruta 237 en plena madrugada de Navidad</news:title>
     </news:news>
   </url>
 </urlset>

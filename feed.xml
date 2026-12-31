@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:43:52 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:52:10 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: un auto chocó contra una camioneta estacionada y terminó volcado en Deán Funes al 200</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200</guid>
+      <description>Ocurrió este jueves poco después de las 7 frente a un supermercado. El conductor, de 28 años, salió por sus propios medios y no necesitó traslado.</description>
+      <category>Región</category>
+      <pubDate>Thu, 31 Dec 2026 10:52:09 -0300</pubDate>
+      <enclosure url="https://n2.cdnartic.ar/zByJgB3ZdUb1yDptSf1kqdyUCFs=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/bomberos.webp" type="image/webp" length="0" />
+      <media:content url="https://n2.cdnartic.ar/zByJgB3ZdUb1yDptSf1kqdyUCFs=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/bomberos.webp" medium="image" />
+    </item>
     <item>
       <title>El agro liquidó USD 30.011 millones en 2026, un 4% menos que en 2025, pese a un diciembre muy fuerte</title>
       <link>https://noticiasalcortayzona.com/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
       <enclosure url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288355O_1.jpeg" type="image/jpeg" length="0" />
       <media:content url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288355O_1.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Rosario-Madrid: el vuelo directo superó los 15 mil pasajeros en sus primeros tres meses y diciembre fue el mejor mes</title>
-      <link>https://noticiasalcortayzona.com/notas/rosario-madrid-vuelo-directo-15-mil-pasajeros-tres-meses-diciembre-record?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rosario-madrid-vuelo-directo-15-mil-pasajeros-tres-meses-diciembre-record</guid>
-      <description>En diciembre viajaron 5.792 personas, con 74% de ocupación. En enero sigue con dos frecuencias semanales operadas por World2Fly.</description>
-      <category>Economía</category>
-      <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
-      <enclosure url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288356O_1.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://www.santafe.gob.ar/noticias/media/cache/thumb_no_full/recursos/fotos/2026/12/2026-12-29NID_288356O_1.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
