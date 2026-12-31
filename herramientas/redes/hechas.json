@@ -1,14 +1,5 @@
 [
   {
-    "id": "alcorta-independiente-bigand-campeon-reserva-liga-del-sur-dio-vuelta-final-ante-los-andes",
-    "categoria": "Deportes",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Alcorta: la Reserva de Los Andes se quedó sin el título, porque Independiente de Bigand ganó 2 a 0 la vuelta y dio vuelta la final",
-    "bajada": "Los Andes había ganado 1 a 0 la ida en Alcorta, pero en el estadio Julio Noguera el equipo de Bigand convirtió dos goles en el segundo tiempo y se consagró campeón de la Liga Deportiva del Sur.",
-    "foto": "img/notas/alcorta-los-andes-goleo-sportivo-bombal-4-2-semifinal-ida.jpg",
-    "archivo": "redes/alcorta-independiente-bigand-campeon-reserva-liga-del-sur-dio-vuelta-final-ante-los-andes.jpg"
-  },
-  {
     "id": "venado-tuerto-hughes-firmat-allanamientos-pdi-apuestas-hipicas-ilegales-fiscal-raposo",
     "categoria": "Policiales",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2370,5 +2361,33 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/3ea734f18613d3359643af5fc3a6f9fa010a33f4/1798666787-alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.mp4",
     "archivo": "redes/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.jpg"
+  },
+  {
+    "id": "venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar",
+    "categoria": "Región",
+    "fecha": "Miércoles 30 de diciembre de 2026",
+    "titular": "De La Habana a Venado Tuerto: Orestes Peralta, vecino cubano, cuenta cómo se vive en la isla la crisis y la amenaza militar",
+    "bajada": "Nació en La Habana en 1953, llegó a Venado Tuerto en 1995 y todavía tiene familia en Cuba. En un audio habló de apagones de hasta 22 horas, de la falta de petróleo y de la tensión con Estados Unidos.",
+    "foto": "https://puebloregional.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-6.33.52-PM.jpeg",
+    "titular_corto": "Venado Tuerto: el relato de un vecino cubano sobre la crisis en Cuba",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "1995",
+        "etiqueta": "llegó a Venado Tuerto"
+      },
+      {
+        "estilo": "dato",
+        "valor": "22 h",
+        "etiqueta": "de apagón en algunas zonas"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Cuba está tranquila, Cuba está segura y convencida",
+        "autor": "Orestes Peralta"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/1ccf5a46d678342e73cb2a94719a837fa0479bb2/1798681861-venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar.mp4",
+    "archivo": "redes/venado-tuerto-orestes-peralta-cubano-relato-crisis-cuba-amenaza-militar.jpg"
   }
 ]
