@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:39:05 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:06:41 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Alcorta: los Reyes Magos llegan el 6 de enero a la Medialuna del Ferrocarril, con merienda y regalos</title>
+      <link>https://noticiasalcortayzona.com/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros</guid>
+      <description>Será de 19 a 21. Hay que retirar los números antes, en el mismo lugar, de 9 a 11.</description>
+      <category>Alcorta</category>
+      <pubDate>Thu, 31 Dec 2026 07:06:40 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: después de ocho años, el boleto del TUP dejará de costar 10 pesos y pasará a 100 desde febrero</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Tue, 29 Dec 2026 19:47:42 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: un segundo parque solar de casi 6 millones de dólares sobre la Ruta 4S daría energía para 3.200 familias</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias</guid>
-      <description>El ente regulador nacional publicó el pedido de la empresa Coral para conectar a la red una planta de 5 MW frente al frigorífico DistriMeat. Hay cinco días hábiles para objeciones.</description>
-      <category>Región</category>
-      <pubDate>Tue, 29 Dec 2026 19:47:42 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias.jpg" medium="image" />
     </item>
   </channel>
 </rss>

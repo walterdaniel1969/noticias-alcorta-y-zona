@@ -22,6 +22,16 @@ otra regla de esta guía. Es parte de hacer la noticia y lleva segundos; el due�
    resuelvas aclarándolo en el pie o en el registro.
 6. En el registro sumá «verificada: foto y texto» solo si hiciste estos pasos.
 
+7. **Si la foto no se puede bajar desde la terminal, NO es motivo para no publicar (31/12/2026).** Poné la URL de la foto en el
+   JSON y publicá la nota en el portal; GitHub baja la foto y arma la placa o el Reel en unos 3 a 5 minutos (`git pull`). Ahí
+   corré `revisar.py`, mirá la imagen y recién entonces mandala a redes. Si la foto resulta de otra persona, de otro hecho o con
+   el logo de otro medio, cambiala enseguida también en el portal.
+8. **Agenda, trámites y avisos útiles sin foto real** (fiestas, inscripciones, turnos): imagen propia solo con los datos (qué, día,
+   hora, lugar), sin dibujos de IA. Ejemplo: la nota de los Reyes Magos del 31/12/2026. No se dejan sin publicar por falta de foto.
+9. **La Cima**: abrí exactamente `https://lacimaimagen.com.ar/` (con https y sin www; las otras formas entran en un bucle).
+10. **Al dueño se le avisa solo lo que se publicó.** Nada de mensajes para contar lo que no se pudo: eso va al registro y se
+   resuelve en la vuelta siguiente. Única excepción: una red desconectada, una sola vez.
+
 ## 1. Qué publicar
 
 - **8 notas por tanda** (hay 3 tandas por día: 6:21, 11:21 y 18:21, antes de los picos de lectura de la

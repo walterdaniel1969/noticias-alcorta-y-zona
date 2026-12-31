@@ -123,7 +123,10 @@ def actualizar_index(nuevas):
     # que no sean destacada/ultimoMomento. Sus páginas en notas/ quedan.
     a_sacar = max(0, total + len(nuevas) - MAX_PORTADA)
     quitar = []
-    for ini, fin in reversed(entradas):
+    # Las MAX_PORTADA más nuevas no se tocan nunca, aunque no sean destacadas (31/12/2026: la nota del accidente
+    # que cargó el dueño salía de la portada apenas entraba la siguiente, porque las viejas eran destacadas).
+    recientes = max(0, MAX_PORTADA - len(nuevas))
+    for ini, fin in reversed(entradas[recientes:]):
         if a_sacar == 0:
             break
         trozo = bloque[ini:fin]

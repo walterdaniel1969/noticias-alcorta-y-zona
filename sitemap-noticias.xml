@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T07:06:40-03:00</news:publication_date>
+      <news:title>Alcorta: los Reyes Magos llegan el 6 de enero a la Medialuna del Ferrocarril, con merienda y regalos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
