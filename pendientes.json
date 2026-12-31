@@ -1,17 +1,5 @@
 [
  {
-  "visto": "2026-12-31T12:45-03:00",
-  "fuente": "Sur24",
-  "titulo": "Villa Cañás reconoció a más de 350 deportistas destacados del 2026",
-  "link": "https://www.sur24.com.ar/noticias/villa-canas-reconocio-a-mas-de-350-deportistas-destacados-del-2026",
-  "zona": [
-   "villa canas"
-  ],
-  "misterio": false,
-  "urgente": false,
-  "alcorta": false
- },
- {
   "visto": "2026-12-31T12:50-03:00",
   "fuente": "Casilda Plus",
   "titulo": "Sanford y Los Molinos: 21 instituciones recibieron aportes para fortalecer sus actividades (()=>{let root=document.currentScript.closest('.widget-article-story');root.style.fontSize=`${root.getBoundingClientRect().width*0.06}px`})()",
