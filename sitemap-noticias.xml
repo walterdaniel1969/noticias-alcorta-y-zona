@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T18:17:47-03:00</news:publication_date>
+      <news:title>Hackeo a Prisma: comprometieron datos de tarjetas Visa, Mastercard y American Express y bloquean las compras online de las afectadas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/firmat-allanamientos-pdi-barrio-fredriksson-dos-detenidos-droga-fraccionada-fiscal-stampella</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -318,22 +326,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T18:48:50-03:00</news:publication_date>
       <news:title>Causa por evasión: la Justicia le prohibió salir del país a Manuel Adorni y a su esposa e inhibió sus bienes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-tiro-federal-revive-nueva-comision-martelli-predio-renovado-vecinos-actividad-fisica</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:48:00-03:00</news:publication_date>
-      <news:title>Alcorta: el Tiro Federal vuelve a la vida tras años de abandono y el predio ya recibe otra vez a los vecinos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-gas-natural-giacomino-fines-2028-principios-2029-gasoducto-ruta-90</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:23:25-03:00</news:publication_date>
-      <news:title>Alcorta: el senador Germán Giacomino dijo que el gas natural llegará al pueblo entre fines de 2028 y principios de 2029</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:48:49 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:17:48 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Hackeo a Prisma: comprometieron datos de tarjetas Visa, Mastercard y American Express y bloquean las compras online de las afectadas</title>
+      <link>https://noticiasalcortayzona.com/notas/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion</guid>
+      <description>La procesadora de pagos avisó a los bancos qué clientes están alcanzados. Las tarjetas siguen sirviendo para pagar en comercios y se enviarán plásticos nuevos.</description>
+      <category>Economía</category>
+      <pubDate>Thu, 31 Dec 2026 18:17:47 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion.jpg" medium="image" />
+    </item>
     <item>
       <title>Firmat: nuevos allanamientos por venta de drogas en barrio Fredriksson terminaron con dos detenidos y droga fraccionada secuestrada</title>
       <link>https://noticiasalcortayzona.com/notas/firmat-allanamientos-pdi-barrio-fredriksson-dos-detenidos-droga-fraccionada-fiscal-stampella?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 10:59:37 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/subsidios-luz-gas-enero-2027-descuentos-hasta-75-por-ciento.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/subsidios-luz-gas-enero-2027-descuentos-hasta-75-por-ciento.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Alcorta: un chico sufrió heridas en la cara al ser atacado por un perro y la familia hizo la denuncia en la comisaría</title>
-      <link>https://noticiasalcortayzona.com/notas/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria</guid>
-      <description>Fue durante el fin de semana. Un profesional de la salud lo atendió enseguida y el comisario Fernando Larroquette confirmó que la denuncia quedó radicada.</description>
-      <category>Alcorta</category>
-      <pubDate>Wed, 30 Dec 2026 06:38:28 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria-foto.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria-foto.jpg" medium="image" />
     </item>
   </channel>
 </rss>
