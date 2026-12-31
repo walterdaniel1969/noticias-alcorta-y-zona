@@ -82,5 +82,17 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T17:45-03:00",
+  "fuente": "Sur24",
+  "titulo": "Golpe al narcomenudeo en Firmat: incautan cocaína, marihuana y más de un millón de pesos",
+  "link": "https://www.sur24.com.ar/noticias/golpe-al-narcomenudeo-en-firmat-incautan-cocaina-marihuana-y-mas-de-un-millon-de-pesos",
+  "zona": [
+   "firmat"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
