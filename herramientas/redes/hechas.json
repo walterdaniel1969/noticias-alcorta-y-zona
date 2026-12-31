@@ -1,14 +1,5 @@
 [
   {
-    "id": "casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas",
-    "categoria": "Nación",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Casación le sacó la tobillera electrónica a Cristina Fernández de Kirchner y levantó las restricciones de visitas en su casa de San José 1111",
-    "bajada": "Lo resolvió la Sala IV, integrada por Gustavo Hornos, Mariano Borinsky y Diego Barroetaveña. La expresidenta sigue cumpliendo su condena con prisión domiciliaria.",
-    "foto": "img/notas/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg",
-    "archivo": "redes/casacion-le-saco-la-tobillera-electronica-a-cristina-kirchner-y-levanto-restricciones-de-visitas.jpg"
-  },
-  {
     "id": "venado-tuerto-laguna-el-hinojo-ya-es-paisaje-protegido-ley-484-hectareas",
     "categoria": "Región",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2486,5 +2477,16 @@
     ],
     "primicia": true,
     "archivo": "redes/rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid.jpg"
+  },
+  {
+    "id": "venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200",
+    "categoria": "Región",
+    "fecha": "Jueves 31 de diciembre de 2026",
+    "titular": "Venado Tuerto: un auto chocó contra una camioneta estacionada y terminó volcado en Deán Funes al 200",
+    "bajada": "Ocurrió este jueves poco después de las 7 frente a un supermercado. El conductor, de 28 años, salió por sus propios medios y no necesitó traslado.",
+    "foto": "https://n2.cdnartic.ar/zByJgB3ZdUb1yDptSf1kqdyUCFs=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/bomberos.webp",
+    "primicia": true,
+    "intentos": 1,
+    "archivo": "redes/venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200.jpg"
   }
 ]
