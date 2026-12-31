@@ -1,15 +1,5 @@
 [
  {
-  "visto": "2026-12-31T09:15-03:00",
-  "fuente": "Aire de Santa Fe",
-  "titulo": "Misterio en Rafaela: qué provocó los destrozos en el árbol de Navidad",
-  "link": "https://www.airedesantafe.com.ar/actualidad/misterio-rafaela-que-provoco-los-destrozos-el-arbol-navidad-n681946",
-  "zona": [],
-  "misterio": true,
-  "urgente": false,
-  "alcorta": false
- },
- {
   "visto": "2026-12-31T10:35-03:00",
   "fuente": "Sur24",
   "titulo": "Venado Tuerto: chocó contra una camioneta estacionada y terminó con su auto volcado",
@@ -91,6 +81,18 @@
   ],
   "misterio": false,
   "urgente": true,
+  "alcorta": false
+ },
+ {
+  "visto": "2026-12-31T15:15-03:00",
+  "fuente": "Región 360",
+  "titulo": "Operativo de la PDI en Firmat: la fiscal Stampella confirmó detenciones y secuestro de estupefacientes fraccionados en un domicilio de Fredriksson",
+  "link": "https://region360.com.ar/2026/12/31/operativo-de-la-pdi-en-firmat-la-fiscal-stampella-confirmo-detenciones-y-secuestro-de-estupefacientes-fraccionados-en-un-domicilio-de-fredriksson/",
+  "zona": [
+   "firmat"
+  ],
+  "misterio": false,
+  "urgente": false,
   "alcorta": false
  }
 ]
