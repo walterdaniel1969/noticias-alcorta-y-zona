@@ -2441,33 +2441,6 @@
     "archivo": "redes/chanar-ladeado-balance-2026-comuna-parque-solar-camaras-ambulancia.jpg"
   },
   {
-    "id": "rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid",
-    "categoria": "Policiales",
-    "fecha": "Jueves 31 de diciembre de 2026",
-    "titular": "Rosario: detuvieron a Joaquín «Chirola» Ruiz, señalado como administrador de la plata de Los Menores, al bajar de un vuelo desde Madrid",
-    "bajada": "Tenía pedido de captura internacional desde el 13 de diciembre por lavado de activos del narcotráfico. Lo encontraron entre los pasajeros de un vuelo directo que llegó a Rosario.",
-    "foto": "https://media.lacapital.com.ar/p/1bd3867af96ccb0270e5c5def6800c6d/adjuntos/203/imagenes/103/620/0103620950/federico-angelini.jpeg",
-    "titular_corto": "Rosario: cayó «Chirola» Ruiz, de Los Menores, al llegar de Madrid",
-    "carteles": [
-      {
-        "estilo": "capitulo",
-        "titulo": "Vuelo desde Madrid",
-        "subtitulo": "Lo detuvieron al llegar a Rosario"
-      },
-      {
-        "estilo": "dato",
-        "valor": "13/12",
-        "etiqueta": "pedido de captura internacional"
-      },
-      {
-        "estilo": "texto",
-        "texto": "Está acusado de lavado de activos del narcotráfico"
-      }
-    ],
-    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/92708d3509ccfc8fa1c14a0e4c1630abb15167a6/1798710189-rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid.mp4",
-    "archivo": "redes/rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid.jpg"
-  },
-  {
     "id": "alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros",
     "categoria": "Alcorta",
     "fecha": "Jueves 31 de diciembre de 2026",
@@ -2486,5 +2459,32 @@
     "foto": "img/notas/maximo-paz-mataron-diez-animales-campo-madrugada-walter-bucasovich.jpg",
     "primicia": true,
     "archivo": "redes/maximo-paz-mataron-diez-animales-campo-madrugada-walter-bucasovich.jpg"
+  },
+  {
+    "id": "rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid",
+    "categoria": "Policiales",
+    "fecha": "Jueves 31 de diciembre de 2026",
+    "titular": "Rosario: detuvieron a Joaquín «Chirola» Ruiz, señalado como administrador de la plata de Los Menores, al bajar de un vuelo desde Madrid",
+    "bajada": "Tenía pedido de captura internacional desde el 13 de diciembre por lavado de activos del narcotráfico. Lo encontraron entre los pasajeros de un vuelo directo que llegó a Rosario.",
+    "foto": "img/notas/rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid-detenido.jpg",
+    "titular_corto": "Rosario: cayó «Chirola» Ruiz, de Los Menores, al llegar de Madrid",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Vuelo desde Madrid",
+        "subtitulo": "Lo detuvieron al llegar a Rosario"
+      },
+      {
+        "estilo": "dato",
+        "valor": "13/12",
+        "etiqueta": "pedido de captura internacional"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Está acusado de lavado de activos del narcotráfico"
+      }
+    ],
+    "primicia": true,
+    "archivo": "redes/rosario-detuvieron-joaquin-chirola-ruiz-los-menores-vuelo-desde-madrid.jpg"
   }
 ]
