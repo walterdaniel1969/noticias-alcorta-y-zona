@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-legislatura-aprobo-pliegos-dos-nuevos-jueces-penales-vuletic-iturraspe",
-    "categoria": "Región",
-    "fecha": "Jueves 17 de diciembre de 2026",
-    "titular": "Venado Tuerto: la Asamblea Legislativa aprobó por unanimidad los pliegos de dos nuevos jueces penales de primera instancia",
-    "bajada": "Mayra Vuletic, hasta ahora fiscal del MPA en la ciudad, y Francisco Iturraspe Gialdini cubrirán las vacantes que dejaron Benjamín Revori y Mauricio Clavero.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/11/FotoJet-55.jpg",
-    "archivo": "redes/venado-tuerto-legislatura-aprobo-pliegos-dos-nuevos-jueces-penales-vuletic-iturraspe.jpg"
-  },
-  {
     "id": "rosario-central-almiron-analiza-oferta-de-renovacion-y-pidio-unos-dias-para-decidir",
     "categoria": "Deportes",
     "fecha": "Jueves 17 de diciembre de 2026",
@@ -2489,5 +2480,34 @@
     "foto": "https://noticiasalcortayzona.com/img/notas/chovet-imputaron-vecino-amenazas-presidente-comunal-mauricio-lucic-prohibicion-acercamiento.jpg",
     "primicia": true,
     "error": "sin foto real del hecho: no va a redes"
+  },
+  {
+    "id": "villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros",
+    "categoria": "Deportes",
+    "fecha": "Jueves 31 de diciembre de 2026",
+    "titular": "Villa Cañás reconoció a más de 350 deportistas y equipos que fueron campeones y subcampeones en 2026",
+    "bajada": "La Dirección de Deportes municipal entregó las distinciones en el escenario Los Tres Maestros. Hubo premiados en 18 disciplinas, del atletismo y el básquet a la colombofilia y el tiro.",
+    "foto": "https://n2.cdnartic.ar/uMY8uv8ZW9WlVBD_OO7H2YEoNbg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2026/12/deportistas_vc2.webp",
+    "titular_corto": "Villa Cañás: premiaron a más de 350 deportistas del 2026",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "+350",
+        "etiqueta": "deportistas y equipos premiados"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "18 disciplinas",
+        "subtitulo": "Campeones y subcampeones del año"
+      },
+      {
+        "estilo": "cita",
+        "texto": "Motivo de orgullo para toda la ciudad",
+        "autor": "Norberto Gizzi, intendente"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/05b42ae75a2bdf9e370e101a5a55b4328581b23c/1798734035-villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros.mp4",
+    "archivo": "redes/villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros.jpg"
   }
 ]
