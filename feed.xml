@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:17:17 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:17:55 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>En diciembre, las cerealeras y aceiteras ingresaron USD 2.879 millones, un 183% más que un año atrás, empujadas por el maíz y el trigo. Desde el 1° de enero rige una baja gradual de retenciones.</description>
       <category>Economía</category>
       <pubDate>Thu, 31 Dec 2026 08:17:16 -0300</pubDate>
-      <enclosure url="https://www.infobae.com/resizer/v2/JS3IEXY3DVF53D3SLVLA25ESOE.jpg?auth=291d65408d7b13af82e1fc3ba06fceb1bd44ae27a229d49039d39c72a24b149f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
-      <media:content url="https://www.infobae.com/resizer/v2/JS3IEXY3DVF53D3SLVLA25ESOE.jpg?auth=291d65408d7b13af82e1fc3ba06fceb1bd44ae27a229d49039d39c72a24b149f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec.jpg" medium="image" />
     </item>
     <item>
       <title>Máximo Paz: entraron a un campo de madrugada y mataron diez animales</title>
