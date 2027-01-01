@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "id": "venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas",
+  "categoria": "Región",
+  "fecha": "Viernes 1 de enero de 2027",
+  "titular": "Venado Tuerto: Bautista, de una familia de Villa Cañás, fue el primer bebé de 2027 y nació a las 0.27 en el Hospital Gutiérrez",
+  "bajada": "Llegó al mundo apenas 27 minutos después de las doce, en el hospital regional de la ciudad, y pesó algo más de tres kilos.",
+  "foto": "https://radiojota.com.ar/wp-content/uploads/2027/01/IMG_5582.jpeg",
+  "titular_corto": "Bautista, el primer bebé de 2027 en Venado Tuerto",
+  "carteles": [
+   {"estilo": "dato", "valor": "0.27", "etiqueta": "la hora en que nació Bautista"},
+   {"estilo": "capitulo", "titulo": "Hospital Gutiérrez", "subtitulo": "Primer nacimiento del 2027 en Venado Tuerto"},
+   {"estilo": "capitulo", "titulo": "Familia de Villa Cañás", "subtitulo": "¡Bienvenido, Bautista!"}
+  ]
+ }
+]

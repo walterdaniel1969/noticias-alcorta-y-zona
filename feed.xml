@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:01:57 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:22:47 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: Bautista, de una familia de Villa Cañás, fue el primer bebé de 2027 y nació a las 0.27 en el Hospital Gutiérrez</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas</guid>
+      <description>Llegó al mundo apenas 27 minutos después de las doce, en el hospital regional de la ciudad, y pesó algo más de tres kilos.</description>
+      <category>Región</category>
+      <pubDate>Fri, 01 Jan 2027 12:22:47 -0300</pubDate>
+      <enclosure url="https://radiojota.com.ar/wp-content/uploads/2027/01/IMG_5582.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://radiojota.com.ar/wp-content/uploads/2027/01/IMG_5582.jpeg" medium="image" />
+    </item>
     <item>
       <title>Santa Fe: Felipe nació 45 segundos después de la medianoche y es el primer bebé varón de 2027 en Argentina</title>
       <link>https://noticiasalcortayzona.com/notas/santa-fe-felipe-primer-bebe-varon-2027-argentina-hospital-cullen-45-segundos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 16:19:33 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Teodelina: las chicas de Racing van contra Rosario Central en el debut de la Copa Federación 2027</title>
-      <link>https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027</guid>
-      <description>El equipo femenino, único representante de la Liga Venadense, jugará la ida de los octavos en Rosario y la vuelta en su cancha. El torneo arranca el 14 de febrero.</description>
-      <category>Deportes</category>
-      <pubDate>Wed, 30 Dec 2026 15:17:02 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027.jpg" medium="image" />
     </item>
   </channel>
 </rss>
