@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:48:08 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:17:05 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Firmat: el 107 tuvo dos códigos rojos en Año Nuevo y el Hospital no atendió heridos por pirotecnia</title>
+      <link>https://noticiasalcortayzona.com/notas/firmat-guardia-ano-nuevo-107-dos-codigos-rojos-hospital-sin-heridos-pirotecnia?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/firmat-guardia-ano-nuevo-107-dos-codigos-rojos-hospital-sin-heridos-pirotecnia</guid>
+      <description>Un hombre de 67 años quedó en terapia intensiva y un chico de 15 años fue internado con una fractura en la cara tras una pelea. La directora del Hospital contó qué más llegó a la guardia.</description>
+      <category>Región</category>
+      <pubDate>Fri, 01 Jan 2027 16:17:03 -0300</pubDate>
+      <enclosure url="https://region360.com.ar/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-11.53.33-AM.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://region360.com.ar/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-11.53.33-AM.jpeg" medium="image" />
+    </item>
     <item>
       <title>Wheelwright: la Comuna sancionará a los organizadores de la Fiesta Ranch por usar pirotecnia, prohibida en el pueblo desde 2017</title>
       <link>https://noticiasalcortayzona.com/notas/wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 18:59:47 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/santa-fe-gendarmeria-detuvo-otro-integrante-banda-842-kilos-cocaina.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/santa-fe-gendarmeria-detuvo-otro-integrante-banda-842-kilos-cocaina.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Alcorta: el Municipio y la Mutual Amfac inauguraron 256 nuevos nichos en el cementerio local</title>
-      <link>https://noticiasalcortayzona.com/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion</guid>
-      <description>La obra la hizo la mutual después de ganar la licitación pública que lanzó la gestión municipal para ampliar la capacidad del predio.</description>
-      <category>Alcorta</category>
-      <pubDate>Wed, 30 Dec 2026 17:25:23 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-cementerio-256-nuevos-nichos-municipio-mutual-amfac-licitacion.jpg" medium="image" />
     </item>
   </channel>
 </rss>

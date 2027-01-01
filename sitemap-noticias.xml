@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/firmat-guardia-ano-nuevo-107-dos-codigos-rojos-hospital-sin-heridos-pirotecnia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T16:17:03-03:00</news:publication_date>
+      <news:title>Firmat: el 107 tuvo dos códigos rojos en Año Nuevo y el Hospital no atendió heridos por pirotecnia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -254,14 +262,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T16:19:33-03:00</news:publication_date>
       <news:title>Casilda: allanaron dos casas por venta de pirotecnia sin permiso y aprehendieron a dos personas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/teodelina-racing-femenino-debuta-ante-rosario-central-copa-federacion-2027</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T15:17:02-03:00</news:publication_date>
-      <news:title>Teodelina: las chicas de Racing van contra Rosario Central en el debut de la Copa Federación 2027</news:title>
     </news:news>
   </url>
 </urlset>
