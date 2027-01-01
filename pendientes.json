@@ -82,5 +82,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-01T17:18-03:00",
+  "fuente": "La Cima / Radio Imagen",
+  "titulo": "Golpe al narcotráfico en Firmat: derribaron 5 búnkeres de venta de drogas Región",
+  "link": "http://lacimaimagen.com.ar/index.php?s=nota&id=4102&pos=1",
+  "zona": [
+   "firmat"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
