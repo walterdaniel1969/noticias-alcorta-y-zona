@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-felipe-primer-bebe-varon-2027-argentina-hospital-cullen-45-segundos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T11:00:36-03:00</news:publication_date>
+      <news:title>Santa Fe: Felipe nació 45 segundos después de la medianoche y es el primer bebé varón de 2027 en Argentina</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-operativo-ano-nuevo-seis-alcoholemias-positivas-controles</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T11:00:36-03:00</news:publication_date>
+      <news:title>Santa Fe: el operativo de Año Nuevo dejó seis alcoholemias positivas y los cortes se levantaron a las 8</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/santa-fe-rio-parana-614-metros-puerto-evacuacion-435-personas-centros-asistencia</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -246,22 +262,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T12:17:32-03:00</news:publication_date>
       <news:title>Venado Tuerto: un policía acusado de agredir a su pareja, también policía, no podrá entrar a la ciudad durante un año</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-haberes-diciembre-cronograma-pago-4-al-8-enero-2027</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T10:59:37-03:00</news:publication_date>
-      <news:title>Santa Fe: los haberes de diciembre se pagan del 4 al 8 de enero y el primer turno cobra el 31</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/subsidios-luz-gas-enero-2027-descuentos-hasta-75-por-ciento</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T10:59:37-03:00</news:publication_date>
-      <news:title>Luz y gas en enero: los hogares con subsidio tendrán descuentos de hasta 75% en las boletas</news:title>
     </news:news>
   </url>
 </urlset>
