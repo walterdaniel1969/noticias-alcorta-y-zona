@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:19:06 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:19:38 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Fue en una vivienda del barrio Dignidad. El presunto agresor, su novio de 18 años, fue hallado muerto cerca de la ruta provincial 39.</description>
       <category>Provincia</category>
       <pubDate>Fri, 01 Jan 2027 17:19:06 -0300</pubDate>
-      <enclosure url="https://media.lacapital.com.ar/p/5e7c6fc3e0ce3737281dde801cd1eb9a/adjuntos/203/imagenes/103/624/0103624925/1200x675/smart/imagejavier.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://media.lacapital.com.ar/p/5e7c6fc3e0ce3737281dde801cd1eb9a/adjuntos/203/imagenes/103/624/0103624925/1200x675/smart/imagejavier.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/san-javier-femicidio-adolescente-17-anos-barrio-dignidad-fiscal-benitez.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/san-javier-femicidio-adolescente-17-anos-barrio-dignidad-fiscal-benitez.jpg" medium="image" />
     </item>
     <item>
       <title>Firmat: el 107 tuvo dos códigos rojos en Año Nuevo y el Hospital no atendió heridos por pirotecnia</title>
