@@ -46,5 +46,17 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-01T13:33-03:00",
+  "fuente": "Sur24",
+  "titulo": "Wheelwright: sancionarán a los organizadores de la Fiesta Ranch por el uso de pirotecnia",
+  "link": "https://www.sur24.com.ar/noticias/wheelwright-sancionaran-a-los-organizadores-de-la-fiesta-ranch-por-el-uso-de-pirotecnia",
+  "zona": [
+   "wheelwright"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
