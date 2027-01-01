@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-y-la-region-alerta-amarillo-tormentas-viernes-fin-de-semana-hasta-33-grados",
-    "categoria": "Región",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Rosario y la región: viernes con alerta amarillo por tormentas fuertes y un fin de semana que vuelve al calor, con hasta 33 grados",
-    "bajada": "El Servicio Meteorológico Nacional advierte por lluvias localmente fuertes, granizo y ráfagas de hasta 90 km/h durante la madrugada y la mañana; el sábado y el domingo la máxima trepa a 33 grados.",
-    "foto": "https://media.lacapital.com.ar/p/fa2c3814dd8589a9dda891608f9b1e85/adjuntos/203/imagenes/103/598/0103598743/2026-12-17-clima-cmutti-llovizna.jpg",
-    "archivo": "redes/rosario-y-la-region-alerta-amarillo-tormentas-viernes-fin-de-semana-hasta-33-grados.jpg"
-  },
-  {
     "id": "firmat-navidad-blanca-cumple-10-anos-domingo-20-entre-rios-y-santa-fe",
     "categoria": "Región",
     "fecha": "Viernes 18 de diciembre de 2026",
@@ -2513,5 +2504,33 @@
     "foto": "img/notas/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion.jpg",
     "primicia": true,
     "archivo": "redes/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion.jpg"
+  },
+  {
+    "id": "venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas",
+    "categoria": "Región",
+    "fecha": "Viernes 1 de enero de 2027",
+    "titular": "Venado Tuerto: Bautista, de una familia de Villa Cañás, fue el primer bebé de 2027 y nació a las 0.27 en el Hospital Gutiérrez",
+    "bajada": "Llegó al mundo apenas 27 minutos después de las doce, en el hospital regional de la ciudad, y pesó algo más de tres kilos.",
+    "foto": "https://radiojota.com.ar/wp-content/uploads/2027/01/IMG_5582.jpeg",
+    "titular_corto": "Bautista, el primer bebé de 2027 en Venado Tuerto",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "0.27",
+        "etiqueta": "la hora en que nació Bautista"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Hospital Gutiérrez",
+        "subtitulo": "Primer nacimiento del 2027 en Venado Tuerto"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Familia de Villa Cañás",
+        "subtitulo": "¡Bienvenido, Bautista!"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/9c58a3c27227a4032b926e2ec40b037c25f175ce/1798817082-venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas.mp4",
+    "archivo": "redes/venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas.jpg"
   }
 ]
