@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:22:47 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:23:31 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Llegó al mundo apenas 27 minutos después de las doce, en el hospital regional de la ciudad, y pesó algo más de tres kilos.</description>
       <category>Región</category>
       <pubDate>Fri, 01 Jan 2027 12:22:47 -0300</pubDate>
-      <enclosure url="https://radiojota.com.ar/wp-content/uploads/2027/01/IMG_5582.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://radiojota.com.ar/wp-content/uploads/2027/01/IMG_5582.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas.jpg" medium="image" />
     </item>
     <item>
       <title>Santa Fe: Felipe nació 45 segundos después de la medianoche y es el primer bebé varón de 2027 en Argentina</title>
