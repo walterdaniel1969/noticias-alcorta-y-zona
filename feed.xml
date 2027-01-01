@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:47:21 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:48:08 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>Ya se labró el acta de infracción por violar la Ordenanza 1876/2017. La Comuna destacó el buen comportamiento de los jóvenes, pero no dijo de cuánto será la sanción.</description>
       <category>Región</category>
       <pubDate>Fri, 01 Jan 2027 13:47:20 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/4GXluHBKl75LowdAHyrauStMvxw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2027/01/fiesta_ranch.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/4GXluHBKl75LowdAHyrauStMvxw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2027/01/fiesta_ranch.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876.jpg" medium="image" />
     </item>
     <item>
       <title>Villa Cañás: allanaron una casa de calle 47 bis y secuestraron municiones, dos cargadores y un rifle de aire comprimido</title>
