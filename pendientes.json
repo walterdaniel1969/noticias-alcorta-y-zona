@@ -94,5 +94,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-01T17:48-03:00",
+  "fuente": "La Cima / Radio Imagen",
+  "titulo": "Alcorta: Un menor sufrió lesiones en el rostro tras ser atacado por un perro Sociedad . Se radicó la denuncia correspondiente, según confirmó el comisario local, Fernando Larroquette.",
+  "link": "http://lacimaimagen.com.ar/index.php?s=nota&id=4105&pos=1",
+  "zona": [
+   "alcorta"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": true
  }
 ]
