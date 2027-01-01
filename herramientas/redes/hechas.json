@@ -1,14 +1,5 @@
 [
   {
-    "id": "firmat-navidad-blanca-cumple-10-anos-domingo-20-entre-rios-y-santa-fe",
-    "categoria": "Región",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Firmat: la Navidad Blanca cumple 10 años y se festeja el domingo 20 en Entre Ríos y Santa Fe, con show infantil y sorteos",
-    "bajada": "El Centro Comercial Abierto organiza la celebración desde las 18, con entrada libre: habrá buzón para las cartas a Papá Noel, talleres, música en vivo y comercios con horario extendido.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.06.25-AM.jpeg",
-    "archivo": "redes/firmat-navidad-blanca-cumple-10-anos-domingo-20-entre-rios-y-santa-fe.jpg"
-  },
-  {
     "id": "venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21",
     "categoria": "Deportes",
     "fecha": "Viernes 18 de diciembre de 2026",
@@ -2532,5 +2523,15 @@
     ],
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/39b2be528a71806b43dfe4013a35b42353e822fd/1798817383-venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas.mp4",
     "archivo": "redes/venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas.jpg"
+  },
+  {
+    "id": "villa-canas-allanamiento-calle-47-bis-municiones-cargadores-rifle-aire-comprimido-abuso-de-arma",
+    "categoria": "Policiales",
+    "fecha": "Viernes 1 de enero de 2027",
+    "titular": "Villa Cañás: allanaron una casa de calle 47 bis y secuestraron municiones, dos cargadores y un rifle de aire comprimido",
+    "bajada": "El procedimiento fue en una causa por abuso de arma y lesiones leves. Un padre de 61 años y su hijo de 27 fueron llevados a la comisaría y después recuperaron la libertad.",
+    "foto": "https://b4260387.assetcdn.net/2.0/4260387/wp-content/uploads/2027/01/1798817807237543_1798817911189.jpg",
+    "primicia": true,
+    "archivo": "redes/villa-canas-allanamiento-calle-47-bis-municiones-cargadores-rifle-aire-comprimido-abuso-de-arma.jpg"
   }
 ]
