@@ -10,5 +10,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-01T12:38-03:00",
+  "fuente": "Región 360",
+  "titulo": "Villa Cañás: secuestraron municiones, cargadores y un rifle de aire comprimido tras un allanamiento",
+  "link": "https://region360.com.ar/2027/01/01/villa-canas-secuestraron-municiones-cargadores-y-un-rifle-de-aire-comprimido-tras-un-allanamiento/",
+  "zona": [
+   "villa canas"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
