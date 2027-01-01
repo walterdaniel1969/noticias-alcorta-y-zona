@@ -1,15 +1,5 @@
 [
   {
-    "id": "casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros",
-    "categoria": "Cultura",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Casilda: el Cierre Cultural 2026 llega el domingo 20 a la plaza Casado, con circo, Papá Noel, villancicos y una pizza de 100 metros",
-    "bajada": "La Municipalidad organiza la jornada desde las 19 en la Plaza Casado de los Mástiles; la pizza la venden diez instituciones para recaudar fondos y una parte irá a una causa solidaria.",
-    "foto": "https://www.ellitoral.com/images/2022/09/29/dBs5_qsEZ_1300x655__3.jpg",
-    "intentos": 1,
-    "archivo": "redes/casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros.jpg"
-  },
-  {
     "id": "venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200",
     "categoria": "Policiales",
     "fecha": "Viernes 18 de diciembre de 2026",
@@ -2552,5 +2542,15 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/193092c5ca68a8d33837899fcee06dba37a5805c/1798822179-wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876.mp4",
     "archivo": "redes/wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876.jpg"
+  },
+  {
+    "id": "firmat-guardia-ano-nuevo-107-dos-codigos-rojos-hospital-sin-heridos-pirotecnia",
+    "categoria": "Región",
+    "fecha": "Viernes 1 de enero de 2027",
+    "titular": "Firmat: el 107 tuvo dos códigos rojos en Año Nuevo y el Hospital no atendió heridos por pirotecnia",
+    "bajada": "Un hombre de 67 años quedó en terapia intensiva y un chico de 15 años fue internado con una fractura en la cara tras una pelea.",
+    "foto": "https://region360.com.ar/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-11.53.33-AM.jpeg",
+    "primicia": true,
+    "archivo": "redes/firmat-guardia-ano-nuevo-107-dos-codigos-rojos-hospital-sin-heridos-pirotecnia.jpg"
   }
 ]
