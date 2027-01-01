@@ -95,5 +95,17 @@
   "misterio": false,
   "urgente": true,
   "alcorta": true
+ },
+ {
+  "visto": "2027-01-01T19:08-03:00",
+  "fuente": "Sur24",
+  "titulo": "Elortondo homenajeó a Dionisio Aizcorbe, el artista que construyó un castillo de estilo gaudiano en La Rioja",
+  "link": "https://www.sur24.com.ar/noticias/elortondo-homenajeo-a-dionisio-aizcorbe-el-artista-que-construyo-un-castillo-de-estilo-gaudiano-en-la-rioja",
+  "zona": [
+   "elortondo"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
