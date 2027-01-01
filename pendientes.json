@@ -34,5 +34,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-01T13:23-03:00",
+  "fuente": "Región 360",
+  "titulo": "Guardia de Año Nuevo en Firmat: el 107 asistió a un hombre descompensado y a un adolescente golpeado, y el Hospital atendió fracturas y no hubo heridos por pirotecnia",
+  "link": "https://region360.com.ar/2027/01/01/guardia-de-ano-nuevo-en-firmat-el-107-asistio-a-un-hombre-descompensado-y-a-un-adolescente-golpeado-y-el-hospital-atendio-fracturas-y-no-hubo-heridos-por-pirotecnia/",
+  "zona": [
+   "firmat"
+  ],
+  "misterio": false,
+  "urgente": true,
+  "alcorta": false
  }
 ]
