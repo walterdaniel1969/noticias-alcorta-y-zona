@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:31:31 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:27:22 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Villa Cañás: allanaron una casa de calle 47 bis y secuestraron municiones, dos cargadores y un rifle de aire comprimido</title>
+      <link>https://noticiasalcortayzona.com/notas/villa-canas-allanamiento-calle-47-bis-municiones-cargadores-rifle-aire-comprimido-abuso-de-arma?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/villa-canas-allanamiento-calle-47-bis-municiones-cargadores-rifle-aire-comprimido-abuso-de-arma</guid>
+      <description>El procedimiento fue en una causa por abuso de arma y lesiones leves. Un padre de 61 años y su hijo de 27 fueron llevados a la comisaría y después recuperaron la libertad.</description>
+      <category>Policiales</category>
+      <pubDate>Fri, 01 Jan 2027 13:27:21 -0300</pubDate>
+      <enclosure url="https://b4260387.assetcdn.net/2.0/4260387/wp-content/uploads/2027/01/1798817807237543_1798817911189.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://b4260387.assetcdn.net/2.0/4260387/wp-content/uploads/2027/01/1798817807237543_1798817911189.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: Bautista, de una familia de Villa Cañás, fue el primer bebé de 2027 y nació a las 0.27 en el Hospital Gutiérrez</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-bautista-primer-bebe-2027-hospital-gutierrez-villa-canas?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Wed, 30 Dec 2026 17:17:58 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/ate-paritaria-estatal-sin-oferta-cuarto-intermedio-suma-fija-500-mil.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Casilda: allanaron dos casas por venta de pirotecnia sin permiso y aprehendieron a dos personas</title>
-      <link>https://noticiasalcortayzona.com/notas/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/casilda-allanamientos-pdi-pirotecnia-ovidio-lagos-guemes-dos-aprehendidos</guid>
-      <description>La PDI secuestró baterías, volcanes, petardos y un mortero en Ovidio Lagos al 2200 y Güemes al 3500, a un día de Año Nuevo. La causa empezó con una denuncia de la Municipalidad.</description>
-      <category>Policiales</category>
-      <pubDate>Wed, 30 Dec 2026 16:19:33 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/villa-canas-municipalidad-decomiso-pirotecnia-dos-comercios-ordenanza-1038-denuncias-vecinos.jpg" medium="image" />
     </item>
   </channel>
 </rss>
