@@ -22,5 +22,17 @@
   "misterio": false,
   "urgente": true,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-01T13:18-03:00",
+  "fuente": "Sur24",
+  "titulo": "Año Nuevo: el Gobierno de Venado Tuerto reforzó los controles en eventos masivos y principales accesos a la ciudad",
+  "link": "https://www.sur24.com.ar/noticias/ano-nuevo-el-gobierno-de-venado-tuerto-reforzo-los-controles-en-eventos-masivos-y-principales-accesos-a-la-ciudad",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
