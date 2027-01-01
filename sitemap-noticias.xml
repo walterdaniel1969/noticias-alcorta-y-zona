@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T13:47:20-03:00</news:publication_date>
+      <news:title>Wheelwright: la Comuna sancionará a los organizadores de la Fiesta Ranch por usar pirotecnia, prohibida en el pueblo desde 2017</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/villa-canas-allanamiento-calle-47-bis-municiones-cargadores-rifle-aire-comprimido-abuso-de-arma</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>

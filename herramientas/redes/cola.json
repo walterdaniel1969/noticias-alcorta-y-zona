@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876",
+    "categoria": "Región",
+    "fecha": "Viernes 1 de enero de 2027",
+    "titular": "Wheelwright: la Comuna sancionará a los organizadores de la Fiesta Ranch por usar pirotecnia, prohibida en el pueblo desde 2017",
+    "bajada": "Ya se labró el acta de infracción por violar la Ordenanza 1876/2017. La Comuna destacó el buen comportamiento de los jóvenes, pero no dijo de cuánto será la sanción.",
+    "foto": "https://n2.cdnartic.ar/4GXluHBKl75LowdAHyrauStMvxw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2027/01/fiesta_ranch.webp",
+    "titular_corto": "Wheelwright: sanción a la Fiesta Ranch por pirotecnia",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "1876",
+        "etiqueta": "ordenanza que la prohíbe"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Ya hay acta",
+        "subtitulo": "La Comuna labró la infracción"
+      },
+      {
+        "estilo": "texto",
+        "texto": "La Comuna no dijo de cuánto será la sanción. ¿Estás de acuerdo?"
+      }
+    ],
+    "intentos": 1
+  }
+]
