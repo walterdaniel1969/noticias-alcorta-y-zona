@@ -1,14 +1,5 @@
 [
   {
-    "id": "venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21",
-    "categoria": "Deportes",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Venado Tuerto: Centenario recibe esta noche a Ciclista Juninense en el Migliore, después de ganarle 81 a 79 a Pergamino de visitante",
-    "bajada": "El partido por la Liga Argentina de Básquet empieza a las 21 en el estadio Mateo Migliore; en el último triunfo, Gaspar Ruiz fue la figura con 32 puntos.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/centenario_3.webp",
-    "archivo": "redes/venado-tuerto-centenario-recibe-ciclista-juninense-liga-argentina-basquet-viernes-21.jpg"
-  },
-  {
     "id": "casilda-cierre-cultural-2026-domingo-20-plaza-circo-papa-noel-pizza-de-100-metros",
     "categoria": "Cultura",
     "fecha": "Viernes 18 de diciembre de 2026",
@@ -2533,5 +2524,33 @@
     "foto": "https://b4260387.assetcdn.net/2.0/4260387/wp-content/uploads/2027/01/1798817807237543_1798817911189.jpg",
     "primicia": true,
     "archivo": "redes/villa-canas-allanamiento-calle-47-bis-municiones-cargadores-rifle-aire-comprimido-abuso-de-arma.jpg"
+  },
+  {
+    "id": "wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876",
+    "categoria": "Región",
+    "fecha": "Viernes 1 de enero de 2027",
+    "titular": "Wheelwright: la Comuna sancionará a los organizadores de la Fiesta Ranch por usar pirotecnia, prohibida en el pueblo desde 2017",
+    "bajada": "Ya se labró el acta de infracción por violar la Ordenanza 1876/2017. La Comuna destacó el buen comportamiento de los jóvenes, pero no dijo de cuánto será la sanción.",
+    "foto": "https://n2.cdnartic.ar/4GXluHBKl75LowdAHyrauStMvxw=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2027/01/fiesta_ranch.webp",
+    "titular_corto": "Wheelwright: sanción a la Fiesta Ranch por pirotecnia",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "1876",
+        "etiqueta": "ordenanza que la prohíbe"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Ya hay acta",
+        "subtitulo": "La Comuna labró la infracción"
+      },
+      {
+        "estilo": "texto",
+        "texto": "La Comuna no dijo de cuánto será la sanción. ¿Estás de acuerdo?"
+      }
+    ],
+    "intentos": 1,
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/193092c5ca68a8d33837899fcee06dba37a5805c/1798822179-wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876.mp4",
+    "archivo": "redes/wheelwright-fiesta-ranch-pirotecnia-sancion-organizadores-ordenanza-1876.jpg"
   }
 ]
