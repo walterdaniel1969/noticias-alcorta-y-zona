@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/santa-fe-rio-parana-614-metros-puerto-evacuacion-435-personas-centros-asistencia</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:00:47-03:00</news:publication_date>
+      <news:title>Santa Fe: el Paraná llegó a 6,14 metros en el puerto, sigue en evacuación y hay 435 personas alojadas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/campo-retenciones-soja-2375-maiz-825-desde-1-enero-2027-decreto-423</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:00:47-03:00</news:publication_date>
+      <news:title>Campo: desde hoy bajan las retenciones, la soja queda en 23,75% y el maíz en 8,25%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/milei-mensaje-fin-de-ano-2027-mejor-inflacion-salarios-recuperacion</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:00:47-03:00</news:publication_date>
+      <news:title>Milei en su mensaje de fin de año: “El 2027 va a ser mejor que el 2026”</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/prisma-hackeo-tarjetas-visa-mastercard-amex-bloqueo-compras-online-reposicion</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -238,94 +262,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T10:59:37-03:00</news:publication_date>
       <news:title>Luz y gas en enero: los hogares con subsidio tendrán descuentos de hasta 75% en las boletas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-menor-herido-en-la-cara-ataque-perro-denuncia-comisaria</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Alcorta: un chico sufrió heridas en la cara al ser atacado por un perro y la familia hizo la denuncia en la comisaría</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/melincue-casino-despide-el-ano-amapola-en-vivo-sorteo-15-millones-miercoles-30</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Melincué: el Casino despide el año este miércoles con Amapola en vivo, entrada libre y un sorteo de 15 millones de pesos entre ocho ganadores</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/firmat-tienda-la-union-100-anos-comercio-historico-cuatro-generaciones</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Firmat: la tienda La Unión cumplió 100 años y la Municipalidad la declaró Comercio Histórico de la ciudad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villa-constitucion-renuevan-veredas-san-martin-e-hipolito-yrigoyen-villa-mas-linda</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Villa Constitución: renuevan las veredas de la esquina de San Martín e Hipólito Yrigoyen, un rincón histórico del centro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/puerto-general-san-martin-cofco-peligran-12-puestos-vigiladores-sutravip</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Puerto General San Martín: peligran 12 puestos de vigiladores en la aceitera Cofco por un cambio de empresa de seguridad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/santa-fe-ley-microtrafico-tres-anos-172-bunkeres-derribados-homicidios-mas-bajos</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Santa Fe: a tres años de la ley de microtráfico, la Provincia ya derribó 172 búnkeres y cierra el año con la menor cifra de homicidios</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/rosario-madrid-vuelo-directo-15-mil-pasajeros-tres-meses-diciembre-record</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Rosario-Madrid: el vuelo directo superó los 15 mil pasajeros en sus primeros tres meses y diciembre fue el mejor mes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/decreto-1540-estado-nacional-retiros-cinco-anos-sin-volver-una-contratacion-cada-dos-bajas</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:38:28-03:00</news:publication_date>
-      <news:title>Estado nacional: quienes se vayan por acuerdo no podrán volver por cinco años y en 2027 seguirá la regla de una contratación cada dos bajas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-constitucion-alerta-naranja-tormentas-miercoles-30-granizo-rafagas-120-mm</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T19:47:42-03:00</news:publication_date>
-      <news:title>Alcorta y el departamento Constitución, bajo alerta naranja por tormentas fuertes para la madrugada y la mañana del miércoles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-segundo-parque-solar-coral-ruta-4s-5-9-millones-dolares-3200-familias</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T19:47:42-03:00</news:publication_date>
-      <news:title>Venado Tuerto: un segundo parque solar de casi 6 millones de dólares sobre la Ruta 4S daría energía para 3.200 familias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/adorni-prohibicion-salir-del-pais-inhibicion-bienes-evasion-lopez-biscayart-angeletti</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T18:48:50-03:00</news:publication_date>
-      <news:title>Causa por evasión: la Justicia le prohibió salir del país a Manuel Adorni y a su esposa e inhibió sus bienes</news:title>
     </news:news>
   </url>
 </urlset>
