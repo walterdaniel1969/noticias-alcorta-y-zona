@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:05:38 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:47:59 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Venado Tuerto: después de ocho años, el boleto del TUP dejará de costar 10 pesos y pasará a 100 hasta junio</title>
+      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-deja-10-pesos-100-hasta-junio-200-segundo-semestre-2027?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-deja-10-pesos-100-hasta-junio-200-segundo-semestre-2027</guid>
+      <description>Desde el segundo semestre subiría a 200 pesos y desde 2028 se atará a media Unidad Tributaria Municipal. Aun así, según fuentes oficiales, seguiría siendo el boleto más barato del país.</description>
+      <category>Región</category>
+      <pubDate>Sat, 02 Jan 2027 12:47:57 -0300</pubDate>
+      <enclosure url="https://www.venado24.com.ar/archivos24//uploads/2026/12/tup-colectivo-3.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://www.venado24.com.ar/archivos24//uploads/2026/12/tup-colectivo-3.jpg" medium="image" />
+    </item>
     <item>
       <title>Rosario: un joven de 29 años fue asesinado a balazos en Vía Honda y es el primer homicidio de 2027</title>
       <link>https://noticiasalcortayzona.com/notas/rosario-primer-homicidio-2027-via-honda-julian-reino-29-anos?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 31 Dec 2026 06:37:50 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: con mil chicos inscriptos, el lunes 4 de enero arrancan las colonias municipales en cinco sedes</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-colonias-municipales-mil-chicos-cinco-sedes-lunes-4-de-enero?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-colonias-municipales-mil-chicos-cinco-sedes-lunes-4-de-enero</guid>
-      <description>Hubo 1.400 preinscriptos, pero unas 400 familias todavía tienen que presentar la documentación. La colonia del Parque Belgrano sigue hasta el 12 de febrero.</description>
-      <category>Región</category>
-      <pubDate>Thu, 31 Dec 2026 06:37:50 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-colonias-municipales-mil-chicos-cinco-sedes-lunes-4-de-enero.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-colonias-municipales-mil-chicos-cinco-sedes-lunes-4-de-enero.jpg" medium="image" />
     </item>
   </channel>
 </rss>

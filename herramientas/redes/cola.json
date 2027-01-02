@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "venado-tuerto-boleto-tup-deja-10-pesos-100-hasta-junio-200-segundo-semestre-2027",
+    "categoria": "Región",
+    "fecha": "Sábado 2 de enero de 2027",
+    "titular": "Venado Tuerto: después de ocho años, el boleto del TUP dejará de costar 10 pesos y pasará a 100 hasta junio",
+    "bajada": "Desde el segundo semestre subiría a 200 pesos y desde 2028 se atará a media Unidad Tributaria Municipal.",
+    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/tup-colectivo-3.jpg",
+    "titular_corto": "Venado Tuerto: el boleto del TUP deja de costar 10 pesos",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "$100",
+        "etiqueta": "el boleto hasta junio"
+      },
+      {
+        "estilo": "dato",
+        "valor": "$200",
+        "etiqueta": "desde el segundo semestre"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Costaba 10 pesos desde 2018. Se estima que el cambio rige desde febrero."
+      }
+    ],
+    "intentos": 1
+  }
+]
