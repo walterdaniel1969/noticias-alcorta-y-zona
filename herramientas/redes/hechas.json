@@ -1,14 +1,5 @@
 [
   {
-    "id": "rosario-concejo-amplia-horario-venta-alcohol-hasta-las-3-jueves-a-sabado",
-    "categoria": "Región",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Rosario: después de más de 20 años, el Concejo amplió el horario de venta de alcohol en kioscos y minimercados de jueves a sábado",
-    "bajada": "La prohibición ahora arranca a las 3 de la mañana los jueves, viernes, sábados y vísperas de feriado; de domingo a miércoles sigue la restricción de 23 a 8.",
-    "foto": "https://media.lacapital.com.ar/p/2c1e435cb554c52af0198240b8e896da/adjuntos/203/imagenes/103/022/0103022447/cerveza.jpeg",
-    "archivo": "redes/rosario-concejo-amplia-horario-venta-alcohol-hasta-las-3-jueves-a-sabado.jpg"
-  },
-  {
     "id": "reel-misterio-hamacas-firmat",
     "categoria": "Región",
     "fecha": "Viernes 18 de diciembre de 2026",
@@ -2645,5 +2636,33 @@
     "intentos": 1,
     "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/d9cbe7a577c13502168de77dad84dad12af51b2e/1798905028-venado-tuerto-boleto-tup-deja-10-pesos-100-hasta-junio-200-segundo-semestre-2027.mp4",
     "archivo": "redes/venado-tuerto-boleto-tup-deja-10-pesos-100-hasta-junio-200-segundo-semestre-2027.jpg"
+  },
+  {
+    "id": "rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe",
+    "categoria": "Región",
+    "fecha": "Sábado 2 de enero de 2027",
+    "titular": "Rufino: Samuel Enrique es el primer bebé de 2027 en la ciudad y nació por cesárea en la Clínica Santa Fe",
+    "bajada": "Llegó con 3,100 kilos y lo atendió el médico Maxi Tartabini; la noticia se conoció por las redes sociales.",
+    "foto": "img/notas/rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe.jpg",
+    "titular_corto": "Rufino: Samuel, el primer bebé de 2027",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "3,100 kg",
+        "etiqueta": "pesó Samuel al nacer"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Clínica Santa Fe",
+        "subtitulo": "Nació por cesárea en Rufino"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Primer rufinense 2027",
+        "subtitulo": "¡Bienvenido, Samuel!"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/7c0687b8c8cbc92e71360b3b93276869c634779a/1798906689-rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe.mp4",
+    "archivo": "redes/rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe.jpg"
   }
 ]

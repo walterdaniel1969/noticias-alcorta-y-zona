@@ -5,9 +5,19 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:49:35 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:17:25 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
+    <item>
+      <title>Rufino: Samuel Enrique es el primer bebé de 2027 en la ciudad y nació por cesárea en la Clínica Santa Fe</title>
+      <link>https://noticiasalcortayzona.com/notas/rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe</guid>
+      <description>Llegó con 3,100 kilos y lo atendió el médico Maxi Tartabini; la noticia se conoció por las redes sociales.</description>
+      <category>Región</category>
+      <pubDate>Sat, 02 Jan 2027 13:17:23 -0300</pubDate>
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe.jpg" medium="image" />
+    </item>
     <item>
       <title>Venado Tuerto: después de ocho años, el boleto del TUP dejará de costar 10 pesos y pasará a 100 hasta junio</title>
       <link>https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-deja-10-pesos-100-hasta-junio-200-segundo-semestre-2027?utm_source=rss&amp;utm_medium=feed</link>
@@ -297,16 +307,6 @@
       <pubDate>Thu, 31 Dec 2026 07:06:40 -0300</pubDate>
       <enclosure url="https://noticiasalcortayzona.com/img/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros.jpg" type="image/jpeg" length="0" />
       <media:content url="https://noticiasalcortayzona.com/img/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Venado Tuerto: después de ocho años, el boleto del TUP dejará de costar 10 pesos y pasará a 100 desde febrero</title>
-      <link>https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana?utm_source=rss&amp;utm_medium=feed</link>
-      <guid isPermaLink="true">https://noticiasalcortayzona.com/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana</guid>
-      <description>En el segundo semestre de 2027 subirá a 200 pesos y en 2028 llegaría a media Unidad Tributaria Municipal. Además, habrá una línea directa a la Escuela Salesiana y un servicio especial para Año Nuevo.</description>
-      <category>Región</category>
-      <pubDate>Thu, 31 Dec 2026 06:37:50 -0300</pubDate>
-      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-boleto-tup-pasa-de-10-a-100-pesos-linea-escuela-salesiana.jpg" medium="image" />
     </item>
   </channel>
 </rss>
