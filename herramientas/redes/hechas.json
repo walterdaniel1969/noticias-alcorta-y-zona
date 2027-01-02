@@ -1,41 +1,5 @@
 [
   {
-    "id": "venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200",
-    "categoria": "Policiales",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Venado Tuerto: segundo allanamiento en la semana por venta de pirotecnia por redes sociales, ahora en un comercio de calle San Martín",
-    "bajada": "Se secuestró material pirotécnico que no estaba a la vista del público y una mujer fue trasladada a la Comisaría Segunda; la venta se ofrecía por WhatsApp con entrega a domicilio.",
-    "foto": "https://www.venado24.com.ar/archivos24//uploads/2026/12/WhatsApp-Image-2026-12-18-at-08.33.57.jpeg",
-    "archivo": "redes/venado-tuerto-segundo-allanamiento-pirotecnia-redes-sociales-san-martin-2200.jpg"
-  },
-  {
-    "id": "villa-canas-circuito-historico-mirtha-legrand-y-sus-hermanos-ocho-sitios",
-    "categoria": "Cultura",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Villa Cañás: presentaron un circuito histórico que recorre los lugares de la infancia de Mirtha Legrand y sus hermanos Goldy y Joselo",
-    "bajada": "El recorrido, con cartelería propia, busca preservar la memoria de la familia Martínez Suárez en el pueblo y sumar una propuesta turística para la región.",
-    "foto": "https://sur24.cdnartic.ar/media/2026/12/circuito_mirtha.webp",
-    "archivo": "redes/villa-canas-circuito-historico-mirtha-legrand-y-sus-hermanos-ocho-sitios.jpg"
-  },
-  {
-    "id": "firmat-mama-noel-barrio-fredriksson-cuarta-edicion-juntan-regalos-hasta-el-23",
-    "categoria": "Región",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Firmat: vuelve «Mamá Noel» a barrio Fredriksson, la iniciativa que repartió más de 600 regalos, y piden ayuda hasta el 23",
-    "bajada": "La cuarta edición recorrerá el barrio la tarde del 24 de diciembre desde calle Misiones; se reciben golosinas, globos y juguetes nuevos o en buen estado.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.04.59-e1797517944537.jpeg",
-    "archivo": "redes/firmat-mama-noel-barrio-fredriksson-cuarta-edicion-juntan-regalos-hasta-el-23.jpg"
-  },
-  {
-    "id": "firmat-60-anos-partido-boca-juniors-inauguracion-luz-firmat-fbc-protagonistas-volvieron",
-    "categoria": "Deportes",
-    "fecha": "Viernes 18 de diciembre de 2026",
-    "titular": "Firmat: a 60 años de la noche en que Boca Juniors inauguró la luz de Firmat FBC, cuatro protagonistas volvieron a pisar la cancha",
-    "bajada": "Héctor Barzola, Miguel Crosetto, Raúl Maldonado y Carlos Distéfano recordaron los duelos con Rattín, Pianetti, Rojas y Plá en el partido del 17 de diciembre de 1966.",
-    "foto": "https://elcorreodigital.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.13.03-PM.jpeg",
-    "archivo": "redes/firmat-60-anos-partido-boca-juniors-inauguracion-luz-firmat-fbc-protagonistas-volvieron.jpg"
-  },
-  {
     "id": "venado-tuerto-foton-y-transporte-esteban-rios-primer-camion-pesado-100-electrico-del-pais",
     "categoria": "Economía",
     "fecha": "Viernes 18 de diciembre de 2026",
@@ -2552,5 +2516,115 @@
     "foto": "img/notas/firmat-guardia-ano-nuevo-107-dos-codigos-rojos-hospital-sin-heridos-pirotecnia.jpg",
     "primicia": true,
     "archivo": "redes/firmat-guardia-ano-nuevo-107-dos-codigos-rojos-hospital-sin-heridos-pirotecnia.jpg"
+  },
+  {
+    "id": "venado-tuerto-ano-nuevo-tup-789-pasajeros-controles-dos-alcoholemias-positivas",
+    "categoria": "Región",
+    "fecha": "Sábado 2 de enero de 2027",
+    "titular": "Venado Tuerto: el TUP llevó a 789 personas en la madrugada de Año Nuevo y los controles dejaron dos alcoholemias positivas",
+    "bajada": "El servicio especial hizo 32 viajes a las fiestas del Hipódromo, la Sociedad Rural y El Templo. Entre Navidad y Año Nuevo sumó 1.475 pasajeros.",
+    "foto": "https://n2.cdnartic.ar/t_s37uALE8IjXVzwE-ULRJedBcg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2027/01/tup_venado_tuerto.webp",
+    "titular_corto": "Venado Tuerto: 789 pasajeros en el TUP de Año Nuevo",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "789",
+        "etiqueta": "pasajeros en Año Nuevo"
+      },
+      {
+        "estilo": "dato",
+        "valor": "1.475",
+        "etiqueta": "pasajeros en las dos fiestas"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Dos alcoholemias",
+        "subtitulo": "De 1,19 y 1,87 g/l en los controles"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/e40dc90a6869ed474f156d9cb5afb161342780ea/1798882851-venado-tuerto-ano-nuevo-tup-789-pasajeros-controles-dos-alcoholemias-positivas.mp4",
+    "archivo": "redes/venado-tuerto-ano-nuevo-tup-789-pasajeros-controles-dos-alcoholemias-positivas.jpg"
+  },
+  {
+    "id": "casilda-ano-nuevo-pirotecnia-cero-brillo-por-su-ausencia-ordenanza-2805",
+    "categoria": "Región",
+    "fecha": "Sábado 2 de enero de 2027",
+    "titular": "Casilda: el 2027 llegó a puro estruendo y la «pirotecnia cero» volvió a quedar en los papeles, a diez años de la ordenanza",
+    "bajada": "Bombas, morteros y fuegos artificiales se escucharon en toda la ciudad, aunque la Ordenanza 2805/17 prohíbe fabricar, vender, tener y usar pirotecnia.",
+    "foto": "https://flex-app.tadevel-cdn.com/hostname/www.casildaplus.com/api/v1/image/article/6b37ab898d41f216bce9a3c4/facebook?v=7539432a05f74378fba41e908f6f4a14&s=9c971ceec4dd3bc54f7a5ef493fb4a50",
+    "titular_corto": "Casilda: Año Nuevo a puro estruendo pese a la prohibición",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "2805/17",
+        "etiqueta": "ordenanza de pirotecnia cero"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Diez años",
+        "subtitulo": "Y la prohibición sigue sin cumplirse"
+      },
+      {
+        "estilo": "texto",
+        "texto": "¿Qué falló en el control? ¿Qué pasó en tu barrio?"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/f9de0446f5e44531d2de10314047abb76b9e1c09/1798882911-casilda-ano-nuevo-pirotecnia-cero-brillo-por-su-ausencia-ordenanza-2805.mp4",
+    "archivo": "redes/casilda-ano-nuevo-pirotecnia-cero-brillo-por-su-ausencia-ordenanza-2805.jpg"
+  },
+  {
+    "id": "casilda-robo-comercio-espana-1300-casa-vecina-40-mil-pesos-cigarrillos-camaras",
+    "categoria": "Policiales",
+    "fecha": "Sábado 2 de enero de 2027",
+    "titular": "Casilda: entró a un comercio de calle España al 1300 por una casa vecina y se llevó dinero y cartones de cigarrillos",
+    "bajada": "Fue el viernes a las 9.50, a plena luz del día. Rompió la puerta, sacó unos 40 mil pesos de la caja y todo quedó filmado por las cámaras del local.",
+    "foto": "https://flex-app.tadevel-cdn.com/hostname/www.casildaplus.com/api/v1/image/article/6b3812808d41f216bcedd188/facebook?v=8bb4a41064586ca5bb2c795cc09faa3f&s=fe6d90bd493df35054406ba4c43fb9d2",
+    "titular_corto": "Casilda: robo a plena luz del día en España al 1300",
+    "carteles": [
+      {
+        "estilo": "capitulo",
+        "titulo": "Entró por al lado",
+        "subtitulo": "Pasó desde una casa vecina vacía"
+      },
+      {
+        "estilo": "dato",
+        "valor": "$40.000",
+        "etiqueta": "de la caja registradora"
+      },
+      {
+        "estilo": "texto",
+        "texto": "Se llevó también cartones de cigarrillos. Todo quedó filmado."
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/f8781670a3346fc3b308e01bae6fd2dd59eefc79/1798882972-casilda-robo-comercio-espana-1300-casa-vecina-40-mil-pesos-cigarrillos-camaras.mp4",
+    "archivo": "redes/casilda-robo-comercio-espana-1300-casa-vecina-40-mil-pesos-cigarrillos-camaras.jpg"
+  },
+  {
+    "id": "rosario-rio-parana-5-20-metros-a-10-centimetros-nivel-evacuacion-pronostico-ina",
+    "categoria": "Región",
+    "fecha": "Sábado 2 de enero de 2027",
+    "titular": "Rosario: el Paraná llegó a 5,20 metros y quedó a 10 centímetros del nivel de evacuación; el INA prevé 5,77 a mitad de mes",
+    "bajada": "La Prefectura fija la evacuación en 5,30 metros para Rosario. Por ahora no hay reportes de vecinos retirados de las islas ni de la costa baja.",
+    "foto": "https://media.lacapital.com.ar/p/6622c1bff3b064d0b6799d4fcf3d962d/adjuntos/203/imagenes/103/619/0103619638/1200x675/smart/rio-parana-crecida-creciente.jpeg",
+    "titular_corto": "Rosario: el Paraná, a 10 cm del nivel de evacuación",
+    "carteles": [
+      {
+        "estilo": "dato",
+        "valor": "5,20 m",
+        "etiqueta": "altura frente a Rosario"
+      },
+      {
+        "estilo": "dato",
+        "valor": "5,30 m",
+        "etiqueta": "nivel de evacuación"
+      },
+      {
+        "estilo": "capitulo",
+        "titulo": "Sigue subiendo",
+        "subtitulo": "El INA prevé 5,77 m a mitad de mes"
+      }
+    ],
+    "reel": "https://raw.githubusercontent.com/walterdaniel1969/noticias-alcorta-y-zona/1ab1d29f6af46ac0a0f319810bbc92278d4a9edf/1798883033-rosario-rio-parana-5-20-metros-a-10-centimetros-nivel-evacuacion-pronostico-ina.mp4",
+    "archivo": "redes/rosario-rio-parana-5-20-metros-a-10-centimetros-nivel-evacuacion-pronostico-ina.jpg"
   }
 ]
