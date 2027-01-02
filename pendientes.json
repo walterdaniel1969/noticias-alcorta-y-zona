@@ -34,5 +34,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-02T12:14-03:00",
+  "fuente": "Pueblo Regional",
+  "titulo": "Venado Tuerto: el boleto de colectivo pasará de $ 10 a $ 100 en 2027",
+  "link": "https://puebloregional.com.ar/venado-tuerto-el-boleto-de-colectivo-pasara-de-10-a-100-en-2027/",
+  "zona": [
+   "venado tuerto"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
