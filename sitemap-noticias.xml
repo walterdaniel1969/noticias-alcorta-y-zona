@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-primer-homicidio-2027-via-honda-julian-reino-29-anos</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:04:09-03:00</news:publication_date>
+      <news:title>Rosario: un joven de 29 años fue asesinado a balazos en Vía Honda y es el primer homicidio de 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/rosario-fernet-adulterado-vecinos-persiguieron-detenido-las-flores</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:04:09-03:00</news:publication_date>
+      <news:title>Rosario: vendía fernet adulterado, los vecinos lo persiguieron y terminó detenido</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-ano-nuevo-tup-789-pasajeros-controles-dos-alcoholemias-positivas</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -174,14 +190,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T11:22:55-03:00</news:publication_date>
       <news:title>Chovet: imputaron a un vecino por amenazas al presidente comunal Mauricio Lucic y sigue la prohibición de acercamiento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-fiat-argo-volco-tras-chocar-ecosport-estacionada-dean-funes-200</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T10:52:09-03:00</news:publication_date>
-      <news:title>Venado Tuerto: un auto chocó contra una camioneta estacionada y terminó volcado en Deán Funes al 200</news:title>
     </news:news>
   </url>
 </urlset>
