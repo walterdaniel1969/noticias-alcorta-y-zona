@@ -46,5 +46,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-02T12:39-03:00",
+  "fuente": "Región 360",
+  "titulo": "El calor no da tregua en el sur de Santa Fe: el SMN pronostica una máxima de 37°C para el viernes",
+  "link": "https://region360.com.ar/2027/01/02/el-calor-no-da-tregua-en-el-sur-de-santa-fe-el-smn-pronostica-una-maxima-de-37c-para-el-viernes/",
+  "zona": [
+   "sur de santa fe"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
