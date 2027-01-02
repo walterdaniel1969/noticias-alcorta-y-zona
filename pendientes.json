@@ -58,5 +58,17 @@
   "misterio": false,
   "urgente": false,
   "alcorta": false
+ },
+ {
+  "visto": "2027-01-02T12:54-03:00",
+  "fuente": "Sur24",
+  "titulo": "Samuel Enrique es el primer bebé de 2027 en Rufino",
+  "link": "https://www.sur24.com.ar/noticias/samuel-enrique-es-el-primer-bebe-de-2027-en-rufino",
+  "zona": [
+   "rufino"
+  ],
+  "misterio": false,
+  "urgente": false,
+  "alcorta": false
  }
 ]
