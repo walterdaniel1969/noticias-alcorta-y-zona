@@ -5,7 +5,7 @@
     <link>https://noticiasalcortayzona.com/</link>
     <description>Noticias de Alcorta, la región y el país. Al instante y de cerca.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:38:10 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:39:54 -0300</lastBuildDate>
     <atom:link href="https://noticiasalcortayzona.com/feed.xml" rel="self" type="application/rss+xml" />
     <image><url>https://noticiasalcortayzona.com/img/app/icono-192.png</url><title>Noticias Alcorta y Zona</title><link>https://noticiasalcortayzona.com/</link></image>
     <item>
@@ -15,8 +15,8 @@
       <description>El servicio especial hizo 32 viajes a las fiestas del Hipódromo, la Sociedad Rural y El Templo. Entre Navidad y Año Nuevo sumó 1.475 pasajeros.</description>
       <category>Región</category>
       <pubDate>Sat, 02 Jan 2027 06:38:10 -0300</pubDate>
-      <enclosure url="https://n2.cdnartic.ar/t_s37uALE8IjXVzwE-ULRJedBcg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2027/01/tup_venado_tuerto.webp" type="image/webp" length="0" />
-      <media:content url="https://n2.cdnartic.ar/t_s37uALE8IjXVzwE-ULRJedBcg=/1200x630/smart/filters:format(jpeg):quality(70)/https://sur24.cdnartic.ar/media/2027/01/tup_venado_tuerto.webp" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-ano-nuevo-tup-789-pasajeros-controles-dos-alcoholemias-positivas.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/venado-tuerto-ano-nuevo-tup-789-pasajeros-controles-dos-alcoholemias-positivas.jpg" medium="image" />
     </item>
     <item>
       <title>Casilda: el 2027 llegó a puro estruendo y la «pirotecnia cero» volvió a quedar en los papeles, a diez años de la ordenanza</title>
@@ -25,8 +25,8 @@
       <description>Bombas, morteros y fuegos artificiales se escucharon en toda la ciudad, aunque la Ordenanza 2805/17 prohíbe fabricar, vender, tener y usar pirotecnia.</description>
       <category>Región</category>
       <pubDate>Sat, 02 Jan 2027 06:38:10 -0300</pubDate>
-      <enclosure url="https://flex-app.tadevel-cdn.com/hostname/www.casildaplus.com/api/v1/image/article/6b37ab898d41f216bce9a3c4/facebook?v=7539432a05f74378fba41e908f6f4a14&amp;s=9c971ceec4dd3bc54f7a5ef493fb4a50" type="image/webp" length="0" />
-      <media:content url="https://flex-app.tadevel-cdn.com/hostname/www.casildaplus.com/api/v1/image/article/6b37ab898d41f216bce9a3c4/facebook?v=7539432a05f74378fba41e908f6f4a14&amp;s=9c971ceec4dd3bc54f7a5ef493fb4a50" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-ano-nuevo-pirotecnia-cero-brillo-por-su-ausencia-ordenanza-2805.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-ano-nuevo-pirotecnia-cero-brillo-por-su-ausencia-ordenanza-2805.jpg" medium="image" />
     </item>
     <item>
       <title>Casilda: entró a un comercio de calle España al 1300 por una casa vecina y se llevó dinero y cartones de cigarrillos</title>
@@ -35,8 +35,8 @@
       <description>Fue el viernes a las 9.50, a plena luz del día. Rompió la puerta, sacó unos 40 mil pesos de la caja y todo quedó filmado por las cámaras del local.</description>
       <category>Policiales</category>
       <pubDate>Sat, 02 Jan 2027 06:38:10 -0300</pubDate>
-      <enclosure url="https://flex-app.tadevel-cdn.com/hostname/www.casildaplus.com/api/v1/image/article/6b3812808d41f216bcedd188/facebook?v=8bb4a41064586ca5bb2c795cc09faa3f&amp;s=fe6d90bd493df35054406ba4c43fb9d2" type="image/webp" length="0" />
-      <media:content url="https://flex-app.tadevel-cdn.com/hostname/www.casildaplus.com/api/v1/image/article/6b3812808d41f216bcedd188/facebook?v=8bb4a41064586ca5bb2c795cc09faa3f&amp;s=fe6d90bd493df35054406ba4c43fb9d2" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/casilda-robo-comercio-espana-1300-casa-vecina-40-mil-pesos-cigarrillos-camaras.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/casilda-robo-comercio-espana-1300-casa-vecina-40-mil-pesos-cigarrillos-camaras.jpg" medium="image" />
     </item>
     <item>
       <title>Rosario: el Paraná llegó a 5,20 metros y quedó a 10 centímetros del nivel de evacuación; el INA prevé 5,77 a mitad de mes</title>
@@ -45,8 +45,8 @@
       <description>La Prefectura fija la evacuación en 5,30 metros para Rosario. Por ahora no hay reportes de vecinos retirados de las islas ni de la costa baja.</description>
       <category>Región</category>
       <pubDate>Sat, 02 Jan 2027 06:38:10 -0300</pubDate>
-      <enclosure url="https://media.lacapital.com.ar/p/6622c1bff3b064d0b6799d4fcf3d962d/adjuntos/203/imagenes/103/619/0103619638/1200x675/smart/rio-parana-crecida-creciente.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://media.lacapital.com.ar/p/6622c1bff3b064d0b6799d4fcf3d962d/adjuntos/203/imagenes/103/619/0103619638/1200x675/smart/rio-parana-crecida-creciente.jpeg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/rosario-rio-parana-5-20-metros-a-10-centimetros-nivel-evacuacion-pronostico-ina.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/rosario-rio-parana-5-20-metros-a-10-centimetros-nivel-evacuacion-pronostico-ina.jpg" medium="image" />
     </item>
     <item>
       <title>Desde el 1 de enero, los peajes de las rutas nacionales concesionadas ya no aceptan efectivo: qué rutas de Santa Fe alcanza</title>
@@ -55,8 +55,8 @@
       <description>La medida rige en los tramos concesionados de las rutas 9, 11, 19, 33, 34, 7 y 8 y la A008. Otras rutas siguen bajo Vialidad Nacional.</description>
       <category>Provincia</category>
       <pubDate>Sat, 02 Jan 2027 06:38:10 -0300</pubDate>
-      <enclosure url="https://www.conclusion.com.ar/wp-content/uploads/2027/01/Peajes-Santa-Fe-Nacion.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.conclusion.com.ar/wp-content/uploads/2027/01/Peajes-Santa-Fe-Nacion.jpg" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/peajes-rutas-nacionales-sin-efectivo-desde-1-enero-2027-santa-fe-rutas-33-34-8-telepase.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/peajes-rutas-nacionales-sin-efectivo-desde-1-enero-2027-santa-fe-rutas-33-34-8-telepase.jpg" medium="image" />
     </item>
     <item>
       <title>Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán y Teherán respondió con misiles contra bases en el Golfo</title>
@@ -65,8 +65,8 @@
       <description>La Media Luna Roja informó ataques en más de 27 de las 31 provincias iraníes y al menos diez muertos. Irán disparó contra Israel y posiciones de EE.UU. en cuatro países.</description>
       <category>Internacional</category>
       <pubDate>Sat, 02 Jan 2027 06:38:10 -0300</pubDate>
-      <enclosure url="https://www.infobae.com/resizer/v2/337P33B2MJEIVDM3TJPWW4ZUJA.jpg?auth=8168c0afb764f177873a8787e44ef58aeede4b7725623954181dbdb4f86808a0&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/webp" length="0" />
-      <media:content url="https://www.infobae.com/resizer/v2/337P33B2MJEIVDM3TJPWW4ZUJA.jpg?auth=8168c0afb764f177873a8787e44ef58aeede4b7725623954181dbdb4f86808a0&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" medium="image" />
+      <enclosure url="https://noticiasalcortayzona.com/img/notas/estados-unidos-israel-ofensiva-aerea-masiva-iran-27-provincias-respuesta-bases-golfo.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://noticiasalcortayzona.com/img/notas/estados-unidos-israel-ofensiva-aerea-masiva-iran-27-provincias-respuesta-bases-golfo.jpg" medium="image" />
     </item>
     <item>
       <title>San Javier: una adolescente de 17 años murió baleada en Año Nuevo y la causa se investiga como femicidio</title>
