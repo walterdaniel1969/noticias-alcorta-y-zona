@@ -184,28 +184,4 @@
       <news:title>Venado Tuerto: un auto chocó contra una camioneta estacionada y terminó volcado en Deán Funes al 200</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/agro-liquido-30011-millones-dolares-2026-diciembre-2879-millones-ciara-cec</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:17:16-03:00</news:publication_date>
-      <news:title>El agro liquidó USD 30.011 millones en 2026, un 4% menos que en 2025, pese a un diciembre muy fuerte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/maximo-paz-mataron-diez-animales-campo-madrugada-walter-bucasovich</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T07:33:18-03:00</news:publication_date>
-      <news:title>Máximo Paz: entraron a un campo de madrugada y mataron diez animales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/alcorta-reyes-magos-medialuna-ferrocarril-miercoles-6-de-enero-merienda-regalos-numeros</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T07:06:40-03:00</news:publication_date>
-      <news:title>Alcorta: los Reyes Magos llegan el 6 de enero a la Medialuna del Ferrocarril, con merienda y regalos</news:title>
-    </news:news>
-  </url>
 </urlset>
