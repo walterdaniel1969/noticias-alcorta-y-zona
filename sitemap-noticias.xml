@@ -192,12 +192,4 @@
       <news:title>Venado Tuerto: en la noche de Año Nuevo rige la Pirotecnia Cero y el Municipio recuerda la línea para denunciar</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/villa-canas-reconocio-mas-de-350-deportistas-destacados-2026-gizzi-los-tres-maestros</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:17:53-03:00</news:publication_date>
-      <news:title>Villa Cañás reconoció a más de 350 deportistas y equipos que fueron campeones y subcampeones en 2026</news:title>
-    </news:news>
-  </url>
 </urlset>
