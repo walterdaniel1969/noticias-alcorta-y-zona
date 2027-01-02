@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://noticiasalcortayzona.com/notas/san-cristobal-policia-28-anos-murio-choque-frontal-camion-ruta-2</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:03:27-03:00</news:publication_date>
+      <news:title>San Cristóbal: una policía de 28 años murió en un choque frontal con un camión en la Ruta 2</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://noticiasalcortayzona.com/notas/casilda-misa-memoria-juan-carlos-bacalini-hoy-20-san-pedro-apostol</loc>
+    <news:news>
+      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:03:27-03:00</news:publication_date>
+      <news:title>Casilda: este sábado a las 20 celebran una misa en memoria de Juan Carlos Bacalini</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://noticiasalcortayzona.com/notas/rufino-samuel-enrique-primer-bebe-2027-clinica-santa-fe</loc>
     <news:news>
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
@@ -182,14 +198,6 @@
       <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T14:17:24-03:00</news:publication_date>
       <news:title>Venado Tuerto: persiguieron a un chico de 14 años y un disparo le rozó la cabeza; hay dos adolescentes detenidos y un revólver secuestrado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://noticiasalcortayzona.com/notas/venado-tuerto-pirotecnia-cero-ordenanza-4652-sanciones-denuncias-3462-520066</loc>
-    <news:news>
-      <news:publication><news:name>Noticias Alcorta y Zona</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:53:16-03:00</news:publication_date>
-      <news:title>Venado Tuerto: en la noche de Año Nuevo rige la Pirotecnia Cero y el Municipio recuerda la línea para denunciar</news:title>
     </news:news>
   </url>
 </urlset>
